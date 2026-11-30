@@ -355,11 +355,13 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
         <label class="fl">Rank <span class="fw"><select class="lx-crank"></select><button class="fx" data-cfx="3" title="Reset rank and the filters after it" aria-label="Reset rank">×</button></span></label>
         <label class="fl">Course <span class="fw"><select class="lx-ccourse"></select><button class="fx" data-cfx="4" title="Reset course and the filters after it" aria-label="Reset course">×</button></span></label>
         <label class="fl">Seafarer <span class="fw"><input type="search" class="lx-cname" list="lx-cpl" placeholder="Name or employee ID" autocomplete="off"><datalist id="lx-cpl"></datalist><button class="fx" data-cfx="6" title="Clear seafarer" aria-label="Clear seafarer">×</button></span></label>
+        <label class="fl">Monitored <span class="fw"><select class="lx-cmon"><option value="">All courses</option><option value="1">★ Monitored only</option></select><button class="fx" data-cfx="7" title="Show all courses" aria-label="Show all courses" data-off>×</button></span></label>
         <label class="fl">Search <span class="fw fs"><input type="search" class="lx-cq" placeholder="Search courses or seafarers"><button class="fx" data-cfx="5" title="Clear search" aria-label="Clear search">×</button></span></label>
         <div class="fbtns"><button class="dl lx-cclr">Clear filters</button></div>
       </div>
       <p class="note-inline lx-cfilt" style="margin:0 0 var(--cds-gap-sm)"></p>
       <p class="note-inline lx-cvtotal" hidden style="margin:0 0 var(--cds-gap-sm)"></p>
+      <div class="lx-ctrack" hidden style="margin:0 0 var(--cds-gap-md)"></div>
       <div class="lx-cpm" hidden></div>
       <div class="tablebox lx-cbox" data-source="course_agg course_idx sea_staff learners offboard" style="max-height:44rem"><table class="hier lx-ctbl"></table></div>
       <div class="pcard lx-cpcard" hidden></div>
@@ -1919,9 +1921,10 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
   const { ALL, num, F } = window.SV;
   const sec = document.getElementById('cstat-card');
   const qs = (s) => sec.querySelector(s);
-  const ccat = qs('.lx-ccat'), cdoc = qs('.lx-cdoc'), cves = qs('.lx-cves'), crank = qs('.lx-crank'), ccourse = qs('.lx-ccourse'), cq = qs('.lx-cq');
+  const ccat = qs('.lx-ccat'), cdoc = qs('.lx-cdoc'), cves = qs('.lx-cves'), crank = qs('.lx-crank'), ccourse = qs('.lx-ccourse'), cq = qs('.lx-cq'), cmon = qs('.lx-cmon');
   [cdoc, cves, crank, ccourse].forEach(window.SV.multiSelect);
-  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['a', -1], sortP: ['status', 1], view: null };
+  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['a', -1], sortP: ['status', 1], view: null,
+    mon: '', trackPop: 'onboard', trackBy: 'doc', track: null };
   const NCS = 32, NCV = 16, D0 = Date.UTC(2020, 0, 1);
   const dstr = (h) => h ? new Date(D0 + parseInt(h, 16) * 864e5).toISOString().slice(0, 10) : '';
   const CATLAB = { 'Sea staff': 'Sea staff (onboard)', 'Trainee': 'Trainees', 'Office staff': 'Office staff', 'Off-board': 'Off-board sea staff' };
@@ -1929,7 +1932,9 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
   const draw = () => window.SV.drawCS();
   // ---- data helpers ----
   let titles = null, titlesKey = null;
-  function titleMap() { const T = dash.data('course_idx'); if (T.status !== 'ok') return null; if (titlesKey !== T.data) { titles = new Map(T.data.map((r) => [num(r.ci), r.title])); titlesKey = T.data; } return titles; }
+  function titleMap() { const T = dash.data('course_idx'); if (T.status !== 'ok') return null; if (titlesKey !== T.data) { titles = new Map(T.data.map((r) => [num(r.ci), r.title])); monSet = new Set(T.data.filter((r) => num(r.mon)).map((r) => num(r.ci))); titlesKey = T.data; } return titles; }
+  let monSet = new Set();
+  const star = (ci, t) => (monSet.has(ci) ? '★ ' : '') + t;
   let pidx = null, pidxKey = null;
   function people() {
     const S = dash.data('sea_staff'), L = dash.data('learners'), OB = dash.data('offboard'); if (S.status !== 'ok' || L.status !== 'ok' || OB.status !== 'ok') return null;
@@ -1972,10 +1977,12 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     if (i === 5) { if (C.person) leave(); else { C.q = ''; cq.value = ''; draw(); } return; }
     if (i === 6) { qs('.lx-cname').value = ''; if (C.person) leave(); else draw(); return; }
     if (i <= 0) C.cat = ''; if (i <= 1) { C.doc = ''; cdoc.msClear(); } if (i <= 2) { C.ves = ''; cves.msClear(); }
+    if (i === 7) { C.mon = ''; C.course = null; draw(); return; }
     if (i <= 3) { C.rank = ''; crank.msClear(); } if (i <= 4) { C.course = null; ccourse.msClear(); }
     C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw();
   }));
-  qs('.lx-cclr').addEventListener('click', () => { C.cat = C.doc = C.ves = C.rank = ''; C.course = null; [cdoc, cves, crank, ccourse].forEach((x) => x.msClear()); C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw(); });
+  cmon.addEventListener('change', () => { C.mon = cmon.value; C.course = null; C.person = null; draw(); });
+  qs('.lx-cclr').addEventListener('click', () => { C.cat = C.doc = C.ves = C.rank = C.mon = ''; C.course = null; [cdoc, cves, crank, ccourse].forEach((x) => x.msClear()); C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw(); });
   sec.querySelectorAll('.lx-cdl [data-dl]').forEach((b) => b.addEventListener('click', () => exportCS(b)));
   // ---- view ----
   const CCOLS = [['Assigned', 'a', F.int], ['Not started', 'ns', F.int], ['In progress', 'ip', F.int], ['Started', 'st', F.int], ['Completed', 'cp', F.int], ['Completion', 'pct', F.pct]];
@@ -2015,6 +2022,8 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
       let rows = [...sum.values()].map((o) => ({ ...o, name: T.get(o.ci) || `Course ${o.ci}`, ns: o.a - o.ip - o.cp, st: o.ip + o.cp, pct: o.a ? o.cp / o.a * 100 : null }));
       const csel = window.SV.msv(ccourse);
       if (csel.length) rows = rows.filter((r) => csel.includes(String(r.ci)));
+      if (C.mon) rows = rows.filter((r) => monSet.has(r.ci));
+      rows.forEach((r) => { r.name = star(r.ci, r.name); });
       if (C.q) rows = rows.filter((r) => r.name.toLowerCase().includes(C.q));
       const tot = rows.reduce((t, r) => { t.a += r.a; t.ip += r.ip; t.cp += r.cp; return t; }, { a: 0, ip: 0, cp: 0 });
       const total = { name: `All courses (${rows.length})`, ...tot, ns: tot.a - tot.ip - tot.cp, st: tot.ip + tot.cp, pct: tot.a ? tot.cp / tot.a * 100 : null };
@@ -2037,7 +2046,140 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     rows.sort((x, y) => (k === 'rank' ? window.SV.rankCmp(x.p, y.p) * d : k === 'status' ? (ORDER[x.status] - ORDER[y.status]) * d : String(x[k] ?? '').localeCompare(String(y[k] ?? '')) * d) || String(x.name).localeCompare(String(y.name)));
     const cnt = (l, f) => l.filter(f).length;
     const total = { a: all.length, cp: cnt(all, (r) => r.status.startsWith('Completed')), ip: cnt(all, (r) => r.status === 'In progress') };
-    return { ...out, level: 'course', shard, rows, total, title: T.get(C.course) || `Course ${C.course}` };
+    return { ...out, level: 'course', shard, rows, all, total, title: star(C.course, T.get(C.course) || `Course ${C.course}`) };
+  }
+  // ---- course tracker: shown when one course is selected ---------------------
+  const GRP = [['onboard', 'Onboard'], ['assigned', 'Assigned to join'], ['leave', 'On leave'], ['other', 'Trainees & office']];
+  const grpOf = (p) => p.category === 'Sea staff' ? 'onboard'
+    : p.category === 'Off-board' ? (p.off_status === 'Assigned' ? 'assigned' : p.off_status === 'On leave' ? 'leave' : 'other') : 'other';
+  const isDone = (r) => r.status.startsWith('Completed');
+  const isStarted = (r) => isDone(r) || r.status === 'In progress';
+  function tally(list) {
+    const a = list.length, cp = list.filter(isDone).length, st = list.filter(isStarted).length;
+    return { a, st, cp, ns: a - st, pct: a ? cp / a * 100 : null };
+  }
+  function drawTrack(box, V) {
+    box.replaceChildren();
+    const all = V.all || [];
+    if (!all.length) { box.hidden = true; return; }
+    box.hidden = false;
+    const byGrp = {}; for (const g of GRP.map((x) => x[0])) byGrp[g] = [];
+    for (const r of all) byGrp[grpOf(r.p)].push(r);
+    const sel = C.trackPop || 'onboard';
+    const list = sel === 'all' ? all : byGrp[sel];
+    const t = tally(list);
+    // population switch
+    const bar = el('div', 'bar'); bar.style.cssText = 'margin:0 0 var(--cds-gap-sm);gap:var(--cds-gap-sm);flex-wrap:wrap';
+    const seg = el('div', 'seg'); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Who to track');
+    for (const [k, lab] of [...GRP, ['all', 'Everyone']]) {
+      const n = k === 'all' ? all.length : byGrp[k].length;
+      if (!n && k !== 'onboard' && k !== 'all') continue;
+      const b = el('button', null, `${lab} (${F.int(n)})`); b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(k === sel));
+      b.addEventListener('click', () => { C.trackPop = k; draw(); });
+      seg.appendChild(b);
+    }
+    bar.appendChild(seg);
+    box.appendChild(bar);
+    // tiles
+    const k = el('div', 'kpis');
+    const tile = (lab, val, sub, tone) => {
+      const d = el('div', 'kpi' + (tone ? ' ' + tone : ''));
+      d.append(el('div', 'lab', lab), el('div', 'val', val), el('div', 'sub', sub));
+      k.appendChild(d);
+    };
+    const first = all.map((r) => r.ad).filter(Boolean).sort()[0] || '';
+    const days = first ? Math.max(1, Math.round((Date.parse(window.SV.exporter.REPORT.iso) - Date.parse(first)) / 864e5) + 1) : null;
+    tile('Assigned', F.int(t.a), first ? `assigned from ${F.date ? F.date(first) : first}` : '');
+    tile('Started', F.int(t.st), F.pct(t.a ? t.st / t.a * 100 : null) + ' of those assigned');
+    tile('Completed', F.int(t.cp), F.pct(t.pct) + ' of those assigned');
+    tile('Not started', F.int(t.ns), t.a ? F.pct(t.ns / t.a * 100) + ' of those assigned' : '');
+    // pace
+    const done = list.filter(isDone).map((r) => r.cd).filter(Boolean).sort();
+    const last3 = done.filter((d) => Date.parse(d) >= Date.parse(window.SV.exporter.REPORT.iso) - 2 * 864e5).length;
+    const rate = last3 / 3;
+    const left = t.ns + (t.st - t.cp);
+    tile('Pace', rate >= 0.05 ? (Math.round(rate * 10) / 10) + ' a day' : '—',
+      rate > 0 && left ? `the remaining ${F.int(left)} would take about ${Math.ceil(left / rate)} days` : days ? `day ${days} of the rollout` : '');
+    box.appendChild(k);
+    // completion curve
+    if (done.length) {
+      const wrap = el('div', 'chart'); wrap.style.cssText = 'height:auto;min-height:0;margin-top:var(--cds-gap-sm)';
+      box.appendChild(wrap);
+      const W = Math.max(320, wrap.clientWidth || box.clientWidth || 700), H = 170, m = { t: 12, r: 110, b: 22, l: 44 };
+      const d0 = new Date(first + 'T00:00:00Z'), d1 = new Date(window.SV.exporter.REPORT.iso + 'T00:00:00Z');
+      const days2 = d3.utcDay.range(d0, d3.utcDay.offset(d1, 1));
+      const cum = (arr) => { const s = arr.slice().sort(); return days2.map((d) => s.filter((x) => Date.parse(x) <= +d).length); };
+      const C1 = cum(done), C2 = cum(list.filter(isStarted).map((r) => r.sd || r.cd).filter(Boolean));
+      const svg = d3.select(wrap).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Completions since the course was assigned');
+      const x = d3.scaleUtc([d0, d1], [m.l, W - m.r]).nice(d3.utcDay);
+      const y = d3.scaleLinear([0, Math.max(t.a, 1)], [H - m.b, m.t]).nice();
+      svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.min(days2.length, 8)).tickFormat(d3.utcFormat('%-d %b'))).call(window.SV.axisClean || (() => {}));
+      const ya = svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format(',')).tickSize(-(W - m.l - m.r)));
+      ya.selectAll('.tick line').attr('stroke', 'var(--cds-chart-grid)'); ya.select('.domain').remove();
+      ya.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', '11px');
+      svg.selectAll('.tick text').style('font-size', '11px');
+      svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t.a)).attr('y2', y(t.a)).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+      svg.append('text').text(`assigned ${F.int(t.a)}`).attr('x', W - m.r + 8).attr('y', y(t.a)).attr('dy', '0.35em').attr('fill', 'var(--color-fg-muted)').style('font-size', '11px');
+      const ACC = 'var(--sv-accent, #1d5f8f)';
+      const line = (vals, col, dash) => svg.append('path').datum(vals).attr('fill', 'none').attr('stroke', col).attr('stroke-width', 2.2).attr('stroke-dasharray', dash || null)
+        .attr('d', d3.line((v, i) => x(days2[i]), (v) => y(v)));
+      line(C2, 'var(--color-warn)', '5 4'); line(C1, ACC);
+      let ys = y(C2[C2.length - 1]), yc = y(C1[C1.length - 1]);
+      if (yc - ys < 13) yc = ys + 13;                                   // keep the two end labels apart
+      svg.append('text').text(`started ${F.int(C2[C2.length - 1])}`).attr('x', W - m.r + 8).attr('y', ys).attr('dy', '0.35em').attr('fill', 'var(--color-warn)').style('font-size', '11px').style('font-weight', 600);
+      svg.append('text').text(`completed ${F.int(C1[C1.length - 1])}`).attr('x', W - m.r + 8).attr('y', yc).attr('dy', '0.35em').attr('fill', 'var(--color-fg)').style('font-size', '11px').style('font-weight', 600);
+    }
+    // roll-up
+    const rb = el('div', 'bar'); rb.style.cssText = 'margin:var(--cds-gap-md) 0 var(--cds-gap-xs);gap:var(--cds-gap-sm);flex-wrap:wrap';
+    rb.appendChild(el('strong', null, 'Progress by'));
+    const rseg = el('div', 'seg'); rseg.setAttribute('role', 'radiogroup'); rseg.setAttribute('aria-label', 'Group the progress by');
+    const gk = C.trackBy || 'doc';
+    for (const [k2, lab] of [['doc', 'DoC'], ['vessel', 'Vessel'], ['rank', 'Rank']]) {
+      const b = el('button', null, lab); b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(k2 === gk));
+      b.addEventListener('click', () => { C.trackBy = k2; draw(); });
+      rseg.appendChild(b);
+    }
+    rb.appendChild(rseg);
+    const note = el('span', 'note-inline', 'Worst first. Click a row to filter the list below to it.');
+    rb.appendChild(note);
+    box.appendChild(rb);
+    const groups = d3.rollups(list, (v) => tally(v), (r) => r[gk] || '—')
+      .map(([name, s]) => ({ name, ...s })).sort((a, b2) => (a.pct ?? 0) - (b2.pct ?? 0) || b2.a - a.a);
+    const nostart = groups.filter((g) => g.st === 0);
+    const tb = el('div', 'tablebox'); tb.style.maxHeight = '22rem';
+    const tab = el('table', 'hier');
+    const th = el('thead'), hr = el('tr');
+    ['', 'Assigned', 'Started', 'Completed', 'Not started', 'Complete'].forEach((h, i) => { const c = el('th', i ? 'num' : '', h || (gk === 'doc' ? 'DoC' : gk === 'vessel' ? 'Vessel' : 'Rank')); hr.appendChild(c); });
+    th.appendChild(hr);
+    const body = el('tbody');
+    const row = (g, cls, click) => {
+      const tr = el('tr', cls);
+      tr.appendChild(el('td', null, g.name));
+      [g.a, g.st, g.cp, g.ns].forEach((v) => tr.appendChild(el('td', 'num', F.int(v))));
+      const td = el('td', 'num');
+      const w = el('span'); w.style.cssText = 'display:inline-flex;align-items:center;gap:6px;justify-content:flex-end';
+      const bar2 = el('span'); bar2.style.cssText = `display:inline-block;width:52px;height:7px;border-radius:4px;background:var(--cds-chart-grid);overflow:hidden`;
+      const fillv = el('span'); fillv.style.cssText = `display:block;height:100%;width:${Math.round(g.pct || 0)}%;background:${(g.pct || 0) >= 100 ? 'var(--color-ok)' : (g.pct || 0) >= 50 ? 'var(--sv-accent,#1d5f8f)' : 'var(--color-warn)'}`;
+      bar2.appendChild(fillv); w.append(el('span', null, F.pct0(g.pct)), bar2); td.appendChild(w);
+      tr.appendChild(td);
+      if (click) { tr.classList.add('click'); tr.addEventListener('click', click); }
+      return tr;
+    };
+    body.appendChild(row({ name: `All (${groups.length})`, ...tally(list) }, 'h0'));
+    for (const g of groups) body.appendChild(row(g, '', () => {
+      if (gk === 'doc') { C.doc = g.name; cdoc.msSet ? cdoc.msSet([g.name]) : 0; }
+      else if (gk === 'vessel') { C.ves = g.name; cves.msSet && cves.msSet([g.name]); }
+      else { C.rank = g.name; crank.msSet && crank.msSet([g.name]); }
+      draw();
+    }));
+    tab.append(th, body); tb.appendChild(tab); box.appendChild(tb);
+    if (nostart.length) {
+      const p = el('p', 'note');
+      const noun = (n, s1, s2) => n === 1 ? s1 : s2;
+      p.textContent = `${F.int(nostart.length)} ${gk === 'doc' ? noun(nostart.length, 'DoC', 'DoCs') : gk === 'vessel' ? noun(nostart.length, 'vessel', 'vessels') : noun(nostart.length, 'rank', 'ranks')} with nobody started yet: ${nostart.slice(0, 12).map((g) => g.name).join(', ')}${nostart.length > 12 ? ` and ${nostart.length - 12} more` : ''}.`;
+      box.appendChild(p);
+    }
+    C.track = { pop: sel, groups, gk, total: t, byGrp, first };
   }
   function drawCS() {
     if (window.SV.tab !== 'analysis') return;
@@ -2051,15 +2193,16 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     ccat.value = C.cat;
     const rk = V.ranks.join('|'); if (crank.dataset.k !== rk) { crank.replaceChildren(new Option('All ranks', ''), ...V.ranks.map((r) => new Option(r, r))); crank.dataset.k = rk; }
     crank.value = C.rank;
-    const ck = V.courses.map((c) => c.ci).join('|'); if (ccourse.dataset.k !== ck) { ccourse.replaceChildren(new Option('All courses', ''), ...V.courses.map((c) => new Option(c.title, c.ci))); ccourse.dataset.k = ck; }
+    const ck = V.courses.map((c) => c.ci).join('|'); if (ccourse.dataset.k !== ck + C.mon) { ccourse.replaceChildren(new Option('All courses', ''), ...V.courses.filter((c) => !C.mon || monSet.has(c.ci)).map((c) => new Option(star(c.ci, c.title), c.ci))); ccourse.dataset.k = ck + C.mon; }
     ccourse.value = C.course == null ? '' : String(C.course);
     [cdoc, cves, crank, ccourse].forEach((x) => x.msSync());
     const m0 = (x) => !window.SV.msv(x).length;
+    cmon.value = C.mon;
     const off = [!C.cat, !C.doc && m0(cdoc), !C.ves && m0(cves), !C.rank && m0(crank), C.course == null && m0(ccourse),
-      !C.q && !cq.value, !C.person && !qs('.lx-cname').value];   // index 6 = Seafarer
+      !C.q && !cq.value, !C.person && !qs('.lx-cname').value, !C.mon];   // 6 = Seafarer, 7 = Monitored
     sec.querySelectorAll('.fx[data-cfx]').forEach((x) => x.toggleAttribute('data-off', off[+x.dataset.cfx]));
     cq.placeholder = V.level === 'courses' ? 'Search courses or seafarers' : 'Search people';
-    const fl = [C.cat && CATLAB[C.cat], C.doc, C.ves, C.rank, C.q && `“${C.q}”`].filter(Boolean);
+    const fl = [C.cat && CATLAB[C.cat], C.mon && 'monitored courses', C.doc, C.ves, C.rank, C.q && `“${C.q}”`].filter(Boolean);
     qs('.lx-cfilt').textContent = fl.length ? 'Filtered: ' + fl.join(' · ') : '';
     const docNote = '';
     // breadcrumb
@@ -2071,7 +2214,8 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     if (C.person) parts.push(el('span', 'sep', '›'), el('span', null, C.person.name || C.person.employee_id));
     cr.replaceChildren(...parts);
     qs('.lx-cdl').hidden = !(window.SV.exporter && window.SV.exporter.has());
-    const vt = qs('.lx-cvtotal');
+    const vt = qs('.lx-cvtotal'), trk = qs('.lx-ctrack');
+    if (V.level !== 'course' || C.person || V.loading) { trk.hidden = true; trk.replaceChildren(); C.track = null; }
     // person record
     pc.hidden = !C.person; box.hidden = !!C.person;
     if (C.person) {
@@ -2105,6 +2249,7 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
       }
       const t = V.total; vt.textContent = `${V.title}: ${F.int(t.a)} assigned · ${F.int(t.ip + t.cp)} started · ${F.int(t.cp)} completed (${F.pct(t.a ? t.cp / t.a * 100 : null)}) · ${F.int(t.a - t.ip - t.cp)} not started · showing ${F.int(V.rows.length)}.`;
       vt.hidden = false;
+      drawTrack(trk, V);
     }
     thead.appendChild(hr); tbl.replaceChildren(thead, tb);
     C.view = V;
@@ -2114,7 +2259,26 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     let rows, title, totalFirst;
     if (V.person) { rows = window.SV.P.rows(V.person); if (!rows) return; title = `${V.person.name} · course records`; totalFirst = false; }
     else if (V.level === 'courses') { const line = (r) => [r.name, ...CCOLS.map(([, k]) => X.r1(r[k]) ?? '')]; rows = [['Course', ...CCOLS.map((c) => c[0])], line({ ...V.total, name: 'All courses' }), ...V.rows.map(line)]; title = 'Course status · all courses'; totalFirst = true; }
-    else { rows = [PCOLS.map((c) => c[0]), ...V.rows.map((r) => PCOLS.map(([, k]) => r[k] ?? ''))]; title = `Course status · ${V.title}`; totalFirst = false; }
+    else {
+      rows = [];
+      const K = C.track;
+      if (K) {                                     // rollout summary first, then the people
+        const t = K.total, lab = { onboard: 'Onboard', assigned: 'Assigned to join', leave: 'On leave', other: 'Trainees & office', all: 'Everyone' }[K.pop];
+        rows.push(['Summary', lab], ['Assigned', t.a], ['Started', t.st], ['Completed', t.cp], ['Not started', t.ns],
+                  ['Completion %', t.pct == null ? '' : Math.round(t.pct * 10) / 10], ['Assigned from', K.first || ''], []);
+        rows.push(['Who', 'Assigned', 'Started', 'Completed', 'Not started', 'Completion %']);
+        for (const [g, l] of [['onboard', 'Onboard'], ['assigned', 'Assigned to join'], ['leave', 'On leave'], ['other', 'Trainees & office']]) {
+          const q = K.byGrp[g]; if (!q || !q.length) continue;
+          const y = tally(q); rows.push([l, y.a, y.st, y.cp, y.ns, y.pct == null ? '' : Math.round(y.pct * 10) / 10]);
+        }
+        rows.push([]);
+        rows.push([K.gk === 'doc' ? 'DoC' : K.gk === 'vessel' ? 'Vessel' : 'Rank', 'Assigned', 'Started', 'Completed', 'Not started', 'Completion %']);
+        for (const g of K.groups) rows.push([g.name, g.a, g.st, g.cp, g.ns, g.pct == null ? '' : Math.round(g.pct * 10) / 10]);
+        rows.push([], ['Everyone in the filters']);
+      }
+      rows.push(PCOLS.map((c) => c[0]), ...V.rows.map((r) => PCOLS.map(([, k]) => r[k] ?? '')));
+      title = `Course status · ${V.title}`; totalFirst = false;
+    }
     const ctx = `Course status by personnel${V.title ? ' › ' + V.title : ''}${V.person ? ' › ' + V.person.name : ''} · filters: ${qs('.lx-cfilt').textContent.replace(/^Filtered: /, '') || 'none'} · reporting date ${X.REPORT.date}`;
     const base = ('seaverse_' + title.replace(/ · /g, '_')).replace(/[^A-Za-z0-9 _-]+/g, '').trim().replace(/\s+/g, '_').slice(0, 80) + '_' + X.REPORT.iso;
     const kind = btn.dataset.dl;

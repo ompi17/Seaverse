@@ -1,58 +1,58 @@
 date,doc,onboard,registered,coverage_pct,kind
 2025-10-15,All DoCs,30,0,0.0,rebuilt
-2025-10-22,All DoCs,7426,164,2.2,rebuilt
-2025-10-29,All DoCs,7426,332,4.5,rebuilt
-2025-11-05,All DoCs,7426,455,6.1,rebuilt
-2025-11-12,All DoCs,7426,643,8.7,rebuilt
-2025-11-19,All DoCs,7888,849,10.8,rebuilt
-2025-11-26,All DoCs,7888,974,12.3,rebuilt
-2025-12-03,All DoCs,7890,1095,13.9,rebuilt
-2025-12-10,All DoCs,7890,1228,15.6,rebuilt
-2025-12-17,All DoCs,7890,1342,17.0,rebuilt
-2025-12-24,All DoCs,8263,1482,17.9,rebuilt
-2025-12-31,All DoCs,8263,1580,19.1,rebuilt
-2026-01-07,All DoCs,8266,1729,20.9,rebuilt
-2026-01-14,All DoCs,8266,1826,22.1,rebuilt
-2026-01-21,All DoCs,8266,1884,22.8,rebuilt
-2026-01-28,All DoCs,8266,1914,23.2,rebuilt
-2026-02-04,All DoCs,8287,2019,24.4,rebuilt
-2026-02-11,All DoCs,8287,2087,25.2,rebuilt
-2026-02-18,All DoCs,8288,2128,25.7,rebuilt
-2026-02-25,All DoCs,8291,2195,26.5,rebuilt
-2026-03-04,All DoCs,8668,2346,27.1,rebuilt
-2026-03-11,All DoCs,8681,2450,28.2,rebuilt
-2026-03-18,All DoCs,8723,2573,29.5,rebuilt
-2026-03-25,All DoCs,8876,2743,30.9,rebuilt
-2026-04-01,All DoCs,8889,2885,32.5,rebuilt
-2026-04-08,All DoCs,9143,3013,33.0,rebuilt
-2026-04-15,All DoCs,9153,3103,33.9,rebuilt
-2026-04-22,All DoCs,9218,3201,34.7,rebuilt
-2026-04-29,All DoCs,9219,3281,35.6,rebuilt
-2026-05-06,All DoCs,9352,3420,36.6,rebuilt
-2026-05-13,All DoCs,9354,3509,37.5,rebuilt
-2026-05-20,All DoCs,9361,3589,38.3,rebuilt
-2026-05-27,All DoCs,9369,3655,39.0,rebuilt
-2026-06-03,All DoCs,9391,3734,39.8,rebuilt
-2026-06-10,All DoCs,9416,3827,40.6,rebuilt
-2026-06-17,All DoCs,9926,3921,39.5,rebuilt
-2026-06-24,All DoCs,9954,4133,41.5,rebuilt
-2026-07-01,All DoCs,10009,4314,43.1,rebuilt
-2026-07-08,All DoCs,10051,4507,44.8,rebuilt
-2026-07-15,All DoCs,10078,4642,46.1,rebuilt
-2026-07-22,All DoCs,10134,4848,47.8,rebuilt
-2026-07-29,All DoCs,10217,5056,49.5,rebuilt
-2026-08-05,All DoCs,10294,5241,50.9,rebuilt
-2026-08-12,All DoCs,10400,5376,51.7,rebuilt
-2026-08-19,All DoCs,10582,5636,53.3,rebuilt
-2026-08-26,All DoCs,10775,5796,53.8,rebuilt
-2026-09-02,All DoCs,10963,6070,55.4,rebuilt
-2026-09-09,All DoCs,11039,6216,56.3,rebuilt
-2026-09-16,All DoCs,11126,6407,57.6,rebuilt
-2026-09-23,All DoCs,11490,6582,57.3,rebuilt
-2026-09-30,All DoCs,11722,6856,58.5,rebuilt
-2026-10-07,All DoCs,11871,7020,59.1,rebuilt
-2026-10-14,All DoCs,12487,7139,57.2,rebuilt
-2026-10-21,All DoCs,12633,7290,57.7,rebuilt
+2025-10-22,All DoCs,7374,164,2.2,rebuilt
+2025-10-29,All DoCs,7374,329,4.5,rebuilt
+2025-11-05,All DoCs,7374,451,6.1,rebuilt
+2025-11-12,All DoCs,7374,638,8.7,rebuilt
+2025-11-19,All DoCs,7835,844,10.8,rebuilt
+2025-11-26,All DoCs,7835,969,12.4,rebuilt
+2025-12-03,All DoCs,7837,1090,13.9,rebuilt
+2025-12-10,All DoCs,7837,1220,15.6,rebuilt
+2025-12-17,All DoCs,7837,1334,17.0,rebuilt
+2025-12-24,All DoCs,8207,1474,18.0,rebuilt
+2025-12-31,All DoCs,8207,1571,19.1,rebuilt
+2026-01-07,All DoCs,8210,1720,21.0,rebuilt
+2026-01-14,All DoCs,8210,1817,22.1,rebuilt
+2026-01-21,All DoCs,8210,1874,22.8,rebuilt
+2026-01-28,All DoCs,8210,1903,23.2,rebuilt
+2026-02-04,All DoCs,8231,2008,24.4,rebuilt
+2026-02-11,All DoCs,8231,2076,25.2,rebuilt
+2026-02-18,All DoCs,8232,2117,25.7,rebuilt
+2026-02-25,All DoCs,8235,2183,26.5,rebuilt
+2026-03-04,All DoCs,8611,2334,27.1,rebuilt
+2026-03-11,All DoCs,8624,2437,28.3,rebuilt
+2026-03-18,All DoCs,8666,2559,29.5,rebuilt
+2026-03-25,All DoCs,8818,2728,30.9,rebuilt
+2026-04-01,All DoCs,8831,2870,32.5,rebuilt
+2026-04-08,All DoCs,9084,2996,33.0,rebuilt
+2026-04-15,All DoCs,9094,3086,33.9,rebuilt
+2026-04-22,All DoCs,9159,3184,34.8,rebuilt
+2026-04-29,All DoCs,9160,3264,35.6,rebuilt
+2026-05-06,All DoCs,9293,3403,36.6,rebuilt
+2026-05-13,All DoCs,9295,3492,37.6,rebuilt
+2026-05-20,All DoCs,9302,3572,38.4,rebuilt
+2026-05-27,All DoCs,9310,3638,39.1,rebuilt
+2026-06-03,All DoCs,9331,3717,39.8,rebuilt
+2026-06-10,All DoCs,9356,3809,40.7,rebuilt
+2026-06-17,All DoCs,9862,3903,39.6,rebuilt
+2026-06-24,All DoCs,9890,4112,41.6,rebuilt
+2026-07-01,All DoCs,9944,4290,43.1,rebuilt
+2026-07-08,All DoCs,9986,4482,44.9,rebuilt
+2026-07-15,All DoCs,10013,4616,46.1,rebuilt
+2026-07-22,All DoCs,10069,4821,47.9,rebuilt
+2026-07-29,All DoCs,10152,5026,49.5,rebuilt
+2026-08-05,All DoCs,10226,5210,50.9,rebuilt
+2026-08-12,All DoCs,10332,5341,51.7,rebuilt
+2026-08-19,All DoCs,10511,5599,53.3,rebuilt
+2026-08-26,All DoCs,10701,5757,53.8,rebuilt
+2026-09-02,All DoCs,10888,6029,55.4,rebuilt
+2026-09-09,All DoCs,10964,6173,56.3,rebuilt
+2026-09-16,All DoCs,11051,6361,57.6,rebuilt
+2026-09-23,All DoCs,11415,6535,57.2,rebuilt
+2026-09-30,All DoCs,11646,6807,58.4,rebuilt
+2026-10-07,All DoCs,11794,6970,59.1,rebuilt
+2026-10-14,All DoCs,12405,7088,57.1,rebuilt
+2026-10-21,All DoCs,12551,7238,57.7,rebuilt
 2026-10-28,All DoCs,12954,7626,58.9,recorded
 2026-10-29,All DoCs,13019,7682,59.0,recorded
 2026-10-30,All DoCs,13030,7708,59.2,recorded
@@ -376,59 +376,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Fluyt Maritime Private Limited,31,21,67.7,recorded
 2026-11-29,Fluyt Maritime Private Limited,31,21,67.7,recorded
 2025-10-15,Genco-Synergy Bulk Carriers Pvt Ltd,1,0,0.0,rebuilt
-2025-10-22,Genco-Synergy Bulk Carriers Pvt Ltd,644,11,1.7,rebuilt
-2025-10-29,Genco-Synergy Bulk Carriers Pvt Ltd,644,27,4.2,rebuilt
-2025-11-05,Genco-Synergy Bulk Carriers Pvt Ltd,644,44,6.8,rebuilt
-2025-11-12,Genco-Synergy Bulk Carriers Pvt Ltd,644,61,9.5,rebuilt
-2025-11-19,Genco-Synergy Bulk Carriers Pvt Ltd,658,73,11.1,rebuilt
-2025-11-26,Genco-Synergy Bulk Carriers Pvt Ltd,658,85,12.9,rebuilt
-2025-12-03,Genco-Synergy Bulk Carriers Pvt Ltd,658,94,14.3,rebuilt
-2025-12-10,Genco-Synergy Bulk Carriers Pvt Ltd,658,98,14.9,rebuilt
-2025-12-17,Genco-Synergy Bulk Carriers Pvt Ltd,658,107,16.3,rebuilt
-2025-12-24,Genco-Synergy Bulk Carriers Pvt Ltd,673,115,17.1,rebuilt
-2025-12-31,Genco-Synergy Bulk Carriers Pvt Ltd,673,123,18.3,rebuilt
-2026-01-07,Genco-Synergy Bulk Carriers Pvt Ltd,673,127,18.9,rebuilt
-2026-01-14,Genco-Synergy Bulk Carriers Pvt Ltd,673,134,19.9,rebuilt
-2026-01-21,Genco-Synergy Bulk Carriers Pvt Ltd,673,138,20.5,rebuilt
-2026-01-28,Genco-Synergy Bulk Carriers Pvt Ltd,673,140,20.8,rebuilt
-2026-02-04,Genco-Synergy Bulk Carriers Pvt Ltd,674,143,21.2,rebuilt
-2026-02-11,Genco-Synergy Bulk Carriers Pvt Ltd,674,146,21.7,rebuilt
-2026-02-18,Genco-Synergy Bulk Carriers Pvt Ltd,674,152,22.6,rebuilt
-2026-02-25,Genco-Synergy Bulk Carriers Pvt Ltd,674,158,23.4,rebuilt
-2026-03-04,Genco-Synergy Bulk Carriers Pvt Ltd,691,178,25.8,rebuilt
-2026-03-11,Genco-Synergy Bulk Carriers Pvt Ltd,692,187,27.0,rebuilt
-2026-03-18,Genco-Synergy Bulk Carriers Pvt Ltd,692,201,29.0,rebuilt
-2026-03-25,Genco-Synergy Bulk Carriers Pvt Ltd,702,219,31.2,rebuilt
-2026-04-01,Genco-Synergy Bulk Carriers Pvt Ltd,702,229,32.6,rebuilt
-2026-04-08,Genco-Synergy Bulk Carriers Pvt Ltd,713,236,33.1,rebuilt
-2026-04-15,Genco-Synergy Bulk Carriers Pvt Ltd,714,243,34.0,rebuilt
-2026-04-22,Genco-Synergy Bulk Carriers Pvt Ltd,716,247,34.5,rebuilt
-2026-04-29,Genco-Synergy Bulk Carriers Pvt Ltd,716,256,35.8,rebuilt
-2026-05-06,Genco-Synergy Bulk Carriers Pvt Ltd,719,261,36.3,rebuilt
-2026-05-13,Genco-Synergy Bulk Carriers Pvt Ltd,719,266,37.0,rebuilt
-2026-05-20,Genco-Synergy Bulk Carriers Pvt Ltd,719,269,37.4,rebuilt
-2026-05-27,Genco-Synergy Bulk Carriers Pvt Ltd,719,271,37.7,rebuilt
-2026-06-03,Genco-Synergy Bulk Carriers Pvt Ltd,719,275,38.2,rebuilt
-2026-06-10,Genco-Synergy Bulk Carriers Pvt Ltd,720,281,39.0,rebuilt
-2026-06-17,Genco-Synergy Bulk Carriers Pvt Ltd,736,287,39.0,rebuilt
-2026-06-24,Genco-Synergy Bulk Carriers Pvt Ltd,736,297,40.4,rebuilt
-2026-07-01,Genco-Synergy Bulk Carriers Pvt Ltd,736,302,41.0,rebuilt
-2026-07-08,Genco-Synergy Bulk Carriers Pvt Ltd,736,308,41.8,rebuilt
-2026-07-15,Genco-Synergy Bulk Carriers Pvt Ltd,736,312,42.4,rebuilt
-2026-07-22,Genco-Synergy Bulk Carriers Pvt Ltd,737,315,42.7,rebuilt
-2026-07-29,Genco-Synergy Bulk Carriers Pvt Ltd,737,322,43.7,rebuilt
-2026-08-05,Genco-Synergy Bulk Carriers Pvt Ltd,745,333,44.7,rebuilt
-2026-08-12,Genco-Synergy Bulk Carriers Pvt Ltd,766,358,46.7,rebuilt
-2026-08-19,Genco-Synergy Bulk Carriers Pvt Ltd,767,379,49.4,rebuilt
-2026-08-26,Genco-Synergy Bulk Carriers Pvt Ltd,772,390,50.5,rebuilt
-2026-09-02,Genco-Synergy Bulk Carriers Pvt Ltd,776,399,51.4,rebuilt
-2026-09-09,Genco-Synergy Bulk Carriers Pvt Ltd,779,403,51.7,rebuilt
-2026-09-16,Genco-Synergy Bulk Carriers Pvt Ltd,783,412,52.6,rebuilt
-2026-09-23,Genco-Synergy Bulk Carriers Pvt Ltd,791,421,53.2,rebuilt
-2026-09-30,Genco-Synergy Bulk Carriers Pvt Ltd,803,446,55.5,rebuilt
-2026-10-07,Genco-Synergy Bulk Carriers Pvt Ltd,804,453,56.3,rebuilt
-2026-10-14,Genco-Synergy Bulk Carriers Pvt Ltd,807,460,57.0,rebuilt
-2026-10-21,Genco-Synergy Bulk Carriers Pvt Ltd,814,466,57.2,rebuilt
+2025-10-22,Genco-Synergy Bulk Carriers Pvt Ltd,638,11,1.7,rebuilt
+2025-10-29,Genco-Synergy Bulk Carriers Pvt Ltd,638,27,4.2,rebuilt
+2025-11-05,Genco-Synergy Bulk Carriers Pvt Ltd,638,44,6.9,rebuilt
+2025-11-12,Genco-Synergy Bulk Carriers Pvt Ltd,638,61,9.6,rebuilt
+2025-11-19,Genco-Synergy Bulk Carriers Pvt Ltd,652,73,11.2,rebuilt
+2025-11-26,Genco-Synergy Bulk Carriers Pvt Ltd,652,85,13.0,rebuilt
+2025-12-03,Genco-Synergy Bulk Carriers Pvt Ltd,652,94,14.4,rebuilt
+2025-12-10,Genco-Synergy Bulk Carriers Pvt Ltd,652,97,14.9,rebuilt
+2025-12-17,Genco-Synergy Bulk Carriers Pvt Ltd,652,106,16.3,rebuilt
+2025-12-24,Genco-Synergy Bulk Carriers Pvt Ltd,667,114,17.1,rebuilt
+2025-12-31,Genco-Synergy Bulk Carriers Pvt Ltd,667,122,18.3,rebuilt
+2026-01-07,Genco-Synergy Bulk Carriers Pvt Ltd,667,126,18.9,rebuilt
+2026-01-14,Genco-Synergy Bulk Carriers Pvt Ltd,667,133,19.9,rebuilt
+2026-01-21,Genco-Synergy Bulk Carriers Pvt Ltd,667,137,20.5,rebuilt
+2026-01-28,Genco-Synergy Bulk Carriers Pvt Ltd,667,139,20.8,rebuilt
+2026-02-04,Genco-Synergy Bulk Carriers Pvt Ltd,668,142,21.3,rebuilt
+2026-02-11,Genco-Synergy Bulk Carriers Pvt Ltd,668,145,21.7,rebuilt
+2026-02-18,Genco-Synergy Bulk Carriers Pvt Ltd,668,151,22.6,rebuilt
+2026-02-25,Genco-Synergy Bulk Carriers Pvt Ltd,668,157,23.5,rebuilt
+2026-03-04,Genco-Synergy Bulk Carriers Pvt Ltd,685,177,25.8,rebuilt
+2026-03-11,Genco-Synergy Bulk Carriers Pvt Ltd,686,186,27.1,rebuilt
+2026-03-18,Genco-Synergy Bulk Carriers Pvt Ltd,686,200,29.2,rebuilt
+2026-03-25,Genco-Synergy Bulk Carriers Pvt Ltd,696,218,31.3,rebuilt
+2026-04-01,Genco-Synergy Bulk Carriers Pvt Ltd,696,228,32.8,rebuilt
+2026-04-08,Genco-Synergy Bulk Carriers Pvt Ltd,707,235,33.2,rebuilt
+2026-04-15,Genco-Synergy Bulk Carriers Pvt Ltd,708,242,34.2,rebuilt
+2026-04-22,Genco-Synergy Bulk Carriers Pvt Ltd,710,246,34.6,rebuilt
+2026-04-29,Genco-Synergy Bulk Carriers Pvt Ltd,710,255,35.9,rebuilt
+2026-05-06,Genco-Synergy Bulk Carriers Pvt Ltd,713,260,36.5,rebuilt
+2026-05-13,Genco-Synergy Bulk Carriers Pvt Ltd,713,265,37.2,rebuilt
+2026-05-20,Genco-Synergy Bulk Carriers Pvt Ltd,713,268,37.6,rebuilt
+2026-05-27,Genco-Synergy Bulk Carriers Pvt Ltd,713,270,37.9,rebuilt
+2026-06-03,Genco-Synergy Bulk Carriers Pvt Ltd,713,274,38.4,rebuilt
+2026-06-10,Genco-Synergy Bulk Carriers Pvt Ltd,714,280,39.2,rebuilt
+2026-06-17,Genco-Synergy Bulk Carriers Pvt Ltd,730,286,39.2,rebuilt
+2026-06-24,Genco-Synergy Bulk Carriers Pvt Ltd,730,296,40.5,rebuilt
+2026-07-01,Genco-Synergy Bulk Carriers Pvt Ltd,730,301,41.2,rebuilt
+2026-07-08,Genco-Synergy Bulk Carriers Pvt Ltd,730,307,42.1,rebuilt
+2026-07-15,Genco-Synergy Bulk Carriers Pvt Ltd,730,311,42.6,rebuilt
+2026-07-22,Genco-Synergy Bulk Carriers Pvt Ltd,731,314,43.0,rebuilt
+2026-07-29,Genco-Synergy Bulk Carriers Pvt Ltd,731,321,43.9,rebuilt
+2026-08-05,Genco-Synergy Bulk Carriers Pvt Ltd,739,332,44.9,rebuilt
+2026-08-12,Genco-Synergy Bulk Carriers Pvt Ltd,760,357,47.0,rebuilt
+2026-08-19,Genco-Synergy Bulk Carriers Pvt Ltd,761,378,49.7,rebuilt
+2026-08-26,Genco-Synergy Bulk Carriers Pvt Ltd,766,389,50.8,rebuilt
+2026-09-02,Genco-Synergy Bulk Carriers Pvt Ltd,770,398,51.7,rebuilt
+2026-09-09,Genco-Synergy Bulk Carriers Pvt Ltd,773,402,52.0,rebuilt
+2026-09-16,Genco-Synergy Bulk Carriers Pvt Ltd,777,411,52.9,rebuilt
+2026-09-23,Genco-Synergy Bulk Carriers Pvt Ltd,785,419,53.4,rebuilt
+2026-09-30,Genco-Synergy Bulk Carriers Pvt Ltd,797,444,55.7,rebuilt
+2026-10-07,Genco-Synergy Bulk Carriers Pvt Ltd,798,451,56.5,rebuilt
+2026-10-14,Genco-Synergy Bulk Carriers Pvt Ltd,801,458,57.2,rebuilt
+2026-10-21,Genco-Synergy Bulk Carriers Pvt Ltd,808,464,57.4,rebuilt
 2026-10-28,Genco-Synergy Bulk Carriers Pvt Ltd,829,474,57.2,recorded
 2026-10-29,Genco-Synergy Bulk Carriers Pvt Ltd,846,488,57.7,recorded
 2026-10-30,Genco-Synergy Bulk Carriers Pvt Ltd,845,488,57.8,recorded
@@ -1150,59 +1150,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Marine (Singapore) pre ltd,84,57,67.9,recorded
 2026-11-29,Synergy Marine (Singapore) pre ltd,84,57,67.9,recorded
 2025-10-15,Synergy Marine Bulk Pte Ltd,3,0,0.0,rebuilt
-2025-10-22,Synergy Marine Bulk Pte Ltd,440,8,1.8,rebuilt
-2025-10-29,Synergy Marine Bulk Pte Ltd,440,10,2.3,rebuilt
-2025-11-05,Synergy Marine Bulk Pte Ltd,440,19,4.3,rebuilt
-2025-11-12,Synergy Marine Bulk Pte Ltd,440,25,5.7,rebuilt
-2025-11-19,Synergy Marine Bulk Pte Ltd,507,34,6.7,rebuilt
-2025-11-26,Synergy Marine Bulk Pte Ltd,507,38,7.5,rebuilt
-2025-12-03,Synergy Marine Bulk Pte Ltd,507,45,8.9,rebuilt
-2025-12-10,Synergy Marine Bulk Pte Ltd,507,47,9.3,rebuilt
-2025-12-17,Synergy Marine Bulk Pte Ltd,507,55,10.8,rebuilt
-2025-12-24,Synergy Marine Bulk Pte Ltd,522,60,11.5,rebuilt
-2025-12-31,Synergy Marine Bulk Pte Ltd,522,61,11.7,rebuilt
-2026-01-07,Synergy Marine Bulk Pte Ltd,522,92,17.6,rebuilt
-2026-01-14,Synergy Marine Bulk Pte Ltd,522,102,19.5,rebuilt
-2026-01-21,Synergy Marine Bulk Pte Ltd,522,106,20.3,rebuilt
-2026-01-28,Synergy Marine Bulk Pte Ltd,522,106,20.3,rebuilt
-2026-02-04,Synergy Marine Bulk Pte Ltd,522,112,21.5,rebuilt
-2026-02-11,Synergy Marine Bulk Pte Ltd,522,114,21.8,rebuilt
-2026-02-18,Synergy Marine Bulk Pte Ltd,522,115,22.0,rebuilt
-2026-02-25,Synergy Marine Bulk Pte Ltd,522,117,22.4,rebuilt
-2026-03-04,Synergy Marine Bulk Pte Ltd,558,121,21.7,rebuilt
-2026-03-11,Synergy Marine Bulk Pte Ltd,558,126,22.6,rebuilt
-2026-03-18,Synergy Marine Bulk Pte Ltd,558,132,23.7,rebuilt
-2026-03-25,Synergy Marine Bulk Pte Ltd,568,141,24.8,rebuilt
-2026-04-01,Synergy Marine Bulk Pte Ltd,568,144,25.4,rebuilt
-2026-04-08,Synergy Marine Bulk Pte Ltd,590,148,25.1,rebuilt
-2026-04-15,Synergy Marine Bulk Pte Ltd,590,149,25.3,rebuilt
-2026-04-22,Synergy Marine Bulk Pte Ltd,593,150,25.3,rebuilt
-2026-04-29,Synergy Marine Bulk Pte Ltd,593,152,25.6,rebuilt
-2026-05-06,Synergy Marine Bulk Pte Ltd,600,159,26.5,rebuilt
-2026-05-13,Synergy Marine Bulk Pte Ltd,600,161,26.8,rebuilt
-2026-05-20,Synergy Marine Bulk Pte Ltd,600,165,27.5,rebuilt
-2026-05-27,Synergy Marine Bulk Pte Ltd,600,170,28.3,rebuilt
-2026-06-03,Synergy Marine Bulk Pte Ltd,603,174,28.9,rebuilt
-2026-06-10,Synergy Marine Bulk Pte Ltd,606,182,30.0,rebuilt
-2026-06-17,Synergy Marine Bulk Pte Ltd,648,187,28.9,rebuilt
-2026-06-24,Synergy Marine Bulk Pte Ltd,651,198,30.4,rebuilt
-2026-07-01,Synergy Marine Bulk Pte Ltd,657,218,33.2,rebuilt
-2026-07-08,Synergy Marine Bulk Pte Ltd,672,231,34.4,rebuilt
-2026-07-15,Synergy Marine Bulk Pte Ltd,677,237,35.0,rebuilt
-2026-07-22,Synergy Marine Bulk Pte Ltd,701,266,37.9,rebuilt
-2026-07-29,Synergy Marine Bulk Pte Ltd,708,282,39.8,rebuilt
-2026-08-05,Synergy Marine Bulk Pte Ltd,726,310,42.7,rebuilt
-2026-08-12,Synergy Marine Bulk Pte Ltd,730,319,43.7,rebuilt
-2026-08-19,Synergy Marine Bulk Pte Ltd,778,362,46.5,rebuilt
-2026-08-26,Synergy Marine Bulk Pte Ltd,798,378,47.4,rebuilt
-2026-09-02,Synergy Marine Bulk Pte Ltd,803,409,50.9,rebuilt
-2026-09-09,Synergy Marine Bulk Pte Ltd,812,421,51.8,rebuilt
-2026-09-16,Synergy Marine Bulk Pte Ltd,812,433,53.3,rebuilt
-2026-09-23,Synergy Marine Bulk Pte Ltd,935,444,47.5,rebuilt
-2026-09-30,Synergy Marine Bulk Pte Ltd,959,455,47.4,rebuilt
-2026-10-07,Synergy Marine Bulk Pte Ltd,963,471,48.9,rebuilt
-2026-10-14,Synergy Marine Bulk Pte Ltd,966,473,49.0,rebuilt
-2026-10-21,Synergy Marine Bulk Pte Ltd,973,479,49.2,rebuilt
+2025-10-22,Synergy Marine Bulk Pte Ltd,437,8,1.8,rebuilt
+2025-10-29,Synergy Marine Bulk Pte Ltd,437,10,2.3,rebuilt
+2025-11-05,Synergy Marine Bulk Pte Ltd,437,19,4.3,rebuilt
+2025-11-12,Synergy Marine Bulk Pte Ltd,437,25,5.7,rebuilt
+2025-11-19,Synergy Marine Bulk Pte Ltd,504,34,6.7,rebuilt
+2025-11-26,Synergy Marine Bulk Pte Ltd,504,38,7.5,rebuilt
+2025-12-03,Synergy Marine Bulk Pte Ltd,504,45,8.9,rebuilt
+2025-12-10,Synergy Marine Bulk Pte Ltd,504,47,9.3,rebuilt
+2025-12-17,Synergy Marine Bulk Pte Ltd,504,55,10.9,rebuilt
+2025-12-24,Synergy Marine Bulk Pte Ltd,519,60,11.6,rebuilt
+2025-12-31,Synergy Marine Bulk Pte Ltd,519,61,11.8,rebuilt
+2026-01-07,Synergy Marine Bulk Pte Ltd,519,92,17.7,rebuilt
+2026-01-14,Synergy Marine Bulk Pte Ltd,519,102,19.7,rebuilt
+2026-01-21,Synergy Marine Bulk Pte Ltd,519,106,20.4,rebuilt
+2026-01-28,Synergy Marine Bulk Pte Ltd,519,106,20.4,rebuilt
+2026-02-04,Synergy Marine Bulk Pte Ltd,519,112,21.6,rebuilt
+2026-02-11,Synergy Marine Bulk Pte Ltd,519,114,22.0,rebuilt
+2026-02-18,Synergy Marine Bulk Pte Ltd,519,115,22.2,rebuilt
+2026-02-25,Synergy Marine Bulk Pte Ltd,519,117,22.5,rebuilt
+2026-03-04,Synergy Marine Bulk Pte Ltd,555,121,21.8,rebuilt
+2026-03-11,Synergy Marine Bulk Pte Ltd,555,126,22.7,rebuilt
+2026-03-18,Synergy Marine Bulk Pte Ltd,555,132,23.8,rebuilt
+2026-03-25,Synergy Marine Bulk Pte Ltd,565,141,25.0,rebuilt
+2026-04-01,Synergy Marine Bulk Pte Ltd,565,144,25.5,rebuilt
+2026-04-08,Synergy Marine Bulk Pte Ltd,587,148,25.2,rebuilt
+2026-04-15,Synergy Marine Bulk Pte Ltd,587,149,25.4,rebuilt
+2026-04-22,Synergy Marine Bulk Pte Ltd,590,150,25.4,rebuilt
+2026-04-29,Synergy Marine Bulk Pte Ltd,590,152,25.8,rebuilt
+2026-05-06,Synergy Marine Bulk Pte Ltd,597,159,26.6,rebuilt
+2026-05-13,Synergy Marine Bulk Pte Ltd,597,161,27.0,rebuilt
+2026-05-20,Synergy Marine Bulk Pte Ltd,597,165,27.6,rebuilt
+2026-05-27,Synergy Marine Bulk Pte Ltd,597,170,28.5,rebuilt
+2026-06-03,Synergy Marine Bulk Pte Ltd,600,174,29.0,rebuilt
+2026-06-10,Synergy Marine Bulk Pte Ltd,603,182,30.2,rebuilt
+2026-06-17,Synergy Marine Bulk Pte Ltd,645,187,29.0,rebuilt
+2026-06-24,Synergy Marine Bulk Pte Ltd,648,198,30.6,rebuilt
+2026-07-01,Synergy Marine Bulk Pte Ltd,654,218,33.3,rebuilt
+2026-07-08,Synergy Marine Bulk Pte Ltd,669,231,34.5,rebuilt
+2026-07-15,Synergy Marine Bulk Pte Ltd,674,237,35.2,rebuilt
+2026-07-22,Synergy Marine Bulk Pte Ltd,698,266,38.1,rebuilt
+2026-07-29,Synergy Marine Bulk Pte Ltd,705,282,40.0,rebuilt
+2026-08-05,Synergy Marine Bulk Pte Ltd,723,310,42.9,rebuilt
+2026-08-12,Synergy Marine Bulk Pte Ltd,727,318,43.7,rebuilt
+2026-08-19,Synergy Marine Bulk Pte Ltd,775,361,46.6,rebuilt
+2026-08-26,Synergy Marine Bulk Pte Ltd,795,377,47.4,rebuilt
+2026-09-02,Synergy Marine Bulk Pte Ltd,800,408,51.0,rebuilt
+2026-09-09,Synergy Marine Bulk Pte Ltd,809,420,51.9,rebuilt
+2026-09-16,Synergy Marine Bulk Pte Ltd,809,432,53.4,rebuilt
+2026-09-23,Synergy Marine Bulk Pte Ltd,932,443,47.5,rebuilt
+2026-09-30,Synergy Marine Bulk Pte Ltd,956,454,47.5,rebuilt
+2026-10-07,Synergy Marine Bulk Pte Ltd,960,470,49.0,rebuilt
+2026-10-14,Synergy Marine Bulk Pte Ltd,963,472,49.0,rebuilt
+2026-10-21,Synergy Marine Bulk Pte Ltd,970,478,49.3,rebuilt
 2026-10-28,Synergy Marine Bulk Pte Ltd,986,506,51.3,recorded
 2026-10-29,Synergy Marine Bulk Pte Ltd,990,504,50.9,recorded
 2026-10-30,Synergy Marine Bulk Pte Ltd,990,504,50.9,recorded
@@ -1236,59 +1236,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Marine Bulk Pte Ltd,1012,519,51.3,recorded
 2026-11-29,Synergy Marine Bulk Pte Ltd,1012,521,51.5,recorded
 2025-10-15,Synergy Marine Copenhagen AS,0,0,,rebuilt
-2025-10-22,Synergy Marine Copenhagen AS,137,4,2.9,rebuilt
-2025-10-29,Synergy Marine Copenhagen AS,137,13,9.5,rebuilt
-2025-11-05,Synergy Marine Copenhagen AS,137,17,12.4,rebuilt
-2025-11-12,Synergy Marine Copenhagen AS,137,21,15.3,rebuilt
-2025-11-19,Synergy Marine Copenhagen AS,147,29,19.7,rebuilt
-2025-11-26,Synergy Marine Copenhagen AS,147,32,21.8,rebuilt
-2025-12-03,Synergy Marine Copenhagen AS,148,35,23.6,rebuilt
-2025-12-10,Synergy Marine Copenhagen AS,148,36,24.3,rebuilt
-2025-12-17,Synergy Marine Copenhagen AS,148,38,25.7,rebuilt
-2025-12-24,Synergy Marine Copenhagen AS,161,43,26.7,rebuilt
-2025-12-31,Synergy Marine Copenhagen AS,161,48,29.8,rebuilt
-2026-01-07,Synergy Marine Copenhagen AS,161,53,32.9,rebuilt
-2026-01-14,Synergy Marine Copenhagen AS,161,56,34.8,rebuilt
-2026-01-21,Synergy Marine Copenhagen AS,161,59,36.6,rebuilt
-2026-01-28,Synergy Marine Copenhagen AS,161,59,36.6,rebuilt
-2026-02-04,Synergy Marine Copenhagen AS,161,68,42.2,rebuilt
-2026-02-11,Synergy Marine Copenhagen AS,161,72,44.7,rebuilt
-2026-02-18,Synergy Marine Copenhagen AS,161,72,44.7,rebuilt
-2026-02-25,Synergy Marine Copenhagen AS,162,80,49.4,rebuilt
-2026-03-04,Synergy Marine Copenhagen AS,177,86,48.6,rebuilt
-2026-03-11,Synergy Marine Copenhagen AS,177,90,50.8,rebuilt
-2026-03-18,Synergy Marine Copenhagen AS,177,92,52.0,rebuilt
-2026-03-25,Synergy Marine Copenhagen AS,178,95,53.4,rebuilt
-2026-04-01,Synergy Marine Copenhagen AS,178,101,56.7,rebuilt
-2026-04-08,Synergy Marine Copenhagen AS,182,103,56.6,rebuilt
-2026-04-15,Synergy Marine Copenhagen AS,182,112,61.5,rebuilt
-2026-04-22,Synergy Marine Copenhagen AS,182,114,62.6,rebuilt
-2026-04-29,Synergy Marine Copenhagen AS,182,116,63.7,rebuilt
-2026-05-06,Synergy Marine Copenhagen AS,184,121,65.8,rebuilt
-2026-05-13,Synergy Marine Copenhagen AS,184,123,66.8,rebuilt
-2026-05-20,Synergy Marine Copenhagen AS,184,124,67.4,rebuilt
-2026-05-27,Synergy Marine Copenhagen AS,184,125,67.9,rebuilt
-2026-06-03,Synergy Marine Copenhagen AS,188,130,69.1,rebuilt
-2026-06-10,Synergy Marine Copenhagen AS,188,131,69.7,rebuilt
-2026-06-17,Synergy Marine Copenhagen AS,191,134,70.2,rebuilt
-2026-06-24,Synergy Marine Copenhagen AS,191,136,71.2,rebuilt
-2026-07-01,Synergy Marine Copenhagen AS,191,139,72.8,rebuilt
-2026-07-08,Synergy Marine Copenhagen AS,191,142,74.3,rebuilt
-2026-07-15,Synergy Marine Copenhagen AS,192,142,74.0,rebuilt
-2026-07-22,Synergy Marine Copenhagen AS,193,143,74.1,rebuilt
-2026-07-29,Synergy Marine Copenhagen AS,194,146,75.3,rebuilt
-2026-08-05,Synergy Marine Copenhagen AS,197,150,76.1,rebuilt
-2026-08-12,Synergy Marine Copenhagen AS,198,153,77.3,rebuilt
-2026-08-19,Synergy Marine Copenhagen AS,198,156,78.8,rebuilt
-2026-08-26,Synergy Marine Copenhagen AS,201,158,78.6,rebuilt
-2026-09-02,Synergy Marine Copenhagen AS,204,164,80.4,rebuilt
-2026-09-09,Synergy Marine Copenhagen AS,204,168,82.4,rebuilt
-2026-09-16,Synergy Marine Copenhagen AS,204,168,82.4,rebuilt
-2026-09-23,Synergy Marine Copenhagen AS,206,171,83.0,rebuilt
-2026-09-30,Synergy Marine Copenhagen AS,209,173,82.8,rebuilt
-2026-10-07,Synergy Marine Copenhagen AS,209,174,83.3,rebuilt
-2026-10-14,Synergy Marine Copenhagen AS,209,178,85.2,rebuilt
-2026-10-21,Synergy Marine Copenhagen AS,210,180,85.7,rebuilt
+2025-10-22,Synergy Marine Copenhagen AS,136,4,2.9,rebuilt
+2025-10-29,Synergy Marine Copenhagen AS,136,13,9.6,rebuilt
+2025-11-05,Synergy Marine Copenhagen AS,136,17,12.5,rebuilt
+2025-11-12,Synergy Marine Copenhagen AS,136,21,15.4,rebuilt
+2025-11-19,Synergy Marine Copenhagen AS,146,29,19.9,rebuilt
+2025-11-26,Synergy Marine Copenhagen AS,146,32,21.9,rebuilt
+2025-12-03,Synergy Marine Copenhagen AS,147,35,23.8,rebuilt
+2025-12-10,Synergy Marine Copenhagen AS,147,36,24.5,rebuilt
+2025-12-17,Synergy Marine Copenhagen AS,147,38,25.9,rebuilt
+2025-12-24,Synergy Marine Copenhagen AS,160,43,26.9,rebuilt
+2025-12-31,Synergy Marine Copenhagen AS,160,48,30.0,rebuilt
+2026-01-07,Synergy Marine Copenhagen AS,160,53,33.1,rebuilt
+2026-01-14,Synergy Marine Copenhagen AS,160,56,35.0,rebuilt
+2026-01-21,Synergy Marine Copenhagen AS,160,59,36.9,rebuilt
+2026-01-28,Synergy Marine Copenhagen AS,160,59,36.9,rebuilt
+2026-02-04,Synergy Marine Copenhagen AS,160,68,42.5,rebuilt
+2026-02-11,Synergy Marine Copenhagen AS,160,72,45.0,rebuilt
+2026-02-18,Synergy Marine Copenhagen AS,160,72,45.0,rebuilt
+2026-02-25,Synergy Marine Copenhagen AS,161,79,49.1,rebuilt
+2026-03-04,Synergy Marine Copenhagen AS,176,85,48.3,rebuilt
+2026-03-11,Synergy Marine Copenhagen AS,176,89,50.6,rebuilt
+2026-03-18,Synergy Marine Copenhagen AS,176,91,51.7,rebuilt
+2026-03-25,Synergy Marine Copenhagen AS,177,94,53.1,rebuilt
+2026-04-01,Synergy Marine Copenhagen AS,177,100,56.5,rebuilt
+2026-04-08,Synergy Marine Copenhagen AS,181,102,56.4,rebuilt
+2026-04-15,Synergy Marine Copenhagen AS,181,111,61.3,rebuilt
+2026-04-22,Synergy Marine Copenhagen AS,181,113,62.4,rebuilt
+2026-04-29,Synergy Marine Copenhagen AS,181,115,63.5,rebuilt
+2026-05-06,Synergy Marine Copenhagen AS,183,120,65.6,rebuilt
+2026-05-13,Synergy Marine Copenhagen AS,183,122,66.7,rebuilt
+2026-05-20,Synergy Marine Copenhagen AS,183,123,67.2,rebuilt
+2026-05-27,Synergy Marine Copenhagen AS,183,124,67.8,rebuilt
+2026-06-03,Synergy Marine Copenhagen AS,187,129,69.0,rebuilt
+2026-06-10,Synergy Marine Copenhagen AS,187,130,69.5,rebuilt
+2026-06-17,Synergy Marine Copenhagen AS,190,133,70.0,rebuilt
+2026-06-24,Synergy Marine Copenhagen AS,190,135,71.1,rebuilt
+2026-07-01,Synergy Marine Copenhagen AS,190,138,72.6,rebuilt
+2026-07-08,Synergy Marine Copenhagen AS,190,141,74.2,rebuilt
+2026-07-15,Synergy Marine Copenhagen AS,191,141,73.8,rebuilt
+2026-07-22,Synergy Marine Copenhagen AS,192,142,74.0,rebuilt
+2026-07-29,Synergy Marine Copenhagen AS,193,145,75.1,rebuilt
+2026-08-05,Synergy Marine Copenhagen AS,196,149,76.0,rebuilt
+2026-08-12,Synergy Marine Copenhagen AS,197,152,77.2,rebuilt
+2026-08-19,Synergy Marine Copenhagen AS,197,155,78.7,rebuilt
+2026-08-26,Synergy Marine Copenhagen AS,200,157,78.5,rebuilt
+2026-09-02,Synergy Marine Copenhagen AS,203,163,80.3,rebuilt
+2026-09-09,Synergy Marine Copenhagen AS,203,167,82.3,rebuilt
+2026-09-16,Synergy Marine Copenhagen AS,203,167,82.3,rebuilt
+2026-09-23,Synergy Marine Copenhagen AS,205,170,82.9,rebuilt
+2026-09-30,Synergy Marine Copenhagen AS,208,172,82.7,rebuilt
+2026-10-07,Synergy Marine Copenhagen AS,208,173,83.2,rebuilt
+2026-10-14,Synergy Marine Copenhagen AS,208,177,85.1,rebuilt
+2026-10-21,Synergy Marine Copenhagen AS,209,179,85.6,rebuilt
 2026-10-28,Synergy Marine Copenhagen AS,177,155,87.6,recorded
 2026-10-29,Synergy Marine Copenhagen AS,179,156,87.2,recorded
 2026-10-30,Synergy Marine Copenhagen AS,185,160,86.5,recorded
@@ -1366,15 +1366,15 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-08-05,Synergy Marine Germany GmbH,221,117,52.9,rebuilt
 2026-08-12,Synergy Marine Germany GmbH,232,124,53.4,rebuilt
 2026-08-19,Synergy Marine Germany GmbH,232,128,55.2,rebuilt
-2026-08-26,Synergy Marine Germany GmbH,237,133,56.1,rebuilt
-2026-09-02,Synergy Marine Germany GmbH,239,134,56.1,rebuilt
-2026-09-09,Synergy Marine Germany GmbH,241,137,56.8,rebuilt
-2026-09-16,Synergy Marine Germany GmbH,244,140,57.4,rebuilt
-2026-09-23,Synergy Marine Germany GmbH,250,144,57.6,rebuilt
-2026-09-30,Synergy Marine Germany GmbH,254,147,57.9,rebuilt
-2026-10-07,Synergy Marine Germany GmbH,254,150,59.1,rebuilt
-2026-10-14,Synergy Marine Germany GmbH,257,155,60.3,rebuilt
-2026-10-21,Synergy Marine Germany GmbH,258,158,61.2,rebuilt
+2026-08-26,Synergy Marine Germany GmbH,236,133,56.4,rebuilt
+2026-09-02,Synergy Marine Germany GmbH,238,134,56.3,rebuilt
+2026-09-09,Synergy Marine Germany GmbH,240,136,56.7,rebuilt
+2026-09-16,Synergy Marine Germany GmbH,243,139,57.2,rebuilt
+2026-09-23,Synergy Marine Germany GmbH,249,143,57.4,rebuilt
+2026-09-30,Synergy Marine Germany GmbH,253,146,57.7,rebuilt
+2026-10-07,Synergy Marine Germany GmbH,253,149,58.9,rebuilt
+2026-10-14,Synergy Marine Germany GmbH,256,154,60.2,rebuilt
+2026-10-21,Synergy Marine Germany GmbH,257,157,61.1,rebuilt
 2026-10-28,Synergy Marine Germany GmbH,246,151,61.4,recorded
 2026-10-29,Synergy Marine Germany GmbH,248,152,61.3,recorded
 2026-10-30,Synergy Marine Germany GmbH,248,153,61.7,recorded
@@ -1442,25 +1442,25 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-05-27,Synergy Marine Shanghai Limited,74,17,23.0,rebuilt
 2026-06-03,Synergy Marine Shanghai Limited,74,17,23.0,rebuilt
 2026-06-10,Synergy Marine Shanghai Limited,74,17,23.0,rebuilt
-2026-06-17,Synergy Marine Shanghai Limited,88,17,19.3,rebuilt
-2026-06-24,Synergy Marine Shanghai Limited,88,17,19.3,rebuilt
-2026-07-01,Synergy Marine Shanghai Limited,88,17,19.3,rebuilt
-2026-07-08,Synergy Marine Shanghai Limited,88,18,20.5,rebuilt
-2026-07-15,Synergy Marine Shanghai Limited,88,18,20.5,rebuilt
-2026-07-22,Synergy Marine Shanghai Limited,88,18,20.5,rebuilt
-2026-07-29,Synergy Marine Shanghai Limited,88,18,20.5,rebuilt
-2026-08-05,Synergy Marine Shanghai Limited,89,20,22.5,rebuilt
-2026-08-12,Synergy Marine Shanghai Limited,90,21,23.3,rebuilt
-2026-08-19,Synergy Marine Shanghai Limited,96,24,25.0,rebuilt
-2026-08-26,Synergy Marine Shanghai Limited,97,24,24.7,rebuilt
-2026-09-02,Synergy Marine Shanghai Limited,112,26,23.2,rebuilt
-2026-09-09,Synergy Marine Shanghai Limited,112,27,24.1,rebuilt
-2026-09-16,Synergy Marine Shanghai Limited,113,30,26.5,rebuilt
-2026-09-23,Synergy Marine Shanghai Limited,142,31,21.8,rebuilt
-2026-09-30,Synergy Marine Shanghai Limited,154,31,20.1,rebuilt
-2026-10-07,Synergy Marine Shanghai Limited,159,33,20.8,rebuilt
-2026-10-14,Synergy Marine Shanghai Limited,183,37,20.2,rebuilt
-2026-10-21,Synergy Marine Shanghai Limited,190,43,22.6,rebuilt
+2026-06-17,Synergy Marine Shanghai Limited,87,17,19.5,rebuilt
+2026-06-24,Synergy Marine Shanghai Limited,87,17,19.5,rebuilt
+2026-07-01,Synergy Marine Shanghai Limited,87,17,19.5,rebuilt
+2026-07-08,Synergy Marine Shanghai Limited,87,18,20.7,rebuilt
+2026-07-15,Synergy Marine Shanghai Limited,87,18,20.7,rebuilt
+2026-07-22,Synergy Marine Shanghai Limited,87,18,20.7,rebuilt
+2026-07-29,Synergy Marine Shanghai Limited,87,18,20.7,rebuilt
+2026-08-05,Synergy Marine Shanghai Limited,88,20,22.7,rebuilt
+2026-08-12,Synergy Marine Shanghai Limited,89,21,23.6,rebuilt
+2026-08-19,Synergy Marine Shanghai Limited,95,23,24.2,rebuilt
+2026-08-26,Synergy Marine Shanghai Limited,96,23,24.0,rebuilt
+2026-09-02,Synergy Marine Shanghai Limited,111,25,22.5,rebuilt
+2026-09-09,Synergy Marine Shanghai Limited,111,26,23.4,rebuilt
+2026-09-16,Synergy Marine Shanghai Limited,112,29,25.9,rebuilt
+2026-09-23,Synergy Marine Shanghai Limited,141,30,21.3,rebuilt
+2026-09-30,Synergy Marine Shanghai Limited,153,30,19.6,rebuilt
+2026-10-07,Synergy Marine Shanghai Limited,158,32,20.3,rebuilt
+2026-10-14,Synergy Marine Shanghai Limited,182,36,19.8,rebuilt
+2026-10-21,Synergy Marine Shanghai Limited,189,42,22.2,rebuilt
 2026-10-28,Synergy Marine Shanghai Limited,235,49,20.9,recorded
 2026-10-29,Synergy Marine Shanghai Limited,208,41,19.7,recorded
 2026-10-30,Synergy Marine Shanghai Limited,217,41,18.9,recorded
@@ -1494,59 +1494,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Marine Shanghai Limited,228,57,25.0,recorded
 2026-11-29,Synergy Marine Shanghai Limited,228,57,25.0,recorded
 2025-10-15,Synergy Maritime Gas Pte. Ltd,0,0,,rebuilt
-2025-10-22,Synergy Maritime Gas Pte. Ltd,22,0,0.0,rebuilt
-2025-10-29,Synergy Maritime Gas Pte. Ltd,22,3,13.6,rebuilt
-2025-11-05,Synergy Maritime Gas Pte. Ltd,22,3,13.6,rebuilt
-2025-11-12,Synergy Maritime Gas Pte. Ltd,22,4,18.2,rebuilt
-2025-11-19,Synergy Maritime Gas Pte. Ltd,22,4,18.2,rebuilt
-2025-11-26,Synergy Maritime Gas Pte. Ltd,22,5,22.7,rebuilt
-2025-12-03,Synergy Maritime Gas Pte. Ltd,22,7,31.8,rebuilt
-2025-12-10,Synergy Maritime Gas Pte. Ltd,22,7,31.8,rebuilt
-2025-12-17,Synergy Maritime Gas Pte. Ltd,22,7,31.8,rebuilt
-2025-12-24,Synergy Maritime Gas Pte. Ltd,22,7,31.8,rebuilt
-2025-12-31,Synergy Maritime Gas Pte. Ltd,22,7,31.8,rebuilt
-2026-01-07,Synergy Maritime Gas Pte. Ltd,22,8,36.4,rebuilt
-2026-01-14,Synergy Maritime Gas Pte. Ltd,22,8,36.4,rebuilt
-2026-01-21,Synergy Maritime Gas Pte. Ltd,22,8,36.4,rebuilt
-2026-01-28,Synergy Maritime Gas Pte. Ltd,22,9,40.9,rebuilt
-2026-02-04,Synergy Maritime Gas Pte. Ltd,22,9,40.9,rebuilt
-2026-02-11,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-02-18,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-02-25,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-03-04,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-03-11,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-03-18,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-03-25,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-04-01,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-04-08,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-04-15,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-04-22,Synergy Maritime Gas Pte. Ltd,22,10,45.5,rebuilt
-2026-04-29,Synergy Maritime Gas Pte. Ltd,22,11,50.0,rebuilt
-2026-05-06,Synergy Maritime Gas Pte. Ltd,22,11,50.0,rebuilt
-2026-05-13,Synergy Maritime Gas Pte. Ltd,22,11,50.0,rebuilt
-2026-05-20,Synergy Maritime Gas Pte. Ltd,22,11,50.0,rebuilt
-2026-05-27,Synergy Maritime Gas Pte. Ltd,22,11,50.0,rebuilt
-2026-06-03,Synergy Maritime Gas Pte. Ltd,22,12,54.5,rebuilt
-2026-06-10,Synergy Maritime Gas Pte. Ltd,22,12,54.5,rebuilt
-2026-06-17,Synergy Maritime Gas Pte. Ltd,22,12,54.5,rebuilt
-2026-06-24,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-07-01,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-07-08,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-07-15,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-07-22,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-07-29,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-08-05,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-08-12,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-08-19,Synergy Maritime Gas Pte. Ltd,22,13,59.1,rebuilt
-2026-08-26,Synergy Maritime Gas Pte. Ltd,22,14,63.6,rebuilt
-2026-09-02,Synergy Maritime Gas Pte. Ltd,22,14,63.6,rebuilt
-2026-09-09,Synergy Maritime Gas Pte. Ltd,22,14,63.6,rebuilt
-2026-09-16,Synergy Maritime Gas Pte. Ltd,22,14,63.6,rebuilt
-2026-09-23,Synergy Maritime Gas Pte. Ltd,22,17,77.3,rebuilt
-2026-09-30,Synergy Maritime Gas Pte. Ltd,22,20,90.9,rebuilt
-2026-10-07,Synergy Maritime Gas Pte. Ltd,22,20,90.9,rebuilt
-2026-10-14,Synergy Maritime Gas Pte. Ltd,22,20,90.9,rebuilt
-2026-10-21,Synergy Maritime Gas Pte. Ltd,22,20,90.9,rebuilt
+2025-10-22,Synergy Maritime Gas Pte. Ltd,21,0,0.0,rebuilt
+2025-10-29,Synergy Maritime Gas Pte. Ltd,21,2,9.5,rebuilt
+2025-11-05,Synergy Maritime Gas Pte. Ltd,21,2,9.5,rebuilt
+2025-11-12,Synergy Maritime Gas Pte. Ltd,21,3,14.3,rebuilt
+2025-11-19,Synergy Maritime Gas Pte. Ltd,21,3,14.3,rebuilt
+2025-11-26,Synergy Maritime Gas Pte. Ltd,21,4,19.0,rebuilt
+2025-12-03,Synergy Maritime Gas Pte. Ltd,21,6,28.6,rebuilt
+2025-12-10,Synergy Maritime Gas Pte. Ltd,21,6,28.6,rebuilt
+2025-12-17,Synergy Maritime Gas Pte. Ltd,21,6,28.6,rebuilt
+2025-12-24,Synergy Maritime Gas Pte. Ltd,21,6,28.6,rebuilt
+2025-12-31,Synergy Maritime Gas Pte. Ltd,21,6,28.6,rebuilt
+2026-01-07,Synergy Maritime Gas Pte. Ltd,21,7,33.3,rebuilt
+2026-01-14,Synergy Maritime Gas Pte. Ltd,21,7,33.3,rebuilt
+2026-01-21,Synergy Maritime Gas Pte. Ltd,21,7,33.3,rebuilt
+2026-01-28,Synergy Maritime Gas Pte. Ltd,21,8,38.1,rebuilt
+2026-02-04,Synergy Maritime Gas Pte. Ltd,21,8,38.1,rebuilt
+2026-02-11,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-02-18,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-02-25,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-03-04,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-03-11,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-03-18,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-03-25,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-04-01,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-04-08,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-04-15,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-04-22,Synergy Maritime Gas Pte. Ltd,21,9,42.9,rebuilt
+2026-04-29,Synergy Maritime Gas Pte. Ltd,21,10,47.6,rebuilt
+2026-05-06,Synergy Maritime Gas Pte. Ltd,21,10,47.6,rebuilt
+2026-05-13,Synergy Maritime Gas Pte. Ltd,21,10,47.6,rebuilt
+2026-05-20,Synergy Maritime Gas Pte. Ltd,21,10,47.6,rebuilt
+2026-05-27,Synergy Maritime Gas Pte. Ltd,21,10,47.6,rebuilt
+2026-06-03,Synergy Maritime Gas Pte. Ltd,21,11,52.4,rebuilt
+2026-06-10,Synergy Maritime Gas Pte. Ltd,21,11,52.4,rebuilt
+2026-06-17,Synergy Maritime Gas Pte. Ltd,21,11,52.4,rebuilt
+2026-06-24,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-07-01,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-07-08,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-07-15,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-07-22,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-07-29,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-08-05,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-08-12,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-08-19,Synergy Maritime Gas Pte. Ltd,21,12,57.1,rebuilt
+2026-08-26,Synergy Maritime Gas Pte. Ltd,21,13,61.9,rebuilt
+2026-09-02,Synergy Maritime Gas Pte. Ltd,21,13,61.9,rebuilt
+2026-09-09,Synergy Maritime Gas Pte. Ltd,21,13,61.9,rebuilt
+2026-09-16,Synergy Maritime Gas Pte. Ltd,21,13,61.9,rebuilt
+2026-09-23,Synergy Maritime Gas Pte. Ltd,21,16,76.2,rebuilt
+2026-09-30,Synergy Maritime Gas Pte. Ltd,21,19,90.5,rebuilt
+2026-10-07,Synergy Maritime Gas Pte. Ltd,21,19,90.5,rebuilt
+2026-10-14,Synergy Maritime Gas Pte. Ltd,21,19,90.5,rebuilt
+2026-10-21,Synergy Maritime Gas Pte. Ltd,21,19,90.5,rebuilt
 2026-10-28,Synergy Maritime Gas Pte. Ltd,22,20,90.9,recorded
 2026-10-29,Synergy Maritime Gas Pte. Ltd,22,20,90.9,recorded
 2026-10-30,Synergy Maritime Gas Pte. Ltd,22,20,90.9,recorded
@@ -1580,59 +1580,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Maritime Gas Pte. Ltd,21,21,100.0,recorded
 2026-11-29,Synergy Maritime Gas Pte. Ltd,21,21,100.0,recorded
 2025-10-15,Synergy Maritime Private Limited,4,0,0.0,rebuilt
-2025-10-22,Synergy Maritime Private Limited,1910,49,2.6,rebuilt
-2025-10-29,Synergy Maritime Private Limited,1910,102,5.3,rebuilt
-2025-11-05,Synergy Maritime Private Limited,1910,140,7.3,rebuilt
-2025-11-12,Synergy Maritime Private Limited,1910,196,10.3,rebuilt
-2025-11-19,Synergy Maritime Private Limited,2055,274,13.3,rebuilt
-2025-11-26,Synergy Maritime Private Limited,2055,312,15.2,rebuilt
-2025-12-03,Synergy Maritime Private Limited,2055,333,16.2,rebuilt
-2025-12-10,Synergy Maritime Private Limited,2055,364,17.7,rebuilt
-2025-12-17,Synergy Maritime Private Limited,2055,392,19.1,rebuilt
-2025-12-24,Synergy Maritime Private Limited,2124,423,19.9,rebuilt
-2025-12-31,Synergy Maritime Private Limited,2124,442,20.8,rebuilt
-2026-01-07,Synergy Maritime Private Limited,2124,468,22.0,rebuilt
-2026-01-14,Synergy Maritime Private Limited,2124,493,23.2,rebuilt
-2026-01-21,Synergy Maritime Private Limited,2124,507,23.9,rebuilt
-2026-01-28,Synergy Maritime Private Limited,2124,514,24.2,rebuilt
-2026-02-04,Synergy Maritime Private Limited,2125,544,25.6,rebuilt
-2026-02-11,Synergy Maritime Private Limited,2125,557,26.2,rebuilt
-2026-02-18,Synergy Maritime Private Limited,2125,567,26.7,rebuilt
-2026-02-25,Synergy Maritime Private Limited,2127,579,27.2,rebuilt
-2026-03-04,Synergy Maritime Private Limited,2200,615,28.0,rebuilt
-2026-03-11,Synergy Maritime Private Limited,2204,643,29.2,rebuilt
-2026-03-18,Synergy Maritime Private Limited,2206,672,30.5,rebuilt
-2026-03-25,Synergy Maritime Private Limited,2239,718,32.1,rebuilt
-2026-04-01,Synergy Maritime Private Limited,2244,752,33.5,rebuilt
-2026-04-08,Synergy Maritime Private Limited,2278,784,34.4,rebuilt
-2026-04-15,Synergy Maritime Private Limited,2280,805,35.3,rebuilt
-2026-04-22,Synergy Maritime Private Limited,2290,828,36.2,rebuilt
-2026-04-29,Synergy Maritime Private Limited,2290,844,36.9,rebuilt
-2026-05-06,Synergy Maritime Private Limited,2312,879,38.0,rebuilt
-2026-05-13,Synergy Maritime Private Limited,2312,892,38.6,rebuilt
-2026-05-20,Synergy Maritime Private Limited,2314,916,39.6,rebuilt
-2026-05-27,Synergy Maritime Private Limited,2318,931,40.2,rebuilt
-2026-06-03,Synergy Maritime Private Limited,2321,952,41.0,rebuilt
-2026-06-10,Synergy Maritime Private Limited,2334,992,42.5,rebuilt
-2026-06-17,Synergy Maritime Private Limited,2425,1011,41.7,rebuilt
-2026-06-24,Synergy Maritime Private Limited,2432,1065,43.8,rebuilt
-2026-07-01,Synergy Maritime Private Limited,2443,1105,45.2,rebuilt
-2026-07-08,Synergy Maritime Private Limited,2450,1142,46.6,rebuilt
-2026-07-15,Synergy Maritime Private Limited,2453,1166,47.5,rebuilt
-2026-07-22,Synergy Maritime Private Limited,2463,1221,49.6,rebuilt
-2026-07-29,Synergy Maritime Private Limited,2472,1276,51.6,rebuilt
-2026-08-05,Synergy Maritime Private Limited,2488,1315,52.9,rebuilt
-2026-08-12,Synergy Maritime Private Limited,2499,1344,53.8,rebuilt
-2026-08-19,Synergy Maritime Private Limited,2510,1402,55.9,rebuilt
-2026-08-26,Synergy Maritime Private Limited,2533,1422,56.1,rebuilt
-2026-09-02,Synergy Maritime Private Limited,2593,1469,56.7,rebuilt
-2026-09-09,Synergy Maritime Private Limited,2613,1513,57.9,rebuilt
-2026-09-16,Synergy Maritime Private Limited,2654,1592,60.0,rebuilt
-2026-09-23,Synergy Maritime Private Limited,2704,1630,60.3,rebuilt
-2026-09-30,Synergy Maritime Private Limited,2761,1679,60.8,rebuilt
-2026-10-07,Synergy Maritime Private Limited,2788,1706,61.2,rebuilt
-2026-10-14,Synergy Maritime Private Limited,2804,1733,61.8,rebuilt
-2026-10-21,Synergy Maritime Private Limited,2829,1768,62.5,rebuilt
+2025-10-22,Synergy Maritime Private Limited,1895,49,2.6,rebuilt
+2025-10-29,Synergy Maritime Private Limited,1895,101,5.3,rebuilt
+2025-11-05,Synergy Maritime Private Limited,1895,138,7.3,rebuilt
+2025-11-12,Synergy Maritime Private Limited,1895,194,10.2,rebuilt
+2025-11-19,Synergy Maritime Private Limited,2039,272,13.3,rebuilt
+2025-11-26,Synergy Maritime Private Limited,2039,310,15.2,rebuilt
+2025-12-03,Synergy Maritime Private Limited,2039,331,16.2,rebuilt
+2025-12-10,Synergy Maritime Private Limited,2039,362,17.8,rebuilt
+2025-12-17,Synergy Maritime Private Limited,2039,390,19.1,rebuilt
+2025-12-24,Synergy Maritime Private Limited,2108,421,20.0,rebuilt
+2025-12-31,Synergy Maritime Private Limited,2108,439,20.8,rebuilt
+2026-01-07,Synergy Maritime Private Limited,2108,465,22.1,rebuilt
+2026-01-14,Synergy Maritime Private Limited,2108,490,23.2,rebuilt
+2026-01-21,Synergy Maritime Private Limited,2108,504,23.9,rebuilt
+2026-01-28,Synergy Maritime Private Limited,2108,511,24.2,rebuilt
+2026-02-04,Synergy Maritime Private Limited,2109,541,25.7,rebuilt
+2026-02-11,Synergy Maritime Private Limited,2109,554,26.3,rebuilt
+2026-02-18,Synergy Maritime Private Limited,2109,564,26.7,rebuilt
+2026-02-25,Synergy Maritime Private Limited,2111,576,27.3,rebuilt
+2026-03-04,Synergy Maritime Private Limited,2184,612,28.0,rebuilt
+2026-03-11,Synergy Maritime Private Limited,2188,640,29.3,rebuilt
+2026-03-18,Synergy Maritime Private Limited,2190,669,30.5,rebuilt
+2026-03-25,Synergy Maritime Private Limited,2222,714,32.1,rebuilt
+2026-04-01,Synergy Maritime Private Limited,2227,748,33.6,rebuilt
+2026-04-08,Synergy Maritime Private Limited,2261,779,34.5,rebuilt
+2026-04-15,Synergy Maritime Private Limited,2263,800,35.4,rebuilt
+2026-04-22,Synergy Maritime Private Limited,2273,823,36.2,rebuilt
+2026-04-29,Synergy Maritime Private Limited,2273,839,36.9,rebuilt
+2026-05-06,Synergy Maritime Private Limited,2295,874,38.1,rebuilt
+2026-05-13,Synergy Maritime Private Limited,2295,887,38.6,rebuilt
+2026-05-20,Synergy Maritime Private Limited,2297,911,39.7,rebuilt
+2026-05-27,Synergy Maritime Private Limited,2301,926,40.2,rebuilt
+2026-06-03,Synergy Maritime Private Limited,2303,947,41.1,rebuilt
+2026-06-10,Synergy Maritime Private Limited,2316,987,42.6,rebuilt
+2026-06-17,Synergy Maritime Private Limited,2407,1006,41.8,rebuilt
+2026-06-24,Synergy Maritime Private Limited,2414,1059,43.9,rebuilt
+2026-07-01,Synergy Maritime Private Limited,2425,1099,45.3,rebuilt
+2026-07-08,Synergy Maritime Private Limited,2432,1135,46.7,rebuilt
+2026-07-15,Synergy Maritime Private Limited,2435,1159,47.6,rebuilt
+2026-07-22,Synergy Maritime Private Limited,2445,1213,49.6,rebuilt
+2026-07-29,Synergy Maritime Private Limited,2454,1266,51.6,rebuilt
+2026-08-05,Synergy Maritime Private Limited,2469,1305,52.9,rebuilt
+2026-08-12,Synergy Maritime Private Limited,2480,1333,53.8,rebuilt
+2026-08-19,Synergy Maritime Private Limited,2491,1391,55.8,rebuilt
+2026-08-26,Synergy Maritime Private Limited,2514,1411,56.1,rebuilt
+2026-09-02,Synergy Maritime Private Limited,2573,1458,56.7,rebuilt
+2026-09-09,Synergy Maritime Private Limited,2593,1501,57.9,rebuilt
+2026-09-16,Synergy Maritime Private Limited,2634,1579,59.9,rebuilt
+2026-09-23,Synergy Maritime Private Limited,2684,1617,60.2,rebuilt
+2026-09-30,Synergy Maritime Private Limited,2740,1664,60.7,rebuilt
+2026-10-07,Synergy Maritime Private Limited,2767,1691,61.1,rebuilt
+2026-10-14,Synergy Maritime Private Limited,2783,1718,61.7,rebuilt
+2026-10-21,Synergy Maritime Private Limited,2808,1753,62.4,rebuilt
 2026-10-28,Synergy Maritime Private Limited,2947,1858,63.0,recorded
 2026-10-29,Synergy Maritime Private Limited,2931,1848,63.1,recorded
 2026-10-30,Synergy Maritime Private Limited,2931,1857,63.4,recorded
@@ -1761,50 +1761,50 @@ date,doc,onboard,registered,coverage_pct,kind
 2025-12-03,Synergy Navis marine Private Limited,393,66,16.8,rebuilt
 2025-12-10,Synergy Navis marine Private Limited,393,82,20.9,rebuilt
 2025-12-17,Synergy Navis marine Private Limited,393,91,23.2,rebuilt
-2025-12-24,Synergy Navis marine Private Limited,404,102,25.2,rebuilt
-2025-12-31,Synergy Navis marine Private Limited,404,103,25.5,rebuilt
-2026-01-07,Synergy Navis marine Private Limited,404,107,26.5,rebuilt
-2026-01-14,Synergy Navis marine Private Limited,404,111,27.5,rebuilt
-2026-01-21,Synergy Navis marine Private Limited,404,113,28.0,rebuilt
-2026-01-28,Synergy Navis marine Private Limited,404,115,28.5,rebuilt
-2026-02-04,Synergy Navis marine Private Limited,404,122,30.2,rebuilt
-2026-02-11,Synergy Navis marine Private Limited,404,127,31.4,rebuilt
-2026-02-18,Synergy Navis marine Private Limited,404,129,31.9,rebuilt
-2026-02-25,Synergy Navis marine Private Limited,404,135,33.4,rebuilt
-2026-03-04,Synergy Navis marine Private Limited,412,142,34.5,rebuilt
-2026-03-11,Synergy Navis marine Private Limited,412,145,35.2,rebuilt
-2026-03-18,Synergy Navis marine Private Limited,427,155,36.3,rebuilt
-2026-03-25,Synergy Navis marine Private Limited,434,165,38.0,rebuilt
-2026-04-01,Synergy Navis marine Private Limited,434,171,39.4,rebuilt
-2026-04-08,Synergy Navis marine Private Limited,439,176,40.1,rebuilt
-2026-04-15,Synergy Navis marine Private Limited,439,185,42.1,rebuilt
-2026-04-22,Synergy Navis marine Private Limited,444,188,42.3,rebuilt
-2026-04-29,Synergy Navis marine Private Limited,444,191,43.0,rebuilt
-2026-05-06,Synergy Navis marine Private Limited,446,195,43.7,rebuilt
-2026-05-13,Synergy Navis marine Private Limited,446,200,44.8,rebuilt
-2026-05-20,Synergy Navis marine Private Limited,446,205,46.0,rebuilt
-2026-05-27,Synergy Navis marine Private Limited,446,206,46.2,rebuilt
-2026-06-03,Synergy Navis marine Private Limited,447,210,47.0,rebuilt
-2026-06-10,Synergy Navis marine Private Limited,448,212,47.3,rebuilt
-2026-06-17,Synergy Navis marine Private Limited,459,215,46.8,rebuilt
-2026-06-24,Synergy Navis marine Private Limited,460,224,48.7,rebuilt
-2026-07-01,Synergy Navis marine Private Limited,460,231,50.2,rebuilt
-2026-07-08,Synergy Navis marine Private Limited,462,239,51.7,rebuilt
-2026-07-15,Synergy Navis marine Private Limited,462,242,52.4,rebuilt
-2026-07-22,Synergy Navis marine Private Limited,462,247,53.5,rebuilt
-2026-07-29,Synergy Navis marine Private Limited,465,259,55.7,rebuilt
-2026-08-05,Synergy Navis marine Private Limited,470,287,61.1,rebuilt
-2026-08-12,Synergy Navis marine Private Limited,472,300,63.6,rebuilt
-2026-08-19,Synergy Navis marine Private Limited,473,311,65.8,rebuilt
-2026-08-26,Synergy Navis marine Private Limited,478,320,66.9,rebuilt
-2026-09-02,Synergy Navis marine Private Limited,481,327,68.0,rebuilt
-2026-09-09,Synergy Navis marine Private Limited,482,348,72.2,rebuilt
-2026-09-16,Synergy Navis marine Private Limited,482,363,75.3,rebuilt
-2026-09-23,Synergy Navis marine Private Limited,488,370,75.8,rebuilt
-2026-09-30,Synergy Navis marine Private Limited,492,376,76.4,rebuilt
-2026-10-07,Synergy Navis marine Private Limited,496,387,78.0,rebuilt
-2026-10-14,Synergy Navis marine Private Limited,503,388,77.1,rebuilt
-2026-10-21,Synergy Navis marine Private Limited,506,392,77.5,rebuilt
+2025-12-24,Synergy Navis marine Private Limited,403,102,25.3,rebuilt
+2025-12-31,Synergy Navis marine Private Limited,403,103,25.6,rebuilt
+2026-01-07,Synergy Navis marine Private Limited,403,107,26.6,rebuilt
+2026-01-14,Synergy Navis marine Private Limited,403,111,27.5,rebuilt
+2026-01-21,Synergy Navis marine Private Limited,403,112,27.8,rebuilt
+2026-01-28,Synergy Navis marine Private Limited,403,114,28.3,rebuilt
+2026-02-04,Synergy Navis marine Private Limited,403,121,30.0,rebuilt
+2026-02-11,Synergy Navis marine Private Limited,403,126,31.3,rebuilt
+2026-02-18,Synergy Navis marine Private Limited,403,128,31.8,rebuilt
+2026-02-25,Synergy Navis marine Private Limited,403,134,33.3,rebuilt
+2026-03-04,Synergy Navis marine Private Limited,411,141,34.3,rebuilt
+2026-03-11,Synergy Navis marine Private Limited,411,144,35.0,rebuilt
+2026-03-18,Synergy Navis marine Private Limited,426,154,36.2,rebuilt
+2026-03-25,Synergy Navis marine Private Limited,433,164,37.9,rebuilt
+2026-04-01,Synergy Navis marine Private Limited,433,170,39.3,rebuilt
+2026-04-08,Synergy Navis marine Private Limited,438,175,40.0,rebuilt
+2026-04-15,Synergy Navis marine Private Limited,438,184,42.0,rebuilt
+2026-04-22,Synergy Navis marine Private Limited,443,187,42.2,rebuilt
+2026-04-29,Synergy Navis marine Private Limited,443,190,42.9,rebuilt
+2026-05-06,Synergy Navis marine Private Limited,445,194,43.6,rebuilt
+2026-05-13,Synergy Navis marine Private Limited,445,199,44.7,rebuilt
+2026-05-20,Synergy Navis marine Private Limited,445,204,45.8,rebuilt
+2026-05-27,Synergy Navis marine Private Limited,445,205,46.1,rebuilt
+2026-06-03,Synergy Navis marine Private Limited,446,209,46.9,rebuilt
+2026-06-10,Synergy Navis marine Private Limited,447,211,47.2,rebuilt
+2026-06-17,Synergy Navis marine Private Limited,458,214,46.7,rebuilt
+2026-06-24,Synergy Navis marine Private Limited,459,223,48.6,rebuilt
+2026-07-01,Synergy Navis marine Private Limited,459,230,50.1,rebuilt
+2026-07-08,Synergy Navis marine Private Limited,461,238,51.6,rebuilt
+2026-07-15,Synergy Navis marine Private Limited,461,241,52.3,rebuilt
+2026-07-22,Synergy Navis marine Private Limited,461,246,53.4,rebuilt
+2026-07-29,Synergy Navis marine Private Limited,464,258,55.6,rebuilt
+2026-08-05,Synergy Navis marine Private Limited,468,286,61.1,rebuilt
+2026-08-12,Synergy Navis marine Private Limited,470,298,63.4,rebuilt
+2026-08-19,Synergy Navis marine Private Limited,471,309,65.6,rebuilt
+2026-08-26,Synergy Navis marine Private Limited,476,318,66.8,rebuilt
+2026-09-02,Synergy Navis marine Private Limited,479,325,67.8,rebuilt
+2026-09-09,Synergy Navis marine Private Limited,480,346,72.1,rebuilt
+2026-09-16,Synergy Navis marine Private Limited,480,361,75.2,rebuilt
+2026-09-23,Synergy Navis marine Private Limited,486,368,75.7,rebuilt
+2026-09-30,Synergy Navis marine Private Limited,490,374,76.3,rebuilt
+2026-10-07,Synergy Navis marine Private Limited,494,385,77.9,rebuilt
+2026-10-14,Synergy Navis marine Private Limited,501,386,77.0,rebuilt
+2026-10-21,Synergy Navis marine Private Limited,504,390,77.4,rebuilt
 2026-10-28,Synergy Navis marine Private Limited,490,396,80.8,recorded
 2026-10-29,Synergy Navis marine Private Limited,494,397,80.4,recorded
 2026-10-30,Synergy Navis marine Private Limited,494,397,80.4,recorded
@@ -1838,59 +1838,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Navis marine Private Limited,518,405,78.2,recorded
 2026-11-29,Synergy Navis marine Private Limited,518,406,78.4,recorded
 2025-10-15,Synergy Ocean Maritime Inc.,2,0,0.0,rebuilt
-2025-10-22,Synergy Ocean Maritime Inc.,219,1,0.5,rebuilt
-2025-10-29,Synergy Ocean Maritime Inc.,219,2,0.9,rebuilt
-2025-11-05,Synergy Ocean Maritime Inc.,219,2,0.9,rebuilt
-2025-11-12,Synergy Ocean Maritime Inc.,219,3,1.4,rebuilt
-2025-11-19,Synergy Ocean Maritime Inc.,228,4,1.8,rebuilt
-2025-11-26,Synergy Ocean Maritime Inc.,228,5,2.2,rebuilt
-2025-12-03,Synergy Ocean Maritime Inc.,228,7,3.1,rebuilt
-2025-12-10,Synergy Ocean Maritime Inc.,228,8,3.5,rebuilt
-2025-12-17,Synergy Ocean Maritime Inc.,228,11,4.8,rebuilt
-2025-12-24,Synergy Ocean Maritime Inc.,229,12,5.2,rebuilt
-2025-12-31,Synergy Ocean Maritime Inc.,229,12,5.2,rebuilt
-2026-01-07,Synergy Ocean Maritime Inc.,232,15,6.5,rebuilt
-2026-01-14,Synergy Ocean Maritime Inc.,232,18,7.8,rebuilt
-2026-01-21,Synergy Ocean Maritime Inc.,232,20,8.6,rebuilt
-2026-01-28,Synergy Ocean Maritime Inc.,232,20,8.6,rebuilt
-2026-02-04,Synergy Ocean Maritime Inc.,232,21,9.1,rebuilt
-2026-02-11,Synergy Ocean Maritime Inc.,232,21,9.1,rebuilt
-2026-02-18,Synergy Ocean Maritime Inc.,232,22,9.5,rebuilt
-2026-02-25,Synergy Ocean Maritime Inc.,232,23,9.9,rebuilt
-2026-03-04,Synergy Ocean Maritime Inc.,240,24,10.0,rebuilt
-2026-03-11,Synergy Ocean Maritime Inc.,247,28,11.3,rebuilt
-2026-03-18,Synergy Ocean Maritime Inc.,270,38,14.1,rebuilt
-2026-03-25,Synergy Ocean Maritime Inc.,274,42,15.3,rebuilt
-2026-04-01,Synergy Ocean Maritime Inc.,276,54,19.6,rebuilt
-2026-04-08,Synergy Ocean Maritime Inc.,337,72,21.4,rebuilt
-2026-04-15,Synergy Ocean Maritime Inc.,339,77,22.7,rebuilt
-2026-04-22,Synergy Ocean Maritime Inc.,359,87,24.2,rebuilt
-2026-04-29,Synergy Ocean Maritime Inc.,359,97,27.0,rebuilt
-2026-05-06,Synergy Ocean Maritime Inc.,359,108,30.1,rebuilt
-2026-05-13,Synergy Ocean Maritime Inc.,359,112,31.2,rebuilt
-2026-05-20,Synergy Ocean Maritime Inc.,359,114,31.8,rebuilt
-2026-05-27,Synergy Ocean Maritime Inc.,359,118,32.9,rebuilt
-2026-06-03,Synergy Ocean Maritime Inc.,359,126,35.1,rebuilt
-2026-06-10,Synergy Ocean Maritime Inc.,359,127,35.4,rebuilt
-2026-06-17,Synergy Ocean Maritime Inc.,363,128,35.3,rebuilt
-2026-06-24,Synergy Ocean Maritime Inc.,365,133,36.4,rebuilt
-2026-07-01,Synergy Ocean Maritime Inc.,384,153,39.8,rebuilt
-2026-07-08,Synergy Ocean Maritime Inc.,384,161,41.9,rebuilt
-2026-07-15,Synergy Ocean Maritime Inc.,384,161,41.9,rebuilt
-2026-07-22,Synergy Ocean Maritime Inc.,391,164,41.9,rebuilt
-2026-07-29,Synergy Ocean Maritime Inc.,391,168,43.0,rebuilt
-2026-08-05,Synergy Ocean Maritime Inc.,391,170,43.5,rebuilt
-2026-08-12,Synergy Ocean Maritime Inc.,392,173,44.1,rebuilt
-2026-08-19,Synergy Ocean Maritime Inc.,432,192,44.4,rebuilt
-2026-08-26,Synergy Ocean Maritime Inc.,489,211,43.1,rebuilt
-2026-09-02,Synergy Ocean Maritime Inc.,504,254,50.4,rebuilt
-2026-09-09,Synergy Ocean Maritime Inc.,504,263,52.2,rebuilt
-2026-09-16,Synergy Ocean Maritime Inc.,504,268,53.2,rebuilt
-2026-09-23,Synergy Ocean Maritime Inc.,524,292,55.7,rebuilt
-2026-09-30,Synergy Ocean Maritime Inc.,527,301,57.1,rebuilt
-2026-10-07,Synergy Ocean Maritime Inc.,528,306,58.0,rebuilt
-2026-10-14,Synergy Ocean Maritime Inc.,528,314,59.5,rebuilt
-2026-10-21,Synergy Ocean Maritime Inc.,537,320,59.6,rebuilt
+2025-10-22,Synergy Ocean Maritime Inc.,218,1,0.5,rebuilt
+2025-10-29,Synergy Ocean Maritime Inc.,218,2,0.9,rebuilt
+2025-11-05,Synergy Ocean Maritime Inc.,218,2,0.9,rebuilt
+2025-11-12,Synergy Ocean Maritime Inc.,218,3,1.4,rebuilt
+2025-11-19,Synergy Ocean Maritime Inc.,227,4,1.8,rebuilt
+2025-11-26,Synergy Ocean Maritime Inc.,227,5,2.2,rebuilt
+2025-12-03,Synergy Ocean Maritime Inc.,227,7,3.1,rebuilt
+2025-12-10,Synergy Ocean Maritime Inc.,227,8,3.5,rebuilt
+2025-12-17,Synergy Ocean Maritime Inc.,227,11,4.8,rebuilt
+2025-12-24,Synergy Ocean Maritime Inc.,228,12,5.3,rebuilt
+2025-12-31,Synergy Ocean Maritime Inc.,228,12,5.3,rebuilt
+2026-01-07,Synergy Ocean Maritime Inc.,231,15,6.5,rebuilt
+2026-01-14,Synergy Ocean Maritime Inc.,231,18,7.8,rebuilt
+2026-01-21,Synergy Ocean Maritime Inc.,231,20,8.7,rebuilt
+2026-01-28,Synergy Ocean Maritime Inc.,231,20,8.7,rebuilt
+2026-02-04,Synergy Ocean Maritime Inc.,231,21,9.1,rebuilt
+2026-02-11,Synergy Ocean Maritime Inc.,231,21,9.1,rebuilt
+2026-02-18,Synergy Ocean Maritime Inc.,231,22,9.5,rebuilt
+2026-02-25,Synergy Ocean Maritime Inc.,231,23,10.0,rebuilt
+2026-03-04,Synergy Ocean Maritime Inc.,239,24,10.0,rebuilt
+2026-03-11,Synergy Ocean Maritime Inc.,246,28,11.4,rebuilt
+2026-03-18,Synergy Ocean Maritime Inc.,269,38,14.1,rebuilt
+2026-03-25,Synergy Ocean Maritime Inc.,273,42,15.4,rebuilt
+2026-04-01,Synergy Ocean Maritime Inc.,275,54,19.6,rebuilt
+2026-04-08,Synergy Ocean Maritime Inc.,335,72,21.5,rebuilt
+2026-04-15,Synergy Ocean Maritime Inc.,337,77,22.8,rebuilt
+2026-04-22,Synergy Ocean Maritime Inc.,357,87,24.4,rebuilt
+2026-04-29,Synergy Ocean Maritime Inc.,357,97,27.2,rebuilt
+2026-05-06,Synergy Ocean Maritime Inc.,357,108,30.3,rebuilt
+2026-05-13,Synergy Ocean Maritime Inc.,357,112,31.4,rebuilt
+2026-05-20,Synergy Ocean Maritime Inc.,357,114,31.9,rebuilt
+2026-05-27,Synergy Ocean Maritime Inc.,357,118,33.1,rebuilt
+2026-06-03,Synergy Ocean Maritime Inc.,357,126,35.3,rebuilt
+2026-06-10,Synergy Ocean Maritime Inc.,357,127,35.6,rebuilt
+2026-06-17,Synergy Ocean Maritime Inc.,361,128,35.5,rebuilt
+2026-06-24,Synergy Ocean Maritime Inc.,363,133,36.6,rebuilt
+2026-07-01,Synergy Ocean Maritime Inc.,381,151,39.6,rebuilt
+2026-07-08,Synergy Ocean Maritime Inc.,381,159,41.7,rebuilt
+2026-07-15,Synergy Ocean Maritime Inc.,381,159,41.7,rebuilt
+2026-07-22,Synergy Ocean Maritime Inc.,388,162,41.8,rebuilt
+2026-07-29,Synergy Ocean Maritime Inc.,388,166,42.8,rebuilt
+2026-08-05,Synergy Ocean Maritime Inc.,388,168,43.3,rebuilt
+2026-08-12,Synergy Ocean Maritime Inc.,389,171,44.0,rebuilt
+2026-08-19,Synergy Ocean Maritime Inc.,427,190,44.5,rebuilt
+2026-08-26,Synergy Ocean Maritime Inc.,484,207,42.8,rebuilt
+2026-09-02,Synergy Ocean Maritime Inc.,499,250,50.1,rebuilt
+2026-09-09,Synergy Ocean Maritime Inc.,499,259,51.9,rebuilt
+2026-09-16,Synergy Ocean Maritime Inc.,499,264,52.9,rebuilt
+2026-09-23,Synergy Ocean Maritime Inc.,519,288,55.5,rebuilt
+2026-09-30,Synergy Ocean Maritime Inc.,522,297,56.9,rebuilt
+2026-10-07,Synergy Ocean Maritime Inc.,523,302,57.7,rebuilt
+2026-10-14,Synergy Ocean Maritime Inc.,523,310,59.3,rebuilt
+2026-10-21,Synergy Ocean Maritime Inc.,532,315,59.2,rebuilt
 2026-10-28,Synergy Ocean Maritime Inc.,566,346,61.1,recorded
 2026-10-29,Synergy Ocean Maritime Inc.,566,346,61.1,recorded
 2026-10-30,Synergy Ocean Maritime Inc.,566,347,61.3,recorded
@@ -1924,59 +1924,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Ocean Maritime Inc.,562,356,63.3,recorded
 2026-11-29,Synergy Ocean Maritime Inc.,562,356,63.3,recorded
 2025-10-15,Synergy Oceanic Services India Pvt Ltd,0,0,,rebuilt
-2025-10-22,Synergy Oceanic Services India Pvt Ltd,175,4,2.3,rebuilt
-2025-10-29,Synergy Oceanic Services India Pvt Ltd,175,9,5.1,rebuilt
-2025-11-05,Synergy Oceanic Services India Pvt Ltd,175,11,6.3,rebuilt
-2025-11-12,Synergy Oceanic Services India Pvt Ltd,175,17,9.7,rebuilt
-2025-11-19,Synergy Oceanic Services India Pvt Ltd,186,23,12.4,rebuilt
-2025-11-26,Synergy Oceanic Services India Pvt Ltd,186,23,12.4,rebuilt
-2025-12-03,Synergy Oceanic Services India Pvt Ltd,186,28,15.1,rebuilt
-2025-12-10,Synergy Oceanic Services India Pvt Ltd,186,31,16.7,rebuilt
-2025-12-17,Synergy Oceanic Services India Pvt Ltd,186,33,17.7,rebuilt
-2025-12-24,Synergy Oceanic Services India Pvt Ltd,199,34,17.1,rebuilt
-2025-12-31,Synergy Oceanic Services India Pvt Ltd,199,34,17.1,rebuilt
-2026-01-07,Synergy Oceanic Services India Pvt Ltd,199,35,17.6,rebuilt
-2026-01-14,Synergy Oceanic Services India Pvt Ltd,199,39,19.6,rebuilt
-2026-01-21,Synergy Oceanic Services India Pvt Ltd,199,41,20.6,rebuilt
-2026-01-28,Synergy Oceanic Services India Pvt Ltd,199,41,20.6,rebuilt
-2026-02-04,Synergy Oceanic Services India Pvt Ltd,199,42,21.1,rebuilt
-2026-02-11,Synergy Oceanic Services India Pvt Ltd,199,44,22.1,rebuilt
-2026-02-18,Synergy Oceanic Services India Pvt Ltd,199,44,22.1,rebuilt
-2026-02-25,Synergy Oceanic Services India Pvt Ltd,199,46,23.1,rebuilt
-2026-03-04,Synergy Oceanic Services India Pvt Ltd,203,50,24.6,rebuilt
-2026-03-11,Synergy Oceanic Services India Pvt Ltd,203,51,25.1,rebuilt
-2026-03-18,Synergy Oceanic Services India Pvt Ltd,203,51,25.1,rebuilt
-2026-03-25,Synergy Oceanic Services India Pvt Ltd,209,56,26.8,rebuilt
-2026-04-01,Synergy Oceanic Services India Pvt Ltd,209,59,28.2,rebuilt
-2026-04-08,Synergy Oceanic Services India Pvt Ltd,213,61,28.6,rebuilt
-2026-04-15,Synergy Oceanic Services India Pvt Ltd,213,63,29.6,rebuilt
-2026-04-22,Synergy Oceanic Services India Pvt Ltd,215,67,31.2,rebuilt
-2026-04-29,Synergy Oceanic Services India Pvt Ltd,215,72,33.5,rebuilt
-2026-05-06,Synergy Oceanic Services India Pvt Ltd,221,79,35.7,rebuilt
-2026-05-13,Synergy Oceanic Services India Pvt Ltd,221,82,37.1,rebuilt
-2026-05-20,Synergy Oceanic Services India Pvt Ltd,221,84,38.0,rebuilt
-2026-05-27,Synergy Oceanic Services India Pvt Ltd,221,87,39.4,rebuilt
-2026-06-03,Synergy Oceanic Services India Pvt Ltd,221,87,39.4,rebuilt
-2026-06-10,Synergy Oceanic Services India Pvt Ltd,221,88,39.8,rebuilt
-2026-06-17,Synergy Oceanic Services India Pvt Ltd,233,89,38.2,rebuilt
-2026-06-24,Synergy Oceanic Services India Pvt Ltd,234,93,39.7,rebuilt
-2026-07-01,Synergy Oceanic Services India Pvt Ltd,234,95,40.6,rebuilt
-2026-07-08,Synergy Oceanic Services India Pvt Ltd,235,98,41.7,rebuilt
-2026-07-15,Synergy Oceanic Services India Pvt Ltd,237,101,42.6,rebuilt
-2026-07-22,Synergy Oceanic Services India Pvt Ltd,237,109,46.0,rebuilt
-2026-07-29,Synergy Oceanic Services India Pvt Ltd,238,114,47.9,rebuilt
-2026-08-05,Synergy Oceanic Services India Pvt Ltd,240,115,47.9,rebuilt
-2026-08-12,Synergy Oceanic Services India Pvt Ltd,240,117,48.8,rebuilt
-2026-08-19,Synergy Oceanic Services India Pvt Ltd,253,126,49.8,rebuilt
-2026-08-26,Synergy Oceanic Services India Pvt Ltd,264,130,49.2,rebuilt
-2026-09-02,Synergy Oceanic Services India Pvt Ltd,271,141,52.0,rebuilt
-2026-09-09,Synergy Oceanic Services India Pvt Ltd,272,142,52.2,rebuilt
-2026-09-16,Synergy Oceanic Services India Pvt Ltd,272,147,54.0,rebuilt
-2026-09-23,Synergy Oceanic Services India Pvt Ltd,275,156,56.7,rebuilt
-2026-09-30,Synergy Oceanic Services India Pvt Ltd,280,171,61.1,rebuilt
-2026-10-07,Synergy Oceanic Services India Pvt Ltd,285,176,61.8,rebuilt
-2026-10-14,Synergy Oceanic Services India Pvt Ltd,294,180,61.2,rebuilt
-2026-10-21,Synergy Oceanic Services India Pvt Ltd,296,182,61.5,rebuilt
+2025-10-22,Synergy Oceanic Services India Pvt Ltd,174,4,2.3,rebuilt
+2025-10-29,Synergy Oceanic Services India Pvt Ltd,174,9,5.2,rebuilt
+2025-11-05,Synergy Oceanic Services India Pvt Ltd,174,11,6.3,rebuilt
+2025-11-12,Synergy Oceanic Services India Pvt Ltd,174,17,9.8,rebuilt
+2025-11-19,Synergy Oceanic Services India Pvt Ltd,185,23,12.4,rebuilt
+2025-11-26,Synergy Oceanic Services India Pvt Ltd,185,23,12.4,rebuilt
+2025-12-03,Synergy Oceanic Services India Pvt Ltd,185,28,15.1,rebuilt
+2025-12-10,Synergy Oceanic Services India Pvt Ltd,185,31,16.8,rebuilt
+2025-12-17,Synergy Oceanic Services India Pvt Ltd,185,33,17.8,rebuilt
+2025-12-24,Synergy Oceanic Services India Pvt Ltd,198,34,17.2,rebuilt
+2025-12-31,Synergy Oceanic Services India Pvt Ltd,198,34,17.2,rebuilt
+2026-01-07,Synergy Oceanic Services India Pvt Ltd,198,35,17.7,rebuilt
+2026-01-14,Synergy Oceanic Services India Pvt Ltd,198,39,19.7,rebuilt
+2026-01-21,Synergy Oceanic Services India Pvt Ltd,198,41,20.7,rebuilt
+2026-01-28,Synergy Oceanic Services India Pvt Ltd,198,41,20.7,rebuilt
+2026-02-04,Synergy Oceanic Services India Pvt Ltd,198,42,21.2,rebuilt
+2026-02-11,Synergy Oceanic Services India Pvt Ltd,198,44,22.2,rebuilt
+2026-02-18,Synergy Oceanic Services India Pvt Ltd,198,44,22.2,rebuilt
+2026-02-25,Synergy Oceanic Services India Pvt Ltd,198,46,23.2,rebuilt
+2026-03-04,Synergy Oceanic Services India Pvt Ltd,202,50,24.8,rebuilt
+2026-03-11,Synergy Oceanic Services India Pvt Ltd,202,51,25.2,rebuilt
+2026-03-18,Synergy Oceanic Services India Pvt Ltd,202,51,25.2,rebuilt
+2026-03-25,Synergy Oceanic Services India Pvt Ltd,208,56,26.9,rebuilt
+2026-04-01,Synergy Oceanic Services India Pvt Ltd,208,59,28.4,rebuilt
+2026-04-08,Synergy Oceanic Services India Pvt Ltd,212,61,28.8,rebuilt
+2026-04-15,Synergy Oceanic Services India Pvt Ltd,212,63,29.7,rebuilt
+2026-04-22,Synergy Oceanic Services India Pvt Ltd,214,67,31.3,rebuilt
+2026-04-29,Synergy Oceanic Services India Pvt Ltd,214,72,33.6,rebuilt
+2026-05-06,Synergy Oceanic Services India Pvt Ltd,220,79,35.9,rebuilt
+2026-05-13,Synergy Oceanic Services India Pvt Ltd,220,82,37.3,rebuilt
+2026-05-20,Synergy Oceanic Services India Pvt Ltd,220,84,38.2,rebuilt
+2026-05-27,Synergy Oceanic Services India Pvt Ltd,220,87,39.5,rebuilt
+2026-06-03,Synergy Oceanic Services India Pvt Ltd,220,87,39.5,rebuilt
+2026-06-10,Synergy Oceanic Services India Pvt Ltd,220,88,40.0,rebuilt
+2026-06-17,Synergy Oceanic Services India Pvt Ltd,232,89,38.4,rebuilt
+2026-06-24,Synergy Oceanic Services India Pvt Ltd,233,93,39.9,rebuilt
+2026-07-01,Synergy Oceanic Services India Pvt Ltd,233,95,40.8,rebuilt
+2026-07-08,Synergy Oceanic Services India Pvt Ltd,234,98,41.9,rebuilt
+2026-07-15,Synergy Oceanic Services India Pvt Ltd,236,101,42.8,rebuilt
+2026-07-22,Synergy Oceanic Services India Pvt Ltd,236,109,46.2,rebuilt
+2026-07-29,Synergy Oceanic Services India Pvt Ltd,237,114,48.1,rebuilt
+2026-08-05,Synergy Oceanic Services India Pvt Ltd,239,115,48.1,rebuilt
+2026-08-12,Synergy Oceanic Services India Pvt Ltd,239,117,49.0,rebuilt
+2026-08-19,Synergy Oceanic Services India Pvt Ltd,251,125,49.8,rebuilt
+2026-08-26,Synergy Oceanic Services India Pvt Ltd,262,129,49.2,rebuilt
+2026-09-02,Synergy Oceanic Services India Pvt Ltd,269,140,52.0,rebuilt
+2026-09-09,Synergy Oceanic Services India Pvt Ltd,270,141,52.2,rebuilt
+2026-09-16,Synergy Oceanic Services India Pvt Ltd,270,146,54.1,rebuilt
+2026-09-23,Synergy Oceanic Services India Pvt Ltd,273,155,56.8,rebuilt
+2026-09-30,Synergy Oceanic Services India Pvt Ltd,278,170,61.2,rebuilt
+2026-10-07,Synergy Oceanic Services India Pvt Ltd,283,174,61.5,rebuilt
+2026-10-14,Synergy Oceanic Services India Pvt Ltd,291,178,61.2,rebuilt
+2026-10-21,Synergy Oceanic Services India Pvt Ltd,293,180,61.4,rebuilt
 2026-10-28,Synergy Oceanic Services India Pvt Ltd,318,195,61.3,recorded
 2026-10-29,Synergy Oceanic Services India Pvt Ltd,323,198,61.3,recorded
 2026-10-30,Synergy Oceanic Services India Pvt Ltd,322,200,62.1,recorded
@@ -2096,59 +2096,59 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-11-28,Synergy Onyx Marine Pvt Ltd,268,194,72.4,recorded
 2026-11-29,Synergy Onyx Marine Pvt Ltd,268,194,72.4,recorded
 2025-10-15,Synergy Pacific Private Limited,3,0,0.0,rebuilt
-2025-10-22,Synergy Pacific Private Limited,2076,38,1.8,rebuilt
-2025-10-29,Synergy Pacific Private Limited,2076,81,3.9,rebuilt
-2025-11-05,Synergy Pacific Private Limited,2076,115,5.5,rebuilt
-2025-11-12,Synergy Pacific Private Limited,2076,170,8.2,rebuilt
-2025-11-19,Synergy Pacific Private Limited,2116,228,10.8,rebuilt
-2025-11-26,Synergy Pacific Private Limited,2116,260,12.3,rebuilt
-2025-12-03,Synergy Pacific Private Limited,2117,306,14.5,rebuilt
-2025-12-10,Synergy Pacific Private Limited,2117,363,17.1,rebuilt
-2025-12-17,Synergy Pacific Private Limited,2117,392,18.5,rebuilt
-2025-12-24,Synergy Pacific Private Limited,2177,444,20.4,rebuilt
-2025-12-31,Synergy Pacific Private Limited,2177,474,21.8,rebuilt
-2026-01-07,Synergy Pacific Private Limited,2177,500,23.0,rebuilt
-2026-01-14,Synergy Pacific Private Limited,2177,522,24.0,rebuilt
-2026-01-21,Synergy Pacific Private Limited,2177,540,24.8,rebuilt
-2026-01-28,Synergy Pacific Private Limited,2177,554,25.4,rebuilt
-2026-02-04,Synergy Pacific Private Limited,2177,572,26.3,rebuilt
-2026-02-11,Synergy Pacific Private Limited,2177,592,27.2,rebuilt
-2026-02-18,Synergy Pacific Private Limited,2177,602,27.7,rebuilt
-2026-02-25,Synergy Pacific Private Limited,2177,625,28.7,rebuilt
-2026-03-04,Synergy Pacific Private Limited,2215,665,30.0,rebuilt
-2026-03-11,Synergy Pacific Private Limited,2216,703,31.7,rebuilt
-2026-03-18,Synergy Pacific Private Limited,2217,739,33.3,rebuilt
-2026-03-25,Synergy Pacific Private Limited,2285,793,34.7,rebuilt
-2026-04-01,Synergy Pacific Private Limited,2287,834,36.5,rebuilt
-2026-04-08,Synergy Pacific Private Limited,2309,876,37.9,rebuilt
-2026-04-15,Synergy Pacific Private Limited,2312,899,38.9,rebuilt
-2026-04-22,Synergy Pacific Private Limited,2325,930,40.0,rebuilt
-2026-04-29,Synergy Pacific Private Limited,2325,949,40.8,rebuilt
-2026-05-06,Synergy Pacific Private Limited,2349,985,41.9,rebuilt
-2026-05-13,Synergy Pacific Private Limited,2351,1015,43.2,rebuilt
-2026-05-20,Synergy Pacific Private Limited,2355,1037,44.0,rebuilt
-2026-05-27,Synergy Pacific Private Limited,2359,1059,44.9,rebuilt
-2026-06-03,Synergy Pacific Private Limited,2360,1079,45.7,rebuilt
-2026-06-10,Synergy Pacific Private Limited,2366,1105,46.7,rebuilt
-2026-06-17,Synergy Pacific Private Limited,2471,1130,45.7,rebuilt
-2026-06-24,Synergy Pacific Private Limited,2478,1212,48.9,rebuilt
-2026-07-01,Synergy Pacific Private Limited,2493,1274,51.1,rebuilt
-2026-07-08,Synergy Pacific Private Limited,2507,1370,54.6,rebuilt
-2026-07-15,Synergy Pacific Private Limited,2521,1451,57.6,rebuilt
-2026-07-22,Synergy Pacific Private Limited,2526,1518,60.1,rebuilt
-2026-07-29,Synergy Pacific Private Limited,2535,1586,62.6,rebuilt
-2026-08-05,Synergy Pacific Private Limited,2550,1622,63.6,rebuilt
-2026-08-12,Synergy Pacific Private Limited,2559,1645,64.3,rebuilt
-2026-08-19,Synergy Pacific Private Limited,2574,1691,65.7,rebuilt
-2026-08-26,Synergy Pacific Private Limited,2606,1725,66.2,rebuilt
-2026-09-02,Synergy Pacific Private Limited,2649,1797,67.8,rebuilt
-2026-09-09,Synergy Pacific Private Limited,2675,1823,68.1,rebuilt
-2026-09-16,Synergy Pacific Private Limited,2688,1858,69.1,rebuilt
-2026-09-23,Synergy Pacific Private Limited,2724,1899,69.7,rebuilt
-2026-09-30,Synergy Pacific Private Limited,2774,2022,72.9,rebuilt
-2026-10-07,Synergy Pacific Private Limited,2796,2084,74.5,rebuilt
-2026-10-14,Synergy Pacific Private Limited,2815,2110,75.0,rebuilt
-2026-10-21,Synergy Pacific Private Limited,2843,2152,75.7,rebuilt
+2025-10-22,Synergy Pacific Private Limited,2052,38,1.9,rebuilt
+2025-10-29,Synergy Pacific Private Limited,2052,80,3.9,rebuilt
+2025-11-05,Synergy Pacific Private Limited,2052,114,5.6,rebuilt
+2025-11-12,Synergy Pacific Private Limited,2052,168,8.2,rebuilt
+2025-11-19,Synergy Pacific Private Limited,2092,226,10.8,rebuilt
+2025-11-26,Synergy Pacific Private Limited,2092,258,12.3,rebuilt
+2025-12-03,Synergy Pacific Private Limited,2093,304,14.5,rebuilt
+2025-12-10,Synergy Pacific Private Limited,2093,359,17.2,rebuilt
+2025-12-17,Synergy Pacific Private Limited,2093,388,18.5,rebuilt
+2025-12-24,Synergy Pacific Private Limited,2151,440,20.5,rebuilt
+2025-12-31,Synergy Pacific Private Limited,2151,470,21.9,rebuilt
+2026-01-07,Synergy Pacific Private Limited,2151,496,23.1,rebuilt
+2026-01-14,Synergy Pacific Private Limited,2151,518,24.1,rebuilt
+2026-01-21,Synergy Pacific Private Limited,2151,536,24.9,rebuilt
+2026-01-28,Synergy Pacific Private Limited,2151,549,25.5,rebuilt
+2026-02-04,Synergy Pacific Private Limited,2151,567,26.4,rebuilt
+2026-02-11,Synergy Pacific Private Limited,2151,587,27.3,rebuilt
+2026-02-18,Synergy Pacific Private Limited,2151,597,27.8,rebuilt
+2026-02-25,Synergy Pacific Private Limited,2151,620,28.8,rebuilt
+2026-03-04,Synergy Pacific Private Limited,2188,660,30.2,rebuilt
+2026-03-11,Synergy Pacific Private Limited,2189,697,31.8,rebuilt
+2026-03-18,Synergy Pacific Private Limited,2190,732,33.4,rebuilt
+2026-03-25,Synergy Pacific Private Limited,2258,786,34.8,rebuilt
+2026-04-01,Synergy Pacific Private Limited,2260,827,36.6,rebuilt
+2026-04-08,Synergy Pacific Private Limited,2282,868,38.0,rebuilt
+2026-04-15,Synergy Pacific Private Limited,2285,891,39.0,rebuilt
+2026-04-22,Synergy Pacific Private Limited,2298,922,40.1,rebuilt
+2026-04-29,Synergy Pacific Private Limited,2298,941,40.9,rebuilt
+2026-05-06,Synergy Pacific Private Limited,2322,977,42.1,rebuilt
+2026-05-13,Synergy Pacific Private Limited,2324,1007,43.3,rebuilt
+2026-05-20,Synergy Pacific Private Limited,2328,1029,44.2,rebuilt
+2026-05-27,Synergy Pacific Private Limited,2332,1051,45.1,rebuilt
+2026-06-03,Synergy Pacific Private Limited,2333,1071,45.9,rebuilt
+2026-06-10,Synergy Pacific Private Limited,2339,1096,46.9,rebuilt
+2026-06-17,Synergy Pacific Private Limited,2441,1121,45.9,rebuilt
+2026-06-24,Synergy Pacific Private Limited,2448,1201,49.1,rebuilt
+2026-07-01,Synergy Pacific Private Limited,2463,1262,51.2,rebuilt
+2026-07-08,Synergy Pacific Private Limited,2477,1358,54.8,rebuilt
+2026-07-15,Synergy Pacific Private Limited,2491,1438,57.7,rebuilt
+2026-07-22,Synergy Pacific Private Limited,2496,1505,60.3,rebuilt
+2026-07-29,Synergy Pacific Private Limited,2505,1572,62.8,rebuilt
+2026-08-05,Synergy Pacific Private Limited,2519,1607,63.8,rebuilt
+2026-08-12,Synergy Pacific Private Limited,2528,1629,64.4,rebuilt
+2026-08-19,Synergy Pacific Private Limited,2543,1675,65.9,rebuilt
+2026-08-26,Synergy Pacific Private Limited,2573,1709,66.4,rebuilt
+2026-09-02,Synergy Pacific Private Limited,2616,1779,68.0,rebuilt
+2026-09-09,Synergy Pacific Private Limited,2642,1805,68.3,rebuilt
+2026-09-16,Synergy Pacific Private Limited,2655,1838,69.2,rebuilt
+2026-09-23,Synergy Pacific Private Limited,2691,1879,69.8,rebuilt
+2026-09-30,Synergy Pacific Private Limited,2741,2002,73.0,rebuilt
+2026-10-07,Synergy Pacific Private Limited,2762,2064,74.7,rebuilt
+2026-10-14,Synergy Pacific Private Limited,2781,2090,75.2,rebuilt
+2026-10-21,Synergy Pacific Private Limited,2809,2132,75.9,rebuilt
 2026-10-28,Synergy Pacific Private Limited,2815,2305,81.9,recorded
 2026-10-29,Synergy Pacific Private Limited,2866,2338,81.6,recorded
 2026-10-30,Synergy Pacific Private Limited,2866,2344,81.8,recorded
@@ -2233,8 +2233,8 @@ date,doc,onboard,registered,coverage_pct,kind
 2026-09-23,Synergy Ship Arabia Inspection Company LLC,16,10,62.5,rebuilt
 2026-09-30,Synergy Ship Arabia Inspection Company LLC,16,10,62.5,rebuilt
 2026-10-07,Synergy Ship Arabia Inspection Company LLC,16,10,62.5,rebuilt
-2026-10-14,Synergy Ship Arabia Inspection Company LLC,476,28,5.9,rebuilt
-2026-10-21,Synergy Ship Arabia Inspection Company LLC,476,36,7.6,rebuilt
+2026-10-14,Synergy Ship Arabia Inspection Company LLC,472,27,5.7,rebuilt
+2026-10-21,Synergy Ship Arabia Inspection Company LLC,472,35,7.4,rebuilt
 2026-10-28,Synergy Ship Arabia Inspection Company LLC,499,31,6.2,recorded
 2026-10-29,Synergy Ship Arabia Inspection Company LLC,499,31,6.2,recorded
 2026-10-30,Synergy Ship Arabia Inspection Company LLC,499,31,6.2,recorded
