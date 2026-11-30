@@ -1923,7 +1923,7 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
   const qs = (s) => sec.querySelector(s);
   const ccat = qs('.lx-ccat'), cdoc = qs('.lx-cdoc'), cves = qs('.lx-cves'), crank = qs('.lx-crank'), ccourse = qs('.lx-ccourse'), cq = qs('.lx-cq'), cmon = qs('.lx-cmon');
   [cdoc, cves, crank, ccourse].forEach(window.SV.multiSelect);
-  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['a', -1], sortP: ['status', 1], view: null,
+  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['name', 1], sortP: ['status', 1], view: null,
     mon: '', trackPop: 'onboard', trackBy: 'doc', track: null };
   const NCS = 32, NCV = 16, D0 = Date.UTC(2020, 0, 1);
   const dstr = (h) => h ? new Date(D0 + parseInt(h, 16) * 864e5).toISOString().slice(0, 10) : '';
@@ -2028,7 +2028,8 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
       const tot = rows.reduce((t, r) => { t.a += r.a; t.ip += r.ip; t.cp += r.cp; return t; }, { a: 0, ip: 0, cp: 0 });
       const total = { name: `All courses (${rows.length})`, ...tot, ns: tot.a - tot.ip - tot.cp, st: tot.ip + tot.cp, pct: tot.a ? tot.cp / tot.a * 100 : null };
       const [k, d] = C.sortC;
-      rows.sort((x, y) => k === 'name' ? x.name.localeCompare(y.name) * d : ((x[k] ?? -1) - (y[k] ?? -1)) * d || x.name.localeCompare(y.name));
+      const bare = (t) => String(t).replace(/^★\s*/, '');          // a star must not change where a course sorts
+      rows.sort((x, y) => k === 'name' ? bare(x.name).localeCompare(bare(y.name)) * d : ((x[k] ?? -1) - (y[k] ?? -1)) * d || bare(x.name).localeCompare(bare(y.name)));
       return { ...out, level: 'courses', rows, total };
     }
     const shard = 'cs_' + String(C.course % NCS).padStart(2, '0');
