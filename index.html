@@ -1285,11 +1285,12 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   hvt.addEventListener('change', () => { H.vt = hvt.value; H.auto = null; const v = dash.params().vessel; const row = v && (dash.data('vessels').data || []).find((r) => r.vessel === v); if (H.vt && row && row.vessel_type !== H.vt) dash.setParams({ vessel: null }); else draw(); });
   // reset buttons: reset this filter and every filter after it (DoC › Vessel type › Vessel › Rank › Engagement)
   function hResetFrom(i) {
-    const p = { pop: window.SV.resetPop(i > 2 && !!dash.params().vessel) };
-    if (i <= 0) { p.doc = null; hdoc.msClear(); }
-    if (i <= 1) { H.vt = ''; hvt.msClear(); }
-    if (i <= 2) { p.vessel = null; hves.msClear(); }
-    if (i <= 3) { H.rank = ''; hrank.msClear(); }
+    const p = { pop: window.SV.resetPop(i !== 2 && !!dash.params().vessel) };
+    // each reset clears only its own filter; the vessel view is kept when its DoC is cleared
+    if (i === 0) { p.doc = null; hdoc.msClear(); }
+    else if (i === 1) { H.vt = ''; hvt.msClear(); }
+    else if (i === 2) { p.vessel = null; hves.msClear(); }
+    else if (i === 3) { H.rank = ''; hrank.msClear(); }
     H.person = null; H.auto = null; H.q = ''; hq.value = '';
     window.SV.clearStage();
     dash.setParams(p); draw();
@@ -1412,7 +1413,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     const cr = document.querySelector('.lx-hcrumbs');
     const b = (t, fn) => { const x = el('button', null, t); x.addEventListener('click', fn); return x; };
     const parts = [Vw.level === 'fleet' ? el('span', null, 'All DoCs') : b('All DoCs', () => dash.setParams({ doc: null, vessel: null }))];
-    if (Vw.level !== 'fleet') parts.push(el('span', 'sep', '›'), Vw.level === 'doc' ? el('span', null, S.doc) : b(S.doc, () => dash.setParams({ vessel: null })));
+    if (Vw.level !== 'fleet' && S.doc !== ALL) parts.push(el('span', 'sep', '›'), Vw.level === 'doc' ? el('span', null, S.doc) : b(S.doc, () => dash.setParams({ vessel: null })));
     if (Vw.level === 'vessel') parts.push(el('span', 'sep', '›'), PP ? b(S.vessel, () => hLeavePerson()) : el('span', null, S.vessel));
     if (PP) parts.push(el('span', 'sep', '›'), el('span', null, PP.name || PP.employee_id));
     cr.replaceChildren(...parts);
@@ -1976,12 +1977,16 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     const i = +b.dataset.cfx;
     if (i === 5) { if (C.person) leave(); else { C.q = ''; cq.value = ''; draw(); } return; }
     if (i === 6) { qs('.lx-cname').value = ''; if (C.person) leave(); else draw(); return; }
-    if (i <= 0) C.cat = ''; if (i <= 1) { C.doc = ''; cdoc.msClear(); } if (i <= 2) { C.ves = ''; cves.msClear(); }
-    if (i === 7) { C.mon = ''; C.course = null; draw(); return; }
-    if (i <= 3) { C.rank = ''; crank.msClear(); } if (i <= 4) { C.course = null; ccourse.msClear(); }
+    // each reset clears only its own filter; a selection that becomes impossible is dropped when the lists rebuild
+    if (i === 0) C.cat = '';
+    else if (i === 1) { C.doc = ''; cdoc.msClear(); }
+    else if (i === 2) { C.ves = ''; cves.msClear(); }
+    else if (i === 3) { C.rank = ''; crank.msClear(); }
+    else if (i === 4) { C.course = null; ccourse.msClear(); }
+    else if (i === 7) C.mon = '';
     C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw();
   }));
-  cmon.addEventListener('change', () => { C.mon = cmon.value; C.course = null; C.person = null; draw(); });
+  cmon.addEventListener('change', () => { C.mon = cmon.value; C.person = null; draw(); });
   qs('.lx-cclr').addEventListener('click', () => { C.cat = C.doc = C.ves = C.rank = C.mon = ''; C.course = null; [cdoc, cves, crank, ccourse].forEach((x) => x.msClear()); C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw(); });
   sec.querySelectorAll('.lx-cdl [data-dl]').forEach((b) => b.addEventListener('click', () => exportCS(b)));
   // ---- view ----
