@@ -36,7 +36,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   const fire = () => { clearTimeout(t); t = setTimeout(() => L.forEach((f) => { try { f(); } catch (e) { console.error(e); } }), 0); };
   function load(id) {
     D[id] = { status: 'loading' };
-    const file = 'data/' + id + (CSV.has(id) ? '.csv' : '.json') + '?v=30Nov2026';
+    const file = 'data/' + id + (CSV.has(id) ? '.csv' : '.json') + '?v=1Dec2026';
     fetch(file, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then((txt) => { D[id] = { status: 'ok', data: CSV.has(id) ? d3.csvParse(txt) : JSON.parse(txt) }; fire(); })
       .catch((e) => { console.error(id, e); D[id] = { status: 'error' }; fire(); });
@@ -73,6 +73,12 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv .tab{background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) var(--cds-pad-md);color:var(--color-fg-muted);font:inherit;cursor:pointer}
 .sv .tab[aria-selected=true]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
 .sv select,.sv input[type=search]{font:inherit;font-size:var(--cds-font-size-caption);padding:var(--cds-pad-xs) var(--cds-pad-sm);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);max-width:100%}
+.sv .vmix{display:inline-flex;height:7px;width:72px;border-radius:999px;overflow:hidden;background:var(--cds-chart-grid);vertical-align:middle}
+.sv .vmix i{display:block}
+.sv td.lk{cursor:pointer;color:var(--sv-accent);font-weight:600}
+.sv td.lk:hover{text-decoration:underline}
+.sv button.lkb{all:unset;cursor:pointer;font-variant-numeric:tabular-nums;border-radius:4px;padding:0 2px}
+.sv button.lkb:hover{text-decoration:underline;background:var(--sv-accent-soft)}
 .sv .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:var(--cds-gap-md)}
 .sv .kpi,.sv .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
 .sv .kpi .lab{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
@@ -191,7 +197,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 <div class="sv">
   <header>
     <h1 id="top">Seaverse Dashboard</h1>
-    <p class="note-inline lx-asofl" style="margin:2px 0 0"><span id="asof">Updated 1 Dec 2026, 07:20 IST (01:50 UTC)</span></p>
+    <p class="note-inline lx-asofl" style="margin:2px 0 0"><span id="asof">Updated 2 Dec 2026, 07:20 IST (01:50 UTC)</span></p>
     <p class="take lx-take dash-skeleton" data-source="docs">—</p>
   </header>
 
@@ -539,12 +545,15 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     <p><b>DoCs on target</b> is out of all DoCs in the group (1 when a single DoC is selected). <b>Vessels on target</b> is out of all active fleet vessels in the group or the selected DoC; a vessel counts as on target when its crew's average final score is 100% or more, so a vessel with no assessable crew counts as not on target.</p>
     <h2>Registered vs onboard since the rollout</h2>
     <p>From 28 Oct 2026, the first published day, the chart shows the onboard and registered sea staff recorded on each reporting day (solid lines, shaded band). Before that, the lines are rebuilt weekly back to the October 2025 rollout for <b>today's onboard crew</b> (dashed): the top line counts those who had an account by that date, and the lower line those who had registered, dated by their first Seaverse course start, or their last login if they never started one. The database does not keep who was onboard on past dates, so the rebuilt part is not a historical onboard count. The shaded gap is onboard crew not yet registered. Range buttons and the drag window on the strip below zoom into any period; when zoomed, the vertical scale fits the period on screen. The chart follows the DoC selector.</p>
+    <h2>One course: the rollout tracker and vessel states</h2>
+    <p>Selecting a single course on Ranks &amp; Courses opens a rollout view above the list. The tiles and the curve count the people the course is assigned to, in the group chosen on the switch (Onboard by default; assigned to join, on leave, trainees and office, or everyone). <b>Pace</b> is the average completions a day over the last three days, and the days remaining assume that pace holds.</p>
+    <p><b>Vessels by completion</b> places every vessel that has at least one person assigned the course into one of three states, judged on that same group of people: <b>Complete</b> — every one of them has finished; <b>Not started</b> — none of them has started; <b>Partly done</b> — anything in between. <b>Total vessels</b> counts the vessels with someone assigned, so a vessel where nobody has been assigned the course is in none of the three and in no total: for assignment coverage use the Assigned figures in the tiles and in the Progress-by table. Clicking a DoC drills into it; clicking a count lists only the vessels in that state, which also narrows the people below and every download taken from this view. <b>Show list as</b> switches the list between the people and one row per vessel with its assigned, started and completed counts; clicking a vessel row opens its crew. All of it follows the filters above and the reporting date.</p>
     <h2>Crew lists for one vessel</h2>
     <p>When a single vessel is selected, crew are listed in shipboard rank order: deck officers (Master, Chief Officer, Second Officer, Third Officer, Junior Third Officer, Radio Officer, Deck Cadet), engine officers (Chief, Second, Third, Fourth and Junior Fourth Engineer, Gas Engineer, Engine Cadet), electrical (Electrical Officer, Electro Technical Officer, trainees and cadets, Electro Technical Rating), deck ratings (Bosun, Pumpman, AB, OS, Trainee Seaman, Crane Operator, H2S Technician), engine ratings (Fitter, Mechanic, Trainee Fitter, Motorman, Oiler, Wiper, Trainee Wiper) and catering (Chief Cook, Messman, General Steward, Trainee General Steward). Other ranks follow alphabetically. People of the same rank are listed by their first Seaverse course date, earliest first; those not yet started come last, by name. Clicking a column heading sorts by that column instead; clicking Rank returns to rank order.</p>
     <h2>Vessels</h2>
     <p>Every active vessel is listed, including those with no crew registered or onboard on Seaverse. DoC is the company the vessel is registered to.</p>
     <h2>Data</h2>
-    <p>Seaverse database export of 22 Oct 2026 plus the daily incremental updates to 1 Dec 2026, 07:20 IST / 01:50 UTC (the later run of each day, which includes the earlier one); reporting date 20 Nov 2026 (the last full day), with the 13-week trend at weekly reporting dates before it. Completions migrated from the previous provider count by their completion date but don't set the engagement date.</p>
+    <p>Seaverse database export of 22 Oct 2026 plus the daily incremental updates to 2 Dec 2026, 07:20 IST / 01:50 UTC (the later run of each day, which includes the earlier one); reporting date 20 Nov 2026 (the last full day), with the 13-week trend at weekly reporting dates before it. Completions migrated from the previous provider count by their completion date but don't set the engagement date.</p>
   </section>
 </div>
 
@@ -1206,7 +1215,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 
   // ---- personnel record view (v29 style), shared by Fleet summary, Trainees and Office staff ----
   (() => {
-    const D0 = Date.UTC(2020, 0, 1), WS = Date.UTC(2026, 8, 2), WE = Date.UTC(2026, 10, 30);
+    const D0 = Date.UTC(2020, 0, 1), WS = Date.UTC(2026, 8, 3), WE = Date.UTC(2026, 11, 1);
     const day = (h) => h ? D0 + parseInt(h, 16) * 864e5 : null;
     const fd = (t) => t == null ? '—' : d3.utcFormat('%-d %b %y')(new Date(t));
     const ST = { 1: 'Completed', 2: 'In progress', 3: 'Completed (admin-marked)' };
@@ -1239,8 +1248,8 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
       const item = (label, val, sub, col) => { const d = el('div', 'pc-item'); d.append(el('span', 'pc-l', label)); const v = el('b', null, val); if (col) v.style.color = col; d.append(v); if (sub) d.append(el('span', 'pc-s', sub)); kv.appendChild(d); };
       item('Registration', p.registered === 'Yes' ? 'Registered' : 'Not registered', `Stage: ${p.stage}`);
       item('First course start', p.engaged_on ? fd(Date.parse(p.engaged_on + 'T00:00:00Z')) : 'Not started');
-      if (p.no_target) item('Final compliance (30 Nov)', 'Not measured', `On leave: monitored without a target${f != null ? ` (would score ${F.pct(f)})` : ''}`);
-      else item('Final compliance (30 Nov)', f == null ? 'N/A' : `${F.pct(f)} · ${f >= 100 ? 'Compliant' : 'Below target'}`, f == null ? 'Not assessable: no course started yet' : null, f == null ? null : window.SV.bcol(f));
+      if (p.no_target) item('Final compliance (1 Dec)', 'Not measured', `On leave: monitored without a target${f != null ? ` (would score ${F.pct(f)})` : ''}`);
+      else item('Final compliance (1 Dec)', f == null ? 'N/A' : `${F.pct(f)} · ${f >= 100 ? 'Compliant' : 'Below target'}`, f == null ? 'Not assessable: no course started yet' : null, f == null ? null : window.SV.bcol(f));
       item('A · Frequency', F.pct(fq), num(p.eligible_days) ? `${F.int(num(p.completed_in_window))} completions ÷ ${d3.format('.2f')(num(p.expected))} expected (${F.int(num(p.eligible_days))} eligible days; target 2 a month)` : null);
       item('B · Lifetime', F.pct(lf), `${F.int(num(p.completed))} completed ÷ ${F.int(num(p.assigned))} assigned`);
       const pend = (num(p.not_started) || 0) + (num(p.in_progress) || 0);
@@ -1263,7 +1272,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   })();
 
   // ---- downloads + fleet hierarchy (drill-down: DoCs → vessels → personnel) ----
-  const REPORT = { date: '30 Nov 2026', window: '2 Sep – 30 Nov 2026', iso: '2026-11-30' };
+  const REPORT = { date: '1 Dec 2026', window: '3 Sep – 1 Dec 2026', iso: '2026-12-01' };
   let downloads = null;
   try { window.claude && window.claude.use && window.claude.use('downloads').then((d) => { downloads = d; window.SV.redraw && window.SV.redraw(); }).catch(() => {}); } catch (e) { /* no downloads here */ }
   const H = { sort: ['comp', -1], vt: '', rank: '', eng: '', q: '', person: null, personVessel: null };
@@ -1924,8 +1933,8 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
   const qs = (s) => sec.querySelector(s);
   const ccat = qs('.lx-ccat'), cdoc = qs('.lx-cdoc'), cves = qs('.lx-cves'), crank = qs('.lx-crank'), ccourse = qs('.lx-ccourse'), cq = qs('.lx-cq'), cmon = qs('.lx-cmon');
   [cdoc, cves, crank, ccourse].forEach(window.SV.multiSelect);
-  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['name', 1], sortP: ['status', 1], view: null,
-    mon: '', trackPop: 'onboard', trackBy: 'doc', track: null };
+  const C = { cat: '', doc: '', ves: '', rank: '', course: null, q: '', person: null, auto: null, sortC: ['name', 1], sortP: ['status', 1], sortV: ['pct', 1], view: null,
+    mon: '', trackPop: 'onboard', trackBy: 'doc', track: null, vst: '', cshow: 'users' };
   const NCS = 32, NCV = 16, D0 = Date.UTC(2020, 0, 1);
   const dstr = (h) => h ? new Date(D0 + parseInt(h, 16) * 864e5).toISOString().slice(0, 10) : '';
   const CATLAB = { 'Sea staff': 'Sea staff (onboard)', 'Trainee': 'Trainees', 'Office staff': 'Office staff', 'Off-board': 'Off-board sea staff' };
@@ -1987,13 +1996,14 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw();
   }));
   cmon.addEventListener('change', () => { C.mon = cmon.value; C.person = null; draw(); });
-  qs('.lx-cclr').addEventListener('click', () => { C.cat = C.doc = C.ves = C.rank = C.mon = ''; C.course = null; [cdoc, cves, crank, ccourse].forEach((x) => x.msClear()); C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw(); });
+  qs('.lx-cclr').addEventListener('click', () => { C.cat = C.doc = C.ves = C.rank = C.mon = C.vst = ''; C.cshow = 'users'; C.course = null; [cdoc, cves, crank, ccourse].forEach((x) => x.msClear()); C.person = null; C.auto = null; C.q = ''; cq.value = ''; draw(); });
   sec.querySelectorAll('.lx-cdl [data-dl]').forEach((b) => b.addEventListener('click', () => exportCS(b)));
   // ---- view ----
   const CCOLS = [['Assigned', 'a', F.int], ['Not started', 'ns', F.int], ['In progress', 'ip', F.int], ['Started', 'st', F.int], ['Completed', 'cp', F.int], ['Completion', 'pct', F.pct]];
   const PCOLS = [['Name', 'name'], ['Employee ID', 'employee_id'], ['Category', 'category'], ['Rank', 'rank'], ['Vessel', 'vessel'], ['DoC', 'doc'], ['Stage', 'stage'],
     ['Status', 'status'], ['Assigned', 'ad', F.date], ['Started', 'sd', F.date], ['Completed', 'cd', F.date]];
   const ORDER = { 'Completed': 1, 'Completed (admin)': 2, 'In progress': 3, 'Not started': 4 };
+  const VCOLS = [['Vessel', 'v', 0], ['DoC', 'doc', 0], ['Assigned', 'a', 1], ['Started', 'st', 1], ['Completed', 'cp', 1], ['Completion', 'pct', 1], ['State', 'state', 0]];
   function view() {
     const A = dash.data('course_agg'), T = titleMap(), P = people();
     if (A.status !== 'ok' || !T || !P) return { loading: true };
@@ -2046,13 +2056,25 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     for (const g of (rec.n || '').split(';').filter(Boolean)) { const [ad, pis] = g.split(':'); const a = dstr(ad); for (const pi of pis.split(',')) list.push({ pi: parseInt(pi, 16), status: 'Not started', ad: a, sd: '', cd: '' }); }
     let rows = [];
     for (const x of list) { const p = P.get(x.pi); if (!p || !catOk(p) || !docOk(p) || !vesOk(p) || !rankOk(p)) continue; rows.push({ ...x, p, name: p.name, employee_id: p.employee_id, category: CATLAB[p.category] || p.category, rank: p.rank, vessel: p.vessel || '', doc: p.doc || '', stage: p.stage }); }
+    // vessel completion state, over the crew this course is assigned to within the current filters
+    const popOf = C.trackPop || 'onboard';
+    const vmap = new Map();
+    for (const r of (popOf === 'all' ? rows : rows.filter((x) => grpOf(x.p) === popOf))) {
+      if (!r.vessel) continue;
+      const o = vmap.get(r.vessel) || { v: r.vessel, doc: r.doc || 'Not tagged', a: 0, st: 0, cp: 0 };
+      o.a++; if (isStarted(r)) o.st++; if (isDone(r)) o.cp++; vmap.set(r.vessel, o);
+    }
+    for (const o of vmap.values()) { o.state = o.cp >= o.a ? 'c' : o.st ? 'p' : 'n'; o.pct = o.a ? o.cp / o.a * 100 : null; }
+    const vstate = [...vmap.values()].sort((a, b) => (a.pct ?? 0) - (b.pct ?? 0) || b.a - a.a || a.v.localeCompare(b.v));
+    if (C.vst && !vstate.some((o) => o.state === C.vst)) C.vst = '';
+    if (C.vst) { const keep = new Set(vstate.filter((o) => o.state === C.vst).map((o) => o.v)); rows = rows.filter((r) => keep.has(r.vessel)); }
     const all = rows;
     if (C.q) rows = rows.filter((r) => [r.name, r.employee_id, r.vessel].join(' ').toLowerCase().includes(C.q));
     const [k, d] = C.sortP;
     rows.sort((x, y) => (k === 'rank' ? window.SV.rankCmp(x.p, y.p) * d : k === 'status' ? (ORDER[x.status] - ORDER[y.status]) * d : String(x[k] ?? '').localeCompare(String(y[k] ?? '')) * d) || String(x.name).localeCompare(String(y.name)));
     const cnt = (l, f) => l.filter(f).length;
     const total = { a: all.length, cp: cnt(all, (r) => r.status.startsWith('Completed')), ip: cnt(all, (r) => r.status === 'In progress') };
-    return { ...out, level: 'course', shard, rows, all, total, title: star(C.course, T.get(C.course) || `Course ${C.course}`) };
+    return { ...out, level: 'course', shard, rows, all, total, vstate, title: star(C.course, T.get(C.course) || `Course ${C.course}`) };
   }
   // ---- course tracker: shown when one course is selected ---------------------
   const GRP = [['onboard', 'Onboard'], ['assigned', 'Assigned to join'], ['leave', 'On leave'], ['other', 'Trainees & office']];
@@ -2064,6 +2086,76 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     const a = list.length, cp = list.filter(isDone).length, st = list.filter(isStarted).length;
     return { a, st, cp, ns: a - st, pct: a ? cp / a * 100 : null };
   }
+  const VST = [['c', 'Complete', 'var(--color-ok)'], ['p', 'Partly done', 'var(--sv-accent)'], ['n', 'Not started', 'var(--color-warn)']];
+  const VSTLAB = Object.fromEntries(VST.map((x) => [x[0], x[1]])), VSTCOL = Object.fromEntries(VST.map((x) => [x[0], x[2]]));
+  function drawVstate(box, V) {
+    const VS = V.vstate || [];
+    if (!VS.length) return;
+    const bar = el('div', 'bar'); bar.style.cssText = 'margin:var(--cds-gap-md) 0 var(--cds-gap-xs);gap:var(--cds-gap-sm);flex-wrap:wrap;align-items:center';
+    bar.appendChild(el('strong', null, 'Vessels by completion'));
+    const plab = { onboard: 'onboard crew', assigned: 'crew assigned to join', leave: 'crew on leave', other: 'trainees and office staff', all: 'everyone' }[C.trackPop || 'onboard'];
+    bar.appendChild(el('span', 'note-inline', `A vessel is complete when every one of its ${plab} assigned this course has finished, partly done when some have started, not started when none have. Click a DoC to drill in, or a count to list just those vessels.`));
+    const sp = el('span'); sp.style.cssText = 'margin-left:auto;display:flex;align-items:center;gap:var(--cds-gap-sm)';
+    sp.appendChild(el('span', 'note-inline', 'Show list as'));
+    const seg = el('div', 'seg'); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Show the list below as people or as vessels');
+    for (const [k2, lab] of [['users', 'Users'], ['vessels', 'Vessels']]) {
+      const b = el('button', null, lab); b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String((C.cshow || 'users') === k2));
+      b.addEventListener('click', () => { C.cshow = k2; draw(); });
+      seg.appendChild(b);
+    }
+    sp.appendChild(seg); bar.appendChild(sp);
+    box.appendChild(bar);
+    const docs = [...new Set(VS.map((o) => o.doc))];
+    const line = (name, list, click) => {
+      const o = { c: 0, p: 0, n: 0 }; list.forEach((x) => o[x.state]++);
+      return { name, ...o, t: list.length, click };
+    };
+    const rows = docs.map((d) => line(d, VS.filter((o) => o.doc === d), d))
+      .sort((a, b2) => (a.c / a.t) - (b2.c / b2.t) || b2.t - a.t || a.name.localeCompare(b2.name));
+    const tot = line(`All DoCs (${docs.length})`, VS, null);
+    const tb = el('div', 'tablebox'); tb.style.maxHeight = '22rem';
+    const tab = el('table', 'hier');
+    const th = el('thead'), hr = el('tr');
+    hr.appendChild(el('th', '', 'DoC'));
+    VST.forEach(([, l]) => hr.appendChild(el('th', 'num', l)));
+    hr.appendChild(el('th', 'num', 'Total vessels')); hr.appendChild(el('th', '', 'Mix'));
+    th.appendChild(hr);
+    const body = el('tbody');
+    const mk = (r, cls) => {
+      const tr = el('tr', cls);
+      const nm = el('td', null, r.name);
+      if (r.click) { nm.classList.add('lk'); nm.addEventListener('click', (e) => { e.stopPropagation(); C.doc = r.click; cdoc.msSet && cdoc.msSet([r.click]); C.vst = ''; draw(); }); }
+      tr.appendChild(nm);
+      for (const [k2] of VST) {
+        const td = el('td', 'num');
+        if (r[k2]) {
+          const b = el('button', 'lkb', F.int(r[k2]));
+          b.style.cssText = `color:${VSTCOL[k2]};font-weight:650`;
+          b.addEventListener('click', (e) => { e.stopPropagation(); if (r.click) { C.doc = r.click; cdoc.msSet && cdoc.msSet([r.click]); } C.vst = C.vst === k2 ? '' : k2; draw(); });
+          td.appendChild(b);
+        } else td.textContent = '·';
+        tr.appendChild(td);
+      }
+      tr.appendChild(el('td', 'num', F.int(r.t)));
+      const mx = el('td'), w = el('span', 'vmix');
+      for (const [k2] of VST) { const i = el('i'); i.style.cssText = `width:${r.t ? r[k2] / r.t * 100 : 0}%;background:${VSTCOL[k2]}`; w.appendChild(i); }
+      mx.appendChild(w); tr.appendChild(mx);
+      return tr;
+    };
+    if (docs.length > 1) body.appendChild(mk(tot, 'h0'));
+    rows.forEach((r) => body.appendChild(mk(r, '')));
+    tab.append(th, body); tb.appendChild(tab); box.appendChild(tb);
+    if (C.vst) {
+      const p = el('p', 'note-inline'); p.style.cssText = 'margin:var(--cds-gap-xs) 0 0;display:flex;align-items:center;gap:6px';
+      const n = VS.filter((o) => o.state === C.vst).length;
+      p.append(el('span', null, `Listing the ${F.int(n)} vessel${n === 1 ? '' : 's'} that are `));
+      const s2 = el('strong', null, VSTLAB[C.vst].toLowerCase()); s2.style.color = VSTCOL[C.vst]; p.appendChild(s2);
+      const x = el('button', 'lkb', '× clear'); x.addEventListener('click', () => { C.vst = ''; draw(); }); p.appendChild(x);
+      box.appendChild(p);
+    }
+    C.vsum = { rows, tot, list: VS };
+  }
+  // roll-up helper ends
   function drawTrack(box, V) {
     box.replaceChildren();
     const all = V.all || [];
@@ -2135,6 +2227,8 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
       svg.append('text').text(`started ${F.int(C2[C2.length - 1])}`).attr('x', W - m.r + 8).attr('y', ys).attr('dy', '0.35em').attr('fill', 'var(--color-warn)').style('font-size', '11px').style('font-weight', 600);
       svg.append('text').text(`completed ${F.int(C1[C1.length - 1])}`).attr('x', W - m.r + 8).attr('y', yc).attr('dy', '0.35em').attr('fill', 'var(--color-fg)').style('font-size', '11px').style('font-weight', 600);
     }
+    // vessels by completion: one row per DoC in scope, drilling into the DoC and the state
+    drawVstate(box, V);
     // roll-up
     const rb = el('div', 'bar'); rb.style.cssText = 'margin:var(--cds-gap-md) 0 var(--cds-gap-xs);gap:var(--cds-gap-sm);flex-wrap:wrap';
     rb.appendChild(el('strong', null, 'Progress by'));
@@ -2221,7 +2315,7 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
     cr.replaceChildren(...parts);
     qs('.lx-cdl').hidden = !(window.SV.exporter && window.SV.exporter.has());
     const vt = qs('.lx-cvtotal'), trk = qs('.lx-ctrack');
-    if (V.level !== 'course' || C.person || V.loading) { trk.hidden = true; trk.replaceChildren(); C.track = null; }
+    if (V.level !== 'course' || C.person || V.loading) { trk.hidden = true; trk.replaceChildren(); C.track = null; C.vsum = null; C.vst = ''; }
     // person record
     pc.hidden = !C.person; box.hidden = !!C.person;
     if (C.person) {
@@ -2245,6 +2339,32 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
       tb.appendChild(line(V.total, 'h0'));
       for (const r of V.rows) tb.appendChild(line(r, '', () => { C.course = r.ci; C.q = ''; cq.value = ''; draw(); }));
       vt.hidden = true;
+    } else if ((C.cshow || 'users') === 'vessels' && (V.vstate || []).length) {
+      let vr = V.vstate.slice();
+      if (C.vst) vr = vr.filter((o) => o.state === C.vst);
+      if (C.q) vr = vr.filter((o) => (o.v + ' ' + o.doc).toLowerCase().includes(C.q));
+      VCOLS.forEach(([l, k, n]) => sortTh(l, k, !!n, 'sortV'));
+      const [vk, vd] = C.sortV;
+      vr.sort((a, b2) => (VCOLS.find((c) => c[1] === vk) || [])[2]
+        ? (((a[vk] ?? -1) - (b2[vk] ?? -1)) * vd)
+        : (String(a[vk] ?? '').localeCompare(String(b2[vk] ?? '')) * vd) || a.v.localeCompare(b2.v));
+      for (const o of vr) {
+        const tr = el('tr', 'p click');
+        for (const [, k] of VCOLS) {
+          const td = el('td');
+          if (k === 'state') { const sp = el('strong', null, VSTLAB[o.state]); sp.style.color = VSTCOL[o.state]; td.appendChild(sp); }
+          else if (k === 'pct') { td.className = 'num'; td.textContent = F.pct(o.pct); }
+          else if (k === 'a' || k === 'st' || k === 'cp') { td.className = 'num'; td.textContent = F.int(o[k]); }
+          else td.textContent = o[k] ?? '';
+          tr.appendChild(td);
+        }
+        tr.addEventListener('click', () => { C.ves = o.v; if (cves.msSet) cves.msSet([o.v]); C.cshow = 'users'; C.vst = ''; draw(); });
+        tb.appendChild(tr);
+      }
+      const o2 = { c: 0, p: 0, n: 0 }; V.vstate.forEach((x) => o2[x.state]++);
+      vt.textContent = `${V.title}: ${F.int(V.vstate.length)} vessel${V.vstate.length === 1 ? '' : 's'} have someone assigned — ${F.int(o2.c)} complete · ${F.int(o2.p)} partly done · ${F.int(o2.n)} not started · showing ${F.int(vr.length)}. Click a vessel to see its crew.`;
+      vt.hidden = false;
+      drawTrack(trk, V);
     } else {
       PCOLS.forEach(([l, k]) => sortTh(l, k, false, 'sortP'));
       for (const r of V.rows) {
@@ -2280,9 +2400,27 @@ document.addEventListener('input', (e) => { const i = e.target; if (!i.matches |
         rows.push([]);
         rows.push([K.gk === 'doc' ? 'DoC' : K.gk === 'vessel' ? 'Vessel' : 'Rank', 'Assigned', 'Started', 'Completed', 'Not started', 'Completion %']);
         for (const g of K.groups) rows.push([g.name, g.a, g.st, g.cp, g.ns, g.pct == null ? '' : Math.round(g.pct * 10) / 10]);
-        rows.push([], ['Everyone in the filters']);
+        rows.push([]);
       }
-      rows.push(PCOLS.map((c) => c[0]), ...V.rows.map((r) => PCOLS.map(([, k]) => r[k] ?? '')));
+      const S = C.vsum;
+      if (S) {                                   // vessels by completion, then vessel by vessel
+        rows.push(['Vessels by completion', 'Complete', 'Partly done', 'Not started', 'Total vessels']);
+        if (S.rows.length > 1) rows.push([S.tot.name, S.tot.c, S.tot.p, S.tot.n, S.tot.t]);
+        for (const r of S.rows) rows.push([r.name, r.c, r.p, r.n, r.t]);
+        rows.push([]);
+        rows.push(['Vessel', 'DoC', 'Assigned', 'Started', 'Completed', 'Completion %', 'State']);
+        for (const o of S.list) rows.push([o.v, o.doc, o.a, o.st, o.cp, o.pct == null ? '' : Math.round(o.pct * 10) / 10, VSTLAB[o.state]]);
+        rows.push([]);
+      }
+      if ((C.cshow || 'users') === 'vessels' && V.vstate && V.vstate.length) {
+        rows.push(['Vessels in the filters' + (C.vst ? ' · ' + VSTLAB[C.vst] : '')]);
+        rows.push(VCOLS.map((c) => c[0]));
+        let vr = V.vstate.slice(); if (C.vst) vr = vr.filter((o) => o.state === C.vst);
+        for (const o of vr) rows.push([o.v, o.doc, o.a, o.st, o.cp, o.pct == null ? '' : Math.round(o.pct * 10) / 10, VSTLAB[o.state]]);
+      } else {
+        rows.push(['Everyone in the filters' + (C.vst ? ' · on vessels that are ' + VSTLAB[C.vst].toLowerCase() : '')]);
+        rows.push(PCOLS.map((c) => c[0]), ...V.rows.map((r) => PCOLS.map(([, k]) => r[k] ?? '')));
+      }
       title = `Course status · ${V.title}`; totalFirst = false;
     }
     const ctx = `Course status by personnel${V.title ? ' › ' + V.title : ''}${V.person ? ' › ' + V.person.name : ''} · filters: ${qs('.lx-cfilt').textContent.replace(/^Filtered: /, '') || 'none'} · reporting date ${X.REPORT.date}`;
