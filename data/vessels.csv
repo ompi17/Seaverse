@@ -63,10 +63,10 @@ AMIS XCEL,All onboard,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,17,3
 AMIS XCEL,Registered,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,17,3,15,1,8,2,17,14,63.2,11.6,2,11.8,0.21,0.92,46,9,77.3,Below target
 AMIS XCEL,Engaged,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,17,3,15,1,8,2,15,15,72.6,16.9,2,13.3,0.24,1.04,46,7,77.3,Below target
 AMIS XCEL,Active,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,17,3,15,1,8,2,8,8,129.5,59.1,2,25.0,0.45,1.94,46,0,77.3,On target
-AMIS Youth,All onboard,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,27,17,2,16,1,8,3,27,16,35.8,2.5,3,11.1,0.08,0.36,29,19,63.0,Low activity
-AMIS Youth,Registered,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,27,17,2,16,1,8,3,17,15,55.9,33.8,3,17.6,0.13,0.58,29,9,63.0,Below target
-AMIS Youth,Engaged,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,27,17,2,16,1,8,3,16,16,60.4,33.8,3,18.8,0.14,0.61,29,8,63.0,Below target
-AMIS Youth,Active,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,27,17,2,16,1,8,3,8,8,106.3,78.5,3,37.5,0.28,1.23,29,0,63.0,On target
+AMIS Youth,All onboard,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,14,2,13,1,7,3,22,13,36.5,1.2,3,13.6,0.08,0.37,24,15,63.6,Low activity
+AMIS Youth,Registered,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,14,2,13,1,7,3,14,12,56.2,23.6,3,21.4,0.13,0.58,24,7,63.6,Below target
+AMIS Youth,Engaged,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,14,2,13,1,7,3,13,13,61.7,33.8,3,23.1,0.14,0.62,24,6,63.6,Below target
+AMIS Youth,Active,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,22,14,2,13,1,7,3,7,7,109.4,72.5,3,42.9,0.27,1.16,24,0,63.6,On target
 Aom Federica,All onboard,Synergy Ocean Maritime Inc.,Bulk Carrier,19,13,0,13,0,11,9,19,13,399.6,84.5,9,47.4,0.45,1.94,109,8,68.4,On target
 Aom Federica,Registered,Synergy Ocean Maritime Inc.,Bulk Carrier,19,13,0,13,0,11,9,13,13,584.0,219.8,9,69.2,0.65,2.84,109,2,68.4,On target
 Aom Federica,Engaged,Synergy Ocean Maritime Inc.,Bulk Carrier,19,13,0,13,0,11,9,13,13,584.0,219.8,9,69.2,0.65,2.84,109,2,68.4,On target
@@ -79,18 +79,18 @@ APL California,All onboard,Synergy Pacific Private Limited,Container,23,19,2,18,
 APL California,Registered,Synergy Pacific Private Limited,Container,23,19,2,18,1,3,1,19,17,34.2,8.8,1,5.3,0.02,0.09,5,16,82.6,Low activity
 APL California,Engaged,Synergy Pacific Private Limited,Container,23,19,2,18,1,3,1,18,18,36.1,9.2,1,5.6,0.02,0.09,5,15,82.6,Low activity
 APL California,Active,Synergy Pacific Private Limited,Container,23,19,2,18,1,3,1,3,3,159.1,73.8,1,33.3,0.13,0.56,5,0,82.6,On target
-APL Florida,All onboard,Synergy Pacific Private Limited,Container,22,13,2,16,5,2,0,22,16,6.3,1.1,0,0.0,0.01,0.05,3,20,59.1,Low activity
-APL Florida,Registered,Synergy Pacific Private Limited,Container,22,13,2,16,5,2,0,13,11,8.0,1.1,0,0.0,0.02,0.08,3,11,59.1,Low activity
-APL Florida,Engaged,Synergy Pacific Private Limited,Container,22,13,2,16,5,2,0,16,16,8.7,4.5,0,0.0,0.01,0.06,3,14,59.1,Low activity
-APL Florida,Active,Synergy Pacific Private Limited,Container,22,13,2,16,5,2,0,2,2,27.9,27.9,0,0.0,0.12,0.51,3,0,59.1,Low activity
+APL Florida,All onboard,Synergy Pacific Private Limited,Container,22,13,2,16,5,3,0,22,16,7.5,1.1,0,0.0,0.02,0.08,5,19,59.1,Low activity
+APL Florida,Registered,Synergy Pacific Private Limited,Container,22,13,2,16,5,3,0,13,11,10.0,1.1,0,0.0,0.03,0.13,5,10,59.1,Low activity
+APL Florida,Engaged,Synergy Pacific Private Limited,Container,22,13,2,16,5,3,0,16,16,10.3,4.5,0,0.0,0.02,0.11,5,13,59.1,Low activity
+APL Florida,Active,Synergy Pacific Private Limited,Container,22,13,2,16,5,3,0,3,3,30.0,34.2,0,0.0,0.13,0.56,5,0,59.1,Low activity
 Aqila S,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,6,0,0,0,0,0,0,6,0,0.0,0.0,0,0.0,0.0,0.0,0,6,0.0,No assessable crew
 Aqila S,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,6,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Aqila S,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,6,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Aqila S,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,6,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Athens Bridge,All onboard,Synergy Maritime Private Limited,Container,22,8,4,7,3,1,1,22,7,11.3,0.0,1,4.5,0.03,0.12,8,21,36.4,Low activity
-Athens Bridge,Registered,Synergy Maritime Private Limited,Container,22,8,4,7,3,1,1,8,4,29.2,0.5,1,12.5,0.08,0.34,8,7,36.4,Low activity
-Athens Bridge,Engaged,Synergy Maritime Private Limited,Container,22,8,4,7,3,1,1,7,7,35.7,14.3,1,14.3,0.09,0.39,8,6,36.4,Low activity
-Athens Bridge,Active,Synergy Maritime Private Limited,Container,22,8,4,7,3,1,1,1,1,135.3,135.3,1,100.0,0.62,2.71,8,0,36.4,On target
+Athens Bridge,All onboard,Synergy Maritime Private Limited,Container,24,10,5,8,3,1,1,24,8,10.4,0.0,1,4.2,0.03,0.11,8,23,41.7,Low activity
+Athens Bridge,Registered,Synergy Maritime Private Limited,Container,24,10,5,8,3,1,1,10,5,23.5,0.5,1,10.0,0.06,0.27,8,9,41.7,Low activity
+Athens Bridge,Engaged,Synergy Maritime Private Limited,Container,24,10,5,8,3,1,1,8,8,31.3,7.7,1,12.5,0.08,0.34,8,7,41.7,Low activity
+Athens Bridge,Active,Synergy Maritime Private Limited,Container,24,10,5,8,3,1,1,1,1,135.3,135.3,1,100.0,0.62,2.71,8,0,41.7,On target
 Ayoe,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,1,18,2,11,7,22,18,121.6,33.8,7,31.8,0.28,1.21,79,11,77.3,On target
 Ayoe,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,1,18,2,11,7,17,16,156.1,91.7,7,41.2,0.36,1.57,79,6,77.3,On target
 Ayoe,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,1,18,2,11,7,18,18,148.6,64.2,7,38.9,0.34,1.48,79,7,77.3,On target
@@ -111,18 +111,18 @@ Beagle,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,2
 Beagle,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,21,15,22,22,185.8,177.6,15,68.2,0.8,3.46,225,1,100.0,On target
 Beagle,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,21,15,22,22,185.8,177.6,15,68.2,0.8,3.46,225,1,100.0,On target
 Beagle,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,21,15,21,21,193.8,186.0,15,71.4,0.83,3.62,225,0,100.0,On target
-Bear Mountain Bridge,All onboard,Synergy Maritime Private Limited,Container,22,9,2,8,1,1,0,22,8,3.7,0.0,0,0.0,0.01,0.03,2,21,40.9,Low activity
-Bear Mountain Bridge,Registered,Synergy Maritime Private Limited,Container,22,9,2,8,1,1,0,9,7,8.9,4.3,0,0.0,0.02,0.08,2,8,40.9,Low activity
-Bear Mountain Bridge,Engaged,Synergy Maritime Private Limited,Container,22,9,2,8,1,1,0,8,8,10.2,5.4,0,0.0,0.02,0.08,2,7,40.9,Low activity
-Bear Mountain Bridge,Active,Synergy Maritime Private Limited,Container,22,9,2,8,1,1,0,1,1,43.5,43.5,0,0.0,0.16,0.68,2,0,40.9,Low activity
+Bear Mountain Bridge,All onboard,Synergy Maritime Private Limited,Container,18,8,2,7,1,1,0,18,7,4.0,0.0,0,0.0,0.01,0.04,2,17,44.4,Low activity
+Bear Mountain Bridge,Registered,Synergy Maritime Private Limited,Container,18,8,2,7,1,1,0,8,6,8.8,4.0,0,0.0,0.02,0.08,2,7,44.4,Low activity
+Bear Mountain Bridge,Engaged,Synergy Maritime Private Limited,Container,18,8,2,7,1,1,0,7,7,10.3,4.3,0,0.0,0.02,0.1,2,6,44.4,Low activity
+Bear Mountain Bridge,Active,Synergy Maritime Private Limited,Container,18,8,2,7,1,1,0,1,1,43.5,43.5,0,0.0,0.16,0.68,2,0,44.4,Low activity
 Berge Nishikawa,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,19,1,19,1,16,12,23,19,108.3,101.5,12,52.2,0.41,1.78,121,7,82.6,On target
 Berge Nishikawa,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,19,1,19,1,16,12,19,18,131.0,135.3,12,63.2,0.5,2.15,121,3,82.6,On target
 Berge Nishikawa,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,19,1,19,1,16,12,19,19,131.1,135.3,12,63.2,0.5,2.15,121,3,82.6,On target
 Berge Nishikawa,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,19,1,19,1,16,12,16,16,155.3,153.5,12,75.0,0.59,2.56,121,0,82.6,On target
-Blue Butterfly,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,22,3,22,22,74.2,48.4,3,13.6,0.23,0.98,64,0,100.0,Below target
-Blue Butterfly,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,22,3,22,22,74.2,48.4,3,13.6,0.23,0.98,64,0,100.0,Below target
-Blue Butterfly,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,22,3,22,22,74.2,48.4,3,13.6,0.23,0.98,64,0,100.0,Below target
-Blue Butterfly,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,22,0,22,0,22,3,22,22,74.2,48.4,3,13.6,0.23,0.98,64,0,100.0,Below target
+Blue Butterfly,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,25,25,0,25,0,23,4,25,25,69.9,46.1,4,16.0,0.22,0.95,70,2,100.0,Below target
+Blue Butterfly,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,25,25,0,25,0,23,4,25,25,69.9,46.1,4,16.0,0.22,0.95,70,2,100.0,Below target
+Blue Butterfly,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,25,25,0,25,0,23,4,25,25,69.9,46.1,4,16.0,0.22,0.95,70,2,100.0,Below target
+Blue Butterfly,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,25,25,0,25,0,23,4,23,23,75.4,50.7,4,17.4,0.24,1.03,70,0,100.0,Near target
 Bluefin Pearl,All onboard,Synergy Maritime Private Limited,Oil Tanker,25,11,1,13,3,4,1,25,13,39.1,0.7,1,4.0,0.13,0.58,43,21,44.0,Low activity
 Bluefin Pearl,Registered,Synergy Maritime Private Limited,Oil Tanker,25,11,1,13,3,4,1,11,10,87.9,24.2,1,9.1,0.3,1.32,43,7,44.0,Near target
 Bluefin Pearl,Engaged,Synergy Maritime Private Limited,Oil Tanker,25,11,1,13,3,4,1,13,13,75.1,16.9,1,7.7,0.26,1.12,43,9,44.0,Near target
@@ -207,10 +207,10 @@ Bunun Queen,All onboard,Synergy Maritime Private Limited,Bulk Carrier,15,5,0,7,2
 Bunun Queen,Registered,Synergy Maritime Private Limited,Bulk Carrier,15,5,0,7,2,1,0,5,5,16.6,2.4,0,0.0,0.05,0.2,3,4,33.3,Low activity
 Bunun Queen,Engaged,Synergy Maritime Private Limited,Bulk Carrier,15,5,0,7,2,1,0,7,7,12.7,2.4,0,0.0,0.03,0.14,3,6,33.3,Low activity
 Bunun Queen,Active,Synergy Maritime Private Limited,Bulk Carrier,15,5,0,7,2,1,0,1,1,65.1,65.1,0,0.0,0.23,1.01,3,0,33.3,Below target
-Bunun Wisdom,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,12,3,11,2,1,1,20,11,11.8,0.0,1,5.0,0.01,0.03,2,19,60.0,Low activity
-Bunun Wisdom,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,12,3,11,2,1,1,12,9,19.4,0.8,1,8.3,0.01,0.06,2,11,60.0,Low activity
-Bunun Wisdom,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,12,3,11,2,1,1,11,11,21.4,1.7,1,9.1,0.01,0.06,2,10,60.0,Low activity
-Bunun Wisdom,Active,Synergy Maritime Private Limited,Bulk Carrier,20,12,3,11,2,1,1,1,1,108.7,108.7,1,100.0,0.16,0.68,2,0,60.0,On target
+Bunun Wisdom,All onboard,Synergy Maritime Private Limited,Bulk Carrier,22,12,3,11,2,1,1,22,11,10.7,0.0,1,4.5,0.01,0.03,2,21,54.5,Low activity
+Bunun Wisdom,Registered,Synergy Maritime Private Limited,Bulk Carrier,22,12,3,11,2,1,1,12,9,19.4,0.8,1,8.3,0.01,0.06,2,11,54.5,Low activity
+Bunun Wisdom,Engaged,Synergy Maritime Private Limited,Bulk Carrier,22,12,3,11,2,1,1,11,11,21.4,1.7,1,9.1,0.01,0.06,2,10,54.5,Low activity
+Bunun Wisdom,Active,Synergy Maritime Private Limited,Bulk Carrier,22,12,3,11,2,1,1,1,1,108.7,108.7,1,100.0,0.16,0.68,2,0,54.5,On target
 Bunun XCEL,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,17,3,15,1,5,3,20,15,133.2,0.5,3,15.0,0.6,2.6,154,15,85.0,On target
 Bunun XCEL,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,17,3,15,1,5,3,17,14,156.7,0.9,3,17.6,0.7,3.06,154,12,85.0,On target
 Bunun XCEL,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,17,3,15,1,5,3,15,15,177.6,1.6,3,20.0,0.8,3.47,154,10,85.0,On target
@@ -235,10 +235,10 @@ BW Loyalty,All onboard,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,22,
 BW Loyalty,Registered,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,22,1,22,1,10,6,22,21,186.6,25.3,6,27.3,0.77,3.34,217,12,81.5,On target
 BW Loyalty,Engaged,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,22,1,22,1,10,6,22,22,186.7,25.3,6,27.3,0.77,3.34,217,12,81.5,On target
 BW Loyalty,Active,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,22,1,22,1,10,6,10,10,390.5,166.8,6,60.0,1.69,7.34,217,0,81.5,On target
-BW Messina,All onboard,Synergy Maritime Private Limited,Gas Carrier,19,12,2,12,2,0,0,19,12,4.6,0.9,0,0.0,0.0,0.0,0,19,63.2,Low activity
-BW Messina,Registered,Synergy Maritime Private Limited,Gas Carrier,19,12,2,12,2,0,0,12,10,4.6,3.0,0,0.0,0.0,0.0,0,12,63.2,Low activity
-BW Messina,Engaged,Synergy Maritime Private Limited,Gas Carrier,19,12,2,12,2,0,0,12,12,7.2,3.5,0,0.0,0.0,0.0,0,12,63.2,Low activity
-BW Messina,Active,Synergy Maritime Private Limited,Gas Carrier,19,12,2,12,2,0,0,0,0,,,0,,,,0,0,63.2,No assessable crew
+BW Messina,All onboard,Synergy Maritime Private Limited,Gas Carrier,20,13,2,13,2,0,0,20,13,4.3,1.9,0,0.0,0.0,0.0,0,20,65.0,Low activity
+BW Messina,Registered,Synergy Maritime Private Limited,Gas Carrier,20,13,2,13,2,0,0,13,11,4.2,3.1,0,0.0,0.0,0.0,0,13,65.0,Low activity
+BW Messina,Engaged,Synergy Maritime Private Limited,Gas Carrier,20,13,2,13,2,0,0,13,13,6.6,3.6,0,0.0,0.0,0.0,0,13,65.0,Low activity
+BW Messina,Active,Synergy Maritime Private Limited,Gas Carrier,20,13,2,13,2,0,0,0,0,,,0,,,,0,0,65.0,No assessable crew
 BW Oak,All onboard,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,19,4,18,3,2,2,27,18,19.4,2.3,2,7.4,0.05,0.2,16,25,70.4,Low activity
 BW Oak,Registered,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,19,4,18,3,2,2,19,15,27.3,6.0,2,10.5,0.07,0.28,16,17,70.4,Low activity
 BW Oak,Engaged,Synergy Oceanic Services India Pvt Ltd,Gas Carrier,27,19,4,18,3,2,2,18,18,29.1,7.0,2,11.1,0.07,0.3,16,16,70.4,Low activity
@@ -291,10 +291,10 @@ Century Beijing,All onboard,"Century Synergy Ship Management Co.,Limited.",Bulk 
 Century Beijing,Registered,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Century Beijing,Engaged,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Century Beijing,Active,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Cezanne,All onboard,Synergy Pacific Private Limited,Container,26,16,6,12,2,2,2,26,12,81.1,0.0,2,7.7,0.04,0.17,13,24,61.5,Near target
-Cezanne,Registered,Synergy Pacific Private Limited,Container,26,16,6,12,2,2,2,16,10,130.1,1.8,2,12.5,0.06,0.27,13,14,61.5,On target
-Cezanne,Engaged,Synergy Pacific Private Limited,Container,26,16,6,12,2,2,2,12,12,175.7,14.4,2,16.7,0.08,0.37,13,10,61.5,On target
-Cezanne,Active,Synergy Pacific Private Limited,Container,26,16,6,12,2,2,2,2,2,938.5,938.5,2,100.0,0.51,2.2,13,0,61.5,On target
+Cezanne,All onboard,Synergy Pacific Private Limited,Container,28,18,7,13,2,2,2,28,13,78.4,0.0,2,7.1,0.04,0.16,13,26,64.3,Near target
+Cezanne,Registered,Synergy Pacific Private Limited,Container,28,18,7,13,2,2,2,18,11,120.5,1.8,2,11.1,0.06,0.24,13,16,64.3,On target
+Cezanne,Engaged,Synergy Pacific Private Limited,Container,28,18,7,13,2,2,2,13,13,168.9,14.5,2,15.4,0.08,0.34,13,11,64.3,On target
+Cezanne,Active,Synergy Pacific Private Limited,Container,28,18,7,13,2,2,2,2,2,938.5,938.5,2,100.0,0.51,2.2,13,0,64.3,On target
 C. Genuine,All onboard,Synergy Maritime Private Limited,Oil Tanker,22,11,0,15,4,1,0,22,15,6.8,1.4,0,0.0,0.0,0.02,1,21,50.0,Low activity
 C. Genuine,Registered,Synergy Maritime Private Limited,Oil Tanker,22,11,0,15,4,1,0,11,11,12.1,8.7,0,0.0,0.01,0.03,1,10,50.0,Low activity
 C. Genuine,Engaged,Synergy Maritime Private Limited,Oil Tanker,22,11,0,15,4,1,0,15,15,9.9,7.8,0,0.0,0.01,0.02,1,14,50.0,Low activity
@@ -363,10 +363,10 @@ CL Changsha,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,0,19,0,19
 CL Changsha,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,0,19,0,19,11,19,19,728.0,135.3,11,57.9,0.71,3.1,174,0,95.0,On target
 CL Changsha,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,0,19,0,19,11,19,19,728.0,135.3,11,57.9,0.71,3.1,174,0,95.0,On target
 CL Changsha,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,0,19,0,19,11,19,19,728.0,135.3,11,57.9,0.71,3.1,174,0,95.0,On target
-Clearocean ginkgo,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,20,4,18,2,7,6,26,18,219.8,3.5,6,23.1,0.27,1.18,91,19,76.9,On target
-Clearocean ginkgo,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,20,4,18,2,7,6,20,16,284.5,14.6,6,30.0,0.35,1.54,91,13,76.9,On target
-Clearocean ginkgo,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,20,4,18,2,7,6,18,18,317.5,22.4,6,33.3,0.39,1.71,91,11,76.9,On target
-Clearocean ginkgo,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,20,4,18,2,7,6,7,7,792.6,304.4,6,85.7,1.01,4.4,91,0,76.9,On target
+Clearocean ginkgo,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,25,20,4,18,2,7,6,25,18,228.6,4.5,6,24.0,0.28,1.23,91,18,80.0,On target
+Clearocean ginkgo,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,25,20,4,18,2,7,6,20,16,284.5,14.6,6,30.0,0.35,1.54,91,13,80.0,On target
+Clearocean ginkgo,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,25,20,4,18,2,7,6,18,18,317.5,22.4,6,33.3,0.39,1.71,91,11,80.0,On target
+Clearocean ginkgo,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,25,20,4,18,2,7,6,7,7,792.6,304.4,6,85.7,1.01,4.4,91,0,80.0,On target
 Clearocean Hickory,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,1,20,1,13,4,21,20,53.0,33.8,4,19.0,0.19,0.81,50,8,95.2,Below target
 Clearocean Hickory,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,1,20,1,13,4,20,19,55.7,35.5,4,20.0,0.19,0.85,50,7,95.2,Below target
 Clearocean Hickory,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,1,20,1,13,4,20,20,55.7,35.5,4,20.0,0.19,0.85,50,7,95.2,Below target
@@ -451,18 +451,18 @@ Daiwan Infinity,All onboard,Synergy Maritime Private Limited,Bulk Carrier,17,13,
 Daiwan Infinity,Registered,Synergy Maritime Private Limited,Bulk Carrier,17,13,3,10,0,3,0,13,10,13.7,4.9,0,0.0,0.03,0.13,5,10,76.5,Low activity
 Daiwan Infinity,Engaged,Synergy Maritime Private Limited,Bulk Carrier,17,13,3,10,0,3,0,10,10,17.8,11.1,0,0.0,0.04,0.17,5,7,76.5,Low activity
 Daiwan Infinity,Active,Synergy Maritime Private Limited,Bulk Carrier,17,13,3,10,0,3,0,3,3,28.2,33.8,0,0.0,0.13,0.56,5,0,76.5,Low activity
-Daiwan Kalon,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,12,3,7,6,20,12,58.3,1.9,6,30.0,0.23,1.01,60,13,55.0,Below target
-Daiwan Kalon,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,12,3,7,6,11,9,105.6,115.6,6,54.5,0.42,1.84,60,4,55.0,On target
-Daiwan Kalon,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,12,3,7,6,12,12,97.1,74.7,6,50.0,0.39,1.69,60,5,55.0,Near target
-Daiwan Kalon,Active,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,12,3,7,6,7,7,161.2,169.1,6,85.7,0.67,2.9,60,0,55.0,On target
+Daiwan Kalon,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,12,2,12,2,7,6,20,12,58.3,1.9,6,30.0,0.23,1.01,60,13,60.0,Below target
+Daiwan Kalon,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,12,2,12,2,7,6,12,10,96.9,74.7,6,50.0,0.39,1.69,60,5,60.0,Near target
+Daiwan Kalon,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,12,2,12,2,7,6,12,12,97.1,74.7,6,50.0,0.39,1.69,60,5,60.0,Near target
+Daiwan Kalon,Active,Synergy Maritime Private Limited,Bulk Carrier,20,12,2,12,2,7,6,7,7,161.2,169.1,6,85.7,0.67,2.9,60,0,60.0,On target
 Daiwan Wisdom,All onboard,Synergy Maritime Private Limited,Bulk Carrier,22,15,1,16,2,4,1,22,16,25.1,3.7,1,4.5,0.04,0.15,10,18,68.2,Low activity
 Daiwan Wisdom,Registered,Synergy Maritime Private Limited,Bulk Carrier,22,15,1,16,2,4,1,15,14,36.5,7.4,1,6.7,0.05,0.23,10,11,68.2,Low activity
 Daiwan Wisdom,Engaged,Synergy Maritime Private Limited,Bulk Carrier,22,15,1,16,2,4,1,16,16,34.5,7.2,1,6.2,0.05,0.21,10,12,68.2,Low activity
 Daiwan Wisdom,Active,Synergy Maritime Private Limited,Bulk Carrier,22,15,1,16,2,4,1,4,4,108.2,25.3,1,25.0,0.19,0.85,10,0,68.2,On target
-Dali,All onboard,Synergy Marine (Singapore) pre ltd,Container,23,20,5,16,1,2,1,23,16,27.1,1.1,1,4.3,0.1,0.44,30,21,87.0,Low activity
-Dali,Registered,Synergy Marine (Singapore) pre ltd,Container,23,20,5,16,1,2,1,20,15,31.1,1.2,1,5.0,0.12,0.51,30,18,87.0,Low activity
-Dali,Engaged,Synergy Marine (Singapore) pre ltd,Container,23,20,5,16,1,2,1,16,16,38.9,3.0,1,6.2,0.15,0.63,30,14,87.0,Low activity
-Dali,Active,Synergy Marine (Singapore) pre ltd,Container,23,20,5,16,1,2,1,2,2,280.9,280.9,1,50.0,1.17,5.07,30,0,87.0,On target
+Dali,All onboard,Synergy Marine (Singapore) pre ltd,Container,20,17,5,13,1,2,1,20,13,31.0,1.2,1,5.0,0.12,0.51,30,18,85.0,Low activity
+Dali,Registered,Synergy Marine (Singapore) pre ltd,Container,20,17,5,13,1,2,1,17,12,36.4,2.5,1,5.9,0.14,0.6,30,15,85.0,Low activity
+Dali,Engaged,Synergy Marine (Singapore) pre ltd,Container,20,17,5,13,1,2,1,13,13,47.7,3.8,1,7.7,0.18,0.78,30,11,85.0,Low activity
+Dali,Active,Synergy Marine (Singapore) pre ltd,Container,20,17,5,13,1,2,1,2,2,280.9,280.9,1,50.0,1.17,5.07,30,0,85.0,On target
 Dee4 Ilex,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,17,0,17,0,6,5,21,17,145.5,8.8,5,23.8,0.31,1.35,84,15,81.0,On target
 Dee4 Ilex,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,17,0,17,0,6,5,17,17,179.7,12.2,5,29.4,0.38,1.67,84,11,81.0,On target
 Dee4 Ilex,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,17,0,17,0,6,5,17,17,179.7,12.2,5,29.4,0.38,1.67,84,11,81.0,On target
@@ -475,10 +475,10 @@ Dee4 Larch,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,2
 Dee4 Larch,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,21,2,19,0,12,5,21,19,128.4,20.6,5,23.8,0.57,2.46,153,9,91.3,On target
 Dee4 Larch,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,21,2,19,0,12,5,19,19,142.0,34.3,5,26.3,0.63,2.72,153,7,91.3,On target
 Dee4 Larch,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,21,2,19,0,12,5,12,12,218.3,86.0,5,41.7,0.99,4.31,153,0,91.3,On target
-Dee4 Nerium,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,19,0,19,0,19,14,20,19,295.1,158.3,14,70.0,0.78,3.4,201,1,95.0,On target
-Dee4 Nerium,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,19,0,19,0,19,14,19,19,310.6,164.5,14,73.7,0.82,3.58,201,0,95.0,On target
-Dee4 Nerium,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,19,0,19,0,19,14,19,19,310.6,164.5,14,73.7,0.82,3.58,201,0,95.0,On target
-Dee4 Nerium,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,19,0,19,0,19,14,19,19,310.6,164.5,14,73.7,0.82,3.58,201,0,95.0,On target
+Dee4 Nerium,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,0,20,0,19,14,21,20,281.2,152.2,14,66.7,0.74,3.24,201,2,95.2,On target
+Dee4 Nerium,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,0,20,0,19,14,20,20,295.3,158.3,14,70.0,0.78,3.4,201,1,95.2,On target
+Dee4 Nerium,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,0,20,0,19,14,20,20,295.3,158.3,14,70.0,0.78,3.4,201,1,95.2,On target
+Dee4 Nerium,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,0,20,0,19,14,19,19,310.6,164.5,14,73.7,0.82,3.58,201,0,95.2,On target
 Degu,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,19,1,20,2,14,4,23,20,46.0,16.9,4,17.4,0.12,0.53,36,9,82.6,Low activity
 Degu,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,19,1,20,2,14,4,19,18,55.4,23.4,4,21.1,0.15,0.64,36,5,82.6,Below target
 Degu,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,19,1,20,2,14,4,20,20,52.8,20.1,4,20.0,0.14,0.61,36,6,82.6,Below target
@@ -491,10 +491,10 @@ Dijilah,All onboard,Synergy Maritime Private Limited,Oil Tanker,18,17,3,14,0,7,2
 Dijilah,Registered,Synergy Maritime Private Limited,Oil Tanker,18,17,3,14,0,7,2,17,14,37.6,19.8,2,11.8,0.13,0.58,29,10,94.4,Low activity
 Dijilah,Engaged,Synergy Maritime Private Limited,Oil Tanker,18,17,3,14,0,7,2,14,14,45.7,30.8,2,14.3,0.16,0.7,29,7,94.4,Low activity
 Dijilah,Active,Synergy Maritime Private Limited,Oil Tanker,18,17,3,14,0,7,2,7,7,83.6,33.8,2,28.6,0.32,1.4,29,0,94.4,Near target
-DIXON,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,19,1,18,0,17,12,19,18,174.4,152.2,12,63.2,0.53,2.31,130,2,100.0,On target
-DIXON,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,19,1,18,0,17,12,19,18,174.4,152.2,12,63.2,0.53,2.31,130,2,100.0,On target
-DIXON,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,19,1,18,0,17,12,18,18,184.1,176.2,12,66.7,0.56,2.44,130,1,100.0,On target
-DIXON,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,19,1,18,0,17,12,17,17,194.7,200.2,12,70.6,0.59,2.59,130,0,100.0,On target
+DIXON,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,1,18,0,17,12,20,18,165.7,143.8,12,60.0,0.51,2.2,130,3,95.0,On target
+DIXON,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,1,18,0,17,12,19,18,174.4,152.2,12,63.2,0.53,2.31,130,2,95.0,On target
+DIXON,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,1,18,0,17,12,18,18,184.1,176.2,12,66.7,0.56,2.44,130,1,95.0,On target
+DIXON,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,1,18,0,17,12,17,17,194.7,200.2,12,70.6,0.59,2.59,130,0,95.0,On target
 Eastern Heather,All onboard,Synergy Marine Shanghai Limited,Bulk Carrier,19,3,2,1,0,0,0,19,1,0.0,0.0,0,0.0,0.0,0.0,0,19,15.8,No activity
 Eastern Heather,Registered,Synergy Marine Shanghai Limited,Bulk Carrier,19,3,2,1,0,0,0,3,1,0.0,0.0,0,0.0,0.0,0.0,0,3,15.8,No activity
 Eastern Heather,Engaged,Synergy Marine Shanghai Limited,Bulk Carrier,19,3,2,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,15.8,No activity
@@ -523,10 +523,10 @@ Eva Istanbul,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,3,0
 Eva Istanbul,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,3,0,3,0,2,0,3,3,34.1,16.9,0,0.0,0.16,0.68,6,1,17.6,Low activity
 Eva Istanbul,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,3,0,3,0,2,0,3,3,34.1,16.9,0,0.0,0.16,0.68,6,1,17.6,Low activity
 Eva Istanbul,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,3,0,3,0,2,0,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0,17.6,Below target
-Loyalty Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,11,1,14,4,2,1,21,14,10.4,3.1,1,4.8,0.03,0.11,7,19,52.4,Low activity
-Loyalty Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,11,1,14,4,2,1,11,10,17.5,11.1,1,9.1,0.05,0.22,7,9,52.4,Low activity
-Loyalty Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,11,1,14,4,2,1,14,14,15.6,9.4,1,7.1,0.04,0.17,7,12,52.4,Low activity
-Loyalty Galaxy,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,11,1,14,4,2,1,2,2,59.2,59.2,1,50.0,0.27,1.18,7,0,52.4,Below target
+Loyalty Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,13,1,14,2,1,0,21,14,5.4,2.5,0,0.0,0.0,0.02,1,20,61.9,Low activity
+Loyalty Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,13,1,14,2,1,0,13,12,7.3,5.0,0,0.0,0.01,0.03,1,12,61.9,Low activity
+Loyalty Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,13,1,14,2,1,0,14,14,8.0,5.5,0,0.0,0.01,0.02,1,13,61.9,Low activity
+Loyalty Galaxy,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,13,1,14,2,1,0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0,61.9,Low activity
 Ginga Copper,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tanker,21,15,1,15,1,2,1,21,15,14.0,3.0,1,4.8,0.03,0.13,8,19,71.4,Low activity
 Ginga Copper,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,21,15,1,15,1,2,1,15,14,19.6,6.6,1,6.7,0.04,0.18,8,13,71.4,Low activity
 Ginga Copper,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,21,15,1,15,1,2,1,15,15,19.6,6.6,1,6.7,0.04,0.18,8,13,71.4,Low activity
@@ -535,18 +535,18 @@ Ginga Jaguar,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tanke
 Ginga Jaguar,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,24,19,2,18,1,7,3,19,17,85.8,15.5,3,15.8,0.36,1.55,87,12,79.2,Near target
 Ginga Jaguar,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,24,19,2,18,1,7,3,18,18,90.6,16.2,3,16.7,0.38,1.63,87,11,79.2,Near target
 Ginga Jaguar,Active,Synergy Navis marine Private Limited,Chemical/Oil Tanker,24,19,2,18,1,7,3,7,7,212.8,50.7,3,42.9,0.97,4.2,87,0,79.2,On target
-Global Harmony,All onboard,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,19,3,17,1,7,2,22,17,292.3,12.2,2,9.1,0.04,0.17,11,15,86.4,On target
-Global Harmony,Registered,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,19,3,17,1,7,2,19,16,337.9,16.0,2,10.5,0.05,0.2,11,12,86.4,On target
-Global Harmony,Engaged,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,19,3,17,1,7,2,17,17,378.3,16.9,2,11.8,0.05,0.22,11,10,86.4,On target
-Global Harmony,Active,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,19,3,17,1,7,2,7,7,886.5,16.9,2,28.6,0.12,0.53,11,0,86.4,On target
+Global Harmony,All onboard,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,20,4,17,1,7,2,22,17,292.3,12.2,2,9.1,0.04,0.17,11,15,90.9,On target
+Global Harmony,Registered,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,20,4,17,1,7,2,20,16,321.1,14.8,2,10.0,0.04,0.19,11,13,90.9,On target
+Global Harmony,Engaged,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,20,4,17,1,7,2,17,17,378.3,16.9,2,11.8,0.05,0.22,11,10,90.9,On target
+Global Harmony,Active,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,20,4,17,1,7,2,7,7,886.5,16.9,2,28.6,0.12,0.53,11,0,90.9,On target
 Honor Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,4,17,4,4,1,22,17,59.0,3.5,1,4.5,0.24,1.06,69,18,77.3,Below target
 Honor Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,4,17,4,4,1,17,13,75.2,4.4,1,5.9,0.32,1.37,69,13,77.3,Near target
 Honor Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,4,17,4,4,1,17,17,76.3,6.9,1,5.9,0.32,1.37,69,13,77.3,Near target
 Honor Galaxy,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,17,4,17,4,4,1,4,4,301.8,51.1,1,25.0,1.34,5.83,69,0,77.3,On target
-Karadeniz LNGT Powership Anatolia,All onboard,Synergy Maritime Private Limited,Gas Carrier,8,7,1,6,0,0,0,8,6,4.7,3.1,0,0.0,0.0,0.0,0,8,87.5,Low activity
-Karadeniz LNGT Powership Anatolia,Registered,Synergy Maritime Private Limited,Gas Carrier,8,7,1,6,0,0,0,7,6,5.4,5.3,0,0.0,0.0,0.0,0,7,87.5,Low activity
-Karadeniz LNGT Powership Anatolia,Engaged,Synergy Maritime Private Limited,Gas Carrier,8,7,1,6,0,0,0,6,6,6.3,6.2,0,0.0,0.0,0.0,0,6,87.5,Low activity
-Karadeniz LNGT Powership Anatolia,Active,Synergy Maritime Private Limited,Gas Carrier,8,7,1,6,0,0,0,0,0,,,0,,,,0,0,87.5,No assessable crew
+Karadeniz LNGT Powership Anatolia,All onboard,Synergy Maritime Private Limited,Gas Carrier,7,6,1,5,0,0,0,7,5,4.4,0.9,0,0.0,0.0,0.0,0,7,85.7,Low activity
+Karadeniz LNGT Powership Anatolia,Registered,Synergy Maritime Private Limited,Gas Carrier,7,6,1,5,0,0,0,6,5,5.1,3.1,0,0.0,0.0,0.0,0,6,85.7,Low activity
+Karadeniz LNGT Powership Anatolia,Engaged,Synergy Maritime Private Limited,Gas Carrier,7,6,1,5,0,0,0,5,5,6.1,5.3,0,0.0,0.0,0.0,0,5,85.7,Low activity
+Karadeniz LNGT Powership Anatolia,Active,Synergy Maritime Private Limited,Gas Carrier,7,6,1,5,0,0,0,0,0,,,0,,,,0,0,85.7,No assessable crew
 Karadeniz Lngt Powership Black Sea,All onboard,Synergy Maritime Private Limited,Gas Carrier,29,19,2,20,3,10,2,29,20,25.3,4.1,2,6.9,0.09,0.41,35,19,65.5,Low activity
 Karadeniz Lngt Powership Black Sea,Registered,Synergy Maritime Private Limited,Gas Carrier,29,19,2,20,3,10,2,19,17,37.1,18.6,2,10.5,0.14,0.62,35,9,65.5,Low activity
 Karadeniz Lngt Powership Black Sea,Engaged,Synergy Maritime Private Limited,Gas Carrier,29,19,2,20,3,10,2,20,20,36.7,18.5,2,10.0,0.14,0.59,35,10,65.5,Low activity
@@ -647,14 +647,14 @@ Globe Polaris,All onboard,Synergy Pacific Private Limited,Gas Carrier,19,19,0,19
 Globe Polaris,Registered,Synergy Pacific Private Limited,Gas Carrier,19,19,0,19,0,17,6,19,19,162.8,83.6,6,31.6,0.45,1.94,109,2,100.0,On target
 Globe Polaris,Engaged,Synergy Pacific Private Limited,Gas Carrier,19,19,0,19,0,17,6,19,19,162.8,83.6,6,31.6,0.45,1.94,109,2,100.0,On target
 Globe Polaris,Active,Synergy Pacific Private Limited,Gas Carrier,19,19,0,19,0,17,6,17,17,181.9,84.5,6,35.3,0.5,2.17,109,0,100.0,On target
-Golden Kiku,All onboard,Synergy Maritime Private Limited,Bulk Carrier,18,14,1,13,0,1,1,18,13,115.7,3.6,1,5.6,0.48,2.07,110,17,77.8,On target
-Golden Kiku,Registered,Synergy Maritime Private Limited,Bulk Carrier,18,14,1,13,0,1,1,14,13,148.8,11.1,1,7.1,0.61,2.66,110,13,77.8,On target
-Golden Kiku,Engaged,Synergy Maritime Private Limited,Bulk Carrier,18,14,1,13,0,1,1,13,13,160.2,13.7,1,7.7,0.66,2.86,110,12,77.8,On target
-Golden Kiku,Active,Synergy Maritime Private Limited,Bulk Carrier,18,14,1,13,0,1,1,1,1,1860.1,1860.1,1,100.0,8.56,37.2,110,0,77.8,On target
-Golden Thetis,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,14,2,13,1,10,8,17,13,952.4,68.1,8,47.1,3.74,16.25,817,7,82.4,On target
-Golden Thetis,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,14,2,13,1,10,8,14,12,1156.3,157.2,8,57.1,4.54,19.74,817,4,82.4,On target
-Golden Thetis,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,14,2,13,1,10,8,13,13,1245.5,202.9,8,61.5,4.89,21.25,817,3,82.4,On target
-Golden Thetis,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,14,2,13,1,10,8,10,10,1618.2,1407.0,8,80.0,6.35,27.63,817,0,82.4,On target
+Golden Kiku,All onboard,Synergy Maritime Private Limited,Bulk Carrier,19,15,1,14,0,2,2,19,14,115.0,3.8,2,10.5,0.45,1.98,111,17,78.9,On target
+Golden Kiku,Registered,Synergy Maritime Private Limited,Bulk Carrier,19,15,1,14,0,2,2,15,14,145.6,13.7,2,13.3,0.58,2.5,111,13,78.9,On target
+Golden Kiku,Engaged,Synergy Maritime Private Limited,Bulk Carrier,19,15,1,14,0,2,2,14,14,156.0,15.8,2,14.3,0.62,2.68,111,12,78.9,On target
+Golden Kiku,Active,Synergy Maritime Private Limited,Bulk Carrier,19,15,1,14,0,2,2,2,2,980.8,980.8,2,100.0,4.32,18.77,111,0,78.9,On target
+Golden Thetis,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,16,2,15,1,12,8,19,15,858.4,67.6,8,42.1,3.37,14.67,824,7,84.2,On target
+Golden Thetis,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,16,2,15,1,12,8,16,14,1019.1,89.8,8,50.0,4.01,17.42,824,4,84.2,On target
+Golden Thetis,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,16,2,15,1,12,8,15,15,1087.3,111.4,8,53.3,4.27,18.58,824,3,84.2,On target
+Golden Thetis,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,16,2,15,1,12,8,12,12,1358.3,392.4,8,66.7,5.34,23.22,824,0,84.2,On target
 Gold Eternity,All onboard,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,12,2,0,2,0,1,0,12,2,3.4,0.0,0,0.0,0.01,0.06,2,11,16.7,Low activity
 Gold Eternity,Registered,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,12,2,0,2,0,1,0,2,2,20.6,20.6,0,0.0,0.08,0.34,2,1,16.7,Low activity
 Gold Eternity,Engaged,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,12,2,0,2,0,1,0,2,2,20.6,20.6,0,0.0,0.08,0.34,2,1,16.7,Low activity
@@ -671,10 +671,10 @@ Great Ocean,All onboard,"Century Synergy Ship Management Co.,Limited.",Bulk Carr
 Great Ocean,Registered,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Great Ocean,Engaged,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Great Ocean,Active,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Great Trader,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,4,1,4,1,0,0,25,4,0.3,0.0,0,0.0,0.0,0.0,0,25,16.0,Low activity
-Great Trader,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,4,1,4,1,0,0,4,3,1.5,1.0,0,0.0,0.0,0.0,0,4,16.0,Low activity
-Great Trader,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,4,1,4,1,0,0,4,4,2.0,1.8,0,0.0,0.0,0.0,0,4,16.0,Low activity
-Great Trader,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,4,1,4,1,0,0,0,0,,,0,,,,0,0,16.0,No assessable crew
+Great Trader,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,21,3,1,2,0,0,0,21,2,0.1,0.0,0,0.0,0.0,0.0,0,21,14.3,Low activity
+Great Trader,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,21,3,1,2,0,0,0,3,2,0.7,0.8,0,0.0,0.0,0.0,0,3,14.3,Low activity
+Great Trader,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,21,3,1,2,0,0,0,2,2,1.0,1.0,0,0.0,0.0,0.0,0,2,14.3,Low activity
+Great Trader,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,21,3,1,2,0,0,0,0,0,,,0,,,,0,0,14.3,No assessable crew
 Great White,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,3,17,0,6,3,21,17,228.1,5.2,3,14.3,0.83,3.61,224,15,95.2,On target
 Great White,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,3,17,0,6,3,20,17,239.5,8.2,3,15.0,0.87,3.79,224,14,95.2,On target
 Great White,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,20,3,17,0,6,3,17,17,281.8,22.9,3,17.6,1.02,4.46,224,11,95.2,On target
@@ -711,10 +711,10 @@ Huge Kumano,All onboard,Synergy Ocean Maritime Inc.,Bulk Carrier,21,18,4,14,0,8,
 Huge Kumano,Registered,Synergy Ocean Maritime Inc.,Bulk Carrier,21,18,4,14,0,8,2,18,14,48.9,4.0,2,11.1,0.22,0.96,51,10,85.7,Low activity
 Huge Kumano,Engaged,Synergy Ocean Maritime Inc.,Bulk Carrier,21,18,4,14,0,8,2,14,14,62.8,42.2,2,14.3,0.28,1.23,51,6,85.7,Below target
 Huge Kumano,Active,Synergy Ocean Maritime Inc.,Bulk Carrier,21,18,4,14,0,8,2,8,8,108.5,62.2,2,25.0,0.5,2.16,51,0,85.7,On target
-IVS Progress,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,2,0,2,0,1,1,18,2,11.7,0.0,1,5.6,0.03,0.13,7,17,11.1,Low activity
-IVS Progress,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,2,0,2,0,1,1,2,2,104.9,104.9,1,50.0,0.27,1.18,7,1,11.1,On target
-IVS Progress,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,2,0,2,0,1,1,2,2,104.9,104.9,1,50.0,0.27,1.18,7,1,11.1,On target
-IVS Progress,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,2,0,2,0,1,1,1,1,180.6,180.6,1,100.0,0.54,2.37,7,0,11.1,On target
+IVS Progress,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,15,2,0,2,0,1,1,15,2,14.0,0.0,1,6.7,0.04,0.16,7,14,13.3,Low activity
+IVS Progress,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,15,2,0,2,0,1,1,2,2,104.9,104.9,1,50.0,0.27,1.18,7,1,13.3,On target
+IVS Progress,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,15,2,0,2,0,1,1,2,2,104.9,104.9,1,50.0,0.27,1.18,7,1,13.3,On target
+IVS Progress,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,15,2,0,2,0,1,1,1,1,180.6,180.6,1,100.0,0.54,2.37,7,0,13.3,On target
 IVS Trader,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,26,4,1,4,1,0,0,26,4,0.2,0.0,0,0.0,0.0,0.0,0,26,15.4,Low activity
 IVS Trader,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,26,4,1,4,1,0,0,4,3,0.2,0.0,0,0.0,0.0,0.0,0,4,15.4,Low activity
 IVS Trader,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,26,4,1,4,1,0,0,4,4,1.5,0.4,0,0.0,0.0,0.0,0,4,15.4,Low activity
@@ -747,10 +747,10 @@ JANA 506,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled J
 JANA 506,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,12,1,11,0,11,11,12,11,1946.0,1666.8,11,91.7,2.21,9.61,341,1,52.2,On target
 JANA 506,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,12,1,11,0,11,11,11,11,2122.9,1739.3,11,100.0,2.41,10.48,341,0,52.2,On target
 JANA 506,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,12,1,11,0,11,11,11,11,2122.9,1739.3,11,100.0,2.41,10.48,341,0,52.2,On target
-JANA 507,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,9,3,6,0,3,2,28,6,26.5,0.0,2,7.1,0.04,0.18,15,25,32.1,Low activity
-JANA 507,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,9,3,6,0,3,2,9,6,82.3,0.0,2,22.2,0.13,0.56,15,6,32.1,Near target
-JANA 507,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,9,3,6,0,3,2,6,6,123.5,24.6,2,33.3,0.19,0.85,15,3,32.1,On target
-JANA 507,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,9,3,6,0,3,2,3,3,247.0,291.4,2,66.7,0.39,1.69,15,0,32.1,On target
+JANA 507,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,10,4,6,0,3,2,28,6,26.5,0.0,2,7.1,0.04,0.18,15,25,35.7,Low activity
+JANA 507,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,10,4,6,0,3,2,10,6,74.1,0.0,2,20.0,0.12,0.51,15,7,35.7,Below target
+JANA 507,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,10,4,6,0,3,2,6,6,123.5,24.6,2,33.3,0.19,0.85,15,3,35.7,On target
+JANA 507,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,28,10,4,6,0,3,2,3,3,247.0,291.4,2,66.7,0.39,1.69,15,0,35.7,On target
 JANA 508,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,21,4,3,1,0,1,0,21,1,3.8,0.0,0,0.0,0.0,0.02,1,20,19.0,Low activity
 JANA 508,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,21,4,3,1,0,1,0,4,1,20.0,0.0,0,0.0,0.02,0.08,1,3,19.0,Low activity
 JANA 508,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,21,4,3,1,0,1,0,1,1,80.1,80.1,0,0.0,0.08,0.34,1,0,19.0,Near target
@@ -823,10 +823,10 @@ Kmarin Resolution,All onboard,Synergy Maritime Private Limited,Oil Tanker,23,13,
 Kmarin Resolution,Registered,Synergy Maritime Private Limited,Oil Tanker,23,13,2,14,3,4,2,13,11,121.4,7.3,2,15.4,0.54,2.37,91,9,56.5,On target
 Kmarin Resolution,Engaged,Synergy Maritime Private Limited,Oil Tanker,23,13,2,14,3,4,2,14,14,113.3,6.7,2,14.3,0.51,2.2,91,10,56.5,On target
 Kmarin Resolution,Active,Synergy Maritime Private Limited,Oil Tanker,23,13,2,14,3,4,2,4,4,384.7,118.3,2,50.0,1.77,7.69,91,0,56.5,On target
-Kmarin Resource,All onboard,Synergy Maritime Private Limited,Oil Tanker,24,14,2,14,2,3,2,24,14,35.5,1.2,2,8.3,0.11,0.47,33,21,58.3,Low activity
-Kmarin Resource,Registered,Synergy Maritime Private Limited,Oil Tanker,24,14,2,14,2,3,2,14,12,59.9,7.3,2,14.3,0.18,0.8,33,11,58.3,Below target
-Kmarin Resource,Engaged,Synergy Maritime Private Limited,Oil Tanker,24,14,2,14,2,3,2,14,14,60.8,10.6,2,14.3,0.18,0.8,33,11,58.3,Below target
-Kmarin Resource,Active,Synergy Maritime Private Limited,Oil Tanker,24,14,2,14,2,3,2,3,3,197.4,237.2,2,66.7,0.86,3.72,33,0,58.3,On target
+Kmarin Resource,All onboard,Synergy Maritime Private Limited,Oil Tanker,25,15,3,14,2,3,2,25,14,34.0,0.8,2,8.0,0.1,0.45,33,22,60.0,Low activity
+Kmarin Resource,Registered,Synergy Maritime Private Limited,Oil Tanker,25,15,3,14,2,3,2,15,12,55.9,3.8,2,13.3,0.17,0.74,33,12,60.0,Below target
+Kmarin Resource,Engaged,Synergy Maritime Private Limited,Oil Tanker,25,15,3,14,2,3,2,14,14,60.8,10.6,2,14.3,0.18,0.8,33,11,60.0,Below target
+Kmarin Resource,Active,Synergy Maritime Private Limited,Oil Tanker,25,15,3,14,2,3,2,3,3,197.4,237.2,2,66.7,0.86,3.72,33,0,60.0,On target
 Kmarin Rigour,All onboard,Synergy Maritime Private Limited,Oil Tanker,22,14,2,14,2,5,3,22,14,88.0,1.4,3,13.6,0.2,0.86,56,17,63.6,Near target
 Kmarin Rigour,Registered,Synergy Maritime Private Limited,Oil Tanker,22,14,2,14,2,5,3,14,12,137.4,15.8,3,21.4,0.31,1.35,56,9,63.6,On target
 Kmarin Rigour,Engaged,Synergy Maritime Private Limited,Oil Tanker,22,14,2,14,2,5,3,14,14,138.2,16.5,3,21.4,0.31,1.35,56,9,63.6,On target
@@ -1091,10 +1091,10 @@ Noni T,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,2,1,1,0,0
 Noni T,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,2,1,1,0,0,0,2,1,0.0,0.0,0,0.0,0.0,0.0,0,2,9.5,No activity
 Noni T,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,2,1,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,9.5,No activity
 Noni T,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,2,1,1,0,0,0,0,0,,,0,,,,0,0,9.5,No assessable crew
-Nord Copper,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,1,1,20,11,11.3,0.0,1,5.0,0.05,0.2,12,19,55.0,Low activity
-Nord Copper,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,1,1,11,9,20.3,0.0,1,9.1,0.08,0.37,12,10,55.0,Low activity
-Nord Copper,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,1,1,11,11,20.6,1.2,1,9.1,0.08,0.37,12,10,55.0,Low activity
-Nord Copper,Active,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,1,1,1,1,202.9,202.9,1,100.0,0.93,4.06,12,0,55.0,On target
+Nord Copper,All onboard,Synergy Maritime Private Limited,Bulk Carrier,18,11,4,9,2,1,1,18,9,12.6,0.0,1,5.6,0.05,0.23,12,17,61.1,Low activity
+Nord Copper,Registered,Synergy Maritime Private Limited,Bulk Carrier,18,11,4,9,2,1,1,11,7,20.3,0.0,1,9.1,0.08,0.37,12,10,61.1,Low activity
+Nord Copper,Engaged,Synergy Maritime Private Limited,Bulk Carrier,18,11,4,9,2,1,1,9,9,25.1,1.5,1,11.1,0.1,0.45,12,8,61.1,Low activity
+Nord Copper,Active,Synergy Maritime Private Limited,Bulk Carrier,18,11,4,9,2,1,1,1,1,202.9,202.9,1,100.0,0.93,4.06,12,0,61.1,On target
 Nord Houston,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,19,8,1,8,1,5,1,19,8,18.5,0.0,1,5.3,0.07,0.32,18,14,42.1,Low activity
 Nord Houston,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,19,8,1,8,1,5,1,8,7,43.7,29.6,1,12.5,0.17,0.76,18,3,42.1,Low activity
 Nord Houston,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,19,8,1,8,1,5,1,8,8,44.0,29.6,1,12.5,0.17,0.76,18,3,42.1,Low activity
@@ -1111,10 +1111,10 @@ Nord Mariner,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,
 Nord Mariner,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,20,3,17,0,7,3,20,17,41.8,4.0,3,15.0,0.16,0.69,41,13,95.2,Low activity
 Nord Mariner,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,20,3,17,0,7,3,17,17,49.2,5.4,3,17.6,0.19,0.82,41,10,95.2,Low activity
 Nord Mariner,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,20,3,17,0,7,3,7,7,115.3,99.8,3,42.9,0.46,1.98,41,0,95.2,On target
-Nord Master,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,10,2,12,4,3,0,21,12,6.8,0.8,0,0.0,0.02,0.08,5,18,47.6,Low activity
-Nord Master,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,10,2,12,4,3,0,10,8,12.3,9.4,0,0.0,0.04,0.17,5,7,47.6,Low activity
-Nord Master,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,10,2,12,4,3,0,12,12,12.0,8.8,0,0.0,0.03,0.14,5,9,47.6,Low activity
-Nord Master,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,10,2,12,4,3,0,3,3,28.2,33.8,0,0.0,0.13,0.56,5,0,47.6,Low activity
+Nord Master,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,11,3,12,4,3,0,23,12,6.3,0.0,0,0.0,0.02,0.07,5,20,47.8,Low activity
+Nord Master,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,11,3,12,4,3,0,11,8,11.2,6.7,0,0.0,0.04,0.15,5,8,47.8,Low activity
+Nord Master,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,11,3,12,4,3,0,12,12,12.0,8.8,0,0.0,0.03,0.14,5,9,47.8,Low activity
+Nord Master,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,11,3,12,4,3,0,3,3,28.2,33.8,0,0.0,0.13,0.56,5,0,47.8,Low activity
 Nord Mate,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,17,2,15,0,5,2,17,15,41.6,8.6,2,11.8,0.11,0.5,25,12,100.0,Low activity
 Nord Mate,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,17,2,15,0,5,2,17,15,41.6,8.6,2,11.8,0.11,0.5,25,12,100.0,Low activity
 Nord Mate,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,17,17,2,15,0,5,2,15,15,47.1,16.9,2,13.3,0.13,0.56,25,10,100.0,Low activity
@@ -1203,10 +1203,10 @@ Sultan Zulkarnaoen,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,
 Sultan Zulkarnaoen,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Sultan Zulkarnaoen,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Sultan Zulkarnaoen,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Cendrawasih Paradise,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,30,9,2,7,0,0,0,30,7,2.0,0.0,0,0.0,0.0,0.0,0,30,30.0,Low activity
-Cendrawasih Paradise,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,30,9,2,7,0,0,0,9,7,6.7,0.9,0,0.0,0.0,0.0,0,9,30.0,Low activity
-Cendrawasih Paradise,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,30,9,2,7,0,0,0,7,7,8.6,1.6,0,0.0,0.0,0.0,0,7,30.0,Low activity
-Cendrawasih Paradise,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,30,9,2,7,0,0,0,0,0,,,0,,,,0,0,30.0,No assessable crew
+Cendrawasih Paradise,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,29,8,2,6,0,0,0,29,6,2.0,0.0,0,0.0,0.0,0.0,0,29,27.6,Low activity
+Cendrawasih Paradise,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,29,8,2,6,0,0,0,8,6,7.4,1.2,0,0.0,0.0,0.0,0,8,27.6,Low activity
+Cendrawasih Paradise,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,29,8,2,6,0,0,0,6,6,9.9,4.0,0,0.0,0.0,0.0,0,6,27.6,Low activity
+Cendrawasih Paradise,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,29,8,2,6,0,0,0,0,0,,,0,,,,0,0,27.6,No assessable crew
 TSV One,All onboard,Fluyt Maritime Private Limited,Bulk Carrier,31,21,3,18,0,7,2,31,18,65.6,0.8,2,6.5,0.29,1.25,115,24,67.7,Below target
 TSV One,Registered,Fluyt Maritime Private Limited,Bulk Carrier,31,21,3,18,0,7,2,21,18,96.8,6.3,2,9.5,0.43,1.85,115,14,67.7,Near target
 TSV One,Engaged,Fluyt Maritime Private Limited,Bulk Carrier,31,21,3,18,0,7,2,18,18,112.9,11.1,2,11.1,0.5,2.16,115,11,67.7,On target
@@ -1267,10 +1267,10 @@ Paiwan Wisdom,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,19,0,
 Paiwan Wisdom,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,19,0,20,1,7,4,19,19,136.2,11.6,4,21.1,0.59,2.58,145,12,95.0,On target
 Paiwan Wisdom,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,19,0,20,1,7,4,20,20,129.5,10.8,4,20.0,0.56,2.45,145,13,95.0,On target
 Paiwan Wisdom,Active,Synergy Maritime Private Limited,Bulk Carrier,20,19,0,20,1,7,4,7,7,356.2,101.5,4,57.1,1.61,7.01,145,0,95.0,On target
-Pelican Mariner,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,19,1,19,1,13,9,23,19,101.1,67.6,9,39.1,0.3,1.32,90,10,82.6,On target
-Pelican Mariner,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,19,1,19,1,13,9,19,18,121.9,67.6,9,47.4,0.37,1.6,90,6,82.6,On target
-Pelican Mariner,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,19,1,19,1,13,9,19,19,122.3,67.6,9,47.4,0.37,1.6,90,6,82.6,On target
-Pelican Mariner,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,23,19,1,19,1,13,9,13,13,174.4,118.6,9,69.2,0.54,2.34,90,0,82.6,On target
+Pelican Mariner,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,21,1,21,1,12,9,26,21,88.1,20.9,9,34.6,0.26,1.12,86,14,80.8,Near target
+Pelican Mariner,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,21,1,21,1,12,9,21,20,108.6,67.6,9,42.9,0.32,1.38,86,9,80.8,On target
+Pelican Mariner,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,21,1,21,1,12,9,21,21,109.0,67.6,9,42.9,0.32,1.38,86,9,80.8,On target
+Pelican Mariner,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,26,21,1,21,1,12,9,12,12,183.3,119.8,9,75.0,0.56,2.42,86,0,80.8,On target
 Permata Pioneer,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,15,2,13,0,7,2,21,13,47.6,4.1,2,9.5,0.2,0.89,55,14,71.4,Low activity
 Permata Pioneer,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,15,2,13,0,7,2,15,13,66.7,16.9,2,13.3,0.29,1.24,55,8,71.4,Below target
 Permata Pioneer,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,15,2,13,0,7,2,13,13,76.9,16.9,2,15.4,0.33,1.43,55,6,71.4,Near target
@@ -1327,10 +1327,10 @@ Rimau Perkasa,All onboard,PT Karunya Ship Management,Bulk Carrier,10,0,0,0,0,0,0
 Rimau Perkasa,Registered,PT Karunya Ship Management,Bulk Carrier,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Rimau Perkasa,Engaged,PT Karunya Ship Management,Bulk Carrier,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Rimau Perkasa,Active,PT Karunya Ship Management,Bulk Carrier,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Rishiri Galaxy,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,22,2,20,0,17,9,22,20,188.8,76.0,9,40.9,0.45,1.97,128,5,100.0,On target
-Rishiri Galaxy,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,22,2,20,0,17,9,22,20,188.8,76.0,9,40.9,0.45,1.97,128,5,100.0,On target
-Rishiri Galaxy,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,22,2,20,0,17,9,20,20,207.7,84.5,9,45.0,0.5,2.16,128,3,100.0,On target
-Rishiri Galaxy,Active,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,22,2,20,0,17,9,17,17,243.0,118.4,9,52.9,0.59,2.55,128,0,100.0,On target
+Rishiri Galaxy,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tanker,23,23,2,21,0,17,9,23,21,180.8,67.6,9,39.1,0.43,1.88,128,6,100.0,On target
+Rishiri Galaxy,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,23,23,2,21,0,17,9,23,21,180.8,67.6,9,39.1,0.43,1.88,128,6,100.0,On target
+Rishiri Galaxy,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,23,23,2,21,0,17,9,21,21,198.0,84.5,9,42.9,0.47,2.06,128,4,100.0,On target
+Rishiri Galaxy,Active,Synergy Navis marine Private Limited,Chemical/Oil Tanker,23,23,2,21,0,17,9,17,17,243.0,118.4,9,52.9,0.59,2.55,128,0,100.0,On target
 Rosanna,All onboard,Synergy Ocean Maritime Inc.,Bulk Carrier,21,14,8,7,1,0,0,21,7,3.0,0.0,0,0.0,0.0,0.0,0,21,66.7,Low activity
 Rosanna,Registered,Synergy Ocean Maritime Inc.,Bulk Carrier,21,14,8,7,1,0,0,14,6,4.1,0.0,0,0.0,0.0,0.0,0,14,66.7,Low activity
 Rosanna,Engaged,Synergy Ocean Maritime Inc.,Bulk Carrier,21,14,8,7,1,0,0,7,7,8.9,4.9,0,0.0,0.0,0.0,0,7,66.7,Low activity
@@ -1347,10 +1347,10 @@ Sakizaya Unicorn,All onboard,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,
 Sakizaya Unicorn,Registered,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,19,19,15,4,0,1,0,19,4,5.8,0.0,0,0.0,0.02,0.09,5,18,100.0,Low activity
 Sakizaya Unicorn,Engaged,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,19,19,15,4,0,1,0,4,4,27.6,13.1,0,0.0,0.1,0.42,5,3,100.0,Low activity
 Sakizaya Unicorn,Active,Wisdom Synergy Shipmanagement Pte Ltd,Bulk Carrier,19,19,15,4,0,1,0,1,1,84.5,84.5,0,0.0,0.39,1.69,5,0,100.0,Near target
-Sakizaya Xcel,All onboard,Synergy Maritime Private Limited,Bulk Carrier,21,11,2,11,2,2,0,21,11,13.1,0.8,0,0.0,0.01,0.06,4,19,52.4,Low activity
-Sakizaya Xcel,Registered,Synergy Maritime Private Limited,Bulk Carrier,21,11,2,11,2,2,0,11,9,24.7,13.3,0,0.0,0.03,0.12,4,9,52.4,Low activity
-Sakizaya Xcel,Engaged,Synergy Maritime Private Limited,Bulk Carrier,21,11,2,11,2,2,0,11,11,25.0,13.3,0,0.0,0.03,0.12,4,9,52.4,Low activity
-Sakizaya Xcel,Active,Synergy Maritime Private Limited,Bulk Carrier,21,11,2,11,2,2,0,2,2,33.8,33.8,0,0.0,0.16,0.68,4,0,52.4,Low activity
+Sakizaya Xcel,All onboard,Synergy Maritime Private Limited,Bulk Carrier,17,13,2,12,1,3,1,17,12,344.4,2.8,1,5.9,0.17,0.74,37,14,76.5,On target
+Sakizaya Xcel,Registered,Synergy Maritime Private Limited,Bulk Carrier,17,13,2,12,1,3,1,13,11,450.2,13.3,1,7.7,0.22,0.96,37,10,76.5,On target
+Sakizaya Xcel,Engaged,Synergy Maritime Private Limited,Bulk Carrier,17,13,2,12,1,3,1,12,12,487.9,14.5,1,8.3,0.24,1.04,37,9,76.5,On target
+Sakizaya Xcel,Active,Synergy Maritime Private Limited,Bulk Carrier,17,13,2,12,1,3,1,3,3,1882.6,50.7,1,33.3,0.96,4.17,37,0,76.5,On target
 Sakura Queen,All onboard,Synergy Ocean Maritime Inc.,Bulk Carrier,21,7,1,6,0,0,0,21,6,5.4,0.0,0,0.0,0.0,0.0,0,21,33.3,Low activity
 Sakura Queen,Registered,Synergy Ocean Maritime Inc.,Bulk Carrier,21,7,1,6,0,0,0,7,6,16.3,1.7,0,0.0,0.0,0.0,0,7,33.3,Low activity
 Sakura Queen,Engaged,Synergy Ocean Maritime Inc.,Bulk Carrier,21,7,1,6,0,0,0,6,6,19.0,3.2,0,0.0,0.0,0.0,0,6,33.3,Low activity
@@ -1407,14 +1407,14 @@ Shirayuki,All onboard,Synergy Navis marine Private Limited,Oil Tanker,18,15,2,14
 Shirayuki,Registered,Synergy Navis marine Private Limited,Oil Tanker,18,15,2,14,1,6,5,15,13,196.6,5.0,5,33.3,0.9,3.9,173,9,83.3,On target
 Shirayuki,Engaged,Synergy Navis marine Private Limited,Oil Tanker,18,15,2,14,1,6,5,14,14,210.8,8.4,5,35.7,0.96,4.18,173,8,83.3,On target
 Shirayuki,Active,Synergy Navis marine Private Limited,Oil Tanker,18,15,2,14,1,6,5,6,6,487.6,253.7,5,83.3,2.24,9.75,173,0,83.3,On target
-Sinar Agra,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,3,2,3,2,0,0,21,3,0.1,0.0,0,0.0,0.0,0.0,0,21,14.3,Low activity
-Sinar Agra,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,3,2,3,2,0,0,3,1,0.0,0.0,0,0.0,0.0,0.0,0,3,14.3,No activity
-Sinar Agra,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,3,2,3,2,0,0,3,3,0.6,0.9,0,0.0,0.0,0.0,0,3,14.3,Low activity
-Sinar Agra,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,3,2,3,2,0,0,0,0,,,0,,,,0,0,14.3,No assessable crew
-Sinar Busan,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,20,0,0,0,0,0,0,20,0,0.0,0.0,0,0.0,0.0,0.0,0,20,0.0,No assessable crew
-Sinar Busan,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,20,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Sinar Busan,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,20,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Sinar Busan,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,20,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+Sinar Agra,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,19,2,1,3,2,0,0,19,3,0.1,0.0,0,0.0,0.0,0.0,0,19,10.5,Low activity
+Sinar Agra,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,19,2,1,3,2,0,0,2,1,0.0,0.0,0,0.0,0.0,0.0,0,2,10.5,No activity
+Sinar Agra,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,19,2,1,3,2,0,0,3,3,0.6,0.9,0,0.0,0.0,0.0,0,3,10.5,Low activity
+Sinar Agra,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,19,2,1,3,2,0,0,0,0,,,0,,,,0,0,10.5,No assessable crew
+Sinar Busan,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,0,0,0,0,0,0,21,0,0.0,0.0,0,0.0,0.0,0.0,0,21,0.0,No assessable crew
+Sinar Busan,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+Sinar Busan,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+Sinar Busan,Active,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,21,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 S Nicoleen,All onboard,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,15,2,0,2,0,1,0,15,2,1.1,0.0,0,0.0,0.01,0.02,1,14,13.3,Low activity
 S Nicoleen,Registered,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,15,2,0,2,0,1,0,2,2,8.4,8.4,0,0.0,0.04,0.17,1,1,13.3,Low activity
 S Nicoleen,Engaged,P.T Synergy Marine Indonesia,Chemical/Oil Tanker,15,2,0,2,0,1,0,2,2,8.4,8.4,0,0.0,0.04,0.17,1,1,13.3,Low activity
@@ -1423,10 +1423,10 @@ Southern Hawk,All onboard,Synergy Ocean Maritime Inc.,Bulk Carrier,17,10,2,8,0,0
 Southern Hawk,Registered,Synergy Ocean Maritime Inc.,Bulk Carrier,17,10,2,8,0,0,0,10,8,1.4,1.1,0,0.0,0.0,0.0,0,10,58.8,Low activity
 Southern Hawk,Engaged,Synergy Ocean Maritime Inc.,Bulk Carrier,17,10,2,8,0,0,0,8,8,1.7,1.4,0,0.0,0.0,0.0,0,8,58.8,Low activity
 Southern Hawk,Active,Synergy Ocean Maritime Inc.,Bulk Carrier,17,10,2,8,0,0,0,0,0,,,0,,,,0,0,58.8,No assessable crew
-Southern Leader,All onboard,Synergy Pacific Private Limited,Oil Tanker,22,17,1,17,1,6,3,22,17,33.8,4.8,3,13.6,0.11,0.49,32,16,77.3,Low activity
-Southern Leader,Registered,Synergy Pacific Private Limited,Oil Tanker,22,17,1,17,1,6,3,17,16,43.6,11.0,3,17.6,0.15,0.64,32,11,77.3,Low activity
-Southern Leader,Engaged,Synergy Pacific Private Limited,Oil Tanker,22,17,1,17,1,6,3,17,17,43.7,11.0,3,17.6,0.15,0.64,32,11,77.3,Low activity
-Southern Leader,Active,Synergy Pacific Private Limited,Oil Tanker,22,17,1,17,1,6,3,6,6,100.9,101.4,3,50.0,0.41,1.8,32,0,77.3,On target
+Southern Leader,All onboard,Synergy Pacific Private Limited,Oil Tanker,23,18,1,18,1,7,3,23,18,33.1,5.3,3,13.0,0.11,0.49,33,16,78.3,Low activity
+Southern Leader,Registered,Synergy Pacific Private Limited,Oil Tanker,23,18,1,18,1,7,3,18,17,42.1,13.1,3,16.7,0.14,0.62,33,11,78.3,Low activity
+Southern Leader,Engaged,Synergy Pacific Private Limited,Oil Tanker,23,18,1,18,1,7,3,18,18,42.2,13.1,3,16.7,0.14,0.62,33,11,78.3,Low activity
+Southern Leader,Active,Synergy Pacific Private Limited,Oil Tanker,23,18,1,18,1,7,3,7,7,88.9,50.7,3,42.9,0.37,1.59,33,0,78.3,Near target
 Southern Resonance,All onboard,Synergy Pacific Private Limited,Oil Tanker,23,22,0,22,0,12,10,23,22,256.9,81.4,10,43.5,0.65,2.81,191,11,95.7,On target
 Southern Resonance,Registered,Synergy Pacific Private Limited,Oil Tanker,23,22,0,22,0,12,10,22,22,268.6,83.0,10,45.5,0.68,2.94,191,10,95.7,On target
 Southern Resonance,Engaged,Synergy Pacific Private Limited,Oil Tanker,23,22,0,22,0,12,10,22,22,268.6,83.0,10,45.5,0.68,2.94,191,10,95.7,On target
@@ -1539,22 +1539,22 @@ Hokkaido,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,24,17,0
 Hokkaido,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,24,17,0,18,1,14,14,17,17,692.8,156.7,14,82.4,1.95,8.47,426,3,70.8,On target
 Hokkaido,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,24,17,0,18,1,14,14,18,18,654.3,154.4,14,77.8,1.84,8.0,426,4,70.8,On target
 Hokkaido,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,24,17,0,18,1,14,14,14,14,839.8,490.4,14,100.0,2.37,10.29,426,0,70.8,On target
-Altmann,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,18,7,23,21,116.4,37.4,7,30.4,0.46,2.01,137,5,95.7,On target
-Altmann,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,18,7,22,21,121.7,44.0,7,31.8,0.48,2.11,137,4,95.7,On target
-Altmann,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,18,7,21,21,127.5,50.7,7,33.3,0.51,2.21,137,3,95.7,On target
-Altmann,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,18,7,18,18,141.7,62.2,7,38.9,0.59,2.57,137,0,95.7,On target
-Sariyah,All onboard,Synergy Marine Germany GmbH,Chemical/Oil Tanker,25,11,1,18,8,1,0,25,18,5.0,2.3,0,0.0,0.0,0.01,1,24,44.0,Low activity
-Sariyah,Registered,Synergy Marine Germany GmbH,Chemical/Oil Tanker,25,11,1,18,8,1,0,11,10,6.4,3.5,0,0.0,0.01,0.03,1,10,44.0,Low activity
-Sariyah,Engaged,Synergy Marine Germany GmbH,Chemical/Oil Tanker,25,11,1,18,8,1,0,18,18,6.9,4.8,0,0.0,0.0,0.02,1,17,44.0,Low activity
-Sariyah,Active,Synergy Marine Germany GmbH,Chemical/Oil Tanker,25,11,1,18,8,1,0,1,1,22.4,22.4,0,0.0,0.08,0.34,1,0,44.0,Low activity
+Altmann,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,21,0,21,0,18,7,22,21,121.7,44.0,7,31.8,0.48,2.11,137,4,95.5,On target
+Altmann,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,21,0,21,0,18,7,21,21,127.5,50.7,7,33.3,0.51,2.21,137,3,95.5,On target
+Altmann,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,21,0,21,0,18,7,21,21,127.5,50.7,7,33.3,0.51,2.21,137,3,95.5,On target
+Altmann,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,21,0,21,0,18,7,18,18,141.7,62.2,7,38.9,0.59,2.57,137,0,95.5,On target
+Sariyah,All onboard,Synergy Marine Germany GmbH,Chemical/Oil Tanker,23,11,1,17,7,1,0,23,17,5.2,2.3,0,0.0,0.0,0.01,1,22,47.8,Low activity
+Sariyah,Registered,Synergy Marine Germany GmbH,Chemical/Oil Tanker,23,11,1,17,7,1,0,11,10,6.4,3.5,0,0.0,0.01,0.03,1,10,47.8,Low activity
+Sariyah,Engaged,Synergy Marine Germany GmbH,Chemical/Oil Tanker,23,11,1,17,7,1,0,17,17,7.1,4.8,0,0.0,0.0,0.02,1,16,47.8,Low activity
+Sariyah,Active,Synergy Marine Germany GmbH,Chemical/Oil Tanker,23,11,1,17,7,1,0,1,1,22.4,22.4,0,0.0,0.08,0.34,1,0,47.8,Low activity
 Berge Catherine,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,6,1,10,5,2,2,25,10,15.3,0.0,2,8.0,0.07,0.28,21,23,24.0,Low activity
 Berge Catherine,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,6,1,10,5,2,2,6,5,60.7,3.9,2,33.3,0.27,1.18,21,4,24.0,Below target
 Berge Catherine,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,6,1,10,5,2,2,10,10,38.2,3.9,2,20.0,0.16,0.71,21,8,24.0,Low activity
 Berge Catherine,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,25,6,1,10,5,2,2,2,2,177.6,177.6,2,100.0,0.82,3.55,21,0,24.0,On target
-SG Horizon,All onboard,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,17,1,18,2,1,0,22,18,17.0,4.8,0,0.0,0.01,0.03,2,21,77.3,Low activity
-SG Horizon,Registered,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,17,1,18,2,1,0,17,16,21.9,7.5,0,0.0,0.01,0.04,2,16,77.3,Low activity
-SG Horizon,Engaged,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,17,1,18,2,1,0,18,18,20.8,7.0,0,0.0,0.01,0.04,2,17,77.3,Low activity
-SG Horizon,Active,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,17,1,18,2,1,0,1,1,40.0,40.0,0,0.0,0.16,0.68,2,0,77.3,Low activity
+SG Horizon,All onboard,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,18,2,18,2,1,0,22,18,17.0,4.8,0,0.0,0.01,0.03,2,21,81.8,Low activity
+SG Horizon,Registered,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,18,2,18,2,1,0,18,16,20.7,7.0,0,0.0,0.01,0.04,2,17,81.8,Low activity
+SG Horizon,Engaged,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,18,2,18,2,1,0,18,18,20.8,7.0,0,0.0,0.01,0.04,2,17,81.8,Low activity
+SG Horizon,Active,Synergy Onyx Marine Pvt Ltd,Bulk Carrier,22,18,2,18,2,1,0,1,1,40.0,40.0,0,0.0,0.16,0.68,2,0,81.8,Low activity
 Basic Passion,All onboard,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,28,11,3,8,0,2,1,28,8,6.6,0.0,1,3.6,0.03,0.12,10,26,39.3,Low activity
 Basic Passion,Registered,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,28,11,3,8,0,2,1,11,8,16.9,0.8,1,9.1,0.07,0.31,10,9,39.3,Low activity
 Basic Passion,Engaged,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,28,11,3,8,0,2,1,8,8,23.2,3.2,1,12.5,0.1,0.42,10,6,39.3,Low activity
@@ -1671,10 +1671,10 @@ Grand Demeter,All onboard,"Century Synergy Ship Management Co.,Limited.",Bulk Ca
 Grand Demeter,Registered,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Grand Demeter,Engaged,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Grand Demeter,Active,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Portugal Prosperity,All onboard,Synergy Denmark A/S,Chemical/Oil Tanker,23,5,2,4,1,0,0,23,4,0.8,0.0,0,0.0,0.0,0.0,0,23,21.7,Low activity
-Portugal Prosperity,Registered,Synergy Denmark A/S,Chemical/Oil Tanker,23,5,2,4,1,0,0,5,3,2.0,0.8,0,0.0,0.0,0.0,0,5,21.7,Low activity
-Portugal Prosperity,Engaged,Synergy Denmark A/S,Chemical/Oil Tanker,23,5,2,4,1,0,0,4,4,4.7,4.7,0,0.0,0.0,0.0,0,4,21.7,Low activity
-Portugal Prosperity,Active,Synergy Denmark A/S,Chemical/Oil Tanker,23,5,2,4,1,0,0,0,0,,,0,,,,0,0,21.7,No assessable crew
+Portugal Prosperity,All onboard,Synergy Denmark A/S,Chemical/Oil Tanker,24,5,2,4,1,0,0,24,4,0.8,0.0,0,0.0,0.0,0.0,0,24,20.8,Low activity
+Portugal Prosperity,Registered,Synergy Denmark A/S,Chemical/Oil Tanker,24,5,2,4,1,0,0,5,3,2.0,0.8,0,0.0,0.0,0.0,0,5,20.8,Low activity
+Portugal Prosperity,Engaged,Synergy Denmark A/S,Chemical/Oil Tanker,24,5,2,4,1,0,0,4,4,4.7,4.7,0,0.0,0.0,0.0,0,4,20.8,Low activity
+Portugal Prosperity,Active,Synergy Denmark A/S,Chemical/Oil Tanker,24,5,2,4,1,0,0,0,0,,,0,,,,0,0,20.8,No assessable crew
 Ocean Oceanus,All onboard,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Ocean Oceanus,Registered,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Ocean Oceanus,Engaged,"Century Synergy Ship Management Co.,Limited.",Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
@@ -1683,18 +1683,18 @@ BALSA 93,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,14,0,14
 BALSA 93,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,14,0,14,0,13,9,14,14,115.3,118.4,9,64.3,0.46,2.01,83,1,77.8,On target
 BALSA 93,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,14,0,14,0,13,9,14,14,115.3,118.4,9,64.3,0.46,2.01,83,1,77.8,On target
 BALSA 93,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,18,14,0,14,0,13,9,13,13,123.3,135.3,9,69.2,0.5,2.16,83,0,77.8,On target
-Basic Progress,All onboard,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,23,17,2,15,0,2,0,23,15,19.0,2.6,0,0.0,0.02,0.07,5,21,73.9,Low activity
-Basic Progress,Registered,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,23,17,2,15,0,2,0,17,15,25.7,13.7,0,0.0,0.02,0.1,5,15,73.9,Low activity
-Basic Progress,Engaged,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,23,17,2,15,0,2,0,15,15,29.1,14.9,0,0.0,0.03,0.11,5,13,73.9,Low activity
-Basic Progress,Active,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,23,17,2,15,0,2,0,2,2,46.3,46.3,0,0.0,0.19,0.85,5,0,73.9,Low activity
+Basic Progress,All onboard,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,25,19,2,17,0,4,2,25,17,47.1,2.7,2,8.0,0.13,0.58,43,21,76.0,Low activity
+Basic Progress,Registered,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,25,19,2,17,0,4,2,19,17,62.0,14.9,2,10.5,0.18,0.77,43,15,76.0,Below target
+Basic Progress,Engaged,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,25,19,2,17,0,4,2,17,17,69.3,16.9,2,11.8,0.2,0.86,43,13,76.0,Below target
+Basic Progress,Active,DS Ship Management Pte Ltd (DSSM),Bulk Carrier,25,19,2,17,0,4,2,4,4,208.5,154.9,2,50.0,0.84,3.64,43,0,76.0,On target
 Bayani,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,13,4,9,0,1,0,23,9,3.6,0.0,0,0.0,0.0,0.01,1,22,56.5,Low activity
 Bayani,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,13,4,9,0,1,0,13,9,6.3,1.0,0,0.0,0.01,0.03,1,12,56.5,Low activity
 Bayani,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,13,4,9,0,1,0,9,9,9.2,4.5,0,0.0,0.01,0.04,1,8,56.5,Low activity
 Bayani,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,23,13,4,9,0,1,0,1,1,39.0,39.0,0,0.0,0.08,0.34,1,0,56.5,Low activity
-BONETTI,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,20,0,20,0,20,20,21,20,883.5,388.9,20,95.2,1.89,8.21,510,1,95.2,On target
-BONETTI,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,20,0,20,0,20,20,20,20,927.7,411.9,20,100.0,1.98,8.62,510,0,95.2,On target
-BONETTI,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,20,0,20,0,20,20,20,20,927.7,411.9,20,100.0,1.98,8.62,510,0,95.2,On target
-BONETTI,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,20,0,20,0,20,20,20,20,927.7,411.9,20,100.0,1.98,8.62,510,0,95.2,On target
+BONETTI,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,18,0,18,0,18,18,19,18,924.9,372.0,18,94.7,1.85,8.05,452,1,94.7,On target
+BONETTI,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,18,0,18,0,18,18,18,18,976.3,403.4,18,100.0,1.95,8.49,452,0,94.7,On target
+BONETTI,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,18,0,18,0,18,18,18,18,976.3,403.4,18,100.0,1.95,8.49,452,0,94.7,On target
+BONETTI,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,18,0,18,0,18,18,18,18,976.3,403.4,18,100.0,1.95,8.49,452,0,94.7,On target
 Bow Erikson,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,20,1,20,1,7,2,22,20,49.3,29.1,2,9.1,0.11,0.48,31,15,90.9,Low activity
 Bow Erikson,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,20,1,20,1,7,2,20,19,54.1,42.2,2,10.0,0.12,0.52,31,13,90.9,Below target
 Bow Erikson,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,20,1,20,1,7,2,20,20,54.2,42.2,2,10.0,0.12,0.52,31,13,90.9,Below target
@@ -1743,10 +1743,10 @@ World Diana,All onboard,Synergy Oceanic Services India Pvt Ltd,Bulk Carrier,21,1
 World Diana,Registered,Synergy Oceanic Services India Pvt Ltd,Bulk Carrier,21,14,1,14,1,7,5,14,13,154.7,22.2,5,35.7,0.32,1.38,57,7,66.7,On target
 World Diana,Engaged,Synergy Oceanic Services India Pvt Ltd,Bulk Carrier,21,14,1,14,1,7,5,14,14,154.8,22.2,5,35.7,0.32,1.38,57,7,66.7,On target
 World Diana,Active,Synergy Oceanic Services India Pvt Ltd,Bulk Carrier,21,14,1,14,1,7,5,7,7,300.9,135.3,5,71.4,0.63,2.75,57,0,66.7,On target
-Wisco Adventure,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,18,18,1,17,0,17,9,18,17,156.9,93.0,9,50.0,0.63,2.74,146,1,100.0,On target
-Wisco Adventure,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,18,18,1,17,0,17,9,18,17,156.9,93.0,9,50.0,0.63,2.74,146,1,100.0,On target
-Wisco Adventure,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,18,18,1,17,0,17,9,17,17,166.2,101.5,9,52.9,0.67,2.9,146,0,100.0,On target
-Wisco Adventure,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,18,18,1,17,0,17,9,17,17,166.2,101.5,9,52.9,0.67,2.9,146,0,100.0,On target
+Wisco Adventure,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,19,1,18,0,18,10,19,18,218.6,101.5,10,52.6,0.88,3.83,215,1,100.0,On target
+Wisco Adventure,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,19,1,18,0,18,10,19,18,218.6,101.5,10,52.6,0.88,3.83,215,1,100.0,On target
+Wisco Adventure,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,19,1,18,0,18,10,18,18,230.8,126.8,10,55.6,0.93,4.04,215,0,100.0,On target
+Wisco Adventure,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,19,19,1,18,0,18,10,18,18,230.8,126.8,10,55.6,0.93,4.04,215,0,100.0,On target
 White Pearl,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,19,17,0,17,0,15,8,19,17,98.8,84.5,8,42.1,0.45,1.98,111,4,89.5,Near target
 White Pearl,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,19,17,0,17,0,15,8,17,17,110.5,84.5,8,47.1,0.51,2.21,111,2,89.5,On target
 White Pearl,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,19,17,0,17,0,15,8,17,17,110.5,84.5,8,47.1,0.51,2.21,111,2,89.5,On target
@@ -1759,22 +1759,22 @@ White Allegra,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,2
 White Allegra,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,18,0,18,0,10,3,18,18,85.7,16.9,3,16.7,0.15,0.64,34,8,90.0,Near target
 White Allegra,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,18,0,18,0,10,3,18,18,85.7,16.9,3,16.7,0.15,0.64,34,8,90.0,Near target
 White Allegra,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,20,18,0,18,0,10,3,10,10,149.1,61.6,3,30.0,0.26,1.15,34,0,90.0,On target
-Vorias,All onboard,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,14,1,14,1,11,6,18,14,153.1,50.7,6,33.3,0.68,2.97,158,7,77.8,On target
-Vorias,Registered,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,14,1,14,1,11,6,14,13,196.5,76.0,6,42.9,0.88,3.82,158,3,77.8,On target
-Vorias,Engaged,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,14,1,14,1,11,6,14,14,196.8,76.0,6,42.9,0.88,3.82,158,3,77.8,On target
-Vorias,Active,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,14,1,14,1,11,6,11,11,248.0,162.3,6,54.5,1.12,4.86,158,0,77.8,On target
+Vorias,All onboard,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,19,15,2,14,1,11,6,19,14,145.0,50.7,6,31.6,0.65,2.81,158,8,78.9,On target
+Vorias,Registered,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,19,15,2,14,1,11,6,15,13,183.4,67.6,6,40.0,0.82,3.56,158,4,78.9,On target
+Vorias,Engaged,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,19,15,2,14,1,11,6,14,14,196.8,76.0,6,42.9,0.88,3.82,158,3,78.9,On target
+Vorias,Active,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,19,15,2,14,1,11,6,11,11,248.0,162.3,6,54.5,1.12,4.86,158,0,78.9,On target
 Venture Dream,All onboard,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,11,5,6,0,1,1,17,6,9.4,0.0,1,5.9,0.03,0.14,7,16,64.7,Low activity
 Venture Dream,Registered,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,11,5,6,0,1,1,11,6,14.5,0.0,1,9.1,0.05,0.22,7,10,64.7,Low activity
 Venture Dream,Engaged,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,11,5,6,0,1,1,6,6,26.5,3.2,1,16.7,0.09,0.39,7,5,64.7,Low activity
 Venture Dream,Active,Columbus Shipmanagement Inc. Manila,Bulk Carrier,17,11,5,6,0,1,1,1,1,142.0,142.0,1,100.0,0.54,2.37,7,0,64.7,On target
-UOG Tinos,All onboard,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,28,15,5,15,5,4,4,28,15,274.0,0.9,4,14.3,0.99,4.3,356,24,53.6,On target
-UOG Tinos,Registered,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,28,15,5,15,5,4,4,15,10,510.7,11.1,4,26.7,1.85,8.03,356,11,53.6,On target
-UOG Tinos,Engaged,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,28,15,5,15,5,4,4,15,15,511.6,11.1,4,26.7,1.85,8.03,356,11,53.6,On target
-UOG Tinos,Active,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,28,15,5,15,5,4,4,4,4,1897.8,1178.6,4,100.0,6.92,30.1,356,0,53.6,On target
-UOG Korthi,All onboard,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,11,0,15,4,3,3,23,15,193.1,1.7,3,13.0,0.88,3.82,260,20,47.8,On target
-UOG Korthi,Registered,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,11,0,15,4,3,3,11,11,402.3,4.6,3,27.3,1.84,7.99,260,8,47.8,On target
-UOG Korthi,Engaged,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,11,0,15,4,3,3,15,15,296.0,3.8,3,20.0,1.35,5.86,260,12,47.8,On target
-UOG Korthi,Active,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,11,0,15,4,3,3,3,3,1465.5,1606.4,3,100.0,6.74,29.31,260,0,47.8,On target
+UOG Tinos,All onboard,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,27,14,4,15,5,4,4,27,15,284.2,0.9,4,14.8,1.03,4.46,356,23,51.9,On target
+UOG Tinos,Registered,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,27,14,4,15,5,4,4,14,10,547.2,13.6,4,28.6,1.98,8.6,356,10,51.9,On target
+UOG Tinos,Engaged,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,27,14,4,15,5,4,4,15,15,511.6,11.1,4,26.7,1.85,8.03,356,11,51.9,On target
+UOG Tinos,Active,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,27,14,4,15,5,4,4,4,4,1897.8,1178.6,4,100.0,6.92,30.1,356,0,51.9,On target
+UOG Korthi,All onboard,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,15,0,18,3,4,3,23,18,201.2,4.3,3,13.0,0.75,3.25,221,19,65.2,On target
+UOG Korthi,Registered,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,15,0,18,3,4,3,15,15,307.9,8.6,3,20.0,1.15,4.98,221,11,65.2,On target
+UOG Korthi,Engaged,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,15,0,18,3,4,3,18,18,257.1,5.8,3,16.7,0.95,4.15,221,14,65.2,On target
+UOG Korthi,Active,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,23,15,0,18,3,4,3,4,4,1128.7,1310.5,3,75.0,4.3,18.69,221,0,65.2,On target
 UOG Galini,All onboard,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,21,10,0,15,5,5,4,21,15,152.3,4.0,4,19.0,0.67,2.93,182,16,47.6,On target
 UOG Galini,Registered,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,21,10,0,15,5,5,4,10,10,317.4,18.8,4,40.0,1.42,6.16,182,5,47.6,On target
 UOG Galini,Engaged,General Ship Management Pte. Ltd.,Chemical/Oil Tanker,21,10,0,15,5,5,4,15,15,213.2,11.2,4,26.7,0.94,4.1,182,10,47.6,On target
@@ -1891,10 +1891,10 @@ Maersk Ferrato,All onboard,Synergy Pacific Private Limited,Container,22,10,1,11,
 Maersk Ferrato,Registered,Synergy Pacific Private Limited,Container,22,10,1,11,2,1,1,10,9,30.5,3.4,1,10.0,0.12,0.51,15,9,45.5,Low activity
 Maersk Ferrato,Engaged,Synergy Pacific Private Limited,Container,22,10,1,11,2,1,1,11,11,27.9,3.3,1,9.1,0.11,0.46,15,10,45.5,Low activity
 Maersk Ferrato,Active,Synergy Pacific Private Limited,Container,22,10,1,11,2,1,1,1,1,253.6,253.6,1,100.0,1.17,5.07,15,0,45.5,On target
-Capricorn Confidence,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,18,11,3,9,1,5,2,18,9,96.2,0.9,2,11.1,0.42,1.84,98,13,61.1,Near target
-Capricorn Confidence,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,18,11,3,9,1,5,2,11,8,157.0,7.2,2,18.2,0.69,3.01,98,6,61.1,On target
-Capricorn Confidence,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,18,11,3,9,1,5,2,9,9,192.4,84.5,2,22.2,0.85,3.68,98,4,61.1,On target
-Capricorn Confidence,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,18,11,3,9,1,5,2,5,5,342.5,89.0,2,40.0,1.52,6.63,98,0,61.1,On target
+Capricorn Confidence,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,11,3,9,1,5,2,19,9,91.1,0.0,2,10.5,0.4,1.74,98,14,57.9,Near target
+Capricorn Confidence,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,11,3,9,1,5,2,11,8,157.0,7.2,2,18.2,0.69,3.01,98,6,57.9,On target
+Capricorn Confidence,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,11,3,9,1,5,2,9,9,192.4,84.5,2,22.2,0.85,3.68,98,4,57.9,On target
+Capricorn Confidence,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,19,11,3,9,1,5,2,5,5,342.5,89.0,2,40.0,1.52,6.63,98,0,57.9,On target
 Dream Team,All onboard,Synergy Marine (Singapore) pre ltd,Bulk Carrier,20,3,1,2,0,2,2,20,2,31.4,0.0,2,10.0,0.08,0.34,20,18,15.0,Low activity
 Dream Team,Registered,Synergy Marine (Singapore) pre ltd,Bulk Carrier,20,3,1,2,0,2,2,3,2,209.1,199.3,2,66.7,0.52,2.25,20,1,15.0,On target
 Dream Team,Engaged,Synergy Marine (Singapore) pre ltd,Bulk Carrier,20,3,1,2,0,2,2,2,2,313.6,313.6,2,100.0,0.78,3.38,20,0,15.0,On target
@@ -1987,18 +1987,18 @@ Navigr8 Venus,All onboard,P.T Synergy Marine Indonesia,Bulk Carrier,0,0,0,0,0,0,
 Navigr8 Venus,Registered,P.T Synergy Marine Indonesia,Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Navigr8 Venus,Engaged,P.T Synergy Marine Indonesia,Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
 Navigr8 Venus,Active,P.T Synergy Marine Indonesia,Bulk Carrier,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Genco Volunteer,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,20,12,6,7,1,2,0,20,7,10.2,0.0,0,0.0,0.02,0.07,4,18,60.0,Low activity
-Genco Volunteer,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,20,12,6,7,1,2,0,12,6,15.3,2.1,0,0.0,0.03,0.11,4,10,60.0,Low activity
-Genco Volunteer,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,20,12,6,7,1,2,0,7,7,29.2,16.9,0,0.0,0.04,0.19,4,5,60.0,Low activity
-Genco Volunteer,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,20,12,6,7,1,2,0,2,2,36.2,36.2,0,0.0,0.16,0.68,4,0,60.0,Low activity
-Oris Michelle,All onboard,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,15,2,13,0,1,0,18,13,17.5,10.2,0,0.0,0.02,0.09,5,17,83.3,Low activity
-Oris Michelle,Registered,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,15,2,13,0,1,0,15,13,21.0,12.3,0,0.0,0.03,0.11,5,14,83.3,Low activity
-Oris Michelle,Engaged,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,15,2,13,0,1,0,13,13,24.3,12.5,0,0.0,0.03,0.13,5,12,83.3,Low activity
-Oris Michelle,Active,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,18,15,2,13,0,1,0,1,1,84.5,84.5,0,0.0,0.39,1.69,5,0,83.3,Near target
-JANA 501,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,16,2,14,0,6,4,23,14,75.4,1.2,4,17.4,0.11,0.49,33,17,69.6,Near target
-JANA 501,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,16,2,14,0,6,4,16,14,108.4,1.6,4,25.0,0.16,0.7,33,10,69.6,On target
-JANA 501,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,16,2,14,0,6,4,14,14,123.8,1.8,4,28.6,0.18,0.8,33,8,69.6,On target
-JANA 501,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,23,16,2,14,0,6,4,6,6,287.1,136.9,4,66.7,0.43,1.86,33,0,69.6,On target
+Genco Volunteer,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,19,12,6,7,1,2,0,19,7,10.8,0.0,0,0.0,0.02,0.07,4,17,63.2,Low activity
+Genco Volunteer,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,19,12,6,7,1,2,0,12,6,15.3,2.1,0,0.0,0.03,0.11,4,10,63.2,Low activity
+Genco Volunteer,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,19,12,6,7,1,2,0,7,7,29.2,16.9,0,0.0,0.04,0.19,4,5,63.2,Low activity
+Genco Volunteer,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,19,12,6,7,1,2,0,2,2,36.2,36.2,0,0.0,0.16,0.68,4,0,63.2,Low activity
+Oris Michelle,All onboard,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,21,15,2,13,0,1,0,21,13,15.0,9.1,0,0.0,0.02,0.08,5,20,71.4,Low activity
+Oris Michelle,Registered,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,21,15,2,13,0,1,0,15,13,21.0,12.3,0,0.0,0.03,0.11,5,14,71.4,Low activity
+Oris Michelle,Engaged,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,21,15,2,13,0,1,0,13,13,24.3,12.5,0,0.0,0.03,0.13,5,12,71.4,Low activity
+Oris Michelle,Active,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,21,15,2,13,0,1,0,1,1,84.5,84.5,0,0.0,0.39,1.69,5,0,71.4,Near target
+JANA 501,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,32,16,2,14,0,6,4,32,14,54.2,0.0,4,12.5,0.08,0.35,33,26,50.0,Below target
+JANA 501,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,32,16,2,14,0,6,4,16,14,108.4,1.6,4,25.0,0.16,0.7,33,10,50.0,On target
+JANA 501,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,32,16,2,14,0,6,4,14,14,123.8,1.8,4,28.6,0.18,0.8,33,8,50.0,On target
+JANA 501,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,32,16,2,14,0,6,4,6,6,287.1,136.9,4,66.7,0.43,1.86,33,0,50.0,On target
 Nord Vanguard,All onboard,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,22,17,0,20,3,1,0,22,20,14.5,7.0,0,0.0,0.02,0.08,5,21,77.3,Low activity
 Nord Vanguard,Registered,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,22,17,0,20,3,1,0,17,17,18.4,13.1,0,0.0,0.02,0.1,5,16,77.3,Low activity
 Nord Vanguard,Engaged,Synergy Marine Copenhagen AS,Chemical/Oil Tanker,22,17,0,20,3,1,0,20,20,15.9,8.0,0,0.0,0.02,0.08,5,19,77.3,Low activity
@@ -2019,10 +2019,10 @@ Nord Durban,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11
 Nord Durban,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,7,5,11,9,940.3,54.4,5,45.5,1.13,4.92,160,4,55.0,On target
 Nord Durban,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,7,5,11,11,941.2,54.4,5,45.5,1.13,4.92,160,4,55.0,On target
 Nord Durban,Active,Synergy Maritime Private Limited,Bulk Carrier,20,11,2,11,2,7,5,7,7,1476.5,219.8,5,71.4,1.78,7.73,160,0,55.0,On target
-White Cliffs,All onboard,Synergy Pacific Private Limited,Gas Carrier,26,22,2,21,1,8,4,26,21,68.7,16.9,4,15.4,0.13,0.55,42,18,84.6,Below target
-White Cliffs,Registered,Synergy Pacific Private Limited,Gas Carrier,26,22,2,21,1,8,4,22,20,81.1,24.2,4,18.2,0.15,0.65,42,14,84.6,Near target
-White Cliffs,Engaged,Synergy Pacific Private Limited,Gas Carrier,26,22,2,21,1,8,4,21,21,85.0,29.7,4,19.0,0.16,0.68,42,13,84.6,Near target
-White Cliffs,Active,Synergy Pacific Private Limited,Gas Carrier,26,22,2,21,1,8,4,8,8,192.7,103.0,4,50.0,0.41,1.78,42,0,84.6,On target
+White Cliffs,All onboard,Synergy Pacific Private Limited,Gas Carrier,25,21,2,20,1,7,5,25,20,102.5,12.4,5,20.0,0.28,1.2,89,18,84.0,On target
+White Cliffs,Registered,Synergy Pacific Private Limited,Gas Carrier,25,21,2,20,1,7,5,21,19,122.0,30.9,5,23.8,0.33,1.43,89,14,84.0,On target
+White Cliffs,Engaged,Synergy Pacific Private Limited,Gas Carrier,25,21,2,20,1,7,5,20,20,128.1,31.6,5,25.0,0.35,1.5,89,13,84.0,On target
+White Cliffs,Active,Synergy Pacific Private Limited,Gas Carrier,25,21,2,20,1,7,5,7,7,333.8,135.3,5,71.4,0.99,4.3,89,0,84.0,On target
 Bow Fortitude,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,21,9,23,21,147.2,84.5,9,39.1,0.4,1.74,118,2,95.7,On target
 Bow Fortitude,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,21,9,22,21,153.9,84.5,9,40.9,0.42,1.81,118,1,95.7,On target
 Bow Fortitude,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,22,1,21,0,21,9,21,21,161.3,84.5,9,42.9,0.44,1.9,118,0,95.7,On target
@@ -2055,10 +2055,10 @@ Ruby Indah,All onboard,P.T Synergy Marine Indonesia,Bulk Carrier,25,0,0,0,0,0,0,
 Ruby Indah,Registered,P.T Synergy Marine Indonesia,Bulk Carrier,25,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Ruby Indah,Engaged,P.T Synergy Marine Indonesia,Bulk Carrier,25,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
 Ruby Indah,Active,P.T Synergy Marine Indonesia,Bulk Carrier,25,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
-Oceanus 1,All onboard,Taiwan Synergy Marine Co. Ltd.,Cable Layer,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Oceanus 1,Registered,Taiwan Synergy Marine Co. Ltd.,Cable Layer,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Oceanus 1,Engaged,Taiwan Synergy Marine Co. Ltd.,Cable Layer,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
-Oceanus 1,Active,Taiwan Synergy Marine Co. Ltd.,Cable Layer,0,0,0,0,0,0,0,0,0,,,0,,,,0,0,,No assessable crew
+Oceanus 1,All onboard,Taiwan Synergy Marine Co. Ltd.,Cable Layer,21,5,5,0,0,0,0,21,0,0.0,0.0,0,0.0,0.0,0.0,0,21,23.8,No assessable crew
+Oceanus 1,Registered,Taiwan Synergy Marine Co. Ltd.,Cable Layer,21,5,5,0,0,0,0,5,0,0.0,0.0,0,0.0,0.0,0.0,0,5,23.8,No assessable crew
+Oceanus 1,Engaged,Taiwan Synergy Marine Co. Ltd.,Cable Layer,21,5,5,0,0,0,0,0,0,,,0,,,,0,0,23.8,No assessable crew
+Oceanus 1,Active,Taiwan Synergy Marine Co. Ltd.,Cable Layer,21,5,5,0,0,0,0,0,0,,,0,,,,0,0,23.8,No assessable crew
 Estonia Prosperity,All onboard,Synergy Denmark A/S,Oil Tanker,22,5,1,6,2,0,0,22,6,1.0,0.0,0,0.0,0.0,0.0,0,22,22.7,Low activity
 Estonia Prosperity,Registered,Synergy Denmark A/S,Oil Tanker,22,5,1,6,2,0,0,5,4,3.8,0.9,0,0.0,0.0,0.0,0,5,22.7,Low activity
 Estonia Prosperity,Engaged,Synergy Denmark A/S,Oil Tanker,22,5,1,6,2,0,0,6,6,3.7,1.6,0,0.0,0.0,0.0,0,6,22.7,Low activity
@@ -2147,18 +2147,18 @@ CL Loudi,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,2,17,0,4,1,2
 CL Loudi,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,2,17,0,4,1,19,17,213.3,5.2,1,5.3,0.05,0.21,12,15,95.0,On target
 CL Loudi,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,2,17,0,4,1,17,17,238.4,5.4,1,5.9,0.05,0.24,12,13,95.0,On target
 CL Loudi,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,19,2,17,0,4,1,4,4,980.8,50.7,1,25.0,0.23,1.01,12,0,95.0,On target
-CL Luzhou,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,17,5,13,1,2,0,21,13,14.0,0.8,0,0.0,0.02,0.1,6,19,81.0,Low activity
-CL Luzhou,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,17,5,13,1,2,0,17,12,17.3,2.4,0,0.0,0.03,0.12,6,15,81.0,Low activity
-CL Luzhou,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,17,5,13,1,2,0,13,13,22.6,8.5,0,0.0,0.04,0.16,6,11,81.0,Low activity
-CL Luzhou,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,21,17,5,13,1,2,0,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0,81.0,Below target
+CL Luzhou,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,16,4,13,1,2,0,20,13,14.7,0.9,0,0.0,0.02,0.1,6,18,80.0,Low activity
+CL Luzhou,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,16,4,13,1,2,0,16,12,18.3,5.1,0,0.0,0.03,0.13,6,14,80.0,Low activity
+CL Luzhou,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,16,4,13,1,2,0,13,13,22.6,8.5,0,0.0,0.04,0.16,6,11,80.0,Low activity
+CL Luzhou,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,16,4,13,1,2,0,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0,80.0,Below target
 CL Yichun,All onboard,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,3,0,3,0,0,0,20,3,4.2,0.0,0,0.0,0.0,0.0,0,20,15.0,Low activity
 CL Yichun,Registered,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,3,0,3,0,0,0,3,3,27.9,1.6,0,0.0,0.0,0.0,0,3,15.0,Low activity
 CL Yichun,Engaged,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,3,0,3,0,0,0,3,3,27.9,1.6,0,0.0,0.0,0.0,0,3,15.0,Low activity
 CL Yichun,Active,Synergy Marine Bulk Pte Ltd,Bulk Carrier,20,3,0,3,0,0,0,0,0,,,0,,,,0,0,15.0,No assessable crew
-Tsurugi Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,17,4,13,0,1,1,21,13,9.7,0.9,1,4.8,0.03,0.11,7,20,81.0,Low activity
-Tsurugi Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,17,4,13,0,1,1,17,13,12.0,0.9,1,5.9,0.03,0.14,7,16,81.0,Low activity
-Tsurugi Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,17,4,13,0,1,1,13,13,15.7,3.1,1,7.7,0.04,0.18,7,12,81.0,Low activity
-Tsurugi Galaxy,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,17,4,13,0,1,1,1,1,118.4,118.4,1,100.0,0.54,2.37,7,0,81.0,On target
+Tsurugi Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,20,16,4,12,0,1,1,20,12,10.0,0.9,1,5.0,0.03,0.12,7,19,80.0,Low activity
+Tsurugi Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,20,16,4,12,0,1,1,16,12,12.5,0.9,1,6.2,0.03,0.15,7,15,80.0,Low activity
+Tsurugi Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,20,16,4,12,0,1,1,12,12,16.7,3.6,1,8.3,0.05,0.2,7,11,80.0,Low activity
+Tsurugi Galaxy,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,20,16,4,12,0,1,1,1,1,118.4,118.4,1,100.0,0.54,2.37,7,0,80.0,On target
 Courage,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,18,1,17,0,4,1,22,17,24.7,2.0,1,4.5,0.08,0.35,23,18,81.8,Low activity
 Courage,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,18,1,17,0,4,1,18,17,30.2,6.2,1,5.6,0.1,0.43,23,14,81.8,Low activity
 Courage,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,18,1,17,0,4,1,17,17,32.0,8.6,1,5.9,0.11,0.46,23,13,81.8,Low activity
@@ -2239,10 +2239,10 @@ Malaysia Prosperity,All onboard,Synergy Denmark A/S,Oil Tanker,23,7,0,7,0,4,2,23
 Malaysia Prosperity,Registered,Synergy Denmark A/S,Oil Tanker,23,7,0,7,0,4,2,7,7,247.1,16.9,2,28.6,0.68,2.95,61,3,30.4,On target
 Malaysia Prosperity,Engaged,Synergy Denmark A/S,Oil Tanker,23,7,0,7,0,4,2,7,7,247.1,16.9,2,28.6,0.68,2.95,61,3,30.4,On target
 Malaysia Prosperity,Active,Synergy Denmark A/S,Oil Tanker,23,7,0,7,0,4,2,4,4,428.2,335.6,2,50.0,1.19,5.16,61,0,30.4,On target
-Nord Oslo,All onboard,Synergy Maritime Private Limited,Bulk Carrier,18,6,0,7,1,2,0,18,7,12.1,0.0,0,0.0,0.03,0.11,6,16,33.3,Low activity
-Nord Oslo,Registered,Synergy Maritime Private Limited,Bulk Carrier,18,6,0,7,1,2,0,6,6,33.6,23.3,0,0.0,0.08,0.34,6,4,33.3,Low activity
-Nord Oslo,Engaged,Synergy Maritime Private Limited,Bulk Carrier,18,6,0,7,1,2,0,7,7,31.1,16.1,0,0.0,0.07,0.29,6,5,33.3,Low activity
-Nord Oslo,Active,Synergy Maritime Private Limited,Bulk Carrier,18,6,0,7,1,2,0,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0,33.3,Below target
+Nord Oslo,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,10,4,7,1,1,0,20,7,7.6,0.0,0,0.0,0.01,0.03,2,19,50.0,Low activity
+Nord Oslo,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,10,4,7,1,1,0,10,6,13.6,1.1,0,0.0,0.02,0.07,2,9,50.0,Low activity
+Nord Oslo,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,10,4,7,1,1,0,7,7,21.7,12.8,0,0.0,0.02,0.1,2,6,50.0,Low activity
+Nord Oslo,Active,Synergy Maritime Private Limited,Bulk Carrier,20,10,4,7,1,1,0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0,50.0,Low activity
 Nord Stockholm,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,13,1,13,1,0,0,20,13,15.1,3.4,0,0.0,0.0,0.0,0,20,65.0,Low activity
 Nord Stockholm,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,13,1,13,1,0,0,13,12,21.9,8.3,0,0.0,0.0,0.0,0,13,65.0,Low activity
 Nord Stockholm,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,13,1,13,1,0,0,13,13,23.2,14.7,0,0.0,0.0,0.0,0,13,65.0,Low activity
@@ -2347,10 +2347,10 @@ Genco Augustus,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,1
 Genco Augustus,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,13,3,14,4,5,2,13,10,112.2,13.2,2,15.4,0.34,1.46,56,8,54.2,On target
 Genco Augustus,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,13,3,14,4,5,2,14,14,106.3,15.0,2,14.3,0.31,1.35,56,9,54.2,On target
 Genco Augustus,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,13,3,14,4,5,2,5,5,281.7,67.6,2,40.0,0.87,3.79,56,0,54.2,On target
-Genco Columbia,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,11,0,18,7,2,1,25,18,77.7,5.5,1,4.0,0.3,1.29,95,23,44.0,Near target
-Genco Columbia,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,11,0,18,7,2,1,11,11,172.5,33.1,1,9.1,0.67,2.92,95,9,44.0,On target
-Genco Columbia,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,11,0,18,7,2,1,18,18,107.9,8.1,1,5.6,0.41,1.78,95,16,44.0,On target
-Genco Columbia,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,11,0,18,7,2,1,2,2,824.5,824.5,1,50.0,3.69,16.06,95,0,44.0,On target
+Genco Columbia,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,11,0,17,6,2,1,24,17,80.5,4.8,1,4.2,0.31,1.34,95,22,45.8,Near target
+Genco Columbia,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,11,0,17,6,2,1,11,11,172.5,33.1,1,9.1,0.67,2.92,95,9,45.8,On target
+Genco Columbia,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,11,0,17,6,2,1,17,17,113.6,6.6,1,5.9,0.43,1.89,95,15,45.8,On target
+Genco Columbia,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,24,11,0,17,6,2,1,2,2,824.5,824.5,1,50.0,3.69,16.06,95,0,45.8,On target
 Genco Constantine,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,17,1,19,3,3,2,25,19,22.1,4.1,2,8.0,0.07,0.31,23,22,68.0,Low activity
 Genco Constantine,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,17,1,19,3,3,2,17,16,30.8,6.0,2,11.8,0.11,0.46,23,14,68.0,Low activity
 Genco Constantine,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,25,17,1,19,3,3,2,19,19,29.0,9.1,2,10.5,0.09,0.41,23,16,68.0,Low activity
@@ -2383,10 +2383,10 @@ Genco Magic,All onboard,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,23,12,0
 Genco Magic,Registered,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,23,12,0,17,5,3,3,12,12,137.2,9.2,3,25.0,0.56,2.42,86,9,52.2,On target
 Genco Magic,Engaged,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,23,12,0,17,5,3,3,17,17,97.5,5.8,3,17.6,0.39,1.71,86,14,52.2,Near target
 Genco Magic,Active,Genco-Synergy Bulk Carriers Pvt Ltd,Bulk Carrier,23,12,0,17,5,3,3,3,3,484.8,558.0,3,100.0,2.23,9.69,86,0,52.2,On target
-Lampard,All onboard,Synergy Marine (Singapore) pre ltd,Bulk Carrier,17,15,0,16,1,2,0,17,16,15.8,6.0,0,0.0,0.01,0.06,3,15,88.2,Low activity
-Lampard,Registered,Synergy Marine (Singapore) pre ltd,Bulk Carrier,17,15,0,16,1,2,0,15,15,17.7,6.9,0,0.0,0.02,0.07,3,13,88.2,Low activity
-Lampard,Engaged,Synergy Marine (Singapore) pre ltd,Bulk Carrier,17,15,0,16,1,2,0,16,16,16.7,6.5,0,0.0,0.01,0.06,3,14,88.2,Low activity
-Lampard,Active,Synergy Marine (Singapore) pre ltd,Bulk Carrier,17,15,0,16,1,2,0,2,2,25.3,25.3,0,0.0,0.12,0.51,3,0,88.2,Low activity
+Lampard,All onboard,Synergy Marine (Singapore) pre ltd,Bulk Carrier,16,14,0,15,1,2,0,16,15,14.8,4.8,0,0.0,0.01,0.06,3,14,87.5,Low activity
+Lampard,Registered,Synergy Marine (Singapore) pre ltd,Bulk Carrier,16,14,0,15,1,2,0,14,14,16.7,6.5,0,0.0,0.02,0.07,3,12,87.5,Low activity
+Lampard,Engaged,Synergy Marine (Singapore) pre ltd,Bulk Carrier,16,14,0,15,1,2,0,15,15,15.8,6.0,0,0.0,0.02,0.07,3,13,87.5,Low activity
+Lampard,Active,Synergy Marine (Singapore) pre ltd,Bulk Carrier,16,14,0,15,1,2,0,2,2,25.3,25.3,0,0.0,0.12,0.51,3,0,87.5,Low activity
 Maersk El Alto,All onboard,Synergy Pacific Private Limited,Container,23,17,1,16,0,10,1,23,16,31.8,16.9,1,4.3,0.08,0.37,25,13,73.9,Low activity
 Maersk El Alto,Registered,Synergy Pacific Private Limited,Container,23,17,1,16,0,10,1,17,16,43.0,33.8,1,5.9,0.11,0.5,25,7,73.9,Low activity
 Maersk El Alto,Engaged,Synergy Pacific Private Limited,Container,23,17,1,16,0,10,1,16,16,45.7,33.8,1,6.2,0.12,0.53,25,6,73.9,Low activity
@@ -2403,10 +2403,10 @@ Orchid Madeira,All onboard,Synergy Navis marine Private Limited,Chemical/Oil Tan
 Orchid Madeira,Registered,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,20,3,17,0,7,4,20,17,60.1,8.2,4,20.0,0.26,1.12,66,13,90.9,Below target
 Orchid Madeira,Engaged,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,20,3,17,0,7,4,17,17,70.7,14.9,4,23.5,0.3,1.31,66,10,90.9,Below target
 Orchid Madeira,Active,Synergy Navis marine Private Limited,Chemical/Oil Tanker,22,20,3,17,0,7,4,7,7,161.6,101.5,4,57.1,0.73,3.19,66,0,90.9,On target
-Precious Adelaide,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,14,1,14,1,2,1,21,14,27.4,1.2,1,4.8,0.04,0.19,12,19,66.7,Low activity
-Precious Adelaide,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,14,1,14,1,2,1,14,13,41.0,15.4,1,7.1,0.07,0.29,12,12,66.7,Low activity
-Precious Adelaide,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,14,1,14,1,2,1,14,14,41.1,15.4,1,7.1,0.07,0.29,12,12,66.7,Low activity
-Precious Adelaide,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,21,14,1,14,1,2,1,2,2,115.0,115.0,1,50.0,0.47,2.03,12,0,66.7,On target
+Precious Adelaide,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,16,2,15,1,3,1,22,15,29.6,1.4,1,4.5,0.05,0.2,13,19,72.7,Low activity
+Precious Adelaide,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,16,2,15,1,3,1,16,14,40.7,15.4,1,6.2,0.06,0.27,13,13,72.7,Low activity
+Precious Adelaide,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,16,2,15,1,3,1,15,15,43.5,23.4,1,6.7,0.07,0.29,13,12,72.7,Low activity
+Precious Adelaide,Active,Synergy Pacific Private Limited,Chemical/Oil Tanker,22,16,2,15,1,3,1,3,3,102.4,77.4,1,33.3,0.34,1.47,13,0,72.7,On target
 Sakizaya Champion,All onboard,Synergy Maritime Private Limited,Bulk Carrier,20,13,0,13,0,1,0,20,13,7.4,1.4,0,0.0,0.01,0.03,2,19,65.0,Low activity
 Sakizaya Champion,Registered,Synergy Maritime Private Limited,Bulk Carrier,20,13,0,13,0,1,0,13,13,11.4,10.6,0,0.0,0.01,0.05,2,12,65.0,Low activity
 Sakizaya Champion,Engaged,Synergy Maritime Private Limited,Bulk Carrier,20,13,0,13,0,1,0,13,13,11.4,10.6,0,0.0,0.01,0.05,2,12,65.0,Low activity
@@ -2579,10 +2579,10 @@ JANA 511,All onboard,Synergy Ship Arabia Inspection Company LLC,Self-Propelled J
 JANA 511,Registered,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,15,10,1,9,0,8,8,10,9,322.3,299.8,8,80.0,0.33,1.42,42,2,66.7,On target
 JANA 511,Engaged,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,15,10,1,9,0,8,8,9,9,358.1,345.9,8,88.9,0.36,1.58,42,1,66.7,On target
 JANA 511,Active,Synergy Ship Arabia Inspection Company LLC,Self-Propelled Jack-Up Barge,15,10,1,9,0,8,8,8,8,402.9,363.2,8,100.0,0.41,1.78,42,0,66.7,On target
-Winsley,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,10,3,8,1,3,0,21,8,8.2,0.0,0,0.0,0.03,0.14,9,18,47.6,Low activity
-Winsley,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,10,3,8,1,3,0,10,7,17.1,4.7,0,0.0,0.07,0.3,9,7,47.6,Low activity
-Winsley,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,10,3,8,1,3,0,8,8,21.5,8.7,0,0.0,0.09,0.38,9,5,47.6,Low activity
-Winsley,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,10,3,8,1,3,0,3,3,50.7,67.6,0,0.0,0.23,1.01,9,0,47.6,Below target
+Winsley,All onboard,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,11,4,8,1,3,0,21,8,8.2,0.0,0,0.0,0.03,0.14,9,18,52.4,Low activity
+Winsley,Registered,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,11,4,8,1,3,0,11,7,15.6,1.7,0,0.0,0.06,0.28,9,8,52.4,Low activity
+Winsley,Engaged,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,11,4,8,1,3,0,8,8,21.5,8.7,0,0.0,0.09,0.38,9,5,52.4,Low activity
+Winsley,Active,Synergy Maritime Private Limited,Chemical/Oil Tanker,21,11,4,8,1,3,0,3,3,50.7,67.6,0,0.0,0.23,1.01,9,0,52.4,Below target
 Daisen Galaxy,All onboard,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,16,2,15,1,4,3,23,15,45.3,0.9,3,13.0,0.2,0.85,58,19,69.6,Low activity
 Daisen Galaxy,Registered,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,16,2,15,1,4,3,16,14,65.1,5.0,3,18.8,0.28,1.23,58,12,69.6,Below target
 Daisen Galaxy,Engaged,Synergy Pacific Private Limited,Chemical/Oil Tanker,23,16,2,15,1,4,3,15,15,69.5,5.1,3,20.0,0.3,1.31,58,11,69.6,Below target

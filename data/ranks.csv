@@ -1,79 +1,79 @@
 rank,doc,population,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
-Able Bodied Seaman,All DoCs,All onboard,1904,54.3,1904,1029,76.7,0.8,230,12.1,0.18,0.78,4384,1436
-Able Bodied Seaman,All DoCs,Registered,1904,54.3,1033,910,141.0,16.9,230,22.3,0.33,1.44,4384,566
-Able Bodied Seaman,All DoCs,Engaged,1904,54.3,1029,1029,142.0,16.9,230,22.4,0.33,1.44,4384,561
-Able Bodied Seaman,All DoCs,Active,1904,54.3,468,468,301.8,89.5,230,49.1,0.73,3.17,4384,0
-Bosun,All DoCs,All onboard,415,50.8,415,231,55.2,0.9,45,10.8,0.14,0.63,773,334
-Bosun,All DoCs,Registered,415,50.8,211,187,107.7,15.1,45,21.3,0.28,1.24,773,130
-Bosun,All DoCs,Engaged,415,50.8,231,231,99.2,12.5,45,19.5,0.26,1.13,773,150
-Bosun,All DoCs,Active,415,50.8,81,81,264.9,114.9,45,55.6,0.74,3.23,773,0
-Chief Cook,All DoCs,All onboard,607,52.2,607,328,57.8,1.2,57,9.4,0.15,0.63,1136,481
-Chief Cook,All DoCs,Registered,607,52.2,317,273,109.4,16.9,57,18.0,0.28,1.21,1136,192
-Chief Cook,All DoCs,Engaged,607,52.2,328,328,107.0,16.9,57,17.4,0.27,1.17,1136,202
-Chief Cook,All DoCs,Active,607,52.2,126,126,256.2,91.5,57,45.2,0.7,3.05,1136,0
-Chief Engineer,All DoCs,All onboard,622,61.7,622,380,123.9,2.7,121,19.5,0.41,1.8,3303,417
-Chief Engineer,All DoCs,Registered,622,61.7,384,354,200.3,33.8,121,31.5,0.67,2.91,3303,179
-Chief Engineer,All DoCs,Engaged,622,61.7,380,380,202.8,33.8,121,31.8,0.68,2.94,3303,175
-Chief Engineer,All DoCs,Active,622,61.7,205,205,365.3,138.4,121,59.0,1.25,5.45,3303,0
-Chief Officer,All DoCs,All onboard,618,73.1,618,419,99.7,5.3,117,18.9,0.3,1.31,2395,392
-Chief Officer,All DoCs,Registered,618,73.1,452,399,136.0,22.5,117,25.9,0.41,1.79,2395,226
-Chief Officer,All DoCs,Engaged,618,73.1,419,419,147.0,33.8,117,27.9,0.44,1.93,2395,193
-Chief Officer,All DoCs,Active,618,73.1,226,226,262.2,101.5,117,51.8,0.82,3.58,2395,0
-Crane Operator,All DoCs,All onboard,24,37.5,24,6,79.6,0.0,5,20.8,0.09,0.41,29,19
-Crane Operator,All DoCs,Registered,24,37.5,9,6,212.2,152.2,5,55.6,0.25,1.09,29,4
-Crane Operator,All DoCs,Engaged,24,37.5,6,6,318.2,260.5,5,83.3,0.38,1.63,29,1
-Crane Operator,All DoCs,Active,24,37.5,5,5,381.5,292.7,5,100.0,0.45,1.96,29,0
-Deck Cadet,All DoCs,All onboard,431,74.5,431,304,222.7,33.8,104,24.1,0.62,2.71,3453,269
-Deck Cadet,All DoCs,Registered,431,74.5,321,297,298.9,80.0,104,32.4,0.84,3.64,3453,159
-Deck Cadet,All DoCs,Engaged,431,74.5,304,304,315.7,81.6,104,34.2,0.88,3.84,3453,142
-Deck Cadet,All DoCs,Active,431,74.5,162,162,559.7,142.3,104,64.2,1.66,7.21,3453,0
+Able Bodied Seaman,All DoCs,All onboard,1912,54.2,1912,1029,77.0,0.8,231,12.1,0.18,0.79,4445,1445
+Able Bodied Seaman,All DoCs,Registered,1912,54.2,1037,910,141.6,16.9,231,22.3,0.33,1.45,4445,571
+Able Bodied Seaman,All DoCs,Engaged,1912,54.2,1029,1029,143.1,16.9,231,22.4,0.34,1.46,4445,562
+Able Bodied Seaman,All DoCs,Active,1912,54.2,467,467,305.0,92.2,231,49.5,0.74,3.22,4445,0
+Bosun,All DoCs,All onboard,415,51.1,415,232,55.3,0.9,45,10.8,0.14,0.63,773,334
+Bosun,All DoCs,Registered,415,51.1,212,188,107.3,15.3,45,21.2,0.28,1.23,773,131
+Bosun,All DoCs,Engaged,415,51.1,232,232,98.9,12.8,45,19.4,0.26,1.13,773,151
+Bosun,All DoCs,Active,415,51.1,81,81,264.9,114.9,45,55.6,0.74,3.23,773,0
+Chief Cook,All DoCs,All onboard,608,52.5,608,328,57.7,1.2,57,9.4,0.15,0.63,1136,482
+Chief Cook,All DoCs,Registered,608,52.5,319,274,108.7,16.9,57,17.9,0.28,1.2,1136,194
+Chief Cook,All DoCs,Engaged,608,52.5,328,328,107.0,16.9,57,17.4,0.27,1.17,1136,202
+Chief Cook,All DoCs,Active,608,52.5,126,126,256.2,91.5,57,45.2,0.7,3.05,1136,0
+Chief Engineer,All DoCs,All onboard,621,62.0,621,381,124.1,2.7,121,19.5,0.41,1.8,3303,416
+Chief Engineer,All DoCs,Registered,621,62.0,385,355,199.8,33.8,121,31.4,0.67,2.9,3303,180
+Chief Engineer,All DoCs,Engaged,621,62.0,381,381,202.3,33.8,121,31.8,0.67,2.93,3303,176
+Chief Engineer,All DoCs,Active,621,62.0,205,205,365.3,138.4,121,59.0,1.25,5.45,3303,0
+Chief Officer,All DoCs,All onboard,620,73.1,620,420,101.6,5.3,120,19.4,0.3,1.32,2422,390
+Chief Officer,All DoCs,Registered,620,73.1,453,400,138.8,25.0,120,26.5,0.42,1.81,2422,223
+Chief Officer,All DoCs,Engaged,620,73.1,420,420,150.0,33.8,120,28.6,0.45,1.95,2422,190
+Chief Officer,All DoCs,Active,620,73.1,230,230,263.8,101.5,120,52.2,0.82,3.56,2422,0
+Crane Operator,All DoCs,All onboard,25,36.0,25,6,76.4,0.0,5,20.0,0.09,0.39,29,20
+Crane Operator,All DoCs,Registered,25,36.0,9,6,212.2,152.2,5,55.6,0.25,1.09,29,4
+Crane Operator,All DoCs,Engaged,25,36.0,6,6,318.2,260.5,5,83.3,0.38,1.63,29,1
+Crane Operator,All DoCs,Active,25,36.0,5,5,381.5,292.7,5,100.0,0.45,1.96,29,0
+Deck Cadet,All DoCs,All onboard,431,74.9,431,305,222.9,33.8,105,24.4,0.62,2.71,3459,268
+Deck Cadet,All DoCs,Registered,431,74.9,323,299,297.4,80.0,105,32.5,0.83,3.62,3459,160
+Deck Cadet,All DoCs,Engaged,431,74.9,305,305,315.0,81.7,105,34.4,0.88,3.84,3459,142
+Deck Cadet,All DoCs,Active,431,74.9,163,163,556.9,142.0,105,64.4,1.65,7.18,3459,0
 Electrical Cadet,All DoCs,All onboard,34,94.1,34,29,146.6,50.7,6,17.6,0.4,1.75,176,22
-Electrical Cadet,All DoCs,Registered,34,94.1,32,29,155.8,50.7,6,18.8,0.43,1.86,176,20
+Electrical Cadet,All DoCs,Registered,34,94.1,32,29,155.7,50.7,6,18.8,0.43,1.86,176,20
 Electrical Cadet,All DoCs,Engaged,34,94.1,29,29,171.9,78.9,6,20.7,0.47,2.05,176,17
 Electrical Cadet,All DoCs,Active,34,94.1,12,12,364.9,98.5,6,50.0,1.14,4.96,176,0
-Electrical Officer,All DoCs,All onboard,224,64.3,224,143,84.5,1.9,38,17.0,0.24,1.04,686,155
-Electrical Officer,All DoCs,Registered,224,64.3,144,131,131.1,33.8,38,26.4,0.37,1.61,686,75
-Electrical Officer,All DoCs,Engaged,224,64.3,143,143,132.3,33.8,38,26.6,0.37,1.62,686,74
-Electrical Officer,All DoCs,Active,224,64.3,69,69,255.2,121.8,38,55.1,0.77,3.36,686,0
-Electro Technical Officer,All DoCs,All onboard,254,63.8,254,151,122.0,3.8,42,16.5,0.23,1.01,762,165
-Electro Technical Officer,All DoCs,Registered,254,63.8,162,140,190.8,33.5,42,25.9,0.37,1.59,762,73
-Electro Technical Officer,All DoCs,Engaged,254,63.8,151,151,205.1,33.8,42,27.8,0.39,1.71,762,62
-Electro Technical Officer,All DoCs,Active,254,63.8,89,89,336.8,87.6,42,47.2,0.67,2.9,762,0
+Electrical Officer,All DoCs,All onboard,219,63.9,219,138,86.3,1.9,38,17.4,0.24,1.06,686,150
+Electrical Officer,All DoCs,Registered,219,63.9,140,127,134.8,37.2,38,27.1,0.38,1.66,686,71
+Electrical Officer,All DoCs,Engaged,219,63.9,138,138,137.0,39.8,38,27.5,0.39,1.68,686,69
+Electrical Officer,All DoCs,Active,219,63.9,69,69,255.2,121.8,38,55.1,0.77,3.36,686,0
+Electro Technical Officer,All DoCs,All onboard,261,63.6,261,153,119.1,3.0,42,16.1,0.23,0.99,764,171
+Electro Technical Officer,All DoCs,Registered,261,63.6,166,142,186.9,33.5,42,25.3,0.36,1.56,764,76
+Electro Technical Officer,All DoCs,Engaged,261,63.6,153,153,203.3,33.8,42,27.5,0.39,1.69,764,63
+Electro Technical Officer,All DoCs,Active,261,63.6,90,90,333.4,87.4,42,46.7,0.66,2.87,764,0
 Electro Technical Rating,All DoCs,All onboard,3,66.7,3,2,112.7,33.8,1,33.3,0.13,0.56,5,1
 Electro Technical Rating,All DoCs,Registered,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
 Electro Technical Rating,All DoCs,Engaged,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
 Electro Technical Rating,All DoCs,Active,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
-Engine Cadet,All DoCs,All onboard,270,70.0,270,169,220.7,76.3,55,20.4,0.77,3.36,2680,192
-Engine Cadet,All DoCs,Registered,270,70.0,189,169,315.3,81.4,55,29.1,1.1,4.8,2680,111
-Engine Cadet,All DoCs,Engaged,270,70.0,169,169,352.6,83.3,55,32.5,1.23,5.36,2680,91
-Engine Cadet,All DoCs,Active,270,70.0,78,78,694.8,270.6,55,70.5,2.67,11.62,2680,0
-Fitter,All DoCs,All onboard,504,56.9,504,294,89.8,1.1,62,12.3,0.21,0.92,1377,383
-Fitter,All DoCs,Registered,504,56.9,287,250,156.7,16.2,62,21.6,0.37,1.62,1377,167
-Fitter,All DoCs,Engaged,504,56.9,294,294,154.0,16.2,62,21.1,0.36,1.58,1377,173
-Fitter,All DoCs,Active,504,56.9,121,121,357.8,101.5,62,51.2,0.89,3.85,1377,0
-Fourth Engineer,All DoCs,All onboard,449,67.7,449,282,76.4,1.8,49,10.9,0.24,1.03,1365,325
-Fourth Engineer,All DoCs,Registered,449,67.7,304,259,112.6,16.9,49,16.1,0.35,1.52,1365,180
-Fourth Engineer,All DoCs,Engaged,449,67.7,282,282,121.7,17.1,49,17.4,0.38,1.64,1365,158
-Fourth Engineer,All DoCs,Active,449,67.7,124,124,262.1,77.4,49,39.5,0.86,3.72,1365,0
+Engine Cadet,All DoCs,All onboard,267,70.0,267,168,223.2,76.4,55,20.6,0.78,3.39,2680,189
+Engine Cadet,All DoCs,Registered,267,70.0,187,168,318.6,81.4,55,29.4,1.11,4.85,2680,109
+Engine Cadet,All DoCs,Engaged,267,70.0,168,168,354.7,83.3,55,32.7,1.24,5.4,2680,90
+Engine Cadet,All DoCs,Active,267,70.0,78,78,694.8,270.6,55,70.5,2.67,11.62,2680,0
+Fitter,All DoCs,All onboard,502,57.4,502,292,89.4,1.1,61,12.2,0.21,0.91,1354,382
+Fitter,All DoCs,Registered,502,57.4,288,250,154.8,16.0,61,21.2,0.37,1.59,1354,169
+Fitter,All DoCs,Engaged,502,57.4,292,292,153.7,16.2,61,20.9,0.36,1.57,1354,172
+Fitter,All DoCs,Active,502,57.4,120,120,357.5,101.5,61,50.8,0.88,3.82,1354,0
+Fourth Engineer,All DoCs,All onboard,450,67.8,450,283,76.3,2.5,49,10.9,0.24,1.03,1365,326
+Fourth Engineer,All DoCs,Registered,450,67.8,305,260,112.2,16.9,49,16.1,0.35,1.51,1365,181
+Fourth Engineer,All DoCs,Engaged,450,67.8,283,283,121.3,16.9,49,17.3,0.38,1.63,1365,159
+Fourth Engineer,All DoCs,Active,450,67.8,124,124,262.1,77.4,49,39.5,0.86,3.72,1365,0
 Gas Engineer,All DoCs,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
-General Steward,All DoCs,All onboard,555,52.4,555,295,69.2,0.0,57,10.3,0.12,0.53,863,434
-General Steward,All DoCs,Registered,555,52.4,291,261,131.4,16.9,57,19.6,0.23,1.0,863,171
-General Steward,All DoCs,Engaged,555,52.4,295,295,130.3,16.9,57,19.3,0.23,0.99,863,174
-General Steward,All DoCs,Active,555,52.4,121,121,299.8,89.5,57,47.1,0.55,2.41,863,0
-H2S Technician,All DoCs,All onboard,10,40.0,10,3,466.1,0.0,2,20.0,0.54,2.33,69,7
-H2S Technician,All DoCs,Registered,10,40.0,4,3,1165.3,220.7,2,50.0,1.34,5.83,69,1
-H2S Technician,All DoCs,Engaged,10,40.0,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
-H2S Technician,All DoCs,Active,10,40.0,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
+General Steward,All DoCs,All onboard,553,52.8,553,294,69.5,0.0,57,10.3,0.12,0.53,863,432
+General Steward,All DoCs,Registered,553,52.8,292,261,131.0,16.9,57,19.5,0.23,1.0,863,172
+General Steward,All DoCs,Engaged,553,52.8,294,294,130.7,16.9,57,19.4,0.23,0.99,863,173
+General Steward,All DoCs,Active,553,52.8,121,121,299.8,89.5,57,47.1,0.55,2.41,863,0
+H2S Technician,All DoCs,All onboard,11,45.5,11,3,423.7,0.0,2,18.2,0.49,2.12,69,8
+H2S Technician,All DoCs,Registered,11,45.5,5,3,932.2,31.7,2,40.0,1.07,4.67,69,2
+H2S Technician,All DoCs,Engaged,11,45.5,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
+H2S Technician,All DoCs,Active,11,45.5,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
 Junior Fourth Engineer,All DoCs,All onboard,9,77.8,9,7,8.1,0.9,0,0.0,0.03,0.11,3,7
 Junior Fourth Engineer,All DoCs,Registered,9,77.8,7,5,8.0,0.0,0,0.0,0.03,0.14,3,5
 Junior Fourth Engineer,All DoCs,Engaged,9,77.8,7,7,10.4,5.3,0,0.0,0.03,0.14,3,5
 Junior Fourth Engineer,All DoCs,Active,9,77.8,2,2,25.3,25.3,0,0.0,0.12,0.51,3,0
 Junior Third Officer,All DoCs,All onboard,2,50.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
 Junior Third Officer,All DoCs,Registered,2,50.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
-Master,All DoCs,All onboard,625,74.2,625,441,132.9,9.8,149,23.8,0.41,1.77,3280,350
-Master,All DoCs,Registered,625,74.2,464,428,178.8,33.8,149,32.1,0.55,2.39,3280,190
-Master,All DoCs,Engaged,625,74.2,441,441,188.3,33.8,149,33.8,0.58,2.52,3280,166
-Master,All DoCs,Active,625,74.2,275,275,296.7,108.7,149,54.2,0.93,4.03,3280,0
+Master,All DoCs,All onboard,626,74.6,626,440,131.2,9.8,148,23.6,0.4,1.74,3227,351
+Master,All DoCs,Registered,626,74.6,467,428,175.8,33.8,148,31.7,0.54,2.34,3227,193
+Master,All DoCs,Engaged,626,74.6,440,440,186.7,33.8,148,33.6,0.57,2.48,3227,165
+Master,All DoCs,Active,626,74.6,275,275,293.5,108.7,148,53.8,0.91,3.97,3227,0
 Mechanic,All DoCs,All onboard,41,34.1,41,12,215.6,0.0,10,24.4,0.24,1.06,129,31
 Mechanic,All DoCs,Registered,41,34.1,14,12,631.3,317.1,10,71.4,0.72,3.12,129,4
 Mechanic,All DoCs,Engaged,41,34.1,12,12,736.5,390.5,10,83.3,0.84,3.64,129,2
@@ -81,42 +81,42 @@ Mechanic,All DoCs,Active,41,34.1,10,10,883.5,400.5,10,100.0,1.0,4.36,129,0
 Messman,All DoCs,All onboard,7,71.4,7,5,13.2,4.9,0,0.0,0.0,0.0,0,7
 Messman,All DoCs,Registered,7,71.4,5,5,18.4,17.7,0,0.0,0.0,0.0,0,5
 Messman,All DoCs,Engaged,7,71.4,5,5,18.4,17.7,0,0.0,0.0,0.0,0,5
-Motorman,All DoCs,All onboard,5,40.0,5,2,23.4,0.0,1,20.0,0.09,0.41,6,4
-Motorman,All DoCs,Registered,5,40.0,2,2,58.4,58.4,1,50.0,0.23,1.01,6,1
-Motorman,All DoCs,Engaged,5,40.0,2,2,58.4,58.4,1,50.0,0.23,1.01,6,1
-Motorman,All DoCs,Active,5,40.0,1,1,101.5,101.5,1,100.0,0.47,2.03,6,0
-Oiler,All DoCs,All onboard,1520,54.6,1520,836,84.2,1.0,171,11.2,0.23,1.0,4487,1150
-Oiler,All DoCs,Registered,1520,54.6,830,725,153.5,16.9,171,20.6,0.42,1.83,4487,461
-Oiler,All DoCs,Engaged,1520,54.6,836,836,153.1,16.9,171,20.5,0.42,1.82,4487,466
-Oiler,All DoCs,Active,1520,54.6,370,370,331.2,84.5,171,46.2,0.94,4.1,4487,0
-Ordinary Seaman,All DoCs,All onboard,909,61.3,909,543,112.7,0.9,116,12.8,0.24,1.04,2790,670
-Ordinary Seaman,All DoCs,Registered,909,61.3,557,485,183.5,12.3,116,20.8,0.39,1.69,2790,319
-Ordinary Seaman,All DoCs,Engaged,909,61.3,543,543,188.7,16.5,116,21.4,0.4,1.74,2790,304
-Ordinary Seaman,All DoCs,Active,909,61.3,239,239,418.3,87.0,116,48.5,0.91,3.95,2790,0
-Pumpman,All DoCs,All onboard,186,66.1,186,125,67.4,5.2,26,14.0,0.18,0.78,429,120
-Pumpman,All DoCs,Registered,186,66.1,123,111,101.4,16.9,26,21.1,0.27,1.18,429,57
-Pumpman,All DoCs,Engaged,186,66.1,125,125,100.3,16.9,26,20.8,0.27,1.16,429,59
-Pumpman,All DoCs,Active,186,66.1,66,66,184.6,51.6,26,39.4,0.51,2.2,429,0
+Motorman,All DoCs,All onboard,7,28.6,7,2,16.7,0.0,1,14.3,0.07,0.29,6,6
+Motorman,All DoCs,Registered,7,28.6,2,2,58.4,58.4,1,50.0,0.23,1.01,6,1
+Motorman,All DoCs,Engaged,7,28.6,2,2,58.4,58.4,1,50.0,0.23,1.01,6,1
+Motorman,All DoCs,Active,7,28.6,1,1,101.5,101.5,1,100.0,0.47,2.03,6,0
+Oiler,All DoCs,All onboard,1523,54.7,1523,836,84.0,1.0,171,11.2,0.23,1.0,4487,1153
+Oiler,All DoCs,Registered,1523,54.7,833,725,152.8,16.9,171,20.5,0.42,1.82,4487,464
+Oiler,All DoCs,Engaged,1523,54.7,836,836,153.0,16.9,171,20.5,0.42,1.82,4487,466
+Oiler,All DoCs,Active,1523,54.7,370,370,331.2,84.5,171,46.2,0.94,4.1,4487,0
+Ordinary Seaman,All DoCs,All onboard,912,61.3,912,544,112.3,0.9,116,12.7,0.24,1.03,2790,673
+Ordinary Seaman,All DoCs,Registered,912,61.3,559,486,182.8,11.4,116,20.8,0.39,1.69,2790,321
+Ordinary Seaman,All DoCs,Engaged,912,61.3,544,544,188.3,16.0,116,21.3,0.4,1.73,2790,305
+Ordinary Seaman,All DoCs,Active,912,61.3,239,239,418.3,87.0,116,48.5,0.91,3.95,2790,0
+Pumpman,All DoCs,All onboard,186,66.7,186,126,67.8,5.2,26,14.0,0.18,0.78,430,119
+Pumpman,All DoCs,Registered,186,66.7,124,112,101.2,16.9,26,21.0,0.27,1.17,430,57
+Pumpman,All DoCs,Engaged,186,66.7,126,126,100.1,16.9,26,20.6,0.27,1.15,430,59
+Pumpman,All DoCs,Active,186,66.7,67,67,183.0,52.5,26,38.8,0.5,2.17,430,0
 Radio Officer / Radio Operator,All DoCs,All onboard,9,33.3,9,3,449.4,0.0,2,22.2,0.54,2.33,62,6
 Radio Officer / Radio Operator,All DoCs,Registered,9,33.3,3,3,1348.1,1404.8,2,66.7,1.61,6.99,62,0
 Radio Officer / Radio Operator,All DoCs,Engaged,9,33.3,3,3,1348.1,1404.8,2,66.7,1.61,6.99,62,0
 Radio Officer / Radio Operator,All DoCs,Active,9,33.3,3,3,1348.1,1404.8,2,66.7,1.61,6.99,62,0
-Second Engineer,All DoCs,All onboard,614,67.1,614,380,90.3,2.6,99,16.1,0.28,1.22,2223,418
-Second Engineer,All DoCs,Registered,614,67.1,412,364,134.4,18.0,99,24.0,0.42,1.82,2223,216
-Second Engineer,All DoCs,Engaged,614,67.1,380,380,145.9,33.8,99,26.1,0.45,1.98,2223,184
-Second Engineer,All DoCs,Active,614,67.1,196,196,272.4,101.5,99,50.5,0.88,3.84,2223,0
-Second Officer,All DoCs,All onboard,619,76.9,619,463,108.0,12.5,137,22.1,0.29,1.27,2319,360
-Second Officer,All DoCs,Registered,619,76.9,476,436,140.2,27.8,137,28.8,0.38,1.65,2319,217
-Second Officer,All DoCs,Engaged,619,76.9,463,463,144.4,33.8,137,29.6,0.39,1.69,2319,204
-Second Officer,All DoCs,Active,619,76.9,259,259,249.5,101.5,137,52.9,0.7,3.03,2319,0
-Third Engineer,All DoCs,All onboard,631,70.8,631,413,83.8,2.6,94,14.9,0.28,1.21,2254,452
-Third Engineer,All DoCs,Registered,631,70.8,447,397,118.2,13.0,94,21.0,0.39,1.71,2254,268
-Third Engineer,All DoCs,Engaged,631,70.8,413,413,128.1,16.9,94,22.8,0.42,1.85,2254,234
-Third Engineer,All DoCs,Active,631,70.8,179,179,282.6,101.5,94,52.5,0.98,4.26,2254,0
-Third Officer,All DoCs,All onboard,660,75.6,660,467,115.9,5.5,121,18.3,0.29,1.27,2479,428
-Third Officer,All DoCs,Registered,660,75.6,499,446,153.1,16.9,121,24.2,0.39,1.68,2479,267
-Third Officer,All DoCs,Engaged,660,75.6,467,467,163.8,20.2,121,25.9,0.41,1.8,2479,235
-Third Officer,All DoCs,Active,660,75.6,232,232,318.6,101.5,121,52.2,0.83,3.61,2479,0
+Second Engineer,All DoCs,All onboard,618,67.0,618,382,91.9,2.6,101,16.3,0.29,1.26,2301,421
+Second Engineer,All DoCs,Registered,618,67.0,414,366,137.0,18.3,101,24.4,0.43,1.88,2301,217
+Second Engineer,All DoCs,Engaged,618,67.0,382,382,148.7,33.8,101,26.4,0.47,2.04,2301,185
+Second Engineer,All DoCs,Active,618,67.0,197,197,277.7,101.5,101,51.3,0.91,3.95,2301,0
+Second Officer,All DoCs,All onboard,622,77.2,622,464,106.6,12.4,136,21.9,0.29,1.24,2284,364
+Second Officer,All DoCs,Registered,622,77.2,480,438,137.9,25.8,136,28.3,0.37,1.61,2284,222
+Second Officer,All DoCs,Engaged,622,77.2,464,464,142.9,33.1,136,29.3,0.38,1.66,2284,206
+Second Officer,All DoCs,Active,622,77.2,258,258,248.1,101.5,136,52.7,0.69,2.99,2284,0
+Third Engineer,All DoCs,All onboard,629,70.9,629,412,92.8,2.6,95,15.1,0.28,1.23,2282,450
+Third Engineer,All DoCs,Registered,629,70.9,446,396,130.7,13.2,95,21.3,0.4,1.73,2282,267
+Third Engineer,All DoCs,Engaged,629,70.9,412,412,141.7,16.9,95,23.1,0.43,1.87,2282,233
+Third Engineer,All DoCs,Active,629,70.9,179,179,313.3,101.5,95,53.1,0.99,4.31,2282,0
+Third Officer,All DoCs,All onboard,657,75.8,657,468,116.3,5.5,120,18.3,0.29,1.27,2476,425
+Third Officer,All DoCs,Registered,657,75.8,498,447,153.3,16.9,120,24.1,0.39,1.68,2476,266
+Third Officer,All DoCs,Engaged,657,75.8,468,468,163.3,19.9,120,25.6,0.41,1.79,2476,236
+Third Officer,All DoCs,Active,657,75.8,232,232,318.4,101.5,120,51.7,0.83,3.61,2476,0
 Trainee Electrical Officer,All DoCs,All onboard,12,91.7,12,9,55.3,29.7,3,25.0,0.14,0.62,22,7
 Trainee Electrical Officer,All DoCs,Registered,12,91.7,11,9,60.3,50.7,3,27.3,0.16,0.68,22,6
 Trainee Electrical Officer,All DoCs,Engaged,12,91.7,9,9,73.8,57.4,3,33.3,0.19,0.83,22,4
@@ -129,18 +129,18 @@ Trainee General Steward,All DoCs,All onboard,23,39.1,23,9,9.6,0.0,1,4.3,0.04,0.1
 Trainee General Steward,All DoCs,Registered,23,39.1,9,8,24.2,1.3,1,11.1,0.1,0.45,12,7
 Trainee General Steward,All DoCs,Engaged,23,39.1,9,9,24.6,3.7,1,11.1,0.1,0.45,12,7
 Trainee General Steward,All DoCs,Active,23,39.1,2,2,101.4,101.4,1,50.0,0.47,2.03,12,0
-Trainee Seaman,All DoCs,All onboard,95,56.8,95,48,68.0,0.0,11,11.6,0.12,0.54,151,75
-Trainee Seaman,All DoCs,Registered,95,56.8,54,47,119.6,9.1,11,20.4,0.22,0.95,151,34
-Trainee Seaman,All DoCs,Engaged,95,56.8,48,48,134.6,16.2,11,22.9,0.24,1.06,151,28
-Trainee Seaman,All DoCs,Active,95,56.8,20,20,309.3,103.2,11,55.0,0.59,2.55,151,0
-Trainee Wiper,All DoCs,All onboard,11,54.5,11,6,9.0,0.0,0,0.0,0.01,0.03,1,10
-Trainee Wiper,All DoCs,Registered,11,54.5,6,6,16.4,1.6,0,0.0,0.01,0.06,1,5
-Trainee Wiper,All DoCs,Engaged,11,54.5,6,6,16.4,1.6,0,0.0,0.01,0.06,1,5
-Trainee Wiper,All DoCs,Active,11,54.5,1,1,17.9,17.9,0,0.0,0.08,0.34,1,0
-Wiper,All DoCs,All onboard,150,46.0,150,69,118.9,0.0,13,8.7,0.25,1.1,489,122
-Wiper,All DoCs,Registered,150,46.0,69,57,257.9,16.9,13,18.8,0.55,2.4,489,41
-Wiper,All DoCs,Engaged,150,46.0,69,69,258.5,16.9,13,18.8,0.55,2.4,489,41
-Wiper,All DoCs,Active,150,46.0,28,28,621.4,90.1,13,46.4,1.36,5.91,489,0
+Trainee Seaman,All DoCs,All onboard,98,55.1,98,48,65.9,0.0,11,11.2,0.12,0.52,151,78
+Trainee Seaman,All DoCs,Registered,98,55.1,54,47,119.6,9.1,11,20.4,0.22,0.95,151,34
+Trainee Seaman,All DoCs,Engaged,98,55.1,48,48,134.6,16.2,11,22.9,0.24,1.06,151,28
+Trainee Seaman,All DoCs,Active,98,55.1,20,20,309.3,103.2,11,55.0,0.59,2.55,151,0
+Trainee Wiper,All DoCs,All onboard,12,58.3,12,6,8.2,0.0,0,0.0,0.01,0.03,1,11
+Trainee Wiper,All DoCs,Registered,12,58.3,7,6,14.1,1.1,0,0.0,0.01,0.05,1,6
+Trainee Wiper,All DoCs,Engaged,12,58.3,6,6,16.4,1.6,0,0.0,0.01,0.06,1,5
+Trainee Wiper,All DoCs,Active,12,58.3,1,1,17.9,17.9,0,0.0,0.08,0.34,1,0
+Wiper,All DoCs,All onboard,151,45.7,151,69,118.1,0.0,13,8.6,0.25,1.1,489,123
+Wiper,All DoCs,Registered,151,45.7,69,57,257.9,16.9,13,18.8,0.55,2.4,489,41
+Wiper,All DoCs,Engaged,151,45.7,69,69,258.5,16.9,13,18.8,0.55,2.4,489,41
+Wiper,All DoCs,Active,151,45.7,28,28,621.4,90.1,13,46.4,1.36,5.91,489,0
 Able Bodied Seaman,Columbus Shipmanagement Inc. Manila,All onboard,80,32.5,80,23,24.8,0.0,8,10.0,0.08,0.36,86,68
 Able Bodied Seaman,Columbus Shipmanagement Inc. Manila,Registered,80,32.5,26,20,75.9,11.0,8,30.8,0.26,1.12,86,14
 Able Bodied Seaman,Columbus Shipmanagement Inc. Manila,Engaged,80,32.5,23,23,86.4,19.8,8,34.8,0.29,1.26,86,11
@@ -157,10 +157,10 @@ Chief Engineer,Columbus Shipmanagement Inc. Manila,All onboard,27,25.9,27,9,19.5
 Chief Engineer,Columbus Shipmanagement Inc. Manila,Registered,27,25.9,7,7,74.6,60.9,3,42.9,0.28,1.21,25,2
 Chief Engineer,Columbus Shipmanagement Inc. Manila,Engaged,27,25.9,9,9,58.4,16.9,3,33.3,0.22,0.94,25,4
 Chief Engineer,Columbus Shipmanagement Inc. Manila,Active,27,25.9,5,5,102.9,118.4,3,60.0,0.39,1.69,25,0
-Chief Officer,Columbus Shipmanagement Inc. Manila,All onboard,24,29.2,24,9,68.2,0.0,2,8.3,0.13,0.55,39,19
-Chief Officer,Columbus Shipmanagement Inc. Manila,Registered,24,29.2,7,6,230.5,33.8,2,28.6,0.43,1.88,39,2
-Chief Officer,Columbus Shipmanagement Inc. Manila,Engaged,24,29.2,9,9,181.8,18.8,2,22.2,0.34,1.47,39,4
-Chief Officer,Columbus Shipmanagement Inc. Manila,Active,24,29.2,5,5,319.5,50.7,2,40.0,0.61,2.64,39,0
+Chief Officer,Columbus Shipmanagement Inc. Manila,All onboard,23,30.4,23,9,71.2,0.0,2,8.7,0.13,0.57,39,18
+Chief Officer,Columbus Shipmanagement Inc. Manila,Registered,23,30.4,7,6,230.5,33.8,2,28.6,0.43,1.88,39,2
+Chief Officer,Columbus Shipmanagement Inc. Manila,Engaged,23,30.4,9,9,181.8,18.8,2,22.2,0.34,1.47,39,4
+Chief Officer,Columbus Shipmanagement Inc. Manila,Active,23,30.4,5,5,319.5,50.7,2,40.0,0.61,2.64,39,0
 Deck Cadet,Columbus Shipmanagement Inc. Manila,All onboard,31,12.9,31,4,15.6,0.0,3,9.7,0.06,0.26,24,28
 Deck Cadet,Columbus Shipmanagement Inc. Manila,Registered,31,12.9,4,4,120.9,148.4,3,75.0,0.47,2.03,24,1
 Deck Cadet,Columbus Shipmanagement Inc. Manila,Engaged,31,12.9,4,4,120.9,148.4,3,75.0,0.47,2.03,24,1
@@ -171,10 +171,10 @@ Engine Cadet,Columbus Shipmanagement Inc. Manila,Registered,19,10.5,2,1,165.4,16
 Engine Cadet,Columbus Shipmanagement Inc. Manila,Engaged,19,10.5,1,1,330.8,330.8,1,100.0,0.78,3.38,10,0
 Engine Cadet,Columbus Shipmanagement Inc. Manila,Active,19,10.5,1,1,330.8,330.8,1,100.0,0.78,3.38,10,0
 Fitter,Columbus Shipmanagement Inc. Manila,All onboard,3,0.0,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
-Fourth Engineer,Columbus Shipmanagement Inc. Manila,All onboard,23,26.1,23,6,7.5,0.0,1,4.3,0.01,0.06,4,22
-Fourth Engineer,Columbus Shipmanagement Inc. Manila,Registered,23,26.1,6,3,25.6,6.0,1,16.7,0.05,0.23,4,5
-Fourth Engineer,Columbus Shipmanagement Inc. Manila,Engaged,23,26.1,6,6,28.8,11.9,1,16.7,0.05,0.23,4,5
-Fourth Engineer,Columbus Shipmanagement Inc. Manila,Active,23,26.1,1,1,129.5,129.5,1,100.0,0.31,1.35,4,0
+Fourth Engineer,Columbus Shipmanagement Inc. Manila,All onboard,22,27.3,22,6,7.9,0.0,1,4.5,0.01,0.06,4,21
+Fourth Engineer,Columbus Shipmanagement Inc. Manila,Registered,22,27.3,6,3,25.6,6.0,1,16.7,0.05,0.23,4,5
+Fourth Engineer,Columbus Shipmanagement Inc. Manila,Engaged,22,27.3,6,6,28.8,11.9,1,16.7,0.05,0.23,4,5
+Fourth Engineer,Columbus Shipmanagement Inc. Manila,Active,22,27.3,1,1,129.5,129.5,1,100.0,0.31,1.35,4,0
 General Steward,Columbus Shipmanagement Inc. Manila,All onboard,24,12.5,24,4,6.7,0.0,1,4.2,0.03,0.13,9,23
 General Steward,Columbus Shipmanagement Inc. Manila,Registered,24,12.5,3,2,51.1,1.2,1,33.3,0.23,1.01,9,2
 General Steward,Columbus Shipmanagement Inc. Manila,Engaged,24,12.5,4,4,39.9,3.1,1,25.0,0.17,0.76,9,3
@@ -182,10 +182,10 @@ General Steward,Columbus Shipmanagement Inc. Manila,Active,24,12.5,1,1,152.2,152
 Junior Fourth Engineer,Columbus Shipmanagement Inc. Manila,All onboard,3,33.3,3,3,7.3,5.3,0,0.0,0.0,0.0,0,3
 Junior Fourth Engineer,Columbus Shipmanagement Inc. Manila,Registered,3,33.3,1,1,5.3,5.3,0,0.0,0.0,0.0,0,1
 Junior Fourth Engineer,Columbus Shipmanagement Inc. Manila,Engaged,3,33.3,3,3,7.3,5.3,0,0.0,0.0,0.0,0,3
-Master,Columbus Shipmanagement Inc. Manila,All onboard,24,50.0,24,11,43.3,0.0,5,20.8,0.19,0.85,60,16
-Master,Columbus Shipmanagement Inc. Manila,Registered,24,50.0,12,10,86.4,35.1,5,41.7,0.39,1.69,60,4
-Master,Columbus Shipmanagement Inc. Manila,Engaged,24,50.0,11,11,94.4,53.4,5,45.5,0.42,1.84,60,3
-Master,Columbus Shipmanagement Inc. Manila,Active,24,50.0,8,8,129.3,143.8,5,62.5,0.58,2.54,60,0
+Master,Columbus Shipmanagement Inc. Manila,All onboard,23,52.2,23,10,45.1,0.0,5,21.7,0.2,0.88,60,15
+Master,Columbus Shipmanagement Inc. Manila,Registered,23,52.2,12,10,86.4,35.1,5,41.7,0.39,1.69,60,4
+Master,Columbus Shipmanagement Inc. Manila,Engaged,23,52.2,10,10,103.6,85.9,5,50.0,0.47,2.03,60,2
+Master,Columbus Shipmanagement Inc. Manila,Active,23,52.2,8,8,129.3,143.8,5,62.5,0.58,2.54,60,0
 Messman,Columbus Shipmanagement Inc. Manila,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
 Oiler,Columbus Shipmanagement Inc. Manila,All onboard,61,31.1,61,19,20.8,0.0,4,6.6,0.07,0.32,57,53
 Oiler,Columbus Shipmanagement Inc. Manila,Registered,61,31.1,19,15,64.5,11.6,4,21.1,0.23,1.01,57,11
@@ -199,18 +199,18 @@ Second Engineer,Columbus Shipmanagement Inc. Manila,All onboard,28,32.1,28,8,34.
 Second Engineer,Columbus Shipmanagement Inc. Manila,Registered,28,32.1,9,6,106.9,3.4,3,33.3,0.29,1.24,33,5
 Second Engineer,Columbus Shipmanagement Inc. Manila,Engaged,28,32.1,8,8,121.5,45.6,3,37.5,0.32,1.4,33,4
 Second Engineer,Columbus Shipmanagement Inc. Manila,Active,28,32.1,4,4,239.5,226.3,3,75.0,0.64,2.79,33,0
-Second Officer,Columbus Shipmanagement Inc. Manila,All onboard,25,72.0,25,17,29.4,1.6,3,12.0,0.11,0.47,35,20
-Second Officer,Columbus Shipmanagement Inc. Manila,Registered,25,72.0,18,15,40.8,6.2,3,16.7,0.15,0.66,35,13
-Second Officer,Columbus Shipmanagement Inc. Manila,Engaged,25,72.0,17,17,43.3,7.0,3,17.6,0.16,0.7,35,12
-Second Officer,Columbus Shipmanagement Inc. Manila,Active,25,72.0,5,5,118.8,101.5,3,60.0,0.54,2.37,35,0
-Third Engineer,Columbus Shipmanagement Inc. Manila,All onboard,27,25.9,27,7,30.7,0.0,3,11.1,0.1,0.45,36,24
-Third Engineer,Columbus Shipmanagement Inc. Manila,Registered,27,25.9,7,6,116.6,4.3,3,42.9,0.4,1.74,36,4
-Third Engineer,Columbus Shipmanagement Inc. Manila,Engaged,27,25.9,7,7,118.5,13.8,3,42.9,0.4,1.74,36,4
-Third Engineer,Columbus Shipmanagement Inc. Manila,Active,27,25.9,3,3,270.6,202.9,3,100.0,0.93,4.06,36,0
-Third Officer,Columbus Shipmanagement Inc. Manila,All onboard,28,42.9,28,16,29.3,0.4,3,10.7,0.12,0.54,45,23
-Third Officer,Columbus Shipmanagement Inc. Manila,Registered,28,42.9,12,12,66.2,3.9,3,25.0,0.29,1.27,45,7
-Third Officer,Columbus Shipmanagement Inc. Manila,Engaged,28,42.9,16,16,51.3,4.0,3,18.8,0.22,0.95,45,11
-Third Officer,Columbus Shipmanagement Inc. Manila,Active,28,42.9,5,5,156.6,101.5,3,60.0,0.7,3.04,45,0
+Second Officer,Columbus Shipmanagement Inc. Manila,All onboard,24,70.8,24,16,30.5,1.2,3,12.5,0.11,0.49,35,19
+Second Officer,Columbus Shipmanagement Inc. Manila,Registered,24,70.8,17,14,42.9,7.0,3,17.6,0.16,0.7,35,12
+Second Officer,Columbus Shipmanagement Inc. Manila,Engaged,24,70.8,16,16,45.8,7.4,3,18.8,0.17,0.74,35,11
+Second Officer,Columbus Shipmanagement Inc. Manila,Active,24,70.8,5,5,118.8,101.5,3,60.0,0.54,2.37,35,0
+Third Engineer,Columbus Shipmanagement Inc. Manila,All onboard,25,28.0,25,7,33.2,0.0,3,12.0,0.11,0.49,36,22
+Third Engineer,Columbus Shipmanagement Inc. Manila,Registered,25,28.0,7,6,116.6,4.3,3,42.9,0.4,1.74,36,4
+Third Engineer,Columbus Shipmanagement Inc. Manila,Engaged,25,28.0,7,7,118.5,13.8,3,42.9,0.4,1.74,36,4
+Third Engineer,Columbus Shipmanagement Inc. Manila,Active,25,28.0,3,3,270.6,202.9,3,100.0,0.93,4.06,36,0
+Third Officer,Columbus Shipmanagement Inc. Manila,All onboard,27,44.4,27,16,30.4,0.8,3,11.1,0.13,0.56,45,22
+Third Officer,Columbus Shipmanagement Inc. Manila,Registered,27,44.4,12,12,66.2,3.9,3,25.0,0.29,1.27,45,7
+Third Officer,Columbus Shipmanagement Inc. Manila,Engaged,27,44.4,16,16,51.3,4.0,3,18.8,0.22,0.95,45,11
+Third Officer,Columbus Shipmanagement Inc. Manila,Active,27,44.4,5,5,156.6,101.5,3,60.0,0.7,3.04,45,0
 Able Bodied Seaman,DS Ship Management Pte Ltd (DSSM),All onboard,33,18.2,33,5,93.4,0.0,2,6.1,0.01,0.05,5,30
 Able Bodied Seaman,DS Ship Management Pte Ltd (DSSM),Registered,33,18.2,6,5,513.8,18.7,2,33.3,0.06,0.28,5,3
 Able Bodied Seaman,DS Ship Management Pte Ltd (DSSM),Engaged,33,18.2,5,5,616.6,33.8,2,40.0,0.08,0.34,5,2
@@ -226,10 +226,10 @@ Chief Cook,DS Ship Management Pte Ltd (DSSM),Active,10,50.0,1,1,19.0,19.0,0,0.0,
 Chief Engineer,DS Ship Management Pte Ltd (DSSM),All onboard,6,16.7,6,2,0.8,0.0,0,0.0,0.0,0.0,0,6
 Chief Engineer,DS Ship Management Pte Ltd (DSSM),Registered,6,16.7,1,1,2.7,2.7,0,0.0,0.0,0.0,0,1
 Chief Engineer,DS Ship Management Pte Ltd (DSSM),Engaged,6,16.7,2,2,2.2,2.2,0,0.0,0.0,0.0,0,2
-Chief Officer,DS Ship Management Pte Ltd (DSSM),All onboard,8,50.0,8,3,178.2,0.0,2,25.0,0.51,2.2,52,6
-Chief Officer,DS Ship Management Pte Ltd (DSSM),Registered,8,50.0,4,3,356.4,181.6,2,50.0,1.01,4.4,52,2
-Chief Officer,DS Ship Management Pte Ltd (DSSM),Engaged,8,50.0,3,3,475.2,362.4,2,66.7,1.35,5.86,52,1
-Chief Officer,DS Ship Management Pte Ltd (DSSM),Active,8,50.0,2,2,712.4,712.4,2,100.0,2.02,8.79,52,0
+Chief Officer,DS Ship Management Pte Ltd (DSSM),All onboard,9,55.6,9,4,184.4,0.0,3,33.3,0.52,2.25,60,6
+Chief Officer,DS Ship Management Pte Ltd (DSSM),Registered,9,55.6,5,4,331.9,234.1,3,60.0,0.93,4.06,60,2
+Chief Officer,DS Ship Management Pte Ltd (DSSM),Engaged,9,55.6,4,4,414.9,298.2,3,75.0,1.17,5.07,60,1
+Chief Officer,DS Ship Management Pte Ltd (DSSM),Active,9,55.6,3,3,553.0,362.4,3,100.0,1.56,6.76,60,0
 Deck Cadet,DS Ship Management Pte Ltd (DSSM),All onboard,5,40.0,5,2,19.3,0.0,0,0.0,0.05,0.2,3,4
 Deck Cadet,DS Ship Management Pte Ltd (DSSM),Registered,5,40.0,2,2,48.2,48.2,0,0.0,0.12,0.51,3,1
 Deck Cadet,DS Ship Management Pte Ltd (DSSM),Engaged,5,40.0,2,2,48.2,48.2,0,0.0,0.12,0.51,3,1
@@ -257,9 +257,10 @@ Ordinary Seaman,DS Ship Management Pte Ltd (DSSM),All onboard,19,36.8,19,8,10.0,
 Ordinary Seaman,DS Ship Management Pte Ltd (DSSM),Registered,19,36.8,7,7,27.0,16.9,0,0.0,0.06,0.24,5,5
 Ordinary Seaman,DS Ship Management Pte Ltd (DSSM),Engaged,19,36.8,8,8,23.7,9.8,0,0.0,0.05,0.21,5,6
 Ordinary Seaman,DS Ship Management Pte Ltd (DSSM),Active,19,36.8,2,2,42.2,42.2,0,0.0,0.19,0.85,5,0
-Second Engineer,DS Ship Management Pte Ltd (DSSM),All onboard,12,25.0,12,2,0.2,0.0,0,0.0,0.0,0.0,0,12
-Second Engineer,DS Ship Management Pte Ltd (DSSM),Registered,12,25.0,3,2,0.9,0.0,0,0.0,0.0,0.0,0,3
-Second Engineer,DS Ship Management Pte Ltd (DSSM),Engaged,12,25.0,2,2,1.3,1.3,0,0.0,0.0,0.0,0,2
+Second Engineer,DS Ship Management Pte Ltd (DSSM),All onboard,13,30.8,13,3,39.2,0.0,1,7.7,0.18,0.78,30,12
+Second Engineer,DS Ship Management Pte Ltd (DSSM),Registered,13,30.8,4,3,127.5,1.3,1,25.0,0.58,2.54,30,3
+Second Engineer,DS Ship Management Pte Ltd (DSSM),Engaged,13,30.8,3,3,170.0,2.6,1,33.3,0.78,3.38,30,2
+Second Engineer,DS Ship Management Pte Ltd (DSSM),Active,13,30.8,1,1,507.3,507.3,1,100.0,2.33,10.15,30,0
 Second Officer,DS Ship Management Pte Ltd (DSSM),All onboard,8,50.0,8,3,9.8,0.0,0,0.0,0.03,0.13,3,7
 Second Officer,DS Ship Management Pte Ltd (DSSM),Registered,8,50.0,4,3,19.6,13.8,0,0.0,0.06,0.25,3,3
 Second Officer,DS Ship Management Pte Ltd (DSSM),Engaged,8,50.0,3,3,26.1,19.8,0,0.0,0.08,0.34,3,2
@@ -356,10 +357,10 @@ Deck Cadet,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,31,100.0,31,29,497.0,
 Deck Cadet,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,31,100.0,31,29,497.0,80.5,15,48.4,2.21,9.61,881,16
 Deck Cadet,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,31,100.0,29,29,531.3,118.4,15,51.7,2.36,10.27,881,14
 Deck Cadet,Genco-Synergy Bulk Carriers Pvt Ltd,Active,31,100.0,15,15,993.2,794.8,15,100.0,4.57,19.86,881,0
-Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,18,55.6,18,15,183.2,3.8,6,33.3,0.8,3.49,186,12
-Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,18,55.6,10,10,328.1,116.8,6,60.0,1.45,6.29,186,4
-Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,18,55.6,15,15,219.8,10.3,6,40.0,0.96,4.19,186,9
-Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Active,18,55.6,6,6,532.5,220.8,6,100.0,2.41,10.48,186,0
+Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,17,58.8,17,14,193.4,2.8,6,35.3,0.85,3.7,186,11
+Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,17,58.8,10,10,328.1,116.8,6,60.0,1.45,6.29,186,4
+Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,17,58.8,14,14,234.8,43.2,6,42.9,1.03,4.49,186,8
+Electrical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Active,17,58.8,6,6,532.5,220.8,6,100.0,2.41,10.48,186,0
 Electro Technical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,21,57.1,21,12,32.6,1.9,1,4.8,0.13,0.55,34,15
 Electro Technical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,21,57.1,12,11,56.2,14.6,1,8.3,0.22,0.96,34,6
 Electro Technical Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,21,57.1,12,12,57.0,14.6,1,8.3,0.22,0.96,34,6
@@ -404,10 +405,10 @@ Second Officer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,31,90.3,31,29,53.
 Second Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,31,90.3,28,27,59.3,20.6,7,25.0,0.22,0.94,78,17
 Second Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,31,90.3,29,29,57.5,18.0,7,24.1,0.21,0.91,78,18
 Second Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Active,31,90.3,11,11,127.3,118.4,7,63.6,0.55,2.4,78,0
-Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,39,71.8,39,30,37.5,6.0,5,12.8,0.13,0.57,66,30
-Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,39,71.8,28,28,51.9,10.7,5,17.9,0.18,0.8,66,19
-Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,39,71.8,30,30,48.7,9.5,5,16.7,0.17,0.74,66,21
-Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Active,39,71.8,9,9,134.4,101.5,5,55.6,0.57,2.48,66,0
+Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,38,73.7,38,30,38.5,6.0,5,13.2,0.14,0.59,66,29
+Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,38,73.7,28,28,51.9,10.7,5,17.9,0.18,0.8,66,19
+Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,38,73.7,30,30,48.7,9.5,5,16.7,0.17,0.74,66,21
+Third Engineer,Genco-Synergy Bulk Carriers Pvt Ltd,Active,38,73.7,9,9,134.4,101.5,5,55.6,0.57,2.48,66,0
 Third Officer,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,36,69.4,36,25,83.0,7.0,6,16.7,0.32,1.37,146,25
 Third Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,36,69.4,25,23,118.8,13.2,6,24.0,0.45,1.98,146,14
 Third Officer,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,36,69.4,25,25,119.5,13.2,6,24.0,0.45,1.98,146,14
@@ -511,61 +512,60 @@ Wiper,Genco-Synergy Pvt Ltd,All onboard,8,50.0,8,5,149.6,2.2,1,12.5,0.27,1.18,28
 Wiper,Genco-Synergy Pvt Ltd,Registered,8,50.0,4,4,298.3,49.1,1,25.0,0.54,2.37,28,2
 Wiper,Genco-Synergy Pvt Ltd,Engaged,8,50.0,5,5,239.3,3.2,1,20.0,0.44,1.89,28,3
 Wiper,Genco-Synergy Pvt Ltd,Active,8,50.0,2,2,594.4,594.4,1,50.0,1.09,4.73,28,0
-Able Bodied Seaman,General Ship Management Pte. Ltd.,All onboard,10,40.0,10,5,26.9,0.5,1,10.0,0.09,0.41,12,9
-Able Bodied Seaman,General Ship Management Pte. Ltd.,Registered,10,40.0,4,4,67.1,31.9,1,25.0,0.23,1.01,12,3
-Able Bodied Seaman,General Ship Management Pte. Ltd.,Engaged,10,40.0,5,5,53.9,18.1,1,20.0,0.19,0.81,12,4
-Able Bodied Seaman,General Ship Management Pte. Ltd.,Active,10,40.0,1,1,202.9,202.9,1,100.0,0.93,4.06,12,0
-Bosun,General Ship Management Pte. Ltd.,All onboard,4,0.0,4,2,2.4,0.5,0,0.0,0.0,0.0,0,4
-Bosun,General Ship Management Pte. Ltd.,Engaged,4,0.0,2,2,4.9,4.9,0,0.0,0.0,0.0,0,2
+Able Bodied Seaman,General Ship Management Pte. Ltd.,All onboard,9,55.6,9,6,30.5,1.7,1,11.1,0.1,0.45,12,8
+Able Bodied Seaman,General Ship Management Pte. Ltd.,Registered,9,55.6,5,5,54.0,18.1,1,20.0,0.19,0.81,12,4
+Able Bodied Seaman,General Ship Management Pte. Ltd.,Engaged,9,55.6,6,6,45.8,11.4,1,16.7,0.16,0.68,12,5
+Able Bodied Seaman,General Ship Management Pte. Ltd.,Active,9,55.6,1,1,202.9,202.9,1,100.0,0.93,4.06,12,0
+Bosun,General Ship Management Pte. Ltd.,All onboard,4,25.0,4,3,8.5,4.9,0,0.0,0.0,0.0,0,4
+Bosun,General Ship Management Pte. Ltd.,Registered,4,25.0,1,1,24.1,24.1,0,0.0,0.0,0.0,0,1
+Bosun,General Ship Management Pte. Ltd.,Engaged,4,25.0,3,3,11.3,8.8,0,0.0,0.0,0.0,0,3
 Chief Cook,General Ship Management Pte. Ltd.,All onboard,4,0.0,4,3,3.1,1.2,0,0.0,0.0,0.0,0,4
 Chief Cook,General Ship Management Pte. Ltd.,Engaged,4,0.0,3,3,4.1,1.2,0,0.0,0.0,0.0,0,3
-Chief Engineer,General Ship Management Pte. Ltd.,All onboard,4,25.0,4,1,538.6,0.0,1,25.0,2.12,9.22,109,3
-Chief Engineer,General Ship Management Pte. Ltd.,Registered,4,25.0,1,1,2154.3,2154.3,1,100.0,8.48,36.86,109,0
-Chief Engineer,General Ship Management Pte. Ltd.,Engaged,4,25.0,1,1,2154.3,2154.3,1,100.0,8.48,36.86,109,0
-Chief Engineer,General Ship Management Pte. Ltd.,Active,4,25.0,1,1,2154.3,2154.3,1,100.0,8.48,36.86,109,0
-Chief Officer,General Ship Management Pte. Ltd.,All onboard,4,75.0,4,3,332.4,192.6,2,50.0,0.74,3.21,38,2
-Chief Officer,General Ship Management Pte. Ltd.,Registered,4,75.0,3,3,443.2,380.5,2,66.7,0.99,4.28,38,1
-Chief Officer,General Ship Management Pte. Ltd.,Engaged,4,75.0,3,3,443.2,380.5,2,66.7,0.99,4.28,38,1
-Chief Officer,General Ship Management Pte. Ltd.,Active,4,75.0,2,2,662.5,662.5,2,100.0,1.48,6.43,38,0
-Deck Cadet,General Ship Management Pte. Ltd.,All onboard,3,66.7,3,2,403.5,9.9,1,33.3,1.84,8.0,71,2
-Deck Cadet,General Ship Management Pte. Ltd.,Registered,3,66.7,2,1,600.3,600.3,1,50.0,2.76,12.01,71,1
-Deck Cadet,General Ship Management Pte. Ltd.,Engaged,3,66.7,2,2,605.2,605.2,1,50.0,2.76,12.01,71,1
-Deck Cadet,General Ship Management Pte. Ltd.,Active,3,66.7,1,1,1200.6,1200.6,1,100.0,5.52,24.01,71,0
-Electrical Officer,General Ship Management Pte. Ltd.,All onboard,3,33.3,3,1,1.3,0.0,0,0.0,0.0,0.0,0,3
-Electrical Officer,General Ship Management Pte. Ltd.,Registered,3,33.3,1,1,3.8,3.8,0,0.0,0.0,0.0,0,1
-Electrical Officer,General Ship Management Pte. Ltd.,Engaged,3,33.3,1,1,3.8,3.8,0,0.0,0.0,0.0,0,1
-Engine Cadet,General Ship Management Pte. Ltd.,All onboard,5,100.0,5,4,1672.7,1420.4,3,60.0,6.6,28.68,424,2
-Engine Cadet,General Ship Management Pte. Ltd.,Registered,5,100.0,5,4,1672.7,1420.4,3,60.0,6.6,28.68,424,2
-Engine Cadet,General Ship Management Pte. Ltd.,Engaged,5,100.0,4,4,2090.9,1623.3,3,75.0,8.24,35.85,424,1
-Engine Cadet,General Ship Management Pte. Ltd.,Active,5,100.0,3,3,2787.9,1826.2,3,100.0,10.99,47.8,424,0
-Fitter,General Ship Management Pte. Ltd.,All onboard,3,0.0,3,1,1.0,0.0,0,0.0,0.0,0.0,0,3
-Fitter,General Ship Management Pte. Ltd.,Engaged,3,0.0,1,1,3.1,3.1,0,0.0,0.0,0.0,0,1
-Fourth Engineer,General Ship Management Pte. Ltd.,All onboard,4,100.0,4,2,5.0,0.9,0,0.0,0.0,0.0,0,4
-Fourth Engineer,General Ship Management Pte. Ltd.,Registered,4,100.0,4,2,5.0,0.9,0,0.0,0.0,0.0,0,4
-Fourth Engineer,General Ship Management Pte. Ltd.,Engaged,4,100.0,2,2,10.1,10.1,0,0.0,0.0,0.0,0,2
+Chief Engineer,General Ship Management Pte. Ltd.,All onboard,4,50.0,4,2,538.6,0.0,1,25.0,2.12,9.22,109,3
+Chief Engineer,General Ship Management Pte. Ltd.,Registered,4,50.0,2,2,1077.2,1077.2,1,50.0,4.24,18.43,109,1
+Chief Engineer,General Ship Management Pte. Ltd.,Engaged,4,50.0,2,2,1077.2,1077.2,1,50.0,4.24,18.43,109,1
+Chief Engineer,General Ship Management Pte. Ltd.,Active,4,50.0,1,1,2154.3,2154.3,1,100.0,8.48,36.86,109,0
+Chief Officer,General Ship Management Pte. Ltd.,All onboard,4,75.0,4,3,584.9,662.5,3,75.0,1.01,4.4,52,1
+Chief Officer,General Ship Management Pte. Ltd.,Registered,4,75.0,3,3,779.9,944.6,3,100.0,1.35,5.86,52,0
+Chief Officer,General Ship Management Pte. Ltd.,Engaged,4,75.0,3,3,779.9,944.6,3,100.0,1.35,5.86,52,0
+Chief Officer,General Ship Management Pte. Ltd.,Active,4,75.0,3,3,779.9,944.6,3,100.0,1.35,5.86,52,0
+Deck Cadet,General Ship Management Pte. Ltd.,All onboard,3,100.0,3,2,404.8,13.8,1,33.3,1.84,8.0,71,2
+Deck Cadet,General Ship Management Pte. Ltd.,Registered,3,100.0,3,2,404.8,13.8,1,33.3,1.84,8.0,71,2
+Deck Cadet,General Ship Management Pte. Ltd.,Engaged,3,100.0,2,2,607.2,607.2,1,50.0,2.76,12.01,71,1
+Deck Cadet,General Ship Management Pte. Ltd.,Active,3,100.0,1,1,1200.6,1200.6,1,100.0,5.52,24.01,71,0
+Electrical Officer,General Ship Management Pte. Ltd.,All onboard,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Electro Technical Officer,General Ship Management Pte. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Engine Cadet,General Ship Management Pte. Ltd.,All onboard,3,100.0,3,3,2787.9,1826.2,3,100.0,10.99,47.8,424,0
+Engine Cadet,General Ship Management Pte. Ltd.,Registered,3,100.0,3,3,2787.9,1826.2,3,100.0,10.99,47.8,424,0
+Engine Cadet,General Ship Management Pte. Ltd.,Engaged,3,100.0,3,3,2787.9,1826.2,3,100.0,10.99,47.8,424,0
+Engine Cadet,General Ship Management Pte. Ltd.,Active,3,100.0,3,3,2787.9,1826.2,3,100.0,10.99,47.8,424,0
+Fitter,General Ship Management Pte. Ltd.,All onboard,3,0.0,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
+Fourth Engineer,General Ship Management Pte. Ltd.,All onboard,4,100.0,4,2,5.8,2.5,0,0.0,0.0,0.0,0,4
+Fourth Engineer,General Ship Management Pte. Ltd.,Registered,4,100.0,4,2,5.8,2.5,0,0.0,0.0,0.0,0,4
+Fourth Engineer,General Ship Management Pte. Ltd.,Engaged,4,100.0,2,2,11.7,11.7,0,0.0,0.0,0.0,0,2
 General Steward,General Ship Management Pte. Ltd.,All onboard,4,0.0,4,2,3.1,3.1,0,0.0,0.0,0.0,0,4
 General Steward,General Ship Management Pte. Ltd.,Engaged,4,0.0,2,2,6.2,6.2,0,0.0,0.0,0.0,0,2
-Master,General Ship Management Pte. Ltd.,All onboard,4,100.0,4,3,308.6,135.3,3,75.0,1.42,6.17,73,1
-Master,General Ship Management Pte. Ltd.,Registered,4,100.0,4,3,308.6,135.3,3,75.0,1.42,6.17,73,1
-Master,General Ship Management Pte. Ltd.,Engaged,4,100.0,3,3,411.5,169.1,3,100.0,1.89,8.23,73,0
-Master,General Ship Management Pte. Ltd.,Active,4,100.0,3,3,411.5,169.1,3,100.0,1.89,8.23,73,0
-Oiler,General Ship Management Pte. Ltd.,All onboard,10,30.0,10,6,4.4,2.0,0,0.0,0.0,0.0,0,10
-Oiler,General Ship Management Pte. Ltd.,Registered,10,30.0,3,3,11.7,11.0,0,0.0,0.0,0.0,0,3
-Oiler,General Ship Management Pte. Ltd.,Engaged,10,30.0,6,6,7.4,4.0,0,0.0,0.0,0.0,0,6
-Ordinary Seaman,General Ship Management Pte. Ltd.,All onboard,5,40.0,5,3,0.7,0.9,0,0.0,0.0,0.0,0,5
-Ordinary Seaman,General Ship Management Pte. Ltd.,Registered,5,40.0,2,2,0.9,0.9,0,0.0,0.0,0.0,0,2
-Ordinary Seaman,General Ship Management Pte. Ltd.,Engaged,5,40.0,3,3,1.2,0.9,0,0.0,0.0,0.0,0,3
+Master,General Ship Management Pte. Ltd.,All onboard,4,100.0,4,3,84.6,84.5,2,50.0,0.39,1.69,20,1
+Master,General Ship Management Pte. Ltd.,Registered,4,100.0,4,3,84.6,84.5,2,50.0,0.39,1.69,20,1
+Master,General Ship Management Pte. Ltd.,Engaged,4,100.0,3,3,112.7,101.5,2,66.7,0.52,2.25,20,0
+Master,General Ship Management Pte. Ltd.,Active,4,100.0,3,3,112.7,101.5,2,66.7,0.52,2.25,20,0
+Oiler,General Ship Management Pte. Ltd.,All onboard,12,41.7,12,8,4.0,2.0,0,0.0,0.0,0.0,0,12
+Oiler,General Ship Management Pte. Ltd.,Registered,12,41.7,5,5,7.8,3.0,0,0.0,0.0,0.0,0,5
+Oiler,General Ship Management Pte. Ltd.,Engaged,12,41.7,8,8,6.0,3.5,0,0.0,0.0,0.0,0,8
+Ordinary Seaman,General Ship Management Pte. Ltd.,All onboard,6,33.3,6,4,1.3,0.9,0,0.0,0.0,0.0,0,6
+Ordinary Seaman,General Ship Management Pte. Ltd.,Registered,6,33.3,2,2,0.9,0.9,0,0.0,0.0,0.0,0,2
+Ordinary Seaman,General Ship Management Pte. Ltd.,Engaged,6,33.3,4,4,2.0,1.4,0,0.0,0.0,0.0,0,4
 Pumpman,General Ship Management Pte. Ltd.,All onboard,4,50.0,4,3,5.2,4.8,0,0.0,0.0,0.0,0,4
 Pumpman,General Ship Management Pte. Ltd.,Registered,4,50.0,2,2,9.9,9.9,0,0.0,0.0,0.0,0,2
 Pumpman,General Ship Management Pte. Ltd.,Engaged,4,50.0,3,3,6.9,8.6,0,0.0,0.0,0.0,0,3
-Second Engineer,General Ship Management Pte. Ltd.,All onboard,4,75.0,4,3,7.4,6.4,0,0.0,0.02,0.08,1,3
-Second Engineer,General Ship Management Pte. Ltd.,Registered,4,75.0,3,3,9.9,11.1,0,0.0,0.03,0.11,1,2
-Second Engineer,General Ship Management Pte. Ltd.,Engaged,4,75.0,3,3,9.9,11.1,0,0.0,0.03,0.11,1,2
-Second Engineer,General Ship Management Pte. Ltd.,Active,4,75.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
-Second Officer,General Ship Management Pte. Ltd.,All onboard,4,50.0,4,2,46.4,34.3,1,25.0,0.06,0.25,3,3
-Second Officer,General Ship Management Pte. Ltd.,Registered,4,50.0,2,2,92.8,92.8,1,50.0,0.12,0.51,3,1
-Second Officer,General Ship Management Pte. Ltd.,Engaged,4,50.0,2,2,92.8,92.8,1,50.0,0.12,0.51,3,1
-Second Officer,General Ship Management Pte. Ltd.,Active,4,50.0,1,1,117.1,117.1,1,100.0,0.23,1.01,3,0
+Second Engineer,General Ship Management Pte. Ltd.,All onboard,3,66.7,3,2,9.3,11.1,0,0.0,0.03,0.11,1,2
+Second Engineer,General Ship Management Pte. Ltd.,Registered,3,66.7,2,2,14.0,14.0,0,0.0,0.04,0.17,1,1
+Second Engineer,General Ship Management Pte. Ltd.,Engaged,3,66.7,2,2,14.0,14.0,0,0.0,0.04,0.17,1,1
+Second Engineer,General Ship Management Pte. Ltd.,Active,3,66.7,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
+Second Officer,General Ship Management Pte. Ltd.,All onboard,4,75.0,4,3,56.0,53.4,1,25.0,0.06,0.25,3,3
+Second Officer,General Ship Management Pte. Ltd.,Registered,4,75.0,3,3,74.6,68.6,1,33.3,0.08,0.34,3,2
+Second Officer,General Ship Management Pte. Ltd.,Engaged,4,75.0,3,3,74.6,68.6,1,33.3,0.08,0.34,3,2
+Second Officer,General Ship Management Pte. Ltd.,Active,4,75.0,1,1,117.1,117.1,1,100.0,0.23,1.01,3,0
 Third Engineer,General Ship Management Pte. Ltd.,All onboard,4,100.0,4,3,407.2,11.2,1,25.0,1.85,8.03,95,3
 Third Engineer,General Ship Management Pte. Ltd.,Registered,4,100.0,4,3,407.2,11.2,1,25.0,1.85,8.03,95,3
 Third Engineer,General Ship Management Pte. Ltd.,Engaged,4,100.0,3,3,543.0,19.1,1,33.3,2.46,10.71,95,2
@@ -577,10 +577,10 @@ Trainee Fitter,General Ship Management Pte. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0
 Trainee Seaman,General Ship Management Pte. Ltd.,All onboard,1,100.0,1,1,2.6,2.6,0,0.0,0.0,0.0,0,1
 Trainee Seaman,General Ship Management Pte. Ltd.,Registered,1,100.0,1,1,2.6,2.6,0,0.0,0.0,0.0,0,1
 Trainee Seaman,General Ship Management Pte. Ltd.,Engaged,1,100.0,1,1,2.6,2.6,0,0.0,0.0,0.0,0,1
-Able Bodied Seaman,P.T Synergy Marine Indonesia,All onboard,91,11.0,91,10,0.9,0.0,0,0.0,0.0,0.0,1,90
-Able Bodied Seaman,P.T Synergy Marine Indonesia,Registered,91,11.0,10,10,8.4,2.6,0,0.0,0.01,0.03,1,9
-Able Bodied Seaman,P.T Synergy Marine Indonesia,Engaged,91,11.0,10,10,8.4,2.6,0,0.0,0.01,0.03,1,9
-Able Bodied Seaman,P.T Synergy Marine Indonesia,Active,91,11.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
+Able Bodied Seaman,P.T Synergy Marine Indonesia,All onboard,90,10.0,90,9,0.9,0.0,0,0.0,0.0,0.0,1,89
+Able Bodied Seaman,P.T Synergy Marine Indonesia,Registered,90,10.0,9,9,9.3,2.8,0,0.0,0.01,0.04,1,8
+Able Bodied Seaman,P.T Synergy Marine Indonesia,Engaged,90,10.0,9,9,9.3,2.8,0,0.0,0.01,0.04,1,8
+Able Bodied Seaman,P.T Synergy Marine Indonesia,Active,90,10.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
 Bosun,P.T Synergy Marine Indonesia,All onboard,23,4.3,23,2,0.9,0.0,0,0.0,0.0,0.01,1,22
 Bosun,P.T Synergy Marine Indonesia,Registered,23,4.3,1,1,19.8,19.8,0,0.0,0.08,0.34,1,0
 Bosun,P.T Synergy Marine Indonesia,Engaged,23,4.3,2,2,10.3,10.3,0,0.0,0.04,0.17,1,1
@@ -592,10 +592,10 @@ Chief Engineer,P.T Synergy Marine Indonesia,All onboard,34,11.8,34,5,13.5,0.0,1,
 Chief Engineer,P.T Synergy Marine Indonesia,Registered,34,11.8,4,4,114.4,0.5,1,25.0,0.53,2.28,27,3
 Chief Engineer,P.T Synergy Marine Indonesia,Engaged,34,11.8,5,5,91.9,0.9,1,20.0,0.42,1.83,27,4
 Chief Engineer,P.T Synergy Marine Indonesia,Active,34,11.8,1,1,456.6,456.6,1,100.0,2.1,9.13,27,0
-Chief Officer,P.T Synergy Marine Indonesia,All onboard,24,25.0,24,6,5.3,0.0,0,0.0,0.01,0.06,4,23
-Chief Officer,P.T Synergy Marine Indonesia,Registered,24,25.0,6,6,21.2,5.9,0,0.0,0.05,0.23,4,5
-Chief Officer,P.T Synergy Marine Indonesia,Engaged,24,25.0,6,6,21.2,5.9,0,0.0,0.05,0.23,4,5
-Chief Officer,P.T Synergy Marine Indonesia,Active,24,25.0,1,1,67.6,67.6,0,0.0,0.31,1.35,4,0
+Chief Officer,P.T Synergy Marine Indonesia,All onboard,23,21.7,23,5,5.5,0.0,0,0.0,0.01,0.06,4,22
+Chief Officer,P.T Synergy Marine Indonesia,Registered,23,21.7,5,5,25.3,10.2,0,0.0,0.06,0.27,4,4
+Chief Officer,P.T Synergy Marine Indonesia,Engaged,23,21.7,5,5,25.3,10.2,0,0.0,0.06,0.27,4,4
+Chief Officer,P.T Synergy Marine Indonesia,Active,23,21.7,1,1,67.6,67.6,0,0.0,0.31,1.35,4,0
 Deck Cadet,P.T Synergy Marine Indonesia,All onboard,35,2.9,35,0,0.0,0.0,0,0.0,0.0,0.0,0,35
 Deck Cadet,P.T Synergy Marine Indonesia,Registered,35,2.9,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
 Electrical Officer,P.T Synergy Marine Indonesia,All onboard,4,0.0,4,0,0.0,0.0,0,0.0,0.0,0.0,0,4
@@ -610,9 +610,9 @@ General Steward,P.T Synergy Marine Indonesia,All onboard,10,10.0,10,1,0.6,0.0,0,
 General Steward,P.T Synergy Marine Indonesia,Registered,10,10.0,1,1,6.3,6.3,0,0.0,0.0,0.0,0,1
 General Steward,P.T Synergy Marine Indonesia,Engaged,10,10.0,1,1,6.3,6.3,0,0.0,0.0,0.0,0,1
 Junior Third Officer,P.T Synergy Marine Indonesia,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
-Master,P.T Synergy Marine Indonesia,All onboard,28,14.3,28,2,1.7,0.0,0,0.0,0.0,0.0,0,28
-Master,P.T Synergy Marine Indonesia,Registered,28,14.3,4,2,11.9,0.0,0,0.0,0.0,0.0,0,4
-Master,P.T Synergy Marine Indonesia,Engaged,28,14.3,2,2,23.8,23.8,0,0.0,0.0,0.0,0,2
+Master,P.T Synergy Marine Indonesia,All onboard,27,11.1,27,2,1.8,0.0,0,0.0,0.0,0.0,0,27
+Master,P.T Synergy Marine Indonesia,Registered,27,11.1,3,2,15.8,0.0,0,0.0,0.0,0.0,0,3
+Master,P.T Synergy Marine Indonesia,Engaged,27,11.1,2,2,23.8,23.8,0,0.0,0.0,0.0,0,2
 Oiler,P.T Synergy Marine Indonesia,All onboard,76,7.9,76,6,1.1,0.0,0,0.0,0.0,0.01,3,75
 Oiler,P.T Synergy Marine Indonesia,Registered,76,7.9,6,6,13.4,6.7,0,0.0,0.04,0.17,3,5
 Oiler,P.T Synergy Marine Indonesia,Engaged,76,7.9,6,6,13.4,6.7,0,0.0,0.04,0.17,3,5
@@ -628,10 +628,10 @@ Second Engineer,P.T Synergy Marine Indonesia,All onboard,29,13.8,29,3,10.7,0.0,1
 Second Engineer,P.T Synergy Marine Indonesia,Registered,29,13.8,4,3,77.8,3.4,1,25.0,0.35,1.52,18,3
 Second Engineer,P.T Synergy Marine Indonesia,Engaged,29,13.8,3,3,103.7,6.8,1,33.3,0.47,2.03,18,2
 Second Engineer,P.T Synergy Marine Indonesia,Active,29,13.8,1,1,304.4,304.4,1,100.0,1.4,6.09,18,0
-Second Officer,P.T Synergy Marine Indonesia,All onboard,30,20.0,30,5,3.0,0.0,0,0.0,0.01,0.03,3,28
-Second Officer,P.T Synergy Marine Indonesia,Registered,30,20.0,6,5,15.2,10.9,0,0.0,0.04,0.17,3,4
-Second Officer,P.T Synergy Marine Indonesia,Engaged,30,20.0,5,5,18.3,16.9,0,0.0,0.05,0.2,3,3
-Second Officer,P.T Synergy Marine Indonesia,Active,30,20.0,2,2,29.9,29.9,0,0.0,0.12,0.51,3,0
+Second Officer,P.T Synergy Marine Indonesia,All onboard,31,22.6,31,6,2.9,0.0,0,0.0,0.01,0.03,3,29
+Second Officer,P.T Synergy Marine Indonesia,Registered,31,22.6,7,6,13.0,5.0,0,0.0,0.03,0.14,3,5
+Second Officer,P.T Synergy Marine Indonesia,Engaged,31,22.6,6,6,15.2,10.9,0,0.0,0.04,0.17,3,4
+Second Officer,P.T Synergy Marine Indonesia,Active,31,22.6,2,2,29.9,29.9,0,0.0,0.12,0.51,3,0
 Third Engineer,P.T Synergy Marine Indonesia,All onboard,27,3.7,27,1,0.6,0.0,0,0.0,0.0,0.01,1,26
 Third Engineer,P.T Synergy Marine Indonesia,Registered,27,3.7,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
 Third Engineer,P.T Synergy Marine Indonesia,Engaged,27,3.7,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
@@ -757,10 +757,10 @@ Chief Engineer,Synergy Denmark A/S,All onboard,13,23.1,13,7,39.5,0.9,1,7.7,0.07,
 Chief Engineer,Synergy Denmark A/S,Registered,13,23.1,3,3,149.7,2.7,1,33.3,0.31,1.35,12,2
 Chief Engineer,Synergy Denmark A/S,Engaged,13,23.1,7,7,73.4,18.5,1,14.3,0.13,0.58,12,6
 Chief Engineer,Synergy Denmark A/S,Active,13,23.1,1,1,445.4,445.4,1,100.0,0.93,4.06,12,0
-Chief Officer,Synergy Denmark A/S,All onboard,12,58.3,12,7,106.3,3.1,1,8.3,0.48,2.09,74,9
-Chief Officer,Synergy Denmark A/S,Registered,12,58.3,7,7,182.2,14.2,1,14.3,0.82,3.58,74,4
-Chief Officer,Synergy Denmark A/S,Engaged,12,58.3,7,7,182.2,14.2,1,14.3,0.82,3.58,74,4
-Chief Officer,Synergy Denmark A/S,Active,12,58.3,3,3,417.1,84.5,1,33.3,1.92,8.34,74,0
+Chief Officer,Synergy Denmark A/S,All onboard,13,53.8,13,7,98.1,2.3,1,7.7,0.44,1.93,74,10
+Chief Officer,Synergy Denmark A/S,Registered,13,53.8,7,7,182.2,14.2,1,14.3,0.82,3.58,74,4
+Chief Officer,Synergy Denmark A/S,Engaged,13,53.8,7,7,182.2,14.2,1,14.3,0.82,3.58,74,4
+Chief Officer,Synergy Denmark A/S,Active,13,53.8,3,3,417.1,84.5,1,33.3,1.92,8.34,74,0
 Electrical Officer,Synergy Denmark A/S,All onboard,5,0.0,5,1,0.6,0.0,0,0.0,0.0,0.0,0,5
 Electrical Officer,Synergy Denmark A/S,Engaged,5,0.0,1,1,2.9,2.9,0,0.0,0.0,0.0,0,1
 Electro Technical Officer,Synergy Denmark A/S,All onboard,6,16.7,6,0,0.0,0.0,0,0.0,0.0,0.0,0,6
@@ -882,9 +882,9 @@ Chief Engineer,Synergy Marine (Singapore) pre ltd,All onboard,4,75.0,4,2,8.7,0.5
 Chief Engineer,Synergy Marine (Singapore) pre ltd,Registered,4,75.0,3,2,11.6,0.9,0,0.0,0.05,0.23,2,2
 Chief Engineer,Synergy Marine (Singapore) pre ltd,Engaged,4,75.0,2,2,17.3,17.3,0,0.0,0.08,0.34,2,1
 Chief Engineer,Synergy Marine (Singapore) pre ltd,Active,4,75.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
-Chief Officer,Synergy Marine (Singapore) pre ltd,All onboard,4,75.0,4,3,9.9,4.2,0,0.0,0.0,0.0,0,4
-Chief Officer,Synergy Marine (Singapore) pre ltd,Registered,4,75.0,3,3,13.2,7.5,0,0.0,0.0,0.0,0,3
-Chief Officer,Synergy Marine (Singapore) pre ltd,Engaged,4,75.0,3,3,13.2,7.5,0,0.0,0.0,0.0,0,3
+Chief Officer,Synergy Marine (Singapore) pre ltd,All onboard,3,66.7,3,2,12.9,7.5,0,0.0,0.0,0.0,0,3
+Chief Officer,Synergy Marine (Singapore) pre ltd,Registered,3,66.7,2,2,19.4,19.4,0,0.0,0.0,0.0,0,2
+Chief Officer,Synergy Marine (Singapore) pre ltd,Engaged,3,66.7,2,2,19.4,19.4,0,0.0,0.0,0.0,0,2
 Deck Cadet,Synergy Marine (Singapore) pre ltd,All onboard,2,100.0,2,2,1.6,1.6,0,0.0,0.0,0.0,0,2
 Deck Cadet,Synergy Marine (Singapore) pre ltd,Registered,2,100.0,2,2,1.6,1.6,0,0.0,0.0,0.0,0,2
 Deck Cadet,Synergy Marine (Singapore) pre ltd,Engaged,2,100.0,2,2,1.6,1.6,0,0.0,0.0,0.0,0,2
@@ -892,16 +892,16 @@ Electrical Cadet,Synergy Marine (Singapore) pre ltd,All onboard,1,100.0,1,1,473.
 Electrical Cadet,Synergy Marine (Singapore) pre ltd,Registered,1,100.0,1,1,473.5,473.5,1,100.0,2.18,9.47,28,0
 Electrical Cadet,Synergy Marine (Singapore) pre ltd,Engaged,1,100.0,1,1,473.5,473.5,1,100.0,2.18,9.47,28,0
 Electrical Cadet,Synergy Marine (Singapore) pre ltd,Active,1,100.0,1,1,473.5,473.5,1,100.0,2.18,9.47,28,0
-Electrical Officer,Synergy Marine (Singapore) pre ltd,All onboard,3,100.0,3,3,6.9,3.7,0,0.0,0.0,0.0,0,3
-Electrical Officer,Synergy Marine (Singapore) pre ltd,Registered,3,100.0,3,3,6.9,3.7,0,0.0,0.0,0.0,0,3
-Electrical Officer,Synergy Marine (Singapore) pre ltd,Engaged,3,100.0,3,3,6.9,3.7,0,0.0,0.0,0.0,0,3
+Electrical Officer,Synergy Marine (Singapore) pre ltd,All onboard,2,100.0,2,2,10.4,10.4,0,0.0,0.0,0.0,0,2
+Electrical Officer,Synergy Marine (Singapore) pre ltd,Registered,2,100.0,2,2,10.4,10.4,0,0.0,0.0,0.0,0,2
+Electrical Officer,Synergy Marine (Singapore) pre ltd,Engaged,2,100.0,2,2,10.4,10.4,0,0.0,0.0,0.0,0,2
 Engine Cadet,Synergy Marine (Singapore) pre ltd,All onboard,4,75.0,4,3,53.7,63.1,0,0.0,0.1,0.42,5,2
 Engine Cadet,Synergy Marine (Singapore) pre ltd,Registered,4,75.0,3,3,71.6,83.3,0,0.0,0.13,0.56,5,1
 Engine Cadet,Synergy Marine (Singapore) pre ltd,Engaged,4,75.0,3,3,71.6,83.3,0,0.0,0.13,0.56,5,1
 Engine Cadet,Synergy Marine (Singapore) pre ltd,Active,4,75.0,2,2,85.8,85.8,0,0.0,0.19,0.85,5,0
-Fitter,Synergy Marine (Singapore) pre ltd,All onboard,6,50.0,6,4,6.9,1.6,0,0.0,0.0,0.0,0,6
-Fitter,Synergy Marine (Singapore) pre ltd,Registered,6,50.0,3,3,13.0,6.3,0,0.0,0.0,0.0,0,3
-Fitter,Synergy Marine (Singapore) pre ltd,Engaged,6,50.0,4,4,10.3,4.2,0,0.0,0.0,0.0,0,4
+Fitter,Synergy Marine (Singapore) pre ltd,All onboard,4,25.0,4,2,2.1,1.1,0,0.0,0.0,0.0,0,4
+Fitter,Synergy Marine (Singapore) pre ltd,Registered,4,25.0,1,1,6.3,6.3,0,0.0,0.0,0.0,0,1
+Fitter,Synergy Marine (Singapore) pre ltd,Engaged,4,25.0,2,2,4.2,4.2,0,0.0,0.0,0.0,0,2
 Fourth Engineer,Synergy Marine (Singapore) pre ltd,All onboard,2,100.0,2,1,6.2,6.2,0,0.0,0.0,0.0,0,2
 Fourth Engineer,Synergy Marine (Singapore) pre ltd,Registered,2,100.0,2,1,6.2,6.2,0,0.0,0.0,0.0,0,2
 Fourth Engineer,Synergy Marine (Singapore) pre ltd,Engaged,2,100.0,1,1,12.3,12.3,0,0.0,0.0,0.0,0,1
@@ -979,10 +979,10 @@ Engine Cadet,Synergy Marine Bulk Pte Ltd,All onboard,31,64.5,31,18,134.7,35.2,5,
 Engine Cadet,Synergy Marine Bulk Pte Ltd,Registered,31,64.5,20,18,208.8,77.4,5,25.0,0.8,3.47,205,13
 Engine Cadet,Synergy Marine Bulk Pte Ltd,Engaged,31,64.5,18,18,232.0,77.4,5,27.8,0.89,3.85,205,11
 Engine Cadet,Synergy Marine Bulk Pte Ltd,Active,31,64.5,7,7,501.7,287.5,5,71.4,2.28,9.9,205,0
-Fitter,Synergy Marine Bulk Pte Ltd,All onboard,54,38.9,54,18,100.8,0.0,5,9.3,0.06,0.26,41,48
-Fitter,Synergy Marine Bulk Pte Ltd,Registered,54,38.9,21,18,259.2,4.2,5,23.8,0.15,0.66,41,15
-Fitter,Synergy Marine Bulk Pte Ltd,Engaged,54,38.9,18,18,302.4,9.4,5,27.8,0.18,0.77,41,12
-Fitter,Synergy Marine Bulk Pte Ltd,Active,54,38.9,6,6,884.5,270.5,5,83.3,0.53,2.31,41,0
+Fitter,Synergy Marine Bulk Pte Ltd,All onboard,52,36.5,52,17,97.2,0.0,4,7.7,0.03,0.12,18,47
+Fitter,Synergy Marine Bulk Pte Ltd,Registered,52,36.5,19,17,266.0,4.2,4,21.1,0.07,0.32,18,14
+Fitter,Synergy Marine Bulk Pte Ltd,Engaged,52,36.5,17,17,297.3,4.2,4,23.5,0.08,0.36,18,12
+Fitter,Synergy Marine Bulk Pte Ltd,Active,52,36.5,5,5,983.6,152.2,4,80.0,0.28,1.22,18,0
 Fourth Engineer,Synergy Marine Bulk Pte Ltd,All onboard,5,60.0,5,3,66.7,16.9,1,20.0,0.19,0.81,12,3
 Fourth Engineer,Synergy Marine Bulk Pte Ltd,Registered,5,60.0,3,3,111.1,17.5,1,33.3,0.31,1.35,12,1
 Fourth Engineer,Synergy Marine Bulk Pte Ltd,Engaged,5,60.0,3,3,111.1,17.5,1,33.3,0.31,1.35,12,1
@@ -1005,14 +1005,14 @@ Ordinary Seaman,Synergy Marine Bulk Pte Ltd,All onboard,54,50.0,54,19,91.9,0.0,6
 Ordinary Seaman,Synergy Marine Bulk Pte Ltd,Registered,54,50.0,27,19,183.9,1.8,6,22.2,0.29,1.24,99,20
 Ordinary Seaman,Synergy Marine Bulk Pte Ltd,Engaged,54,50.0,19,19,261.3,7.2,6,31.6,0.41,1.76,99,12
 Ordinary Seaman,Synergy Marine Bulk Pte Ltd,Active,54,50.0,7,7,694.2,202.9,6,85.7,1.1,4.78,99,0
-Second Engineer,Synergy Marine Bulk Pte Ltd,All onboard,45,60.0,45,25,185.0,0.8,6,13.3,0.24,1.02,136,34
-Second Engineer,Synergy Marine Bulk Pte Ltd,Registered,45,60.0,27,24,307.6,8.5,6,22.2,0.39,1.7,136,16
-Second Engineer,Synergy Marine Bulk Pte Ltd,Engaged,45,60.0,25,25,333.0,16.9,6,24.0,0.42,1.84,136,14
-Second Engineer,Synergy Marine Bulk Pte Ltd,Active,45,60.0,11,11,744.9,128.6,6,54.5,0.96,4.18,136,0
-Second Officer,Synergy Marine Bulk Pte Ltd,All onboard,48,64.6,48,30,100.3,4.6,9,18.8,0.41,1.8,256,35
-Second Officer,Synergy Marine Bulk Pte Ltd,Registered,48,64.6,31,28,155.0,12.4,9,29.0,0.64,2.79,256,18
-Second Officer,Synergy Marine Bulk Pte Ltd,Engaged,48,64.6,30,30,160.5,12.4,9,30.0,0.66,2.89,256,17
-Second Officer,Synergy Marine Bulk Pte Ltd,Active,48,64.6,13,13,357.1,152.2,9,69.2,1.53,6.66,256,0
+Second Engineer,Synergy Marine Bulk Pte Ltd,All onboard,46,58.7,46,25,181.0,0.4,6,13.0,0.23,1.0,136,35
+Second Engineer,Synergy Marine Bulk Pte Ltd,Registered,46,58.7,27,24,307.6,8.5,6,22.2,0.39,1.7,136,16
+Second Engineer,Synergy Marine Bulk Pte Ltd,Engaged,46,58.7,25,25,333.0,16.9,6,24.0,0.42,1.84,136,14
+Second Engineer,Synergy Marine Bulk Pte Ltd,Active,46,58.7,11,11,744.9,128.6,6,54.5,0.96,4.18,136,0
+Second Officer,Synergy Marine Bulk Pte Ltd,All onboard,48,62.5,48,29,88.0,3.8,8,16.7,0.36,1.56,221,36
+Second Officer,Synergy Marine Bulk Pte Ltd,Registered,48,62.5,30,27,140.4,12.0,8,26.7,0.57,2.49,221,18
+Second Officer,Synergy Marine Bulk Pte Ltd,Engaged,48,62.5,29,29,145.6,12.4,8,27.6,0.59,2.58,221,17
+Second Officer,Synergy Marine Bulk Pte Ltd,Active,48,62.5,12,12,337.5,143.8,8,66.7,1.43,6.23,221,0
 Third Engineer,Synergy Marine Bulk Pte Ltd,All onboard,48,62.5,48,25,108.7,0.0,6,12.5,0.42,1.83,260,40
 Third Engineer,Synergy Marine Bulk Pte Ltd,Registered,48,62.5,30,25,173.9,3.0,6,20.0,0.67,2.93,260,22
 Third Engineer,Synergy Marine Bulk Pte Ltd,Engaged,48,62.5,25,25,208.6,6.0,6,24.0,0.81,3.52,260,17
@@ -1074,10 +1074,10 @@ Electro Technical Officer,Synergy Marine Copenhagen AS,Active,9,100.0,8,8,260.1,
 Engine Cadet,Synergy Marine Copenhagen AS,All onboard,4,75.0,4,2,22.3,4.7,0,0.0,0.0,0.0,0,4
 Engine Cadet,Synergy Marine Copenhagen AS,Registered,4,75.0,3,2,29.7,9.4,0,0.0,0.0,0.0,0,3
 Engine Cadet,Synergy Marine Copenhagen AS,Engaged,4,75.0,2,2,44.6,44.6,0,0.0,0.0,0.0,0,2
-Fitter,Synergy Marine Copenhagen AS,All onboard,9,77.8,9,6,34.1,16.9,1,11.1,0.1,0.41,11,6
-Fitter,Synergy Marine Copenhagen AS,Registered,9,77.8,7,6,43.8,21.4,1,14.3,0.12,0.53,11,4
-Fitter,Synergy Marine Copenhagen AS,Engaged,9,77.8,6,6,51.1,27.6,1,16.7,0.14,0.62,11,3
-Fitter,Synergy Marine Copenhagen AS,Active,9,77.8,3,3,71.0,33.8,1,33.3,0.29,1.24,11,0
+Fitter,Synergy Marine Copenhagen AS,All onboard,10,80.0,10,6,30.7,9.4,1,10.0,0.09,0.37,11,7
+Fitter,Synergy Marine Copenhagen AS,Registered,10,80.0,8,6,38.4,19.1,1,12.5,0.11,0.47,11,5
+Fitter,Synergy Marine Copenhagen AS,Engaged,10,80.0,6,6,51.1,27.6,1,16.7,0.14,0.62,11,3
+Fitter,Synergy Marine Copenhagen AS,Active,10,80.0,3,3,71.0,33.8,1,33.3,0.29,1.24,11,0
 Fourth Engineer,Synergy Marine Copenhagen AS,All onboard,8,75.0,8,6,73.8,12.8,1,12.5,0.18,0.8,19,4
 Fourth Engineer,Synergy Marine Copenhagen AS,Registered,8,75.0,6,6,98.4,27.0,1,16.7,0.25,1.07,19,2
 Fourth Engineer,Synergy Marine Copenhagen AS,Engaged,8,75.0,6,6,98.4,27.0,1,16.7,0.25,1.07,19,2
@@ -1117,14 +1117,14 @@ Third Officer,Synergy Marine Copenhagen AS,Active,9,100.0,3,3,608.1,285.4,2,66.7
 Trainee Fitter,Synergy Marine Copenhagen AS,All onboard,2,100.0,2,1,11.3,11.3,0,0.0,0.0,0.0,0,2
 Trainee Fitter,Synergy Marine Copenhagen AS,Registered,2,100.0,2,1,11.3,11.3,0,0.0,0.0,0.0,0,2
 Trainee Fitter,Synergy Marine Copenhagen AS,Engaged,2,100.0,1,1,22.7,22.7,0,0.0,0.0,0.0,0,1
-Trainee Seaman,Synergy Marine Copenhagen AS,All onboard,8,62.5,8,5,6.6,2.8,0,0.0,0.01,0.04,1,7
-Trainee Seaman,Synergy Marine Copenhagen AS,Registered,8,62.5,5,5,10.6,6.9,0,0.0,0.02,0.07,1,4
-Trainee Seaman,Synergy Marine Copenhagen AS,Engaged,8,62.5,5,5,10.6,6.9,0,0.0,0.02,0.07,1,4
-Trainee Seaman,Synergy Marine Copenhagen AS,Active,8,62.5,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
-Wiper,Synergy Marine Copenhagen AS,All onboard,9,88.9,9,8,165.4,29.3,2,22.2,0.73,3.16,84,4
-Wiper,Synergy Marine Copenhagen AS,Registered,9,88.9,8,8,186.1,37.1,2,25.0,0.82,3.55,84,3
-Wiper,Synergy Marine Copenhagen AS,Engaged,9,88.9,8,8,186.1,37.1,2,25.0,0.82,3.55,84,3
-Wiper,Synergy Marine Copenhagen AS,Active,9,88.9,5,5,286.6,84.5,2,40.0,1.31,5.68,84,0
+Trainee Seaman,Synergy Marine Copenhagen AS,All onboard,10,50.0,10,5,5.3,0.8,0,0.0,0.01,0.03,1,9
+Trainee Seaman,Synergy Marine Copenhagen AS,Registered,10,50.0,5,5,10.6,6.9,0,0.0,0.02,0.07,1,4
+Trainee Seaman,Synergy Marine Copenhagen AS,Engaged,10,50.0,5,5,10.6,6.9,0,0.0,0.02,0.07,1,4
+Trainee Seaman,Synergy Marine Copenhagen AS,Active,10,50.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
+Wiper,Synergy Marine Copenhagen AS,All onboard,10,80.0,10,8,148.9,23.1,2,20.0,0.65,2.84,84,5
+Wiper,Synergy Marine Copenhagen AS,Registered,10,80.0,8,8,186.1,37.1,2,25.0,0.82,3.55,84,3
+Wiper,Synergy Marine Copenhagen AS,Engaged,10,80.0,8,8,186.1,37.1,2,25.0,0.82,3.55,84,3
+Wiper,Synergy Marine Copenhagen AS,Active,10,80.0,5,5,286.6,84.5,2,40.0,1.31,5.68,84,0
 Able Bodied Seaman,Synergy Marine Germany GmbH,All onboard,41,56.1,41,22,20.2,0.9,2,4.9,0.08,0.33,40,37
 Able Bodied Seaman,Synergy Marine Germany GmbH,Registered,41,56.1,23,18,35.2,8.6,2,8.7,0.14,0.59,40,19
 Able Bodied Seaman,Synergy Marine Germany GmbH,Engaged,41,56.1,22,22,37.7,9.1,2,9.1,0.14,0.61,40,18
@@ -1174,10 +1174,10 @@ Oiler,Synergy Marine Germany GmbH,All onboard,33,45.5,33,17,35.7,1.0,1,3.0,0.13,
 Oiler,Synergy Marine Germany GmbH,Registered,33,45.5,15,13,77.8,23.0,1,6.7,0.29,1.24,55,11
 Oiler,Synergy Marine Germany GmbH,Engaged,33,45.5,17,17,69.2,16.2,1,5.9,0.25,1.09,55,13
 Oiler,Synergy Marine Germany GmbH,Active,33,45.5,4,4,237.1,43.0,1,25.0,1.07,4.65,55,0
-Ordinary Seaman,Synergy Marine Germany GmbH,All onboard,19,57.9,19,13,9.5,0.9,0,0.0,0.02,0.07,4,18
-Ordinary Seaman,Synergy Marine Germany GmbH,Registered,19,57.9,11,10,15.8,2.7,0,0.0,0.03,0.12,4,10
-Ordinary Seaman,Synergy Marine Germany GmbH,Engaged,19,57.9,13,13,13.9,2.7,0,0.0,0.02,0.1,4,12
-Ordinary Seaman,Synergy Marine Germany GmbH,Active,19,57.9,1,1,67.6,67.6,0,0.0,0.31,1.35,4,0
+Ordinary Seaman,Synergy Marine Germany GmbH,All onboard,18,61.1,18,12,9.8,0.9,0,0.0,0.02,0.08,4,17
+Ordinary Seaman,Synergy Marine Germany GmbH,Registered,18,61.1,11,10,15.8,2.7,0,0.0,0.03,0.12,4,10
+Ordinary Seaman,Synergy Marine Germany GmbH,Engaged,18,61.1,12,12,14.7,1.8,0,0.0,0.03,0.11,4,11
+Ordinary Seaman,Synergy Marine Germany GmbH,Active,18,61.1,1,1,67.6,67.6,0,0.0,0.31,1.35,4,0
 Pumpman,Synergy Marine Germany GmbH,All onboard,11,63.6,11,8,20.9,0.9,1,9.1,0.07,0.31,10,9
 Pumpman,Synergy Marine Germany GmbH,Registered,11,63.6,7,6,29.3,0.9,1,14.3,0.11,0.48,10,5
 Pumpman,Synergy Marine Germany GmbH,Engaged,11,63.6,8,8,28.8,12.7,1,12.5,0.1,0.42,10,6
@@ -1197,8 +1197,8 @@ Third Officer,Synergy Marine Germany GmbH,All onboard,15,86.7,15,12,132.4,0.8,2,
 Third Officer,Synergy Marine Germany GmbH,Registered,15,86.7,13,12,152.8,2.4,2,15.4,0.69,3.02,116,11
 Third Officer,Synergy Marine Germany GmbH,Engaged,15,86.7,12,12,165.5,3.2,2,16.7,0.75,3.27,116,10
 Third Officer,Synergy Marine Germany GmbH,Active,15,86.7,2,2,980.8,980.8,2,100.0,4.51,19.62,116,0
-Wiper,Synergy Marine Germany GmbH,All onboard,2,0.0,2,1,0.5,0.5,0,0.0,0.0,0.0,0,2
-Wiper,Synergy Marine Germany GmbH,Engaged,2,0.0,1,1,1.0,1.0,0,0.0,0.0,0.0,0,1
+Wiper,Synergy Marine Germany GmbH,All onboard,1,0.0,1,1,1.0,1.0,0,0.0,0.0,0.0,0,1
+Wiper,Synergy Marine Germany GmbH,Engaged,1,0.0,1,1,1.0,1.0,0,0.0,0.0,0.0,0,1
 Able Bodied Seaman,Synergy Marine Shanghai Limited,All onboard,41,9.8,41,2,3.5,0.0,1,2.4,0.0,0.02,2,39
 Able Bodied Seaman,Synergy Marine Shanghai Limited,Registered,41,9.8,4,2,35.9,8.4,1,25.0,0.04,0.17,2,2
 Able Bodied Seaman,Synergy Marine Shanghai Limited,Engaged,41,9.8,2,2,71.8,71.8,1,50.0,0.08,0.34,2,0
@@ -1215,7 +1215,7 @@ Chief Officer,Synergy Marine Shanghai Limited,All onboard,12,50.0,12,4,242.2,0.0
 Chief Officer,Synergy Marine Shanghai Limited,Registered,12,50.0,6,4,484.4,25.1,2,33.3,1.92,8.34,148,4
 Chief Officer,Synergy Marine Shanghai Limited,Engaged,12,50.0,4,4,726.6,123.9,2,50.0,2.88,12.51,148,2
 Chief Officer,Synergy Marine Shanghai Limited,Active,12,50.0,2,2,1428.2,1428.2,2,100.0,5.76,25.03,148,0
-Deck Cadet,Synergy Marine Shanghai Limited,All onboard,6,0.0,6,0,0.0,0.0,0,0.0,0.0,0.0,0,6
+Deck Cadet,Synergy Marine Shanghai Limited,All onboard,5,0.0,5,0,0.0,0.0,0,0.0,0.0,0.0,0,5
 Electrical Officer,Synergy Marine Shanghai Limited,All onboard,6,16.7,6,1,58.5,0.0,1,16.7,0.04,0.17,3,5
 Electrical Officer,Synergy Marine Shanghai Limited,Registered,6,16.7,1,1,351.2,351.2,1,100.0,0.23,1.01,3,0
 Electrical Officer,Synergy Marine Shanghai Limited,Engaged,6,16.7,1,1,351.2,351.2,1,100.0,0.23,1.01,3,0
@@ -1224,8 +1224,7 @@ Electro Technical Officer,Synergy Marine Shanghai Limited,All onboard,5,40.0,5,1
 Electro Technical Officer,Synergy Marine Shanghai Limited,Registered,5,40.0,2,1,16.2,16.2,0,0.0,0.04,0.17,1,1
 Electro Technical Officer,Synergy Marine Shanghai Limited,Engaged,5,40.0,1,1,32.4,32.4,0,0.0,0.08,0.34,1,0
 Electro Technical Officer,Synergy Marine Shanghai Limited,Active,5,40.0,1,1,32.4,32.4,0,0.0,0.08,0.34,1,0
-Engine Cadet,Synergy Marine Shanghai Limited,All onboard,5,20.0,5,0,0.0,0.0,0,0.0,0.0,0.0,0,5
-Engine Cadet,Synergy Marine Shanghai Limited,Registered,5,20.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Engine Cadet,Synergy Marine Shanghai Limited,All onboard,4,0.0,4,0,0.0,0.0,0,0.0,0.0,0.0,0,4
 Fitter,Synergy Marine Shanghai Limited,All onboard,12,8.3,12,0,0.0,0.0,0,0.0,0.0,0.0,0,12
 Fitter,Synergy Marine Shanghai Limited,Registered,12,8.3,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
 Fourth Engineer,Synergy Marine Shanghai Limited,All onboard,6,33.3,6,2,30.7,0.0,1,16.7,0.01,0.06,1,5
@@ -1259,10 +1258,10 @@ Third Officer,Synergy Marine Shanghai Limited,All onboard,9,55.6,9,6,1313.7,39.0
 Third Officer,Synergy Marine Shanghai Limited,Registered,9,55.6,5,5,2363.8,75.2,1,20.0,2.07,9.0,133,2
 Third Officer,Synergy Marine Shanghai Limited,Engaged,9,55.6,6,6,1970.5,66.2,1,16.7,1.72,7.5,133,3
 Third Officer,Synergy Marine Shanghai Limited,Active,9,55.6,3,3,3895.5,99.3,1,33.3,3.45,14.99,133,0
-Trainee Seaman,Synergy Marine Shanghai Limited,All onboard,5,0.0,5,0,0.0,0.0,0,0.0,0.0,0.0,0,5
-Trainee Wiper,Synergy Marine Shanghai Limited,All onboard,2,50.0,2,1,0.0,0.0,0,0.0,0.0,0.0,0,2
-Trainee Wiper,Synergy Marine Shanghai Limited,Registered,2,50.0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1
-Trainee Wiper,Synergy Marine Shanghai Limited,Engaged,2,50.0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1
+Trainee Seaman,Synergy Marine Shanghai Limited,All onboard,6,0.0,6,0,0.0,0.0,0,0.0,0.0,0.0,0,6
+Trainee Wiper,Synergy Marine Shanghai Limited,All onboard,3,66.7,3,1,0.0,0.0,0,0.0,0.0,0.0,0,3
+Trainee Wiper,Synergy Marine Shanghai Limited,Registered,3,66.7,2,1,0.0,0.0,0,0.0,0.0,0.0,0,2
+Trainee Wiper,Synergy Marine Shanghai Limited,Engaged,3,66.7,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1
 Able Bodied Seaman,Synergy Maritime Gas Pte. Ltd,All onboard,4,100.0,4,4,102.6,33.8,1,25.0,0.47,2.03,24,1
 Able Bodied Seaman,Synergy Maritime Gas Pte. Ltd,Registered,4,100.0,4,4,102.6,33.8,1,25.0,0.47,2.03,24,1
 Able Bodied Seaman,Synergy Maritime Gas Pte. Ltd,Engaged,4,100.0,4,4,102.6,33.8,1,25.0,0.47,2.03,24,1
@@ -1317,26 +1316,26 @@ Third Officer,Synergy Maritime Gas Pte. Ltd,All onboard,1,100.0,1,1,422.7,422.7,
 Third Officer,Synergy Maritime Gas Pte. Ltd,Registered,1,100.0,1,1,422.7,422.7,1,100.0,1.94,8.45,25,0
 Third Officer,Synergy Maritime Gas Pte. Ltd,Engaged,1,100.0,1,1,422.7,422.7,1,100.0,1.94,8.45,25,0
 Third Officer,Synergy Maritime Gas Pte. Ltd,Active,1,100.0,1,1,422.7,422.7,1,100.0,1.94,8.45,25,0
-Able Bodied Seaman,Synergy Maritime Private Limited,All onboard,428,56.5,428,249,64.4,0.9,47,11.0,0.15,0.64,808,323
-Able Bodied Seaman,Synergy Maritime Private Limited,Registered,428,56.5,242,214,113.4,16.9,47,19.4,0.26,1.13,808,137
-Able Bodied Seaman,Synergy Maritime Private Limited,Engaged,428,56.5,249,249,110.7,16.1,47,18.9,0.25,1.1,808,144
-Able Bodied Seaman,Synergy Maritime Private Limited,Active,428,56.5,105,105,251.6,83.4,47,44.8,0.6,2.6,808,0
-Bosun,Synergy Maritime Private Limited,All onboard,96,60.4,96,66,62.5,1.6,10,10.4,0.16,0.69,195,73
-Bosun,Synergy Maritime Private Limited,Registered,96,60.4,58,51,102.7,16.9,10,17.2,0.26,1.14,195,35
-Bosun,Synergy Maritime Private Limited,Engaged,96,60.4,66,66,90.8,10.9,10,15.2,0.23,1.0,195,43
-Bosun,Synergy Maritime Private Limited,Active,96,60.4,23,23,243.3,91.7,10,43.5,0.66,2.87,195,0
-Chief Cook,Synergy Maritime Private Limited,All onboard,136,57.4,136,81,34.4,2.4,6,4.4,0.06,0.26,105,115
-Chief Cook,Synergy Maritime Private Limited,Registered,136,57.4,78,66,58.6,14.9,6,7.7,0.1,0.46,105,57
-Chief Cook,Synergy Maritime Private Limited,Engaged,136,57.4,81,81,57.8,15.2,6,7.4,0.1,0.44,105,60
-Chief Cook,Synergy Maritime Private Limited,Active,136,57.4,21,21,180.7,67.6,6,28.6,0.39,1.69,105,0
-Chief Engineer,Synergy Maritime Private Limited,All onboard,136,66.2,136,89,147.0,5.0,24,17.6,0.38,1.66,667,94
-Chief Engineer,Synergy Maritime Private Limited,Registered,136,66.2,90,82,221.8,29.9,24,26.7,0.58,2.51,667,48
-Chief Engineer,Synergy Maritime Private Limited,Engaged,136,66.2,89,89,224.7,30.4,24,27.0,0.58,2.53,667,47
-Chief Engineer,Synergy Maritime Private Limited,Active,136,66.2,42,42,458.8,126.9,24,57.1,1.24,5.37,667,0
-Chief Officer,Synergy Maritime Private Limited,All onboard,136,79.4,136,101,74.8,13.6,28,20.6,0.26,1.14,459,77
-Chief Officer,Synergy Maritime Private Limited,Registered,136,79.4,108,95,94.0,16.9,28,25.9,0.33,1.44,459,49
-Chief Officer,Synergy Maritime Private Limited,Engaged,136,79.4,101,101,100.8,17.3,28,27.7,0.35,1.54,459,42
-Chief Officer,Synergy Maritime Private Limited,Active,136,79.4,59,59,165.6,72.5,28,47.5,0.61,2.63,459,0
+Able Bodied Seaman,Synergy Maritime Private Limited,All onboard,430,57.0,430,248,63.8,0.9,47,10.9,0.14,0.63,800,327
+Able Bodied Seaman,Synergy Maritime Private Limited,Registered,430,57.0,245,213,111.4,15.7,47,19.2,0.25,1.1,800,142
+Able Bodied Seaman,Synergy Maritime Private Limited,Engaged,430,57.0,248,248,110.6,15.4,47,19.0,0.25,1.09,800,145
+Able Bodied Seaman,Synergy Maritime Private Limited,Active,430,57.0,103,103,255.2,84.5,47,45.6,0.6,2.63,800,0
+Bosun,Synergy Maritime Private Limited,All onboard,95,61.1,95,66,63.1,1.7,10,10.5,0.16,0.69,195,72
+Bosun,Synergy Maritime Private Limited,Registered,95,61.1,58,51,102.7,16.9,10,17.2,0.26,1.14,195,35
+Bosun,Synergy Maritime Private Limited,Engaged,95,61.1,66,66,90.9,10.9,10,15.2,0.23,1.0,195,43
+Bosun,Synergy Maritime Private Limited,Active,95,61.1,23,23,243.3,91.7,10,43.5,0.66,2.87,195,0
+Chief Cook,Synergy Maritime Private Limited,All onboard,134,58.2,134,80,34.9,2.5,6,4.5,0.06,0.27,105,113
+Chief Cook,Synergy Maritime Private Limited,Registered,134,58.2,78,66,58.6,14.9,6,7.7,0.1,0.46,105,57
+Chief Cook,Synergy Maritime Private Limited,Engaged,134,58.2,80,80,58.5,15.2,6,7.5,0.1,0.44,105,59
+Chief Cook,Synergy Maritime Private Limited,Active,134,58.2,21,21,180.7,67.6,6,28.6,0.39,1.69,105,0
+Chief Engineer,Synergy Maritime Private Limited,All onboard,134,67.2,134,89,149.2,5.8,24,17.9,0.39,1.68,667,92
+Chief Engineer,Synergy Maritime Private Limited,Registered,134,67.2,90,82,221.8,29.9,24,26.7,0.58,2.51,667,48
+Chief Engineer,Synergy Maritime Private Limited,Engaged,134,67.2,89,89,224.7,30.4,24,27.0,0.58,2.53,667,47
+Chief Engineer,Synergy Maritime Private Limited,Active,134,67.2,42,42,458.8,126.9,24,57.1,1.24,5.37,667,0
+Chief Officer,Synergy Maritime Private Limited,All onboard,138,79.7,138,103,74.5,13.6,29,21.0,0.26,1.13,460,78
+Chief Officer,Synergy Maritime Private Limited,Registered,138,79.7,110,97,93.2,16.9,29,26.4,0.33,1.41,460,50
+Chief Officer,Synergy Maritime Private Limited,Engaged,138,79.7,103,103,99.8,17.3,29,28.2,0.35,1.51,460,43
+Chief Officer,Synergy Maritime Private Limited,Active,138,79.7,60,60,164.5,81.5,29,48.3,0.6,2.59,460,0
 Deck Cadet,Synergy Maritime Private Limited,All onboard,55,90.9,55,51,249.2,78.5,18,32.7,0.71,3.08,501,27
 Deck Cadet,Synergy Maritime Private Limited,Registered,55,90.9,50,49,274.0,81.7,18,36.0,0.78,3.39,501,22
 Deck Cadet,Synergy Maritime Private Limited,Engaged,55,90.9,51,51,268.7,81.7,18,35.3,0.76,3.32,501,23
@@ -1345,73 +1344,73 @@ Electrical Cadet,Synergy Maritime Private Limited,All onboard,7,100.0,7,5,15.1,0
 Electrical Cadet,Synergy Maritime Private Limited,Registered,7,100.0,7,5,15.1,0.9,0,0.0,0.07,0.29,6,5
 Electrical Cadet,Synergy Maritime Private Limited,Engaged,7,100.0,5,5,21.2,2.8,0,0.0,0.09,0.41,6,3
 Electrical Cadet,Synergy Maritime Private Limited,Active,7,100.0,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0
-Electrical Officer,Synergy Maritime Private Limited,All onboard,65,63.1,65,43,62.8,3.8,13,20.0,0.21,0.93,178,43
-Electrical Officer,Synergy Maritime Private Limited,Registered,65,63.1,41,41,99.4,45.7,13,31.7,0.34,1.47,178,19
-Electrical Officer,Synergy Maritime Private Limited,Engaged,65,63.1,43,43,94.9,39.5,13,30.2,0.32,1.4,178,21
-Electrical Officer,Synergy Maritime Private Limited,Active,65,63.1,22,22,170.5,144.1,13,59.1,0.63,2.74,178,0
-Electro Technical Officer,Synergy Maritime Private Limited,All onboard,57,56.1,57,35,121.8,3.8,9,15.8,0.19,0.81,136,39
-Electro Technical Officer,Synergy Maritime Private Limited,Registered,57,56.1,32,29,216.2,29.4,9,28.1,0.33,1.44,136,14
-Electro Technical Officer,Synergy Maritime Private Limited,Engaged,57,56.1,35,35,198.4,20.6,9,25.7,0.3,1.31,136,17
-Electro Technical Officer,Synergy Maritime Private Limited,Active,57,56.1,18,18,372.3,102.8,9,50.0,0.59,2.56,136,0
+Electrical Officer,Synergy Maritime Private Limited,All onboard,64,62.5,64,42,63.7,4.8,13,20.3,0.22,0.94,178,42
+Electrical Officer,Synergy Maritime Private Limited,Registered,64,62.5,40,40,101.9,48.2,13,32.5,0.35,1.5,178,18
+Electrical Officer,Synergy Maritime Private Limited,Engaged,64,62.5,42,42,97.1,42.6,13,31.0,0.33,1.43,178,20
+Electrical Officer,Synergy Maritime Private Limited,Active,64,62.5,22,22,170.5,144.1,13,59.1,0.63,2.74,178,0
+Electro Technical Officer,Synergy Maritime Private Limited,All onboard,58,56.9,58,35,119.7,2.9,9,15.5,0.18,0.79,136,40
+Electro Technical Officer,Synergy Maritime Private Limited,Registered,58,56.9,33,29,209.7,26.4,9,27.3,0.32,1.39,136,15
+Electro Technical Officer,Synergy Maritime Private Limited,Engaged,58,56.9,35,35,198.4,20.6,9,25.7,0.3,1.31,136,17
+Electro Technical Officer,Synergy Maritime Private Limited,Active,58,56.9,18,18,372.3,102.8,9,50.0,0.59,2.56,136,0
 Electro Technical Rating,Synergy Maritime Private Limited,All onboard,3,66.7,3,2,112.7,33.8,1,33.3,0.13,0.56,5,1
 Electro Technical Rating,Synergy Maritime Private Limited,Registered,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
 Electro Technical Rating,Synergy Maritime Private Limited,Engaged,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
 Electro Technical Rating,Synergy Maritime Private Limited,Active,3,66.7,2,2,169.1,169.1,1,50.0,0.19,0.85,5,0
-Engine Cadet,Synergy Maritime Private Limited,All onboard,39,89.7,39,33,325.5,85.3,13,33.3,1.28,5.57,642,23
-Engine Cadet,Synergy Maritime Private Limited,Registered,39,89.7,35,33,362.8,88.9,13,37.1,1.43,6.2,642,19
-Engine Cadet,Synergy Maritime Private Limited,Engaged,39,89.7,33,33,384.7,89.0,13,39.4,1.51,6.58,642,17
-Engine Cadet,Synergy Maritime Private Limited,Active,39,89.7,16,16,723.7,270.5,13,81.2,3.12,13.57,642,0
-Fitter,Synergy Maritime Private Limited,All onboard,126,58.7,126,73,64.7,1.1,13,10.3,0.13,0.57,213,98
-Fitter,Synergy Maritime Private Limited,Registered,126,58.7,74,63,109.3,8.8,13,17.6,0.22,0.97,213,46
-Fitter,Synergy Maritime Private Limited,Engaged,126,58.7,73,73,111.6,11.2,13,17.8,0.23,0.99,213,45
-Fitter,Synergy Maritime Private Limited,Active,126,58.7,28,28,277.2,84.5,13,46.4,0.59,2.57,213,0
-Fourth Engineer,Synergy Maritime Private Limited,All onboard,111,70.3,111,74,50.1,2.6,10,9.0,0.15,0.66,215,81
-Fourth Engineer,Synergy Maritime Private Limited,Registered,111,70.3,78,69,71.2,16.3,10,12.8,0.21,0.93,215,48
-Fourth Engineer,Synergy Maritime Private Limited,Engaged,111,70.3,74,74,75.2,17.6,10,13.5,0.23,0.98,215,44
-Fourth Engineer,Synergy Maritime Private Limited,Active,111,70.3,30,30,168.5,79.3,10,33.3,0.56,2.42,215,0
-General Steward,Synergy Maritime Private Limited,All onboard,123,55.3,123,71,57.1,1.2,13,10.6,0.08,0.36,130,98
-General Steward,Synergy Maritime Private Limited,Registered,123,55.3,68,63,102.8,13.7,13,19.1,0.15,0.65,130,43
-General Steward,Synergy Maritime Private Limited,Engaged,123,55.3,71,71,98.8,11.2,13,18.3,0.14,0.62,130,46
-General Steward,Synergy Maritime Private Limited,Active,123,55.3,25,25,263.4,101.5,13,52.0,0.4,1.76,130,0
+Engine Cadet,Synergy Maritime Private Limited,All onboard,39,92.3,39,33,325.5,85.3,13,33.3,1.28,5.57,642,23
+Engine Cadet,Synergy Maritime Private Limited,Registered,39,92.3,36,33,352.7,87.7,13,36.1,1.39,6.03,642,20
+Engine Cadet,Synergy Maritime Private Limited,Engaged,39,92.3,33,33,384.7,89.0,13,39.4,1.51,6.58,642,17
+Engine Cadet,Synergy Maritime Private Limited,Active,39,92.3,16,16,723.7,270.5,13,81.2,3.12,13.57,642,0
+Fitter,Synergy Maritime Private Limited,All onboard,127,60.6,127,76,64.4,1.1,13,10.2,0.13,0.57,213,99
+Fitter,Synergy Maritime Private Limited,Registered,127,60.6,77,66,105.5,8.2,13,16.9,0.22,0.94,213,49
+Fitter,Synergy Maritime Private Limited,Engaged,127,60.6,76,76,107.7,10.9,13,17.1,0.22,0.95,213,48
+Fitter,Synergy Maritime Private Limited,Active,127,60.6,28,28,277.2,84.5,13,46.4,0.59,2.57,213,0
+Fourth Engineer,Synergy Maritime Private Limited,All onboard,112,70.5,112,75,49.7,2.6,10,8.9,0.15,0.65,215,82
+Fourth Engineer,Synergy Maritime Private Limited,Registered,112,70.5,79,70,70.3,15.7,10,12.7,0.21,0.92,215,49
+Fourth Engineer,Synergy Maritime Private Limited,Engaged,112,70.5,75,75,74.2,17.4,10,13.3,0.22,0.97,215,45
+Fourth Engineer,Synergy Maritime Private Limited,Active,112,70.5,30,30,168.5,79.3,10,33.3,0.56,2.42,215,0
+General Steward,Synergy Maritime Private Limited,All onboard,122,55.7,122,71,57.5,1.2,13,10.7,0.08,0.36,130,97
+General Steward,Synergy Maritime Private Limited,Registered,122,55.7,68,63,102.8,13.7,13,19.1,0.15,0.65,130,43
+General Steward,Synergy Maritime Private Limited,Engaged,122,55.7,71,71,98.8,11.2,13,18.3,0.14,0.62,130,46
+General Steward,Synergy Maritime Private Limited,Active,122,55.7,25,25,263.4,101.5,13,52.0,0.4,1.76,130,0
 Junior Fourth Engineer,Synergy Maritime Private Limited,All onboard,2,100.0,2,1,8.4,8.4,0,0.0,0.04,0.17,1,1
 Junior Fourth Engineer,Synergy Maritime Private Limited,Registered,2,100.0,2,1,8.4,8.4,0,0.0,0.04,0.17,1,1
 Junior Fourth Engineer,Synergy Maritime Private Limited,Engaged,2,100.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
 Junior Fourth Engineer,Synergy Maritime Private Limited,Active,2,100.0,1,1,16.9,16.9,0,0.0,0.08,0.34,1,0
-Master,Synergy Maritime Private Limited,All onboard,140,80.7,140,108,144.1,16.9,32,22.9,0.41,1.77,732,74
-Master,Synergy Maritime Private Limited,Registered,140,80.7,113,106,178.4,29.2,32,28.3,0.5,2.19,732,47
-Master,Synergy Maritime Private Limited,Engaged,140,80.7,108,108,186.7,33.8,32,29.6,0.53,2.29,732,42
-Master,Synergy Maritime Private Limited,Active,140,80.7,66,66,299.7,84.5,32,48.5,0.86,3.75,732,0
+Master,Synergy Maritime Private Limited,All onboard,139,82.0,139,106,145.0,16.9,32,23.0,0.41,1.78,732,73
+Master,Synergy Maritime Private Limited,Registered,139,82.0,114,104,176.8,25.4,32,28.1,0.5,2.17,732,48
+Master,Synergy Maritime Private Limited,Engaged,139,82.0,106,106,190.1,33.8,32,30.2,0.54,2.34,732,40
+Master,Synergy Maritime Private Limited,Active,139,82.0,66,66,299.7,84.5,32,48.5,0.86,3.75,732,0
 Messman,Synergy Maritime Private Limited,All onboard,2,100.0,2,2,19.6,19.6,0,0.0,0.0,0.0,0,2
 Messman,Synergy Maritime Private Limited,Registered,2,100.0,2,2,19.6,19.6,0,0.0,0.0,0.0,0,2
 Messman,Synergy Maritime Private Limited,Engaged,2,100.0,2,2,19.6,19.6,0,0.0,0.0,0.0,0,2
-Oiler,Synergy Maritime Private Limited,All onboard,328,63.1,328,204,97.0,2.1,43,13.1,0.24,1.03,1000,244
-Oiler,Synergy Maritime Private Limited,Registered,328,63.1,207,183,153.4,16.9,43,20.8,0.38,1.63,1000,123
-Oiler,Synergy Maritime Private Limited,Engaged,328,63.1,204,204,156.0,17.5,43,21.1,0.38,1.66,1000,120
-Oiler,Synergy Maritime Private Limited,Active,328,63.1,84,84,361.2,101.5,43,51.2,0.93,4.03,1000,0
-Ordinary Seaman,Synergy Maritime Private Limited,All onboard,208,56.2,208,119,125.8,0.9,22,10.6,0.22,0.93,575,160
-Ordinary Seaman,Synergy Maritime Private Limited,Registered,208,56.2,117,103,223.2,9.4,22,18.8,0.38,1.66,575,69
-Ordinary Seaman,Synergy Maritime Private Limited,Engaged,208,56.2,119,119,219.8,9.4,22,18.5,0.38,1.63,575,71
-Ordinary Seaman,Synergy Maritime Private Limited,Active,208,56.2,48,48,532.7,83.2,22,45.8,0.93,4.05,575,0
+Oiler,Synergy Maritime Private Limited,All onboard,328,62.8,328,203,97.0,2.1,43,13.1,0.24,1.03,1000,244
+Oiler,Synergy Maritime Private Limited,Registered,328,62.8,206,182,154.1,16.9,43,20.9,0.38,1.64,1000,122
+Oiler,Synergy Maritime Private Limited,Engaged,328,62.8,203,203,156.7,18.1,43,21.2,0.38,1.67,1000,119
+Oiler,Synergy Maritime Private Limited,Active,328,62.8,84,84,361.2,101.5,43,51.2,0.93,4.03,1000,0
+Ordinary Seaman,Synergy Maritime Private Limited,All onboard,209,56.5,209,119,125.2,0.9,22,10.5,0.21,0.93,575,161
+Ordinary Seaman,Synergy Maritime Private Limited,Registered,209,56.5,118,103,221.3,9.0,22,18.6,0.38,1.65,575,70
+Ordinary Seaman,Synergy Maritime Private Limited,Engaged,209,56.5,119,119,219.8,9.4,22,18.5,0.38,1.63,575,71
+Ordinary Seaman,Synergy Maritime Private Limited,Active,209,56.5,48,48,532.7,83.2,22,45.8,0.93,4.05,575,0
 Pumpman,Synergy Maritime Private Limited,All onboard,45,60.0,45,24,60.1,0.0,6,13.3,0.12,0.5,67,33
 Pumpman,Synergy Maritime Private Limited,Registered,45,60.0,27,21,100.1,7.9,6,22.2,0.19,0.84,67,15
 Pumpman,Synergy Maritime Private Limited,Engaged,45,60.0,24,24,112.7,16.9,6,25.0,0.22,0.94,67,12
 Pumpman,Synergy Maritime Private Limited,Active,45,60.0,12,12,221.2,101.5,6,50.0,0.43,1.89,67,0
-Second Engineer,Synergy Maritime Private Limited,All onboard,147,75.5,147,102,37.9,2.6,18,12.2,0.13,0.55,237,109
-Second Engineer,Synergy Maritime Private Limited,Registered,147,75.5,111,95,50.1,9.4,18,16.2,0.17,0.72,237,73
-Second Engineer,Synergy Maritime Private Limited,Engaged,147,75.5,102,102,54.7,11.1,18,17.6,0.18,0.79,237,64
-Second Engineer,Synergy Maritime Private Limited,Active,147,75.5,38,38,131.4,85.8,18,47.4,0.49,2.11,237,0
-Second Officer,Synergy Maritime Private Limited,All onboard,153,79.7,153,123,166.0,16.9,35,22.9,0.29,1.28,577,80
-Second Officer,Synergy Maritime Private Limited,Registered,153,79.7,122,111,207.7,30.5,35,28.7,0.37,1.6,577,49
-Second Officer,Synergy Maritime Private Limited,Engaged,153,79.7,123,123,206.5,30.5,35,28.5,0.36,1.59,577,50
-Second Officer,Synergy Maritime Private Limited,Active,153,79.7,73,73,341.3,84.5,35,47.9,0.61,2.67,577,0
-Third Engineer,Synergy Maritime Private Limited,All onboard,150,81.3,150,114,74.5,4.4,25,16.7,0.25,1.09,485,108
-Third Engineer,Synergy Maritime Private Limited,Registered,150,81.3,122,110,91.3,10.8,25,20.5,0.31,1.34,485,80
-Third Engineer,Synergy Maritime Private Limited,Engaged,150,81.3,114,114,98.0,12.2,25,21.9,0.33,1.44,485,72
-Third Engineer,Synergy Maritime Private Limited,Active,150,81.3,42,42,251.4,126.9,25,59.5,0.9,3.91,485,0
-Third Officer,Synergy Maritime Private Limited,All onboard,153,80.4,153,112,96.4,3.1,28,18.3,0.22,0.97,441,105
-Third Officer,Synergy Maritime Private Limited,Registered,153,80.4,123,107,119.6,6.5,28,22.8,0.28,1.21,441,75
-Third Officer,Synergy Maritime Private Limited,Engaged,153,80.4,112,112,131.7,11.2,28,25.0,0.31,1.33,441,64
-Third Officer,Synergy Maritime Private Limited,Active,153,80.4,48,48,297.9,137.6,28,58.3,0.71,3.11,441,0
+Second Engineer,Synergy Maritime Private Limited,All onboard,148,75.7,148,103,37.7,2.6,18,12.2,0.12,0.54,237,110
+Second Engineer,Synergy Maritime Private Limited,Registered,148,75.7,112,96,49.6,8.9,18,16.1,0.16,0.72,237,74
+Second Engineer,Synergy Maritime Private Limited,Engaged,148,75.7,103,103,54.2,11.0,18,17.5,0.18,0.78,237,65
+Second Engineer,Synergy Maritime Private Limited,Active,148,75.7,38,38,131.4,85.8,18,47.4,0.49,2.11,237,0
+Second Officer,Synergy Maritime Private Limited,All onboard,154,81.2,154,124,165.0,16.9,35,22.7,0.29,1.27,577,81
+Second Officer,Synergy Maritime Private Limited,Registered,154,81.2,125,113,202.7,29.5,35,28.0,0.36,1.56,577,52
+Second Officer,Synergy Maritime Private Limited,Engaged,154,81.2,124,124,204.9,30.0,35,28.2,0.36,1.57,577,51
+Second Officer,Synergy Maritime Private Limited,Active,154,81.2,73,73,341.3,84.5,35,47.9,0.61,2.67,577,0
+Third Engineer,Synergy Maritime Private Limited,All onboard,150,81.3,150,115,111.7,4.8,26,17.3,0.27,1.17,518,107
+Third Engineer,Synergy Maritime Private Limited,Registered,150,81.3,122,111,137.0,11.6,26,21.3,0.33,1.44,518,79
+Third Engineer,Synergy Maritime Private Limited,Engaged,150,81.3,115,115,145.7,12.3,26,22.6,0.35,1.52,518,72
+Third Engineer,Synergy Maritime Private Limited,Active,150,81.3,43,43,375.3,135.3,26,60.5,0.94,4.07,518,0
+Third Officer,Synergy Maritime Private Limited,All onboard,151,80.8,151,112,97.7,3.1,28,18.5,0.23,0.99,441,103
+Third Officer,Synergy Maritime Private Limited,Registered,151,80.8,122,107,120.6,6.8,28,23.0,0.28,1.22,441,74
+Third Officer,Synergy Maritime Private Limited,Engaged,151,80.8,112,112,131.7,11.2,28,25.0,0.31,1.33,441,64
+Third Officer,Synergy Maritime Private Limited,Active,151,80.8,48,48,297.9,137.6,28,58.3,0.71,3.11,441,0
 Trainee Electrical Officer,Synergy Maritime Private Limited,All onboard,4,100.0,4,4,38.6,33.0,0,0.0,0.04,0.17,2,3
 Trainee Electrical Officer,Synergy Maritime Private Limited,Registered,4,100.0,4,4,38.6,33.0,0,0.0,0.04,0.17,2,3
 Trainee Electrical Officer,Synergy Maritime Private Limited,Engaged,4,100.0,4,4,38.6,33.0,0,0.0,0.04,0.17,2,3
@@ -1431,10 +1430,10 @@ Trainee Wiper,Synergy Maritime Private Limited,All onboard,5,80.0,5,4,19.7,2.0,0
 Trainee Wiper,Synergy Maritime Private Limited,Registered,5,80.0,4,4,24.7,9.9,0,0.0,0.02,0.08,1,3
 Trainee Wiper,Synergy Maritime Private Limited,Engaged,5,80.0,4,4,24.7,9.9,0,0.0,0.02,0.08,1,3
 Trainee Wiper,Synergy Maritime Private Limited,Active,5,80.0,1,1,17.9,17.9,0,0.0,0.08,0.34,1,0
-Wiper,Synergy Maritime Private Limited,All onboard,30,40.0,30,13,11.2,0.0,1,3.3,0.04,0.16,14,26
-Wiper,Synergy Maritime Private Limited,Registered,30,40.0,12,10,26.7,10.3,1,8.3,0.09,0.39,14,8
-Wiper,Synergy Maritime Private Limited,Engaged,30,40.0,13,13,25.8,9.5,1,7.7,0.08,0.36,14,9
-Wiper,Synergy Maritime Private Limited,Active,30,40.0,4,4,65.0,62.2,1,25.0,0.27,1.18,14,0
+Wiper,Synergy Maritime Private Limited,All onboard,31,38.7,31,13,10.8,0.0,1,3.2,0.04,0.15,14,27
+Wiper,Synergy Maritime Private Limited,Registered,31,38.7,12,10,26.7,10.3,1,8.3,0.09,0.39,14,8
+Wiper,Synergy Maritime Private Limited,Engaged,31,38.7,13,13,25.8,9.5,1,7.7,0.08,0.36,14,9
+Wiper,Synergy Maritime Private Limited,Active,31,38.7,4,4,65.0,62.2,1,25.0,0.27,1.18,14,0
 Able Bodied Seaman,Synergy Mideast Ship Management DMCC,All onboard,17,58.8,17,12,42.9,0.9,1,5.9,0.19,0.84,42,16
 Able Bodied Seaman,Synergy Mideast Ship Management DMCC,Registered,17,58.8,10,9,72.2,1.3,1,10.0,0.33,1.42,42,9
 Able Bodied Seaman,Synergy Mideast Ship Management DMCC,Engaged,17,58.8,12,12,60.7,1.7,1,8.3,0.27,1.18,42,11
@@ -1559,10 +1558,10 @@ General Steward,Synergy Navis marine Private Limited,All onboard,25,56.0,25,16,5
 General Steward,Synergy Navis marine Private Limited,Registered,25,56.0,14,14,961.2,13.1,3,21.4,0.24,1.06,44,7
 General Steward,Synergy Navis marine Private Limited,Engaged,25,56.0,16,16,841.2,5.0,3,18.8,0.21,0.93,44,9
 General Steward,Synergy Navis marine Private Limited,Active,25,56.0,7,7,1920.0,84.5,3,42.9,0.49,2.13,44,0
-Master,Synergy Navis marine Private Limited,All onboard,21,90.5,21,19,149.7,33.8,6,28.6,0.63,2.74,170,9
-Master,Synergy Navis marine Private Limited,Registered,21,90.5,19,19,165.5,50.7,6,31.6,0.7,3.03,170,7
-Master,Synergy Navis marine Private Limited,Engaged,21,90.5,19,19,165.5,50.7,6,31.6,0.7,3.03,170,7
-Master,Synergy Navis marine Private Limited,Active,21,90.5,12,12,251.8,135.2,6,50.0,1.1,4.79,170,0
+Master,Synergy Navis marine Private Limited,All onboard,22,90.9,22,20,143.1,33.8,6,27.3,0.6,2.61,170,10
+Master,Synergy Navis marine Private Limited,Registered,22,90.9,20,20,157.4,42.2,6,30.0,0.66,2.87,170,8
+Master,Synergy Navis marine Private Limited,Engaged,22,90.9,20,20,157.4,42.2,6,30.0,0.66,2.87,170,8
+Master,Synergy Navis marine Private Limited,Active,22,90.9,12,12,251.8,135.2,6,50.0,1.1,4.79,170,0
 Motorman,Synergy Navis marine Private Limited,All onboard,1,100.0,1,1,101.5,101.5,1,100.0,0.47,2.03,6,0
 Motorman,Synergy Navis marine Private Limited,Registered,1,100.0,1,1,101.5,101.5,1,100.0,0.47,2.03,6,0
 Motorman,Synergy Navis marine Private Limited,Engaged,1,100.0,1,1,101.5,101.5,1,100.0,0.47,2.03,6,0
@@ -1809,18 +1808,18 @@ Fourth Engineer,Synergy Onyx Marine Pvt Ltd,All onboard,9,66.7,9,5,51.6,1.7,1,11
 Fourth Engineer,Synergy Onyx Marine Pvt Ltd,Registered,9,66.7,6,4,77.1,5.8,1,16.7,0.34,1.47,26,5
 Fourth Engineer,Synergy Onyx Marine Pvt Ltd,Engaged,9,66.7,5,5,92.8,9.8,1,20.0,0.4,1.76,26,4
 Fourth Engineer,Synergy Onyx Marine Pvt Ltd,Active,9,66.7,1,1,439.7,439.7,1,100.0,2.02,8.79,26,0
-General Steward,Synergy Onyx Marine Pvt Ltd,All onboard,10,40.0,10,6,23.9,1.2,1,10.0,0.07,0.3,9,9
-General Steward,Synergy Onyx Marine Pvt Ltd,Registered,10,40.0,4,4,53.3,16.0,1,25.0,0.17,0.76,9,3
-General Steward,Synergy Onyx Marine Pvt Ltd,Engaged,10,40.0,6,6,39.8,16.0,1,16.7,0.12,0.51,9,5
-General Steward,Synergy Onyx Marine Pvt Ltd,Active,10,40.0,1,1,180.2,180.2,1,100.0,0.7,3.04,9,0
+General Steward,Synergy Onyx Marine Pvt Ltd,All onboard,10,50.0,10,6,23.9,1.2,1,10.0,0.07,0.3,9,9
+General Steward,Synergy Onyx Marine Pvt Ltd,Registered,10,50.0,5,4,42.7,16.0,1,20.0,0.14,0.61,9,4
+General Steward,Synergy Onyx Marine Pvt Ltd,Engaged,10,50.0,6,6,39.8,16.0,1,16.7,0.12,0.51,9,5
+General Steward,Synergy Onyx Marine Pvt Ltd,Active,10,50.0,1,1,180.2,180.2,1,100.0,0.7,3.04,9,0
 Master,Synergy Onyx Marine Pvt Ltd,All onboard,13,100.0,13,12,466.2,5.8,3,23.1,0.49,2.13,82,8
 Master,Synergy Onyx Marine Pvt Ltd,Registered,13,100.0,13,12,466.2,5.8,3,23.1,0.49,2.13,82,8
 Master,Synergy Onyx Marine Pvt Ltd,Engaged,13,100.0,12,12,505.1,11.6,3,25.0,0.53,2.31,82,7
 Master,Synergy Onyx Marine Pvt Ltd,Active,13,100.0,5,5,1203.8,473.5,3,60.0,1.28,5.55,82,0
-Oiler,Synergy Onyx Marine Pvt Ltd,All onboard,36,61.1,36,23,30.6,2.1,2,5.6,0.11,0.5,53,30
-Oiler,Synergy Onyx Marine Pvt Ltd,Registered,36,61.1,22,18,49.2,4.2,2,9.1,0.19,0.81,53,16
-Oiler,Synergy Onyx Marine Pvt Ltd,Engaged,36,61.1,23,23,47.9,4.2,2,8.7,0.18,0.78,53,17
-Oiler,Synergy Onyx Marine Pvt Ltd,Active,36,61.1,6,6,153.6,80.3,2,33.3,0.69,2.99,53,0
+Oiler,Synergy Onyx Marine Pvt Ltd,All onboard,36,63.9,36,23,30.6,2.1,2,5.6,0.11,0.5,53,30
+Oiler,Synergy Onyx Marine Pvt Ltd,Registered,36,63.9,23,18,47.0,4.2,2,8.7,0.18,0.78,53,17
+Oiler,Synergy Onyx Marine Pvt Ltd,Engaged,36,63.9,23,23,47.9,4.2,2,8.7,0.18,0.78,53,17
+Oiler,Synergy Onyx Marine Pvt Ltd,Active,36,63.9,6,6,153.6,80.3,2,33.3,0.69,2.99,53,0
 Ordinary Seaman,Synergy Onyx Marine Pvt Ltd,All onboard,22,72.7,22,16,93.5,1.2,2,9.1,0.39,1.69,110,16
 Ordinary Seaman,Synergy Onyx Marine Pvt Ltd,Registered,22,72.7,16,15,128.3,7.0,2,12.5,0.53,2.33,110,10
 Ordinary Seaman,Synergy Onyx Marine Pvt Ltd,Engaged,22,72.7,16,16,128.5,7.3,2,12.5,0.53,2.33,110,10
@@ -1845,94 +1844,94 @@ Wiper,Synergy Onyx Marine Pvt Ltd,All onboard,1,100.0,1,1,3923.1,3923.1,1,100.0,
 Wiper,Synergy Onyx Marine Pvt Ltd,Registered,1,100.0,1,1,3923.1,3923.1,1,100.0,18.04,78.46,232,0
 Wiper,Synergy Onyx Marine Pvt Ltd,Engaged,1,100.0,1,1,3923.1,3923.1,1,100.0,18.04,78.46,232,0
 Wiper,Synergy Onyx Marine Pvt Ltd,Active,1,100.0,1,1,3923.1,3923.1,1,100.0,18.04,78.46,232,0
-Able Bodied Seaman,Synergy Pacific Private Limited,All onboard,389,80.2,389,304,115.8,16.9,77,19.8,0.31,1.33,1535,205
-Able Bodied Seaman,Synergy Pacific Private Limited,Registered,389,80.2,312,286,144.2,23.4,77,24.7,0.38,1.66,1535,129
-Able Bodied Seaman,Synergy Pacific Private Limited,Engaged,389,80.2,304,304,148.2,24.5,77,25.3,0.39,1.71,1535,120
-Able Bodied Seaman,Synergy Pacific Private Limited,Active,389,80.2,184,184,237.0,74.3,77,41.8,0.65,2.82,1535,0
+Able Bodied Seaman,Synergy Pacific Private Limited,All onboard,391,80.1,391,305,118.6,16.9,78,19.9,0.32,1.39,1604,206
+Able Bodied Seaman,Synergy Pacific Private Limited,Registered,391,80.1,313,287,148.0,23.4,78,24.9,0.4,1.73,1604,129
+Able Bodied Seaman,Synergy Pacific Private Limited,Engaged,391,80.1,305,305,152.1,24.9,78,25.6,0.41,1.78,1604,120
+Able Bodied Seaman,Synergy Pacific Private Limited,Active,391,80.1,185,185,242.9,74.8,78,42.2,0.67,2.93,1604,0
 Bosun,Synergy Pacific Private Limited,All onboard,33,81.8,33,24,62.0,10.6,8,24.2,0.2,0.85,83,21
 Bosun,Synergy Pacific Private Limited,Registered,33,81.8,27,23,75.7,21.1,8,29.6,0.24,1.04,83,15
 Bosun,Synergy Pacific Private Limited,Engaged,33,81.8,24,24,85.2,24.8,8,33.3,0.27,1.17,83,12
 Bosun,Synergy Pacific Private Limited,Active,33,81.8,12,12,162.1,110.0,8,66.7,0.54,2.34,83,0
-Chief Cook,Synergy Pacific Private Limited,All onboard,130,76.2,130,96,79.0,11.6,19,14.6,0.24,1.06,406,79
-Chief Cook,Synergy Pacific Private Limited,Registered,130,76.2,99,88,103.3,17.3,19,19.2,0.32,1.39,406,49
-Chief Cook,Synergy Pacific Private Limited,Engaged,130,76.2,96,96,107.0,20.2,19,19.8,0.33,1.43,406,45
-Chief Cook,Synergy Pacific Private Limited,Active,130,76.2,51,51,187.2,50.7,19,37.3,0.62,2.69,406,0
+Chief Cook,Synergy Pacific Private Limited,All onboard,131,76.3,131,97,78.5,11.4,19,14.5,0.24,1.05,406,80
+Chief Cook,Synergy Pacific Private Limited,Registered,131,76.3,100,89,102.3,17.1,19,19.0,0.32,1.37,406,50
+Chief Cook,Synergy Pacific Private Limited,Engaged,131,76.3,97,97,106.0,20.0,19,19.6,0.33,1.42,406,46
+Chief Cook,Synergy Pacific Private Limited,Active,131,76.3,51,51,187.2,50.7,19,37.3,0.62,2.69,406,0
 Chief Engineer,Synergy Pacific Private Limited,All onboard,127,92.1,127,112,218.9,50.7,43,33.9,0.73,3.18,1196,49
 Chief Engineer,Synergy Pacific Private Limited,Registered,127,92.1,117,110,237.4,59.5,43,36.8,0.8,3.46,1196,39
 Chief Engineer,Synergy Pacific Private Limited,Engaged,127,92.1,112,112,248.2,67.6,43,38.4,0.83,3.61,1196,34
 Chief Engineer,Synergy Pacific Private Limited,Active,127,92.1,78,78,351.6,125.4,43,55.1,1.19,5.19,1196,0
-Chief Officer,Synergy Pacific Private Limited,All onboard,130,93.8,130,115,153.1,33.8,37,28.5,0.4,1.76,675,52
-Chief Officer,Synergy Pacific Private Limited,Registered,130,93.8,122,111,163.0,33.8,37,30.3,0.43,1.87,675,44
-Chief Officer,Synergy Pacific Private Limited,Engaged,130,93.8,115,115,173.1,37.1,37,32.2,0.46,1.99,675,37
-Chief Officer,Synergy Pacific Private Limited,Active,130,93.8,78,78,250.7,84.5,37,47.4,0.67,2.93,675,0
-Deck Cadet,Synergy Pacific Private Limited,All onboard,118,97.5,118,108,311.7,79.0,26,22.0,0.44,1.92,669,53
-Deck Cadet,Synergy Pacific Private Limited,Registered,118,97.5,115,107,319.8,79.5,26,22.6,0.45,1.97,669,50
-Deck Cadet,Synergy Pacific Private Limited,Engaged,118,97.5,108,108,340.6,81.6,26,24.1,0.48,2.09,669,43
-Deck Cadet,Synergy Pacific Private Limited,Active,118,97.5,65,65,537.7,83.8,26,40.0,0.8,3.48,669,0
+Chief Officer,Synergy Pacific Private Limited,All onboard,131,93.9,131,116,152.5,33.8,37,28.2,0.4,1.75,679,52
+Chief Officer,Synergy Pacific Private Limited,Registered,131,93.9,123,112,162.2,33.8,37,30.1,0.43,1.87,679,44
+Chief Officer,Synergy Pacific Private Limited,Engaged,131,93.9,116,116,172.2,38.9,37,31.9,0.46,1.98,679,37
+Chief Officer,Synergy Pacific Private Limited,Active,131,93.9,79,79,248.4,84.5,37,46.8,0.67,2.91,679,0
+Deck Cadet,Synergy Pacific Private Limited,All onboard,119,97.5,119,109,309.9,79.0,27,22.7,0.44,1.92,675,53
+Deck Cadet,Synergy Pacific Private Limited,Registered,119,97.5,116,108,317.8,79.9,27,23.3,0.45,1.97,675,50
+Deck Cadet,Synergy Pacific Private Limited,Engaged,119,97.5,109,109,338.3,81.7,27,24.8,0.48,2.09,675,43
+Deck Cadet,Synergy Pacific Private Limited,Active,119,97.5,66,66,531.1,83.8,27,40.9,0.8,3.46,675,0
 Electrical Cadet,Synergy Pacific Private Limited,All onboard,20,95.0,20,19,210.9,80.9,4,20.0,0.54,2.33,138,12
 Electrical Cadet,Synergy Pacific Private Limited,Registered,20,95.0,19,19,222.0,81.0,4,21.1,0.56,2.46,138,11
 Electrical Cadet,Synergy Pacific Private Limited,Engaged,20,95.0,19,19,222.0,81.0,4,21.1,0.56,2.46,138,11
 Electrical Cadet,Synergy Pacific Private Limited,Active,20,95.0,8,8,462.6,131.4,4,50.0,1.34,5.83,138,0
-Electrical Officer,Synergy Pacific Private Limited,All onboard,53,84.9,53,44,70.3,16.9,10,18.9,0.2,0.85,133,27
-Electrical Officer,Synergy Pacific Private Limited,Registered,53,84.9,45,43,82.7,40.0,10,22.2,0.23,1.0,133,19
-Electrical Officer,Synergy Pacific Private Limited,Engaged,53,84.9,44,44,84.6,41.0,10,22.7,0.24,1.02,133,18
-Electrical Officer,Synergy Pacific Private Limited,Active,53,84.9,26,26,130.9,82.9,10,38.5,0.4,1.73,133,0
-Electro Technical Officer,Synergy Pacific Private Limited,All onboard,67,88.1,67,51,137.0,16.9,14,20.9,0.23,1.02,202,34
-Electro Technical Officer,Synergy Pacific Private Limited,Registered,67,88.1,59,50,155.4,25.8,14,23.7,0.27,1.16,202,26
-Electro Technical Officer,Synergy Pacific Private Limited,Engaged,67,88.1,51,51,180.0,33.8,14,27.5,0.31,1.34,202,18
-Electro Technical Officer,Synergy Pacific Private Limited,Active,67,88.1,33,33,269.1,84.5,14,42.4,0.48,2.07,202,0
+Electrical Officer,Synergy Pacific Private Limited,All onboard,52,84.6,52,43,71.5,20.1,10,19.2,0.2,0.86,133,26
+Electrical Officer,Synergy Pacific Private Limited,Registered,52,84.6,44,42,84.4,41.0,10,22.7,0.24,1.02,133,18
+Electrical Officer,Synergy Pacific Private Limited,Engaged,52,84.6,43,43,86.4,41.9,10,23.3,0.24,1.05,133,17
+Electrical Officer,Synergy Pacific Private Limited,Active,52,84.6,26,26,130.9,82.9,10,38.5,0.4,1.73,133,0
+Electro Technical Officer,Synergy Pacific Private Limited,All onboard,70,88.6,70,53,132.9,16.9,14,20.0,0.23,0.99,204,36
+Electro Technical Officer,Synergy Pacific Private Limited,Registered,70,88.6,62,52,149.8,25.9,14,22.6,0.26,1.11,204,28
+Electro Technical Officer,Synergy Pacific Private Limited,Engaged,70,88.6,53,53,175.5,33.8,14,26.4,0.3,1.3,204,19
+Electro Technical Officer,Synergy Pacific Private Limited,Active,70,88.6,34,34,262.2,84.2,14,41.2,0.47,2.03,204,0
 Engine Cadet,Synergy Pacific Private Limited,All onboard,59,100.0,59,58,223.7,83.3,17,28.8,0.82,3.55,619,31
 Engine Cadet,Synergy Pacific Private Limited,Registered,59,100.0,59,58,223.7,83.3,17,28.8,0.82,3.55,619,31
 Engine Cadet,Synergy Pacific Private Limited,Engaged,59,100.0,58,58,227.6,83.3,17,29.3,0.83,3.61,619,30
 Engine Cadet,Synergy Pacific Private Limited,Active,59,100.0,28,28,400.8,152.2,17,60.7,1.72,7.48,619,0
-Fitter,Synergy Pacific Private Limited,All onboard,128,76.6,128,99,116.1,15.4,27,21.1,0.45,1.97,745,73
-Fitter,Synergy Pacific Private Limited,Registered,128,76.6,98,87,151.1,26.5,27,27.6,0.59,2.57,745,44
-Fitter,Synergy Pacific Private Limited,Engaged,128,76.6,99,99,150.1,25.3,27,27.3,0.59,2.54,745,44
-Fitter,Synergy Pacific Private Limited,Active,128,76.6,55,55,259.4,89.5,27,49.1,1.05,4.58,745,0
+Fitter,Synergy Pacific Private Limited,All onboard,127,77.2,127,98,117.0,16.0,27,21.3,0.46,1.98,745,72
+Fitter,Synergy Pacific Private Limited,Registered,127,77.2,98,87,151.1,26.5,27,27.6,0.59,2.57,745,44
+Fitter,Synergy Pacific Private Limited,Engaged,127,77.2,98,98,151.6,26.5,27,27.6,0.59,2.57,745,43
+Fitter,Synergy Pacific Private Limited,Active,127,77.2,55,55,259.4,89.5,27,49.1,1.05,4.58,745,0
 Fourth Engineer,Synergy Pacific Private Limited,All onboard,104,87.5,104,84,90.5,16.9,19,18.3,0.38,1.63,502,58
 Fourth Engineer,Synergy Pacific Private Limited,Registered,104,87.5,91,81,103.2,20.0,19,20.9,0.43,1.87,502,45
 Fourth Engineer,Synergy Pacific Private Limited,Engaged,104,87.5,84,84,112.0,22.6,19,22.6,0.46,2.02,502,38
 Fourth Engineer,Synergy Pacific Private Limited,Active,104,87.5,46,46,195.3,71.8,19,41.3,0.85,3.69,502,0
-General Steward,Synergy Pacific Private Limited,All onboard,127,78.0,127,96,68.7,16.9,21,16.5,0.18,0.77,290,70
-General Steward,Synergy Pacific Private Limited,Registered,127,78.0,99,91,87.8,33.8,21,21.2,0.23,0.99,290,43
-General Steward,Synergy Pacific Private Limited,Engaged,127,78.0,96,96,90.9,33.8,21,21.9,0.23,1.02,290,39
-General Steward,Synergy Pacific Private Limited,Active,127,78.0,57,57,138.9,50.7,21,36.8,0.4,1.72,290,0
+General Steward,Synergy Pacific Private Limited,All onboard,126,78.6,126,95,69.2,16.9,21,16.7,0.18,0.78,290,69
+General Steward,Synergy Pacific Private Limited,Registered,126,78.6,99,91,87.8,33.8,21,21.2,0.23,0.99,290,43
+General Steward,Synergy Pacific Private Limited,Engaged,126,78.6,95,95,91.8,33.8,21,22.1,0.24,1.03,290,38
+General Steward,Synergy Pacific Private Limited,Active,126,78.6,57,57,138.9,50.7,21,36.8,0.4,1.72,290,0
 Junior Fourth Engineer,Synergy Pacific Private Limited,All onboard,1,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
 Junior Fourth Engineer,Synergy Pacific Private Limited,Registered,1,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
 Junior Fourth Engineer,Synergy Pacific Private Limited,Engaged,1,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
 Junior Fourth Engineer,Synergy Pacific Private Limited,Active,1,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
-Master,Synergy Pacific Private Limited,All onboard,127,91.3,127,112,194.4,33.8,46,36.2,0.56,2.45,921,39
-Master,Synergy Pacific Private Limited,Registered,127,91.3,116,110,212.6,50.7,46,39.7,0.62,2.69,921,29
-Master,Synergy Pacific Private Limited,Engaged,127,91.3,112,112,220.4,50.7,46,41.1,0.64,2.78,921,24
-Master,Synergy Pacific Private Limited,Active,127,91.3,88,88,278.9,101.5,46,52.3,0.81,3.54,921,0
+Master,Synergy Pacific Private Limited,All onboard,129,91.5,129,113,191.4,33.8,46,35.7,0.56,2.41,921,41
+Master,Synergy Pacific Private Limited,Registered,129,91.5,118,111,209.1,46.9,46,39.0,0.61,2.64,921,31
+Master,Synergy Pacific Private Limited,Engaged,129,91.5,113,113,218.6,50.7,46,40.7,0.63,2.76,921,25
+Master,Synergy Pacific Private Limited,Active,129,91.5,88,88,278.9,101.5,46,52.3,0.81,3.54,921,0
 Oiler,Synergy Pacific Private Limited,All onboard,345,80.3,345,278,145.6,16.9,68,19.7,0.49,2.12,2160,178
 Oiler,Synergy Pacific Private Limited,Registered,345,80.3,277,258,180.8,33.8,68,24.5,0.61,2.64,2160,111
 Oiler,Synergy Pacific Private Limited,Engaged,345,80.3,278,278,180.7,31.4,68,24.5,0.6,2.63,2160,111
 Oiler,Synergy Pacific Private Limited,Active,345,80.3,167,167,291.8,80.0,68,40.7,1.01,4.37,2160,0
-Ordinary Seaman,Synergy Pacific Private Limited,All onboard,239,80.3,239,187,109.2,13.0,44,18.4,0.3,1.32,932,130
-Ordinary Seaman,Synergy Pacific Private Limited,Registered,239,80.3,192,174,135.6,17.0,44,22.9,0.38,1.64,932,84
-Ordinary Seaman,Synergy Pacific Private Limited,Engaged,239,80.3,187,187,139.5,22.4,44,23.5,0.39,1.69,932,78
-Ordinary Seaman,Synergy Pacific Private Limited,Active,239,80.3,109,109,234.1,75.5,44,40.4,0.67,2.89,932,0
-Pumpman,Synergy Pacific Private Limited,All onboard,80,81.2,80,64,112.9,16.9,18,22.5,0.33,1.42,336,35
-Pumpman,Synergy Pacific Private Limited,Registered,80,81.2,65,62,138.8,23.4,18,27.7,0.4,1.75,336,20
-Pumpman,Synergy Pacific Private Limited,Engaged,80,81.2,64,64,141.1,23.8,18,28.1,0.41,1.78,336,19
-Pumpman,Synergy Pacific Private Limited,Active,80,81.2,45,45,198.2,50.7,18,40.0,0.58,2.53,336,0
-Second Engineer,Synergy Pacific Private Limited,All onboard,119,92.4,119,107,121.7,50.7,31,26.1,0.51,2.2,774,45
-Second Engineer,Synergy Pacific Private Limited,Registered,119,92.4,110,106,131.6,55.9,31,28.2,0.55,2.38,774,36
-Second Engineer,Synergy Pacific Private Limited,Engaged,119,92.4,107,107,135.3,60.3,31,29.0,0.56,2.45,774,33
-Second Engineer,Synergy Pacific Private Limited,Active,119,92.4,74,74,188.1,80.2,31,41.9,0.81,3.54,774,0
+Ordinary Seaman,Synergy Pacific Private Limited,All onboard,241,80.1,241,188,108.3,12.9,44,18.3,0.3,1.31,932,132
+Ordinary Seaman,Synergy Pacific Private Limited,Registered,241,80.1,193,175,134.9,16.9,44,22.8,0.38,1.63,932,85
+Ordinary Seaman,Synergy Pacific Private Limited,Engaged,241,80.1,188,188,138.8,20.6,44,23.4,0.39,1.68,932,79
+Ordinary Seaman,Synergy Pacific Private Limited,Active,241,80.1,109,109,234.1,75.5,44,40.4,0.67,2.89,932,0
+Pumpman,Synergy Pacific Private Limited,All onboard,80,82.5,80,65,113.8,16.9,18,22.5,0.33,1.42,337,34
+Pumpman,Synergy Pacific Private Limited,Registered,80,82.5,66,63,137.9,23.8,18,27.3,0.4,1.73,337,20
+Pumpman,Synergy Pacific Private Limited,Engaged,80,82.5,65,65,140.1,24.2,18,27.7,0.4,1.75,337,19
+Pumpman,Synergy Pacific Private Limited,Active,80,82.5,46,46,195.6,59.1,18,39.1,0.57,2.48,337,0
+Second Engineer,Synergy Pacific Private Limited,All onboard,120,92.5,120,108,127.5,50.7,32,26.7,0.53,2.32,822,46
+Second Engineer,Synergy Pacific Private Limited,Registered,120,92.5,111,107,137.9,59.3,32,28.8,0.58,2.5,822,37
+Second Engineer,Synergy Pacific Private Limited,Engaged,120,92.5,108,108,141.7,60.6,32,29.6,0.59,2.57,822,34
+Second Engineer,Synergy Pacific Private Limited,Active,120,92.5,74,74,199.0,81.3,32,43.2,0.86,3.76,822,0
 Second Officer,Synergy Pacific Private Limited,All onboard,138,94.9,138,128,124.2,45.8,48,34.8,0.34,1.46,596,47
 Second Officer,Synergy Pacific Private Limited,Registered,138,94.9,131,126,130.8,50.7,48,36.6,0.35,1.54,596,40
 Second Officer,Synergy Pacific Private Limited,Engaged,138,94.9,128,128,133.9,50.7,48,37.5,0.36,1.57,596,37
 Second Officer,Synergy Pacific Private Limited,Active,138,94.9,91,91,183.8,101.5,48,52.7,0.51,2.21,596,0
-Third Engineer,Synergy Pacific Private Limited,All onboard,138,93.5,138,119,114.5,17.7,29,21.0,0.46,1.98,809,69
-Third Engineer,Synergy Pacific Private Limited,Registered,138,93.5,129,119,122.5,19.6,29,22.5,0.49,2.12,809,60
-Third Engineer,Synergy Pacific Private Limited,Engaged,138,93.5,119,119,132.8,27.8,29,24.4,0.53,2.3,809,50
+Third Engineer,Synergy Pacific Private Limited,All onboard,138,93.5,138,118,114.4,17.7,29,21.0,0.46,1.98,809,69
+Third Engineer,Synergy Pacific Private Limited,Registered,138,93.5,129,118,122.4,19.6,29,22.5,0.49,2.12,809,60
+Third Engineer,Synergy Pacific Private Limited,Engaged,138,93.5,118,118,133.8,28.1,29,24.6,0.53,2.32,809,49
 Third Engineer,Synergy Pacific Private Limited,Active,138,93.5,69,69,221.7,78.9,29,42.0,0.91,3.97,809,0
-Third Officer,Synergy Pacific Private Limited,All onboard,158,91.8,158,136,138.2,22.9,44,27.8,0.32,1.41,658,62
-Third Officer,Synergy Pacific Private Limited,Registered,158,91.8,145,134,150.5,33.8,44,30.3,0.35,1.53,658,49
-Third Officer,Synergy Pacific Private Limited,Engaged,158,91.8,136,136,160.5,33.8,44,32.4,0.38,1.64,658,40
-Third Officer,Synergy Pacific Private Limited,Active,158,91.8,96,96,222.2,84.5,44,45.8,0.53,2.32,658,0
+Third Officer,Synergy Pacific Private Limited,All onboard,157,92.4,157,137,138.6,22.7,43,27.4,0.32,1.41,655,61
+Third Officer,Synergy Pacific Private Limited,Registered,157,92.4,145,135,150.0,33.8,43,29.7,0.35,1.53,655,49
+Third Officer,Synergy Pacific Private Limited,Engaged,157,92.4,137,137,158.8,33.8,43,31.4,0.37,1.62,655,41
+Third Officer,Synergy Pacific Private Limited,Active,157,92.4,96,96,221.6,84.5,43,44.8,0.53,2.31,655,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,All onboard,2,100.0,2,2,171.7,171.7,2,100.0,0.47,2.03,12,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,Registered,2,100.0,2,2,171.7,171.7,2,100.0,0.47,2.03,12,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,Engaged,2,100.0,2,2,171.7,171.7,2,100.0,0.47,2.03,12,0
@@ -1949,10 +1948,10 @@ Wiper,Synergy Pacific Private Limited,All onboard,16,81.2,16,10,34.2,1.0,2,12.5,
 Wiper,Synergy Pacific Private Limited,Registered,16,81.2,13,10,42.1,5.3,2,15.4,0.18,0.78,30,8
 Wiper,Synergy Pacific Private Limited,Engaged,16,81.2,10,10,54.8,25.0,2,20.0,0.23,1.01,30,5
 Wiper,Synergy Pacific Private Limited,Active,16,81.2,5,5,102.7,84.5,2,40.0,0.47,2.03,30,0
-Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,All onboard,139,27.3,139,32,104.0,0.0,21,15.1,0.12,0.53,217,114
-Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Registered,139,27.3,38,32,380.3,138.4,21,55.3,0.44,1.93,217,13
-Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Engaged,139,27.3,32,32,451.6,207.8,21,65.6,0.53,2.29,217,7
-Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Active,139,27.3,25,25,577.9,276.7,21,84.0,0.68,2.94,217,0
+Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,All onboard,141,27.0,141,32,102.5,0.0,21,14.9,0.12,0.52,217,116
+Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Registered,141,27.0,38,32,380.3,138.4,21,55.3,0.44,1.93,217,13
+Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Engaged,141,27.0,32,32,451.6,207.8,21,65.6,0.53,2.29,217,7
+Able Bodied Seaman,Synergy Ship Arabia Inspection Company LLC,Active,141,27.0,25,25,577.9,276.7,21,84.0,0.68,2.94,217,0
 Chief Cook,Synergy Ship Arabia Inspection Company LLC,All onboard,32,3.1,32,1,25.9,0.0,1,3.1,0.03,0.13,12,31
 Chief Cook,Synergy Ship Arabia Inspection Company LLC,Registered,32,3.1,1,1,830.1,830.1,1,100.0,0.93,4.06,12,0
 Chief Cook,Synergy Ship Arabia Inspection Company LLC,Engaged,32,3.1,1,1,830.1,830.1,1,100.0,0.93,4.06,12,0
@@ -1965,14 +1964,14 @@ Chief Officer,Synergy Ship Arabia Inspection Company LLC,All onboard,40,25.0,40,
 Chief Officer,Synergy Ship Arabia Inspection Company LLC,Registered,40,25.0,10,10,513.6,285.4,8,80.0,0.78,3.38,100,1
 Chief Officer,Synergy Ship Arabia Inspection Company LLC,Engaged,40,25.0,10,10,513.6,285.4,8,80.0,0.78,3.38,100,1
 Chief Officer,Synergy Ship Arabia Inspection Company LLC,Active,40,25.0,9,9,570.7,317.1,8,88.9,0.86,3.76,100,0
-Crane Operator,Synergy Ship Arabia Inspection Company LLC,All onboard,24,37.5,24,6,79.6,0.0,5,20.8,0.09,0.41,29,19
-Crane Operator,Synergy Ship Arabia Inspection Company LLC,Registered,24,37.5,9,6,212.2,152.2,5,55.6,0.25,1.09,29,4
-Crane Operator,Synergy Ship Arabia Inspection Company LLC,Engaged,24,37.5,6,6,318.2,260.5,5,83.3,0.38,1.63,29,1
-Crane Operator,Synergy Ship Arabia Inspection Company LLC,Active,24,37.5,5,5,381.5,292.7,5,100.0,0.45,1.96,29,0
-Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,All onboard,25,28.0,25,5,332.5,0.0,4,16.0,0.38,1.64,121,20
-Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Registered,25,28.0,7,5,1187.7,126.8,4,57.1,1.34,5.85,121,2
-Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Engaged,25,28.0,5,5,1662.7,801.0,4,80.0,1.88,8.18,121,0
-Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Active,25,28.0,5,5,1662.7,801.0,4,80.0,1.88,8.18,121,0
+Crane Operator,Synergy Ship Arabia Inspection Company LLC,All onboard,25,36.0,25,6,76.4,0.0,5,20.0,0.09,0.39,29,20
+Crane Operator,Synergy Ship Arabia Inspection Company LLC,Registered,25,36.0,9,6,212.2,152.2,5,55.6,0.25,1.09,29,4
+Crane Operator,Synergy Ship Arabia Inspection Company LLC,Engaged,25,36.0,6,6,318.2,260.5,5,83.3,0.38,1.63,29,1
+Crane Operator,Synergy Ship Arabia Inspection Company LLC,Active,25,36.0,5,5,381.5,292.7,5,100.0,0.45,1.96,29,0
+Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,All onboard,26,26.9,26,5,319.8,0.0,4,15.4,0.36,1.57,121,21
+Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Registered,26,26.9,7,5,1187.7,126.8,4,57.1,1.34,5.85,121,2
+Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Engaged,26,26.9,5,5,1662.7,801.0,4,80.0,1.88,8.18,121,0
+Electro Technical Officer,Synergy Ship Arabia Inspection Company LLC,Active,26,26.9,5,5,1662.7,801.0,4,80.0,1.88,8.18,121,0
 Fitter,Synergy Ship Arabia Inspection Company LLC,All onboard,1,100.0,1,1,228.3,228.3,1,100.0,0.23,1.01,3,0
 Fitter,Synergy Ship Arabia Inspection Company LLC,Registered,1,100.0,1,1,228.3,228.3,1,100.0,0.23,1.01,3,0
 Fitter,Synergy Ship Arabia Inspection Company LLC,Engaged,1,100.0,1,1,228.3,228.3,1,100.0,0.23,1.01,3,0
@@ -1981,10 +1980,10 @@ General Steward,Synergy Ship Arabia Inspection Company LLC,All onboard,25,8.0,25
 General Steward,Synergy Ship Arabia Inspection Company LLC,Registered,25,8.0,2,2,33.1,33.1,0,0.0,0.04,0.17,1,1
 General Steward,Synergy Ship Arabia Inspection Company LLC,Engaged,25,8.0,2,2,33.1,33.1,0,0.0,0.04,0.17,1,1
 General Steward,Synergy Ship Arabia Inspection Company LLC,Active,25,8.0,1,1,66.2,66.2,0,0.0,0.08,0.34,1,0
-H2S Technician,Synergy Ship Arabia Inspection Company LLC,All onboard,10,40.0,10,3,466.1,0.0,2,20.0,0.54,2.33,69,7
-H2S Technician,Synergy Ship Arabia Inspection Company LLC,Registered,10,40.0,4,3,1165.3,220.7,2,50.0,1.34,5.83,69,1
-H2S Technician,Synergy Ship Arabia Inspection Company LLC,Engaged,10,40.0,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
-H2S Technician,Synergy Ship Arabia Inspection Company LLC,Active,10,40.0,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
+H2S Technician,Synergy Ship Arabia Inspection Company LLC,All onboard,11,45.5,11,3,423.7,0.0,2,18.2,0.49,2.12,69,8
+H2S Technician,Synergy Ship Arabia Inspection Company LLC,Registered,11,45.5,5,3,932.2,31.7,2,40.0,1.07,4.67,69,2
+H2S Technician,Synergy Ship Arabia Inspection Company LLC,Engaged,11,45.5,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
+H2S Technician,Synergy Ship Arabia Inspection Company LLC,Active,11,45.5,3,3,1553.7,409.7,2,66.7,1.79,7.78,69,0
 Master,Synergy Ship Arabia Inspection Company LLC,All onboard,41,19.5,41,6,24.9,0.0,2,4.9,0.02,0.11,13,38
 Master,Synergy Ship Arabia Inspection Company LLC,Registered,41,19.5,8,6,127.7,0.0,2,25.0,0.13,0.55,13,5
 Master,Synergy Ship Arabia Inspection Company LLC,Engaged,41,19.5,6,6,170.3,24.6,2,33.3,0.17,0.73,13,3
@@ -1993,6 +1992,7 @@ Mechanic,Synergy Ship Arabia Inspection Company LLC,All onboard,41,34.1,41,12,21
 Mechanic,Synergy Ship Arabia Inspection Company LLC,Registered,41,34.1,14,12,631.3,317.1,10,71.4,0.72,3.12,129,4
 Mechanic,Synergy Ship Arabia Inspection Company LLC,Engaged,41,34.1,12,12,736.5,390.5,10,83.3,0.84,3.64,129,2
 Mechanic,Synergy Ship Arabia Inspection Company LLC,Active,41,34.1,10,10,883.5,400.5,10,100.0,1.0,4.36,129,0
+Motorman,Synergy Ship Arabia Inspection Company LLC,All onboard,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
 Oiler,Synergy Ship Arabia Inspection Company LLC,All onboard,57,3.5,57,2,21.7,0.0,1,1.8,0.03,0.11,19,55
 Oiler,Synergy Ship Arabia Inspection Company LLC,Registered,57,3.5,2,2,619.0,619.0,1,50.0,0.74,3.21,19,0
 Oiler,Synergy Ship Arabia Inspection Company LLC,Engaged,57,3.5,2,2,619.0,619.0,1,50.0,0.74,3.21,19,0
@@ -2005,14 +2005,33 @@ Second Engineer,Synergy Ship Arabia Inspection Company LLC,All onboard,23,21.7,2
 Second Engineer,Synergy Ship Arabia Inspection Company LLC,Registered,23,21.7,5,4,203.1,190.2,3,60.0,0.33,1.42,21,2
 Second Engineer,Synergy Ship Arabia Inspection Company LLC,Engaged,23,21.7,4,4,253.9,240.8,3,75.0,0.41,1.78,21,1
 Second Engineer,Synergy Ship Arabia Inspection Company LLC,Active,23,21.7,3,3,338.1,291.4,3,100.0,0.54,2.37,21,0
-Second Officer,Synergy Ship Arabia Inspection Company LLC,All onboard,23,26.1,23,3,12.0,0.0,2,8.7,0.02,0.07,5,20
-Second Officer,Synergy Ship Arabia Inspection Company LLC,Registered,23,26.1,6,3,46.0,16.2,2,33.3,0.06,0.28,5,3
-Second Officer,Synergy Ship Arabia Inspection Company LLC,Engaged,23,26.1,3,3,92.1,117.1,2,66.7,0.13,0.56,5,0
-Second Officer,Synergy Ship Arabia Inspection Company LLC,Active,23,26.1,3,3,92.1,117.1,2,66.7,0.13,0.56,5,0
-Third Engineer,Synergy Ship Arabia Inspection Company LLC,All onboard,12,50.0,12,3,27.7,0.0,1,8.3,0.03,0.14,5,11
-Third Engineer,Synergy Ship Arabia Inspection Company LLC,Registered,12,50.0,6,3,55.4,0.0,1,16.7,0.06,0.28,5,5
-Third Engineer,Synergy Ship Arabia Inspection Company LLC,Engaged,12,50.0,3,3,110.7,1.3,1,33.3,0.13,0.56,5,2
-Third Engineer,Synergy Ship Arabia Inspection Company LLC,Active,12,50.0,1,1,330.8,330.8,1,100.0,0.39,1.69,5,0
+Second Officer,Synergy Ship Arabia Inspection Company LLC,All onboard,24,25.0,24,3,11.5,0.0,2,8.3,0.02,0.07,5,21
+Second Officer,Synergy Ship Arabia Inspection Company LLC,Registered,24,25.0,6,3,46.0,16.2,2,33.3,0.06,0.28,5,3
+Second Officer,Synergy Ship Arabia Inspection Company LLC,Engaged,24,25.0,3,3,92.1,117.1,2,66.7,0.13,0.56,5,0
+Second Officer,Synergy Ship Arabia Inspection Company LLC,Active,24,25.0,3,3,92.1,117.1,2,66.7,0.13,0.56,5,0
+Third Engineer,Synergy Ship Arabia Inspection Company LLC,All onboard,13,46.2,13,3,25.5,0.0,1,7.7,0.03,0.13,5,12
+Third Engineer,Synergy Ship Arabia Inspection Company LLC,Registered,13,46.2,6,3,55.4,0.0,1,16.7,0.06,0.28,5,5
+Third Engineer,Synergy Ship Arabia Inspection Company LLC,Engaged,13,46.2,3,3,110.7,1.3,1,33.3,0.13,0.56,5,2
+Third Engineer,Synergy Ship Arabia Inspection Company LLC,Active,13,46.2,1,1,330.8,330.8,1,100.0,0.39,1.69,5,0
+Able Bodied Seaman,Taiwan Synergy Marine Co. Ltd.,All onboard,4,0.0,4,0,0.0,0.0,0,0.0,0.0,0.0,0,4
+Bosun,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Chief Cook,Taiwan Synergy Marine Co. Ltd.,All onboard,2,50.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Chief Cook,Taiwan Synergy Marine Co. Ltd.,Registered,2,50.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Chief Engineer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Chief Officer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Electro Technical Officer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Fitter,Taiwan Synergy Marine Co. Ltd.,All onboard,1,100.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Fitter,Taiwan Synergy Marine Co. Ltd.,Registered,1,100.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Fourth Engineer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+General Steward,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Master,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Oiler,Taiwan Synergy Marine Co. Ltd.,All onboard,3,66.7,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
+Oiler,Taiwan Synergy Marine Co. Ltd.,Registered,3,66.7,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Second Engineer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Second Officer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,100.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Second Officer,Taiwan Synergy Marine Co. Ltd.,Registered,1,100.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Third Engineer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
+Third Officer,Taiwan Synergy Marine Co. Ltd.,All onboard,1,0.0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1
 Able Bodied Seaman,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,23,60.9,23,8,3.6,0.0,0,0.0,0.01,0.03,2,22
 Able Bodied Seaman,Wisdom Synergy Shipmanagement Pte Ltd,Registered,23,60.9,14,8,5.9,0.0,0,0.0,0.01,0.05,2,13
 Able Bodied Seaman,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,23,60.9,8,8,10.3,3.8,0,0.0,0.02,0.08,2,7
@@ -2026,10 +2045,10 @@ Chief Engineer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,7,57.1,7,3,47.1
 Chief Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,7,57.1,4,3,82.5,59.7,2,50.0,0.31,1.35,16,2
 Chief Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,7,57.1,3,3,110.0,118.4,2,66.7,0.41,1.8,16,1
 Chief Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Active,7,57.1,2,2,164.6,164.6,2,100.0,0.62,2.71,16,0
-Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,9,66.7,9,5,5.1,0.0,0,0.0,0.02,0.08,2,8
-Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,9,66.7,6,5,7.6,2.2,0,0.0,0.03,0.11,2,5
-Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,9,66.7,5,5,9.2,4.5,0,0.0,0.03,0.14,2,4
-Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Active,9,66.7,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
+Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,8,62.5,8,4,4.8,0.0,0,0.0,0.02,0.08,2,7
+Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,8,62.5,5,4,7.7,0.0,0,0.0,0.03,0.14,2,4
+Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,8,62.5,4,4,9.6,2.2,0,0.0,0.04,0.17,2,3
+Chief Officer,Wisdom Synergy Shipmanagement Pte Ltd,Active,8,62.5,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
 Deck Cadet,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,3,33.3,3,1,28.2,0.0,0,0.0,0.13,0.56,5,2
 Deck Cadet,Wisdom Synergy Shipmanagement Pte Ltd,Registered,3,33.3,1,1,84.5,84.5,0,0.0,0.39,1.69,5,0
 Deck Cadet,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,3,33.3,1,1,84.5,84.5,0,0.0,0.39,1.69,5,0
@@ -2050,18 +2069,18 @@ Fitter,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,4,50.0,1,1,6.4,6.4,0,0.0,0.
 Fourth Engineer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,6,33.3,6,3,17.7,7.2,0,0.0,0.0,0.0,0,6
 Fourth Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,6,33.3,2,1,37.9,37.9,0,0.0,0.0,0.0,0,2
 Fourth Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,6,33.3,3,3,35.3,16.0,0,0.0,0.0,0.0,0,3
-General Steward,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,4,50.0,4,2,22.7,0.6,0,0.0,0.02,0.08,1,3
-General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Registered,4,50.0,2,2,45.4,45.4,0,0.0,0.04,0.17,1,1
-General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,4,50.0,2,2,45.4,45.4,0,0.0,0.04,0.17,1,1
-General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Active,4,50.0,1,1,89.5,89.5,0,0.0,0.08,0.34,1,0
+General Steward,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,3,66.7,3,2,30.2,1.2,0,0.0,0.03,0.11,1,2
+General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Registered,3,66.7,2,2,45.4,45.4,0,0.0,0.04,0.17,1,1
+General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,3,66.7,2,2,45.4,45.4,0,0.0,0.04,0.17,1,1
+General Steward,Wisdom Synergy Shipmanagement Pte Ltd,Active,3,66.7,1,1,89.5,89.5,0,0.0,0.08,0.34,1,0
 Master,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,8,62.5,8,5,46.8,1.9,2,25.0,0.12,0.51,12,6
 Master,Wisdom Synergy Shipmanagement Pte Ltd,Registered,8,62.5,5,5,74.8,5.4,2,40.0,0.19,0.81,12,3
 Master,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,8,62.5,5,5,74.8,5.4,2,40.0,0.19,0.81,12,3
 Master,Wisdom Synergy Shipmanagement Pte Ltd,Active,8,62.5,2,2,182.4,182.4,2,100.0,0.47,2.03,12,0
-Oiler,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,17,64.7,17,8,16.4,0.0,0,0.0,0.04,0.18,9,13
-Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Registered,17,64.7,11,8,25.4,11.6,0,0.0,0.06,0.28,9,7
-Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,17,64.7,8,8,34.9,33.8,0,0.0,0.09,0.38,9,4
-Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Active,17,64.7,4,4,47.7,42.2,0,0.0,0.17,0.76,9,0
+Oiler,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,15,66.7,15,7,13.8,0.0,0,0.0,0.05,0.2,9,11
+Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Registered,15,66.7,10,7,20.8,7.9,0,0.0,0.07,0.3,9,6
+Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,15,66.7,7,7,29.7,33.8,0,0.0,0.1,0.43,9,3
+Oiler,Wisdom Synergy Shipmanagement Pte Ltd,Active,15,66.7,4,4,47.7,42.2,0,0.0,0.17,0.76,9,0
 Ordinary Seaman,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,10,50.0,10,4,41.3,0.0,1,10.0,0.09,0.37,11,9
 Ordinary Seaman,Wisdom Synergy Shipmanagement Pte Ltd,Registered,10,50.0,5,4,82.7,13.5,1,20.0,0.17,0.74,11,4
 Ordinary Seaman,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,10,50.0,4,4,103.3,18.9,1,25.0,0.21,0.93,11,3
@@ -2073,10 +2092,10 @@ Second Officer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,7,57.1,7,3,15.2
 Second Officer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,7,57.1,4,3,26.5,19.2,0,0.0,0.12,0.51,6,2
 Second Officer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,7,57.1,3,3,35.4,33.8,0,0.0,0.16,0.68,6,1
 Second Officer,Wisdom Synergy Shipmanagement Pte Ltd,Active,7,57.1,2,2,50.7,50.7,0,0.0,0.23,1.01,6,0
-Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,8,75.0,8,5,100.7,19.8,2,25.0,0.32,1.4,33,4
-Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,8,75.0,6,5,134.2,53.5,2,33.3,0.43,1.86,33,2
-Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,8,75.0,5,5,161.0,84.5,2,40.0,0.51,2.23,33,1
-Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Active,8,75.0,4,4,195.7,205.3,2,50.0,0.64,2.79,33,0
+Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,7,71.4,7,4,103.0,16.9,2,28.6,0.31,1.35,28,4
+Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,7,71.4,5,4,144.1,22.6,2,40.0,0.44,1.89,28,2
+Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,7,71.4,4,4,180.2,174.4,2,50.0,0.54,2.37,28,1
+Third Engineer,Wisdom Synergy Shipmanagement Pte Ltd,Active,7,71.4,3,3,232.7,326.1,2,66.7,0.73,3.16,28,0
 Third Officer,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,8,50.0,8,4,6.5,0.4,0,0.0,0.01,0.04,1,7
 Third Officer,Wisdom Synergy Shipmanagement Pte Ltd,Registered,8,50.0,4,4,13.1,13.5,0,0.0,0.02,0.08,1,3
 Third Officer,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,8,50.0,4,4,13.1,13.5,0,0.0,0.02,0.08,1,3
