@@ -111,7 +111,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
 .sv th{position:sticky;top:0;background:var(--color-panel);text-align:left;font-weight:var(--cds-font-weight-medium);border-bottom:1px solid var(--color-border-line);padding:0;z-index:1}
 .sv th button{all:unset;cursor:pointer;display:block;padding:var(--cds-pad-xs) var(--cds-pad-sm);white-space:nowrap}
-.sv th.num button,.sv td.num{text-align:right}
+.sv th.num button,.sv td.num{text-align:center}
 .sv td{padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
 .sv tbody tr.click{cursor:pointer}
 .sv tbody tr.click:hover{background:var(--color-bg)}
@@ -139,7 +139,16 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv table.hier th{white-space:nowrap;padding-right:10px}.sv table.hier td{padding-right:10px}.sv .tablebox{overflow:auto}
 .sv .o-tchart,.sv .lu-chart,.sv .t-chart,.sv .o-nchart{height:auto;min-height:0;overflow-x:auto}
 .sv table.hier td.wrapc{min-width:12rem}
-.sv td.num,.sv th.num{text-align:right;font-variant-numeric:tabular-nums}
+.sv td.num,.sv th.num{text-align:center;font-variant-numeric:tabular-nums}/* --- column alignment: numbers, dates and short labels centred; identity columns stay left --- */
+.sv th.num button,.sv td.num{text-align:center}
+.sv th.num,.sv th.ctr{text-align:center}
+.sv th.ctr button,.sv td.ctr{text-align:center}
+.sv table.hier th{padding:var(--cds-pad-xs) var(--cds-pad-sm)}
+.sv table.hier th.num,.sv table.hier th.ctr{text-align:center}
+.sv td.num .cellbar,.sv td.ctr .cellbar{justify-content:center}
+/* --- subtle column marker: alternate columns carry a faint tint --- */
+.sv thead th:nth-child(even){background:color-mix(in srgb,var(--color-fg) 5%,var(--color-panel))}
+.sv tbody td:nth-child(even){background:color-mix(in srgb,var(--color-fg) 3.5%,transparent)}
 
 .sv a.lnk,.sv .crumbs a{color:var(--color-accent,#3a6ea5)}
 .sv{--ins-bar:#3a6ea5}
@@ -148,7 +157,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv .chip[data-s="v"],.sv .chip[data-s="n"]{--c:var(--color-ok)}.sv .chip[data-s="m"]{--c:var(--color-fg-muted)}
 .sv table.hier th{position:sticky;top:0;z-index:1}
 .sv .method{max-width:60rem}.sv .method p{line-height:1.55}
-.sv td.num,.sv th.num{text-align:right;font-variant-numeric:tabular-nums}
+.sv td.num,.sv th.num{text-align:center;font-variant-numeric:tabular-nums}
 </style>
 <style>/* Seaverse theme: calm slate-and-sea palette, clear tiles and tables. Follows the device's light/dark setting unless the viewer picks one. */
 :root{
@@ -436,6 +445,45 @@ html,body{background:var(--page);color:var(--color-fg)}
   $('.ins-datanote').textContent = `Completions and enrolments: daily export to ${repD}. Learning plans (${int(META.plans)} active plans, ${int(META.plan_links)} plan-course links), certificates, previous-provider history, last login, content structure, subtitles and the LMS operations tables: ${snapD} snapshot. Course drop-off needs the content_progress table, which is not yet supplied.`;
 
   // ---------- data ----------
+
+  // ---- column alignment -------------------------------------------------
+  // Numbers already carry .num. Everything else is centred too, except the
+  // identity columns a reader scans down the left edge.
+  const AL_LEFT = new Set(['', 'name', 'vessel', 'doc', 'rank', 'course', 'title', 'learning plan',
+    'employee id', 'staff id', 'person', 'feedback', 'comment', 'course title', 'vessel name', 'user']);
+  function alignTable(t) {
+    const hr = t.tHead && t.tHead.rows[0]; if (!hr) return;
+    const ctr = [];
+    [...hr.cells].forEach((th, i) => {
+      const lab = (th.textContent || '').toLowerCase().replace(/[^a-z0-9 .&/]+/g, ' ').replace(/\s+/g, ' ').trim();
+      if (AL_LEFT.has(lab)) return;
+      if (!th.classList.contains('num')) th.classList.add('ctr');
+      ctr.push(i);
+    });
+    if (!ctr.length) return;
+    for (const b of t.tBodies) for (const r of b.rows) for (const i of ctr) {
+      const c = r.cells[i]; if (c && !c.classList.contains('num')) c.classList.add('ctr');
+    }
+  }
+  function alignAll(root) {
+    for (const t of (root || document).querySelectorAll('table')) alignTable(t);
+  }
+  {
+    let q = null;
+    const mo = new MutationObserver((ms) => {
+      for (const m of ms) {
+        for (const n of m.addedNodes) {
+          if (n.nodeType !== 1) continue;
+          if (n.tagName === 'TABLE' || n.tagName === 'TR' || n.tagName === 'TBODY' || n.tagName === 'THEAD' || n.querySelector) {
+            if (q) return; q = requestAnimationFrame(() => { q = null; alignAll(); }); return;
+          }
+        }
+      }
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+    alignAll();
+  }
+
   const V = window.INS_V || '';
   const cache = {};
   const get = (f) => cache[f] || (cache[f] = fetch('data/' + f + '?v=' + V, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.text(); })
@@ -494,7 +542,7 @@ html,body{background:var(--page);color:var(--color-fg)}
   function htmlTable(title, rows, ctx, totalFirst) {
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${xe(title)} · ${repD}</title><style>
 body{font:12px/1.45 -apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2328;margin:0 auto;padding:24px;max-width:1600px}h1{font-size:19px;margin:0}.mu{color:#59636e;margin:4px 0 12px}
-table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:left;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}td{padding:4px 5px;border-bottom:1px solid #eaeef2;vertical-align:top}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr.t td{font-weight:600;background:#f6f8fa}
+table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:center;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}th:first-child{text-align:left}td{padding:4px 5px;border-bottom:1px solid #eaeef2;vertical-align:top}td.n{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}th:nth-child(even){background:#eef1f4}td:nth-child(even){background:#00000008}tr.t td{font-weight:600;background:#f6f8fa}
 @media print{body{padding:0;max-width:none}tr{break-inside:avoid}@page{size:A4 landscape;margin:10mm}}</style></head><body>
 <h1>${xe(title)}</h1><p class="mu">${xe(ctx)}</p>
 <table><thead><tr>${rows[0].map((h) => `<th>${xe(h)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r, i) => `<tr${i === 0 && totalFirst ? ' class="t"' : ''}>${r.map((v) => `<td${v !== '' && v != null && !isNaN(+v) ? ' class="n"' : ''}>${xe(v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table>

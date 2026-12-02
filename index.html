@@ -166,6 +166,16 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv tbody tr.click:hover{background:var(--color-bg)}
 .sv tbody tr.dim td{color:var(--color-fg-muted)}
 .sv .cellbar{display:flex;align-items:center;gap:var(--cds-gap-xs);justify-content:flex-end}
+/* --- column alignment: numbers, dates and short labels centred; identity columns stay left --- */
+.sv th.num button,.sv td.num{text-align:center}
+.sv th.num,.sv th.ctr{text-align:center}
+.sv th.ctr button,.sv td.ctr{text-align:center}
+.sv table.hier th{padding:var(--cds-pad-xs) var(--cds-pad-sm)}
+.sv table.hier th.num,.sv table.hier th.ctr{text-align:center}
+.sv td.num .cellbar,.sv td.ctr .cellbar{justify-content:center}
+/* --- subtle column marker: alternate columns carry a faint tint --- */
+.sv thead th:nth-child(even){background:color-mix(in srgb,var(--color-fg) 5%,var(--color-panel))}
+.sv tbody td:nth-child(even){background:color-mix(in srgb,var(--color-fg) 3.5%,transparent)}
 .sv .cellbar i{display:block;height:6px;border-radius:3px;background:var(--cds-chart-muted)}
 .sv .cellbar i.ok{background:var(--color-ok)}
 .sv .good{color:var(--color-ok)}
@@ -660,6 +670,45 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   const msv = (sel) => (sel && sel._ms) || [];
   const inMs = (sel, v) => { const a = msv(sel); return !a.length || a.includes(v); };
   const msLabel = (sel, one) => { const a = msv(sel); return a.length === 1 ? (one || a[0]) : a.length > 1 ? a.length + ' of ' + (sel.options.length - 1) : ''; };
+
+  // ---- column alignment -------------------------------------------------
+  // Numbers already carry .num. Everything else is centred too, except the
+  // identity columns a reader scans down the left edge.
+  const AL_LEFT = new Set(['', 'name', 'vessel', 'doc', 'rank', 'course', 'title', 'learning plan',
+    'employee id', 'staff id', 'person', 'feedback', 'comment', 'course title', 'vessel name', 'user']);
+  function alignTable(t) {
+    const hr = t.tHead && t.tHead.rows[0]; if (!hr) return;
+    const ctr = [];
+    [...hr.cells].forEach((th, i) => {
+      const lab = (th.textContent || '').toLowerCase().replace(/[^a-z0-9 .&/]+/g, ' ').replace(/\s+/g, ' ').trim();
+      if (AL_LEFT.has(lab)) return;
+      if (!th.classList.contains('num')) th.classList.add('ctr');
+      ctr.push(i);
+    });
+    if (!ctr.length) return;
+    for (const b of t.tBodies) for (const r of b.rows) for (const i of ctr) {
+      const c = r.cells[i]; if (c && !c.classList.contains('num')) c.classList.add('ctr');
+    }
+  }
+  function alignAll(root) {
+    for (const t of (root || document).querySelectorAll('table')) alignTable(t);
+  }
+  {
+    let q = null;
+    const mo = new MutationObserver((ms) => {
+      for (const m of ms) {
+        for (const n of m.addedNodes) {
+          if (n.nodeType !== 1) continue;
+          if (n.tagName === 'TABLE' || n.tagName === 'TR' || n.tagName === 'TBODY' || n.tagName === 'THEAD' || n.querySelector) {
+            if (q) return; q = requestAnimationFrame(() => { q = null; alignAll(); }); return;
+          }
+        }
+      }
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+    alignAll();
+  }
+
   window.SV.multiSelect = multiSelect; window.SV.msv = msv; window.SV.inMs = inMs; window.SV.msLabel = msLabel;
 
   // shipboard rank hierarchy: deck officers, engine officers, electrical, deck ratings, engine ratings, catering; same rank -> earliest engagement first
@@ -1555,7 +1604,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   function htmlDoc(title, rows, ctx) {
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${xe(title)} · ${REPORT.date}</title><style>
 body{font:12px/1.45 -apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2328;margin:0 auto;padding:24px;max-width:1600px}h1{font-size:19px;margin:0}.mu{color:#59636e;margin:4px 0 12px}
-table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:left;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}td{padding:4px 5px;border-bottom:1px solid #eaeef2;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums}tr.t td{font-weight:600;background:#f6f8fa}
+table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:center;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}th:first-child{text-align:left}td{padding:4px 5px;border-bottom:1px solid #eaeef2;white-space:nowrap}td.n{text-align:center;font-variant-numeric:tabular-nums}tr.t td{font-weight:600;background:#f6f8fa}th:nth-child(even){background:#eef1f4}td:nth-child(even){background:#00000008}
 @media print{body{padding:0;max-width:none}tr{break-inside:avoid}@page{size:A4 landscape;margin:10mm}}</style></head><body>
 <h1>${xe(title)}</h1><p class="mu">${xe(ctx.path)} · counting ${xe(ctx.pop)} · filters: ${xe(ctx.f)} · reporting date ${REPORT.date} · window ${REPORT.window}</p>
 <table><thead><tr>${rows[0].map((h) => `<th>${xe(h)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r, i) => `<tr${i === 0 && window.SV._hv.level !== 'vessel' && !window.SV._hv.person ? ' class="t"' : ''}>${r.map((v) => `<td${v !== '' && v != null && !isNaN(+v) ? ' class="n"' : ''}>${xe(v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></body></html>`;
@@ -1568,7 +1617,7 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
   function htmlGeneric(title, rows, ctxLine, totalFirst) {
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${xe(title)} · ${REPORT.date}</title><style>
 body{font:12px/1.45 -apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2328;margin:0 auto;padding:24px;max-width:1600px}h1{font-size:19px;margin:0}.mu{color:#59636e;margin:4px 0 12px}
-table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:left;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}td{padding:4px 5px;border-bottom:1px solid #eaeef2;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums}tr.t td{font-weight:600;background:#f6f8fa}
+table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:center;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}th:first-child{text-align:left}td{padding:4px 5px;border-bottom:1px solid #eaeef2;white-space:nowrap}td.n{text-align:center;font-variant-numeric:tabular-nums}tr.t td{font-weight:600;background:#f6f8fa}th:nth-child(even){background:#eef1f4}td:nth-child(even){background:#00000008}
 @media print{body{padding:0;max-width:none}tr{break-inside:avoid}@page{size:A4 landscape;margin:10mm}}</style></head><body>
 <h1>${xe(title)}</h1><p class="mu">${xe(ctxLine)}</p>
 <table><thead><tr>${rows[0].map((h) => `<th>${xe(h)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r, i) => `<tr${i === 0 && totalFirst ? ' class="t"' : ''}>${r.map((v) => `<td${v !== '' && v != null && !isNaN(+v) ? ' class="n"' : ''}>${xe(v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></body></html>`;
