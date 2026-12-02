@@ -1,7 +1,7 @@
 date,doc,population,mean_pct,median_pct,assessable,ok_pct
-2026-09-08,All DoCs,All onboard,121.0,0.0,6649,13.5
-2026-09-08,All DoCs,Registered,192.7,6.9,5970,21.7
-2026-09-08,All DoCs,Engaged,238.3,18.1,6649,26.6
+2026-09-08,All DoCs,All onboard,120.9,0.0,6650,13.5
+2026-09-08,All DoCs,Registered,192.7,6.9,5971,21.7
+2026-09-08,All DoCs,Engaged,238.2,18.1,6650,26.6
 2026-09-08,All DoCs,Active,522.4,126.8,2943,60.1
 2026-09-08,Columbus Shipmanagement Inc. Manila,All onboard,36.7,0.0,136,6.8
 2026-09-08,Columbus Shipmanagement Inc. Manila,Registered,114.6,0.9,105,21.7
@@ -11,7 +11,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-08,DS Ship Management Pte Ltd (DSSM),Registered,176.8,1.6,45,24.3
 2026-09-08,DS Ship Management Pte Ltd (DSSM),Engaged,274.7,23.6,48,37.5
 2026-09-08,DS Ship Management Pte Ltd (DSSM),Active,613.9,434.8,21,85.7
-2026-09-08,Fluyt Maritime Private Limited,All onboard,78.6,0.9,18,16.1
+2026-09-08,Fluyt Maritime Private Limited,All onboard,76.2,0.5,18,15.6
 2026-09-08,Fluyt Maritime Private Limited,Registered,116.1,12.2,18,23.8
 2026-09-08,Fluyt Maritime Private Limited,Engaged,135.4,16.9,18,27.8
 2026-09-08,Fluyt Maritime Private Limited,Active,293.8,126.8,8,62.5
@@ -48,7 +48,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-08,Synergy Marine (Singapore) pre ltd,Registered,127.5,5.0,44,18.9
 2026-09-08,Synergy Marine (Singapore) pre ltd,Engaged,140.2,8.6,49,20.4
 2026-09-08,Synergy Marine (Singapore) pre ltd,Active,397.8,84.5,16,62.5
-2026-09-08,Synergy Marine Bulk Pte Ltd,All onboard,180.3,0.0,395,12.2
+2026-09-08,Synergy Marine Bulk Pte Ltd,All onboard,179.2,0.0,395,12.2
 2026-09-08,Synergy Marine Bulk Pte Ltd,Registered,343.8,10.7,376,23.4
 2026-09-08,Synergy Marine Bulk Pte Ltd,Engaged,459.1,33.8,395,31.1
 2026-09-08,Synergy Marine Bulk Pte Ltd,Active,835.2,126.8,214,57.5
@@ -92,9 +92,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-08,Synergy Onyx Marine Pvt Ltd,Registered,130.1,4.4,148,16.2
 2026-09-08,Synergy Onyx Marine Pvt Ltd,Engaged,160.6,13.2,166,19.9
 2026-09-08,Synergy Onyx Marine Pvt Ltd,Active,407.8,101.5,63,52.4
-2026-09-08,Synergy Pacific Private Limited,All onboard,153.8,4.2,1952,19.1
-2026-09-08,Synergy Pacific Private Limited,Registered,178.6,10.3,1857,22.3
-2026-09-08,Synergy Pacific Private Limited,Engaged,226.7,22.7,1952,28.2
+2026-09-08,Synergy Pacific Private Limited,All onboard,153.7,4.2,1953,19.1
+2026-09-08,Synergy Pacific Private Limited,Registered,178.6,10.3,1858,22.3
+2026-09-08,Synergy Pacific Private Limited,Engaged,226.6,22.6,1953,28.2
 2026-09-08,Synergy Pacific Private Limited,Active,449.6,118.4,956,57.6
 2026-09-08,Synergy Ship Arabia Inspection Company LLC,All onboard,1.8,0.0,10,1.4
 2026-09-08,Synergy Ship Arabia Inspection Company LLC,Registered,8.0,0.0,10,6.6
@@ -106,9 +106,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-08,Wisdom Synergy Shipmanagement Pte Ltd,Registered,89.7,1.1,43,16.2
 2026-09-08,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,145.4,41.9,46,26.1
 2026-09-08,Wisdom Synergy Shipmanagement Pte Ltd,Active,264.7,110.7,24,50.0
-2026-09-15,All DoCs,All onboard,125.9,0.0,6750,13.9
-2026-09-15,All DoCs,Registered,200.7,7.5,6071,22.4
-2026-09-15,All DoCs,Engaged,244.3,17.7,6750,27.1
+2026-09-15,All DoCs,All onboard,125.8,0.0,6751,13.9
+2026-09-15,All DoCs,Registered,200.7,7.5,6072,22.4
+2026-09-15,All DoCs,Engaged,244.3,17.7,6751,27.1
 2026-09-15,All DoCs,Active,524.8,118.4,3059,59.7
 2026-09-15,Columbus Shipmanagement Inc. Manila,All onboard,54.9,0.0,137,5.8
 2026-09-15,Columbus Shipmanagement Inc. Manila,Registered,172.9,0.8,106,18.5
@@ -118,7 +118,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-15,DS Ship Management Pte Ltd (DSSM),Registered,167.1,2.2,46,24.3
 2026-09-15,DS Ship Management Pte Ltd (DSSM),Engaged,254.4,22.0,49,36.7
 2026-09-15,DS Ship Management Pte Ltd (DSSM),Active,554.2,373.4,22,81.8
-2026-09-15,Fluyt Maritime Private Limited,All onboard,183.0,0.8,18,16.1
+2026-09-15,Fluyt Maritime Private Limited,All onboard,177.3,0.4,18,15.6
 2026-09-15,Fluyt Maritime Private Limited,Registered,270.1,8.1,18,23.8
 2026-09-15,Fluyt Maritime Private Limited,Engaged,315.1,16.9,18,27.8
 2026-09-15,Fluyt Maritime Private Limited,Active,623.9,101.5,9,55.6
@@ -155,7 +155,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-15,Synergy Marine (Singapore) pre ltd,Registered,128.2,6.6,45,17.0
 2026-09-15,Synergy Marine (Singapore) pre ltd,Engaged,138.1,8.1,50,18.0
 2026-09-15,Synergy Marine (Singapore) pre ltd,Active,400.4,78.6,16,56.2
-2026-09-15,Synergy Marine Bulk Pte Ltd,All onboard,131.5,0.0,400,12.4
+2026-09-15,Synergy Marine Bulk Pte Ltd,All onboard,130.7,0.0,400,12.4
 2026-09-15,Synergy Marine Bulk Pte Ltd,Registered,250.5,11.8,381,23.8
 2026-09-15,Synergy Marine Bulk Pte Ltd,Engaged,330.6,33.8,400,31.2
 2026-09-15,Synergy Marine Bulk Pte Ltd,Active,590.5,106.8,220,56.8
@@ -199,9 +199,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-15,Synergy Onyx Marine Pvt Ltd,Registered,125.9,4.1,151,18.1
 2026-09-15,Synergy Onyx Marine Pvt Ltd,Engaged,152.7,11.5,169,21.9
 2026-09-15,Synergy Onyx Marine Pvt Ltd,Active,389.1,152.2,64,57.8
-2026-09-15,Synergy Pacific Private Limited,All onboard,202.4,4.1,1971,19.0
-2026-09-15,Synergy Pacific Private Limited,Registered,235.2,10.1,1876,22.2
-2026-09-15,Synergy Pacific Private Limited,Engaged,295.5,21.1,1971,27.8
+2026-09-15,Synergy Pacific Private Limited,All onboard,202.3,4.1,1972,19.0
+2026-09-15,Synergy Pacific Private Limited,Registered,235.2,10.1,1877,22.2
+2026-09-15,Synergy Pacific Private Limited,Engaged,295.4,21.0,1972,27.8
 2026-09-15,Synergy Pacific Private Limited,Active,591.3,118.4,964,56.8
 2026-09-15,Synergy Ship Arabia Inspection Company LLC,All onboard,1.7,0.0,10,1.4
 2026-09-15,Synergy Ship Arabia Inspection Company LLC,Registered,7.6,0.0,10,6.6
@@ -213,10 +213,10 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-15,Wisdom Synergy Shipmanagement Pte Ltd,Registered,75.1,0.8,43,14.9
 2026-09-15,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,121.9,50.7,46,23.9
 2026-09-15,Wisdom Synergy Shipmanagement Pte Ltd,Active,204.1,83.4,26,42.3
-2026-09-22,All DoCs,All onboard,118.4,0.0,6863,14.4
-2026-09-22,All DoCs,Registered,188.7,8.0,6184,23.1
-2026-09-22,All DoCs,Engaged,226.0,17.2,6863,27.5
-2026-09-22,All DoCs,Active,483.9,134.3,3117,60.5
+2026-09-22,All DoCs,All onboard,118.3,0.0,6864,14.4
+2026-09-22,All DoCs,Registered,188.7,8.0,6185,23.1
+2026-09-22,All DoCs,Engaged,225.9,17.2,6864,27.5
+2026-09-22,All DoCs,Active,483.9,133.5,3117,60.5
 2026-09-22,Columbus Shipmanagement Inc. Manila,All onboard,51.2,0.0,141,7.2
 2026-09-22,Columbus Shipmanagement Inc. Manila,Registered,161.0,1.6,110,22.9
 2026-09-22,Columbus Shipmanagement Inc. Manila,Engaged,182.2,11.3,141,25.5
@@ -225,7 +225,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-22,DS Ship Management Pte Ltd (DSSM),Registered,151.9,2.5,47,24.3
 2026-09-22,DS Ship Management Pte Ltd (DSSM),Engaged,226.9,25.2,50,36.0
 2026-09-22,DS Ship Management Pte Ltd (DSSM),Active,482.7,236.7,23,78.3
-2026-09-22,Fluyt Maritime Private Limited,All onboard,171.7,0.8,18,16.1
+2026-09-22,Fluyt Maritime Private Limited,All onboard,166.3,0.4,18,15.6
 2026-09-22,Fluyt Maritime Private Limited,Registered,253.4,7.9,18,23.8
 2026-09-22,Fluyt Maritime Private Limited,Engaged,295.7,16.9,18,27.8
 2026-09-22,Fluyt Maritime Private Limited,Active,585.1,101.5,9,55.6
@@ -262,7 +262,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-22,Synergy Marine (Singapore) pre ltd,Registered,147.0,6.0,45,17.0
 2026-09-22,Synergy Marine (Singapore) pre ltd,Engaged,158.1,7.2,50,18.0
 2026-09-22,Synergy Marine (Singapore) pre ltd,Active,464.2,67.6,16,56.2
-2026-09-22,Synergy Marine Bulk Pte Ltd,All onboard,125.1,0.0,406,12.2
+2026-09-22,Synergy Marine Bulk Pte Ltd,All onboard,124.3,0.0,406,12.2
 2026-09-22,Synergy Marine Bulk Pte Ltd,Registered,238.5,12.2,387,23.4
 2026-09-22,Synergy Marine Bulk Pte Ltd,Engaged,309.9,29.8,406,30.3
 2026-09-22,Synergy Marine Bulk Pte Ltd,Active,551.8,117.1,224,54.9
@@ -306,10 +306,10 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-22,Synergy Onyx Marine Pvt Ltd,Registered,211.7,5.3,157,23.0
 2026-09-22,Synergy Onyx Marine Pvt Ltd,Engaged,247.4,16.9,175,26.9
 2026-09-22,Synergy Onyx Marine Pvt Ltd,Active,589.5,185.8,72,65.3
-2026-09-22,Synergy Pacific Private Limited,All onboard,156.9,4.1,1996,19.7
-2026-09-22,Synergy Pacific Private Limited,Registered,182.2,9.1,1901,22.9
-2026-09-22,Synergy Pacific Private Limited,Engaged,226.2,19.5,1996,28.4
-2026-09-22,Synergy Pacific Private Limited,Active,460.3,122.2,954,59.4
+2026-09-22,Synergy Pacific Private Limited,All onboard,156.8,4.1,1997,19.7
+2026-09-22,Synergy Pacific Private Limited,Registered,182.2,9.1,1902,22.9
+2026-09-22,Synergy Pacific Private Limited,Engaged,226.1,19.4,1997,28.4
+2026-09-22,Synergy Pacific Private Limited,Active,460.3,121.3,954,59.4
 2026-09-22,Synergy Ship Arabia Inspection Company LLC,All onboard,1.6,0.0,10,1.4
 2026-09-22,Synergy Ship Arabia Inspection Company LLC,Registered,7.3,0.0,10,6.6
 2026-09-22,Synergy Ship Arabia Inspection Company LLC,Engaged,89.5,100.0,10,80.0
@@ -320,10 +320,10 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-22,Wisdom Synergy Shipmanagement Pte Ltd,Registered,73.2,1.6,43,14.9
 2026-09-22,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,118.6,55.8,46,23.9
 2026-09-22,Wisdom Synergy Shipmanagement Pte Ltd,Active,199.6,88.9,26,42.3
-2026-09-29,All DoCs,All onboard,121.1,0.8,7007,15.1
-2026-09-29,All DoCs,Registered,193.2,11.1,6328,24.2
-2026-09-29,All DoCs,Engaged,226.3,19.0,7007,28.3
-2026-09-29,All DoCs,Active,462.2,125.3,3345,59.2
+2026-09-29,All DoCs,All onboard,121.0,0.8,7008,15.1
+2026-09-29,All DoCs,Registered,193.1,11.1,6329,24.2
+2026-09-29,All DoCs,Engaged,226.3,19.0,7008,28.3
+2026-09-29,All DoCs,Active,462.2,124.7,3345,59.2
 2026-09-29,Columbus Shipmanagement Inc. Manila,All onboard,41.3,0.0,143,7.0
 2026-09-29,Columbus Shipmanagement Inc. Manila,Registered,130.8,2.2,112,22.3
 2026-09-29,Columbus Shipmanagement Inc. Manila,Engaged,145.1,11.8,143,24.5
@@ -332,7 +332,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-29,DS Ship Management Pte Ltd (DSSM),Registered,129.3,2.5,47,20.3
 2026-09-29,DS Ship Management Pte Ltd (DSSM),Engaged,191.5,20.5,50,30.0
 2026-09-29,DS Ship Management Pte Ltd (DSSM),Active,410.0,236.7,23,65.2
-2026-09-29,Fluyt Maritime Private Limited,All onboard,158.3,0.8,18,16.1
+2026-09-29,Fluyt Maritime Private Limited,All onboard,153.4,0.4,18,15.6
 2026-09-29,Fluyt Maritime Private Limited,Registered,233.7,6.6,18,23.8
 2026-09-29,Fluyt Maritime Private Limited,Engaged,272.7,12.4,18,27.8
 2026-09-29,Fluyt Maritime Private Limited,Active,605.6,126.8,8,62.5
@@ -369,7 +369,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-29,Synergy Marine (Singapore) pre ltd,Registered,137.7,6.0,45,17.0
 2026-09-29,Synergy Marine (Singapore) pre ltd,Engaged,146.2,6.7,50,18.0
 2026-09-29,Synergy Marine (Singapore) pre ltd,Active,433.2,84.5,16,56.2
-2026-09-29,Synergy Marine Bulk Pte Ltd,All onboard,119.7,0.0,410,11.7
+2026-09-29,Synergy Marine Bulk Pte Ltd,All onboard,119.0,0.0,410,11.7
 2026-09-29,Synergy Marine Bulk Pte Ltd,Registered,228.4,11.5,391,22.4
 2026-09-29,Synergy Marine Bulk Pte Ltd,Engaged,293.7,26.0,410,28.8
 2026-09-29,Synergy Marine Bulk Pte Ltd,Active,531.0,101.5,223,52.9
@@ -413,10 +413,10 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-29,Synergy Onyx Marine Pvt Ltd,Registered,246.9,7.0,161,25.0
 2026-09-29,Synergy Onyx Marine Pvt Ltd,Engaged,282.0,16.9,179,28.5
 2026-09-29,Synergy Onyx Marine Pvt Ltd,Active,652.7,217.4,76,67.1
-2026-09-29,Synergy Pacific Private Limited,All onboard,161.6,7.3,2070,22.6
-2026-09-29,Synergy Pacific Private Limited,Registered,187.9,16.9,1975,26.3
-2026-09-29,Synergy Pacific Private Limited,Engaged,224.7,28.1,2070,31.4
-2026-09-29,Synergy Pacific Private Limited,Active,406.2,124.2,1119,58.2
+2026-09-29,Synergy Pacific Private Limited,All onboard,161.6,7.3,2071,22.6
+2026-09-29,Synergy Pacific Private Limited,Registered,187.9,16.9,1976,26.3
+2026-09-29,Synergy Pacific Private Limited,Engaged,224.6,28.0,2071,31.4
+2026-09-29,Synergy Pacific Private Limited,Active,406.2,118.9,1119,58.2
 2026-09-29,Synergy Ship Arabia Inspection Company LLC,All onboard,1.6,0.0,10,1.4
 2026-09-29,Synergy Ship Arabia Inspection Company LLC,Registered,7.2,0.0,10,6.6
 2026-09-29,Synergy Ship Arabia Inspection Company LLC,Engaged,87.8,100.0,10,80.0
@@ -427,9 +427,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-09-29,Wisdom Synergy Shipmanagement Pte Ltd,Registered,160.7,2.3,44,16.2
 2026-09-29,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,254.0,50.7,47,25.5
 2026-09-29,Wisdom Synergy Shipmanagement Pte Ltd,Active,432.2,84.5,27,44.4
-2026-10-06,All DoCs,All onboard,114.2,0.8,7111,15.3
-2026-10-06,All DoCs,Registered,182.2,13.2,6432,24.6
-2026-10-06,All DoCs,Engaged,210.4,20.3,7111,28.2
+2026-10-06,All DoCs,All onboard,114.1,0.8,7112,15.3
+2026-10-06,All DoCs,Registered,182.2,13.2,6433,24.6
+2026-10-06,All DoCs,Engaged,210.3,20.3,7112,28.2
 2026-10-06,All DoCs,Active,423.9,118.4,3434,58.5
 2026-10-06,Columbus Shipmanagement Inc. Manila,All onboard,67.8,0.0,147,8.2
 2026-10-06,Columbus Shipmanagement Inc. Manila,Registered,215.5,4.3,116,26.1
@@ -439,7 +439,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-06,DS Ship Management Pte Ltd (DSSM),Registered,159.3,2.7,48,18.9
 2026-10-06,DS Ship Management Pte Ltd (DSSM),Engaged,231.2,28.9,51,27.5
 2026-10-06,DS Ship Management Pte Ltd (DSSM),Active,465.9,169.1,25,56.0
-2026-10-06,Fluyt Maritime Private Limited,All onboard,148.1,0.8,18,16.1
+2026-10-06,Fluyt Maritime Private Limited,All onboard,143.4,0.4,18,15.6
 2026-10-06,Fluyt Maritime Private Limited,Registered,218.6,6.6,18,23.8
 2026-10-06,Fluyt Maritime Private Limited,Engaged,255.0,11.4,18,27.8
 2026-10-06,Fluyt Maritime Private Limited,Active,644.7,152.2,7,71.4
@@ -476,7 +476,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-06,Synergy Marine (Singapore) pre ltd,Registered,127.4,4.2,45,15.1
 2026-10-06,Synergy Marine (Singapore) pre ltd,Engaged,135.3,6.3,50,16.0
 2026-10-06,Synergy Marine (Singapore) pre ltd,Active,425.5,67.6,15,53.3
-2026-10-06,Synergy Marine Bulk Pte Ltd,All onboard,123.5,0.0,421,12.5
+2026-10-06,Synergy Marine Bulk Pte Ltd,All onboard,122.8,0.0,421,12.5
 2026-10-06,Synergy Marine Bulk Pte Ltd,Registered,235.6,13.4,402,24.0
 2026-10-06,Synergy Marine Bulk Pte Ltd,Engaged,295.1,23.4,421,29.9
 2026-10-06,Synergy Marine Bulk Pte Ltd,Active,531.2,118.4,230,54.8
@@ -520,9 +520,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-06,Synergy Onyx Marine Pvt Ltd,Registered,257.0,8.4,164,27.9
 2026-10-06,Synergy Onyx Marine Pvt Ltd,Engaged,288.7,17.1,182,31.3
 2026-10-06,Synergy Onyx Marine Pvt Ltd,Active,661.4,224.1,78,73.1
-2026-10-06,Synergy Pacific Private Limited,All onboard,142.9,8.5,2105,22.6
-2026-10-06,Synergy Pacific Private Limited,Registered,166.1,16.9,2010,26.3
-2026-10-06,Synergy Pacific Private Limited,Engaged,195.4,33.8,2105,30.8
+2026-10-06,Synergy Pacific Private Limited,All onboard,142.8,8.4,2106,22.5
+2026-10-06,Synergy Pacific Private Limited,Registered,166.1,16.9,2011,26.3
+2026-10-06,Synergy Pacific Private Limited,Engaged,195.3,33.8,2106,30.8
 2026-10-06,Synergy Pacific Private Limited,Active,347.6,118.4,1151,56.4
 2026-10-06,Synergy Ship Arabia Inspection Company LLC,All onboard,1.6,0.0,10,1.4
 2026-10-06,Synergy Ship Arabia Inspection Company LLC,Registered,7.1,0.0,10,6.6
@@ -534,9 +534,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-06,Wisdom Synergy Shipmanagement Pte Ltd,Registered,107.9,3.3,45,17.6
 2026-10-06,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,167.3,47.7,48,27.1
 2026-10-06,Wisdom Synergy Shipmanagement Pte Ltd,Active,287.2,84.5,27,48.1
-2026-10-13,All DoCs,All onboard,108.1,0.8,7171,14.9
-2026-10-13,All DoCs,Registered,172.4,14.5,6492,23.8
-2026-10-13,All DoCs,Engaged,197.4,20.8,7171,27.1
+2026-10-13,All DoCs,All onboard,108.0,0.8,7172,14.8
+2026-10-13,All DoCs,Registered,172.4,14.5,6493,23.8
+2026-10-13,All DoCs,Engaged,197.3,20.8,7172,27.1
 2026-10-13,All DoCs,Active,396.2,108.7,3470,56.1
 2026-10-13,Columbus Shipmanagement Inc. Manila,All onboard,94.1,0.0,152,8.8
 2026-10-13,Columbus Shipmanagement Inc. Manila,Registered,299.5,7.0,121,28.0
@@ -546,7 +546,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-13,DS Ship Management Pte Ltd (DSSM),Registered,173.4,2.9,50,23.0
 2026-10-13,DS Ship Management Pte Ltd (DSSM),Engaged,242.2,33.8,53,32.1
 2026-10-13,DS Ship Management Pte Ltd (DSSM),Active,470.1,219.8,27,63.0
-2026-10-13,Fluyt Maritime Private Limited,All onboard,140.5,0.8,18,16.1
+2026-10-13,Fluyt Maritime Private Limited,All onboard,136.1,0.4,18,15.6
 2026-10-13,Fluyt Maritime Private Limited,Registered,207.3,6.6,18,23.8
 2026-10-13,Fluyt Maritime Private Limited,Engaged,241.9,11.4,18,27.8
 2026-10-13,Fluyt Maritime Private Limited,Active,610.9,152.2,7,71.4
@@ -583,7 +583,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-13,Synergy Marine (Singapore) pre ltd,Registered,115.9,4.2,45,15.1
 2026-10-13,Synergy Marine (Singapore) pre ltd,Engaged,123.1,6.3,50,16.0
 2026-10-13,Synergy Marine (Singapore) pre ltd,Active,442.7,118.4,13,61.5
-2026-10-13,Synergy Marine Bulk Pte Ltd,All onboard,103.0,0.0,422,12.7
+2026-10-13,Synergy Marine Bulk Pte Ltd,All onboard,102.4,0.0,422,12.6
 2026-10-13,Synergy Marine Bulk Pte Ltd,Registered,196.4,13.9,403,24.3
 2026-10-13,Synergy Marine Bulk Pte Ltd,Engaged,245.5,21.4,422,30.3
 2026-10-13,Synergy Marine Bulk Pte Ltd,Active,436.1,108.7,233,54.9
@@ -627,9 +627,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-13,Synergy Onyx Marine Pvt Ltd,Registered,223.4,9.3,165,26.5
 2026-10-13,Synergy Onyx Marine Pvt Ltd,Engaged,249.7,17.5,183,29.5
 2026-10-13,Synergy Onyx Marine Pvt Ltd,Active,559.3,194.5,80,67.5
-2026-10-13,Synergy Pacific Private Limited,All onboard,126.8,9.3,2124,21.0
-2026-10-13,Synergy Pacific Private Limited,Registered,147.3,16.9,2029,24.5
-2026-10-13,Synergy Pacific Private Limited,Engaged,171.8,33.8,2124,28.5
+2026-10-13,Synergy Pacific Private Limited,All onboard,126.7,9.3,2125,21.0
+2026-10-13,Synergy Pacific Private Limited,Registered,147.3,16.9,2030,24.5
+2026-10-13,Synergy Pacific Private Limited,Engaged,171.7,33.8,2125,28.5
 2026-10-13,Synergy Pacific Private Limited,Active,306.4,101.5,1152,52.5
 2026-10-13,Synergy Ship Arabia Inspection Company LLC,All onboard,1.6,0.0,10,1.4
 2026-10-13,Synergy Ship Arabia Inspection Company LLC,Registered,7.0,0.0,10,6.6
@@ -641,9 +641,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-13,Wisdom Synergy Shipmanagement Pte Ltd,Registered,80.9,2.3,45,16.2
 2026-10-13,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,125.6,35.5,48,25.0
 2026-10-13,Wisdom Synergy Shipmanagement Pte Ltd,Active,229.8,97.1,25,48.0
-2026-10-20,All DoCs,All onboard,103.0,0.9,7269,14.5
-2026-10-20,All DoCs,Registered,164.3,15.0,6590,23.3
-2026-10-20,All DoCs,Engaged,185.5,20.0,7269,26.2
+2026-10-20,All DoCs,All onboard,102.9,0.9,7270,14.5
+2026-10-20,All DoCs,Registered,164.3,15.0,6591,23.3
+2026-10-20,All DoCs,Engaged,185.5,19.9,7270,26.2
 2026-10-20,All DoCs,Active,377.3,114.1,3461,55.0
 2026-10-20,Columbus Shipmanagement Inc. Manila,All onboard,90.9,0.0,156,9.4
 2026-10-20,Columbus Shipmanagement Inc. Manila,Registered,289.4,12.3,125,29.9
@@ -653,7 +653,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-20,DS Ship Management Pte Ltd (DSSM),Registered,198.9,5.7,55,24.3
 2026-10-20,DS Ship Management Pte Ltd (DSSM),Engaged,253.9,34.6,58,31.0
 2026-10-20,DS Ship Management Pte Ltd (DSSM),Active,470.5,219.8,31,58.1
-2026-10-20,Fluyt Maritime Private Limited,All onboard,134.3,0.8,18,16.1
+2026-10-20,Fluyt Maritime Private Limited,All onboard,130.1,0.4,18,15.6
 2026-10-20,Fluyt Maritime Private Limited,Registered,198.2,6.6,18,23.8
 2026-10-20,Fluyt Maritime Private Limited,Engaged,231.3,11.4,18,27.8
 2026-10-20,Fluyt Maritime Private Limited,Active,583.7,169.1,7,71.4
@@ -690,7 +690,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-20,Synergy Marine (Singapore) pre ltd,Registered,98.9,4.2,45,15.1
 2026-10-20,Synergy Marine (Singapore) pre ltd,Engaged,105.1,6.3,50,16.0
 2026-10-20,Synergy Marine (Singapore) pre ltd,Active,402.8,160.6,12,66.7
-2026-10-20,Synergy Marine Bulk Pte Ltd,All onboard,82.5,0.0,425,11.1
+2026-10-20,Synergy Marine Bulk Pte Ltd,All onboard,82.0,0.0,425,11.1
 2026-10-20,Synergy Marine Bulk Pte Ltd,Registered,157.2,13.2,406,21.3
 2026-10-20,Synergy Marine Bulk Pte Ltd,Engaged,195.2,19.5,425,26.4
 2026-10-20,Synergy Marine Bulk Pte Ltd,Active,364.2,99.0,220,50.9
@@ -734,9 +734,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-20,Synergy Onyx Marine Pvt Ltd,Registered,234.8,11.0,169,27.5
 2026-10-20,Synergy Onyx Marine Pvt Ltd,Engaged,256.7,20.0,187,29.9
 2026-10-20,Synergy Onyx Marine Pvt Ltd,Active,580.0,186.0,81,69.1
-2026-10-20,Synergy Pacific Private Limited,All onboard,122.0,10.0,2155,20.6
-2026-10-20,Synergy Pacific Private Limited,Registered,141.8,16.9,2060,24.0
-2026-10-20,Synergy Pacific Private Limited,Engaged,163.0,33.8,2155,27.6
+2026-10-20,Synergy Pacific Private Limited,All onboard,122.0,9.9,2156,20.6
+2026-10-20,Synergy Pacific Private Limited,Registered,141.8,16.9,2061,24.0
+2026-10-20,Synergy Pacific Private Limited,Engaged,162.9,33.8,2156,27.6
 2026-10-20,Synergy Pacific Private Limited,Active,294.4,101.5,1150,51.7
 2026-10-20,Synergy Ship Arabia Inspection Company LLC,All onboard,8.9,0.0,19,1.1
 2026-10-20,Synergy Ship Arabia Inspection Company LLC,Registered,40.4,0.0,19,4.9
@@ -748,9 +748,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-20,Wisdom Synergy Shipmanagement Pte Ltd,Registered,133.2,3.3,46,12.2
 2026-10-20,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,202.0,28.7,49,18.4
 2026-10-20,Wisdom Synergy Shipmanagement Pte Ltd,Active,399.3,84.5,24,37.5
-2026-10-27,All DoCs,All onboard,95.8,0.9,7379,14.6
-2026-10-27,All DoCs,Registered,152.9,16.9,6700,23.4
-2026-10-27,All DoCs,Engaged,170.1,19.4,7379,25.8
+2026-10-27,All DoCs,All onboard,95.8,0.9,7380,14.6
+2026-10-27,All DoCs,Registered,152.9,16.9,6701,23.4
+2026-10-27,All DoCs,Engaged,170.1,19.4,7380,25.8
 2026-10-27,All DoCs,Active,347.4,110.7,3483,54.8
 2026-10-27,Columbus Shipmanagement Inc. Manila,All onboard,61.6,0.0,160,10.4
 2026-10-27,Columbus Shipmanagement Inc. Manila,Registered,195.7,16.9,129,33.1
@@ -760,7 +760,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-27,DS Ship Management Pte Ltd (DSSM),Registered,145.2,3.2,55,21.6
 2026-10-27,DS Ship Management Pte Ltd (DSSM),Engaged,185.4,20.7,58,27.6
 2026-10-27,DS Ship Management Pte Ltd (DSSM),Active,378.1,211.4,28,57.1
-2026-10-27,Fluyt Maritime Private Limited,All onboard,128.7,0.8,18,16.1
+2026-10-27,Fluyt Maritime Private Limited,All onboard,124.7,0.4,18,15.6
 2026-10-27,Fluyt Maritime Private Limited,Registered,190.0,6.6,18,23.8
 2026-10-27,Fluyt Maritime Private Limited,Engaged,221.7,11.4,18,27.8
 2026-10-27,Fluyt Maritime Private Limited,Active,558.9,169.1,7,71.4
@@ -797,7 +797,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-27,Synergy Marine (Singapore) pre ltd,Registered,73.3,4.2,45,13.2
 2026-10-27,Synergy Marine (Singapore) pre ltd,Engaged,77.9,6.3,50,14.0
 2026-10-27,Synergy Marine (Singapore) pre ltd,Active,313.2,118.4,11,63.6
-2026-10-27,Synergy Marine Bulk Pte Ltd,All onboard,90.2,0.0,435,11.7
+2026-10-27,Synergy Marine Bulk Pte Ltd,All onboard,89.7,0.0,435,11.7
 2026-10-27,Synergy Marine Bulk Pte Ltd,Registered,171.9,14.4,416,22.4
 2026-10-27,Synergy Marine Bulk Pte Ltd,Engaged,208.6,18.6,435,27.1
 2026-10-27,Synergy Marine Bulk Pte Ltd,Active,399.4,104.2,219,53.9
@@ -841,9 +841,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-27,Synergy Onyx Marine Pvt Ltd,Registered,196.6,11.4,171,27.0
 2026-10-27,Synergy Onyx Marine Pvt Ltd,Engaged,212.7,20.0,189,29.1
 2026-10-27,Synergy Onyx Marine Pvt Ltd,Active,488.8,160.6,80,68.8
-2026-10-27,Synergy Pacific Private Limited,All onboard,122.7,14.2,2202,21.3
-2026-10-27,Synergy Pacific Private Limited,Registered,142.6,17.7,2107,24.8
-2026-10-27,Synergy Pacific Private Limited,Engaged,160.4,33.8,2202,27.8
+2026-10-27,Synergy Pacific Private Limited,All onboard,122.7,14.2,2203,21.3
+2026-10-27,Synergy Pacific Private Limited,Registered,142.6,17.7,2108,24.8
+2026-10-27,Synergy Pacific Private Limited,Engaged,160.3,33.8,2203,27.8
 2026-10-27,Synergy Pacific Private Limited,Active,277.3,95.0,1228,49.8
 2026-10-27,Synergy Ship Arabia Inspection Company LLC,All onboard,8.5,0.0,22,1.3
 2026-10-27,Synergy Ship Arabia Inspection Company LLC,Registered,38.7,0.0,22,5.7
@@ -855,9 +855,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-10-27,Wisdom Synergy Shipmanagement Pte Ltd,Registered,73.5,3.3,47,12.2
 2026-10-27,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,109.6,23.5,50,18.0
 2026-10-27,Wisdom Synergy Shipmanagement Pte Ltd,Active,224.4,84.5,23,39.1
-2026-11-03,All DoCs,All onboard,102.4,1.0,7486,15.0
-2026-11-03,All DoCs,Registered,163.5,16.9,6806,24.0
-2026-11-03,All DoCs,Engaged,179.2,20.0,7486,26.2
+2026-11-03,All DoCs,All onboard,102.4,1.0,7487,15.0
+2026-11-03,All DoCs,Registered,163.5,16.9,6807,24.0
+2026-11-03,All DoCs,Engaged,179.2,20.0,7487,26.2
 2026-11-03,All DoCs,Active,365.2,118.4,3549,55.3
 2026-11-03,Columbus Shipmanagement Inc. Manila,All onboard,45.6,0.0,161,10.6
 2026-11-03,Columbus Shipmanagement Inc. Manila,Registered,144.4,16.9,130,33.8
@@ -867,7 +867,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-03,DS Ship Management Pte Ltd (DSSM),Registered,119.6,2.9,58,20.3
 2026-11-03,DS Ship Management Pte Ltd (DSSM),Engaged,145.2,14.9,61,24.6
 2026-11-03,DS Ship Management Pte Ltd (DSSM),Active,355.3,196.6,24,62.5
-2026-11-03,Fluyt Maritime Private Limited,All onboard,113.0,0.8,18,16.1
+2026-11-03,Fluyt Maritime Private Limited,All onboard,109.4,0.4,18,15.6
 2026-11-03,Fluyt Maritime Private Limited,Registered,166.8,6.6,18,23.8
 2026-11-03,Fluyt Maritime Private Limited,Engaged,194.6,15.9,18,27.8
 2026-11-03,Fluyt Maritime Private Limited,Active,429.1,135.3,8,62.5
@@ -904,7 +904,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-03,Synergy Marine (Singapore) pre ltd,Registered,124.3,4.2,46,13.2
 2026-11-03,Synergy Marine (Singapore) pre ltd,Engaged,129.5,6.2,51,13.7
 2026-11-03,Synergy Marine (Singapore) pre ltd,Active,558.7,118.4,11,63.6
-2026-11-03,Synergy Marine Bulk Pte Ltd,All onboard,76.9,0.0,439,11.5
+2026-11-03,Synergy Marine Bulk Pte Ltd,All onboard,76.5,0.0,439,11.5
 2026-11-03,Synergy Marine Bulk Pte Ltd,Registered,146.5,8.0,420,22.1
 2026-11-03,Synergy Marine Bulk Pte Ltd,Engaged,176.2,17.1,439,26.4
 2026-11-03,Synergy Marine Bulk Pte Ltd,Active,391.9,145.4,188,61.7
@@ -948,9 +948,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-03,Synergy Onyx Marine Pvt Ltd,Registered,190.2,11.5,173,24.5
 2026-11-03,Synergy Onyx Marine Pvt Ltd,Engaged,203.7,17.2,191,26.2
 2026-11-03,Synergy Onyx Marine Pvt Ltd,Active,466.7,152.2,81,61.7
-2026-11-03,Synergy Pacific Private Limited,All onboard,131.3,16.9,2245,22.4
-2026-11-03,Synergy Pacific Private Limited,Registered,152.7,22.7,2149,26.1
-2026-11-03,Synergy Pacific Private Limited,Engaged,168.3,33.8,2245,28.8
+2026-11-03,Synergy Pacific Private Limited,All onboard,131.3,16.9,2246,22.4
+2026-11-03,Synergy Pacific Private Limited,Registered,152.7,22.7,2150,26.1
+2026-11-03,Synergy Pacific Private Limited,Engaged,168.3,33.8,2246,28.8
 2026-11-03,Synergy Pacific Private Limited,Active,282.4,95.7,1294,49.9
 2026-11-03,Synergy Ship Arabia Inspection Company LLC,All onboard,28.9,0.0,30,1.8
 2026-11-03,Synergy Ship Arabia Inspection Company LLC,Registered,131.2,0.0,30,8.2
@@ -962,9 +962,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-03,Wisdom Synergy Shipmanagement Pte Ltd,Registered,76.6,4.8,48,14.9
 2026-11-03,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,112.0,24.3,51,21.6
 2026-11-03,Wisdom Synergy Shipmanagement Pte Ltd,Active,223.9,84.5,24,45.8
-2026-11-10,All DoCs,All onboard,111.2,1.1,7571,14.7
-2026-11-10,All DoCs,Registered,177.8,16.9,6891,23.5
-2026-11-10,All DoCs,Engaged,192.4,20.0,7571,25.4
+2026-11-10,All DoCs,All onboard,111.2,1.1,7572,14.7
+2026-11-10,All DoCs,Registered,177.8,16.9,6892,23.5
+2026-11-10,All DoCs,Engaged,192.4,20.0,7572,25.4
 2026-11-10,All DoCs,Active,393.5,101.5,3583,53.6
 2026-11-10,Columbus Shipmanagement Inc. Manila,All onboard,46.5,0.0,162,10.6
 2026-11-10,Columbus Shipmanagement Inc. Manila,Registered,147.4,16.9,131,33.8
@@ -974,7 +974,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-10,DS Ship Management Pte Ltd (DSSM),Registered,74.9,2.9,58,12.2
 2026-11-10,DS Ship Management Pte Ltd (DSSM),Engaged,90.9,11.6,61,14.8
 2026-11-10,DS Ship Management Pte Ltd (DSSM),Active,268.1,87.7,19,47.4
-2026-11-10,Fluyt Maritime Private Limited,All onboard,89.2,0.8,18,12.9
+2026-11-10,Fluyt Maritime Private Limited,All onboard,86.4,0.4,18,12.5
 2026-11-10,Fluyt Maritime Private Limited,Registered,131.7,6.6,18,19.0
 2026-11-10,Fluyt Maritime Private Limited,Engaged,153.6,11.1,18,22.2
 2026-11-10,Fluyt Maritime Private Limited,Active,384.1,202.9,7,57.1
@@ -1011,7 +1011,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-10,Synergy Marine (Singapore) pre ltd,Registered,77.4,4.2,46,13.2
 2026-11-10,Synergy Marine (Singapore) pre ltd,Engaged,80.7,6.2,51,13.7
 2026-11-10,Synergy Marine (Singapore) pre ltd,Active,332.8,118.4,11,63.6
-2026-11-10,Synergy Marine Bulk Pte Ltd,All onboard,104.6,0.0,441,11.3
+2026-11-10,Synergy Marine Bulk Pte Ltd,All onboard,103.9,0.0,441,11.3
 2026-11-10,Synergy Marine Bulk Pte Ltd,Registered,199.4,7.6,422,21.7
 2026-11-10,Synergy Marine Bulk Pte Ltd,Engaged,238.5,17.1,441,25.9
 2026-11-10,Synergy Marine Bulk Pte Ltd,Active,548.2,135.3,185,61.6
@@ -1055,9 +1055,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-10,Synergy Onyx Marine Pvt Ltd,Registered,174.3,12.6,173,23.0
 2026-11-10,Synergy Onyx Marine Pvt Ltd,Engaged,186.7,17.2,191,24.6
 2026-11-10,Synergy Onyx Marine Pvt Ltd,Active,426.4,118.4,81,58.0
-2026-11-10,Synergy Pacific Private Limited,All onboard,134.6,16.9,2269,21.7
-2026-11-10,Synergy Pacific Private Limited,Registered,156.5,27.0,2173,25.2
-2026-11-10,Synergy Pacific Private Limited,Engaged,170.8,33.8,2269,27.5
+2026-11-10,Synergy Pacific Private Limited,All onboard,134.6,16.9,2270,21.7
+2026-11-10,Synergy Pacific Private Limited,Registered,156.5,27.0,2174,25.2
+2026-11-10,Synergy Pacific Private Limited,Engaged,170.7,33.8,2270,27.5
 2026-11-10,Synergy Pacific Private Limited,Active,280.9,84.5,1335,46.7
 2026-11-10,Synergy Ship Arabia Inspection Company LLC,All onboard,366.9,0.0,67,8.0
 2026-11-10,Synergy Ship Arabia Inspection Company LLC,Registered,1663.2,0.0,67,36.1
@@ -1069,9 +1069,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-10,Wisdom Synergy Shipmanagement Pte Ltd,Registered,74.2,5.2,49,14.9
 2026-11-10,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,106.4,23.5,52,21.2
 2026-11-10,Wisdom Synergy Shipmanagement Pte Ltd,Active,207.5,84.5,25,44.0
-2026-11-17,All DoCs,All onboard,107.5,1.6,7692,14.6
-2026-11-17,All DoCs,Registered,171.9,16.9,7012,23.4
-2026-11-17,All DoCs,Engaged,183.0,19.8,7692,24.8
+2026-11-17,All DoCs,All onboard,107.4,1.6,7693,14.6
+2026-11-17,All DoCs,Registered,171.9,16.9,7013,23.4
+2026-11-17,All DoCs,Engaged,183.0,19.8,7693,24.8
 2026-11-17,All DoCs,Active,375.0,101.5,3620,52.8
 2026-11-17,Columbus Shipmanagement Inc. Manila,All onboard,38.6,0.0,162,10.6
 2026-11-17,Columbus Shipmanagement Inc. Manila,Registered,121.9,16.9,131,33.8
@@ -1081,7 +1081,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-17,DS Ship Management Pte Ltd (DSSM),Registered,63.0,2.9,58,12.2
 2026-11-17,DS Ship Management Pte Ltd (DSSM),Engaged,76.5,11.6,61,14.8
 2026-11-17,DS Ship Management Pte Ltd (DSSM),Active,221.9,87.7,19,47.4
-2026-11-17,Fluyt Maritime Private Limited,All onboard,80.5,0.8,18,12.9
+2026-11-17,Fluyt Maritime Private Limited,All onboard,78.0,0.4,18,12.5
 2026-11-17,Fluyt Maritime Private Limited,Registered,118.8,6.6,18,19.0
 2026-11-17,Fluyt Maritime Private Limited,Engaged,138.6,11.1,18,22.2
 2026-11-17,Fluyt Maritime Private Limited,Active,345.4,101.5,7,57.1
@@ -1118,7 +1118,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-17,Synergy Marine (Singapore) pre ltd,Registered,49.0,6.0,46,11.3
 2026-11-17,Synergy Marine (Singapore) pre ltd,Engaged,51.1,6.3,51,11.8
 2026-11-17,Synergy Marine (Singapore) pre ltd,Active,179.6,85.9,12,50.0
-2026-11-17,Synergy Marine Bulk Pte Ltd,All onboard,87.7,0.0,445,10.2
+2026-11-17,Synergy Marine Bulk Pte Ltd,All onboard,87.2,0.0,445,10.2
 2026-11-17,Synergy Marine Bulk Pte Ltd,Registered,167.2,7.0,426,19.6
 2026-11-17,Synergy Marine Bulk Pte Ltd,Engaged,198.3,16.9,445,23.1
 2026-11-17,Synergy Marine Bulk Pte Ltd,Active,496.0,121.8,169,60.9
@@ -1162,9 +1162,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-17,Synergy Onyx Marine Pvt Ltd,Registered,160.5,11.0,173,20.6
 2026-11-17,Synergy Onyx Marine Pvt Ltd,Engaged,172.0,16.9,191,22.0
 2026-11-17,Synergy Onyx Marine Pvt Ltd,Active,416.3,113.5,76,55.3
-2026-11-17,Synergy Pacific Private Limited,All onboard,134.6,16.9,2305,21.9
-2026-11-17,Synergy Pacific Private Limited,Registered,156.5,29.6,2209,25.5
-2026-11-17,Synergy Pacific Private Limited,Engaged,168.1,33.8,2305,27.4
+2026-11-17,Synergy Pacific Private Limited,All onboard,134.6,16.9,2306,21.9
+2026-11-17,Synergy Pacific Private Limited,Registered,156.5,29.6,2210,25.5
+2026-11-17,Synergy Pacific Private Limited,Engaged,168.0,33.8,2306,27.4
 2026-11-17,Synergy Pacific Private Limited,Active,270.6,84.5,1383,45.6
 2026-11-17,Synergy Ship Arabia Inspection Company LLC,All onboard,235.8,0.0,96,12.5
 2026-11-17,Synergy Ship Arabia Inspection Company LLC,Registered,1069.0,253.6,96,56.6
@@ -1176,9 +1176,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-17,Wisdom Synergy Shipmanagement Pte Ltd,Registered,64.5,5.4,50,14.9
 2026-11-17,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,90.8,24.3,53,20.8
 2026-11-17,Wisdom Synergy Shipmanagement Pte Ltd,Active,171.8,76.1,26,42.3
-2026-11-24,All DoCs,All onboard,94.0,1.7,7753,14.6
-2026-11-24,All DoCs,Registered,150.2,16.9,7073,23.5
-2026-11-24,All DoCs,Engaged,158.7,19.8,7753,24.7
+2026-11-24,All DoCs,All onboard,93.9,1.7,7754,14.6
+2026-11-24,All DoCs,Registered,150.2,16.9,7074,23.5
+2026-11-24,All DoCs,Engaged,158.7,19.8,7754,24.7
 2026-11-24,All DoCs,Active,326.3,101.5,3611,53.0
 2026-11-24,Columbus Shipmanagement Inc. Manila,All onboard,33.9,0.0,162,10.4
 2026-11-24,Columbus Shipmanagement Inc. Manila,Registered,106.9,16.9,131,33.1
@@ -1188,7 +1188,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-24,DS Ship Management Pte Ltd (DSSM),Registered,55.8,2.9,58,10.8
 2026-11-24,DS Ship Management Pte Ltd (DSSM),Engaged,67.8,11.6,61,13.1
 2026-11-24,DS Ship Management Pte Ltd (DSSM),Active,193.7,84.5,19,42.1
-2026-11-24,Fluyt Maritime Private Limited,All onboard,75.6,0.8,18,9.7
+2026-11-24,Fluyt Maritime Private Limited,All onboard,73.2,0.4,18,9.4
 2026-11-24,Fluyt Maritime Private Limited,Registered,111.6,6.3,18,14.3
 2026-11-24,Fluyt Maritime Private Limited,Engaged,130.1,11.0,18,16.7
 2026-11-24,Fluyt Maritime Private Limited,Active,323.7,67.6,7,42.9
@@ -1225,7 +1225,7 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-24,Synergy Marine (Singapore) pre ltd,Registered,42.9,6.0,46,9.4
 2026-11-24,Synergy Marine (Singapore) pre ltd,Engaged,44.9,6.3,51,9.8
 2026-11-24,Synergy Marine (Singapore) pre ltd,Active,160.3,85.9,12,41.7
-2026-11-24,Synergy Marine Bulk Pte Ltd,All onboard,67.1,0.0,445,11.4
+2026-11-24,Synergy Marine Bulk Pte Ltd,All onboard,66.7,0.0,445,11.4
 2026-11-24,Synergy Marine Bulk Pte Ltd,Registered,128.0,7.8,426,21.9
 2026-11-24,Synergy Marine Bulk Pte Ltd,Engaged,151.8,16.9,445,25.8
 2026-11-24,Synergy Marine Bulk Pte Ltd,Active,357.2,126.8,177,65.0
@@ -1269,9 +1269,9 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-24,Synergy Onyx Marine Pvt Ltd,Registered,142.8,10.2,173,17.6
 2026-11-24,Synergy Onyx Marine Pvt Ltd,Engaged,153.1,16.0,191,18.8
 2026-11-24,Synergy Onyx Marine Pvt Ltd,Active,387.6,97.3,72,50.0
-2026-11-24,Synergy Pacific Private Limited,All onboard,122.0,16.9,2325,22.2
-2026-11-24,Synergy Pacific Private Limited,Registered,141.8,30.6,2229,25.8
-2026-11-24,Synergy Pacific Private Limited,Engaged,151.0,33.8,2325,27.5
+2026-11-24,Synergy Pacific Private Limited,All onboard,122.0,16.9,2326,22.2
+2026-11-24,Synergy Pacific Private Limited,Registered,141.8,30.6,2230,25.8
+2026-11-24,Synergy Pacific Private Limited,Engaged,151.0,33.8,2326,27.5
 2026-11-24,Synergy Pacific Private Limited,Active,242.5,84.5,1390,46.0
 2026-11-24,Synergy Ship Arabia Inspection Company LLC,All onboard,137.9,0.0,98,12.3
 2026-11-24,Synergy Ship Arabia Inspection Company LLC,Registered,625.2,169.6,98,55.7
@@ -1283,26 +1283,26 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-11-24,Wisdom Synergy Shipmanagement Pte Ltd,Registered,53.3,5.2,51,13.5
 2026-11-24,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,73.7,20.5,54,18.5
 2026-11-24,Wisdom Synergy Shipmanagement Pte Ltd,Active,145.4,84.5,25,40.0
-2026-12-01,All DoCs,All onboard,99.5,1.9,7911,14.9
-2026-12-01,All DoCs,Registered,159.1,18.1,7231,23.9
-2026-12-01,All DoCs,Engaged,164.7,21.2,7911,24.6
-2026-12-01,All DoCs,Active,330.0,101.5,3787,51.5
+2026-12-01,All DoCs,All onboard,102.5,1.9,7917,15.0
+2026-12-01,All DoCs,Registered,162.9,18.3,7235,24.1
+2026-12-01,All DoCs,Engaged,169.6,21.5,7917,24.8
+2026-12-01,All DoCs,Active,338.9,101.5,3806,51.6
 2026-12-01,Columbus Shipmanagement Inc. Manila,All onboard,30.1,0.0,162,10.0
 2026-12-01,Columbus Shipmanagement Inc. Manila,Registered,95.0,16.9,131,31.8
 2026-12-01,Columbus Shipmanagement Inc. Manila,Engaged,93.4,16.5,162,30.9
 2026-12-01,Columbus Shipmanagement Inc. Manila,Active,194.2,135.3,75,66.7
-2026-12-01,DS Ship Management Pte Ltd (DSSM),All onboard,35.2,0.0,63,4.7
-2026-12-01,DS Ship Management Pte Ltd (DSSM),Registered,91.6,3.4,60,12.2
-2026-12-01,DS Ship Management Pte Ltd (DSSM),Engaged,107.7,13.7,63,14.3
-2026-12-01,DS Ship Management Pte Ltd (DSSM),Active,312.3,84.5,20,45.0
-2026-12-01,Fluyt Maritime Private Limited,All onboard,65.6,0.8,18,6.5
+2026-12-01,DS Ship Management Pte Ltd (DSSM),All onboard,51.7,0.0,64,5.2
+2026-12-01,DS Ship Management Pte Ltd (DSSM),Registered,134.8,5.6,61,13.5
+2026-12-01,DS Ship Management Pte Ltd (DSSM),Engaged,156.0,14.2,64,15.6
+2026-12-01,DS Ship Management Pte Ltd (DSSM),Active,449.6,93.2,21,47.6
+2026-12-01,Fluyt Maritime Private Limited,All onboard,63.5,0.4,18,6.2
 2026-12-01,Fluyt Maritime Private Limited,Registered,96.8,6.3,18,9.5
 2026-12-01,Fluyt Maritime Private Limited,Engaged,112.9,11.0,18,11.1
 2026-12-01,Fluyt Maritime Private Limited,Active,279.5,67.6,7,28.6
-2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,102.1,3.9,567,12.2
-2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,164.6,16.9,461,19.8
-2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,149.1,13.4,567,17.8
-2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Active,402.4,101.5,198,51.0
+2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,105.9,3.9,567,12.3
+2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,170.7,16.9,461,20.0
+2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,154.6,13.4,567,18.0
+2026-12-01,Genco-Synergy Bulk Carriers Pvt Ltd,Active,418.2,101.5,198,51.5
 2026-12-01,Genco-Synergy Pvt Ltd,All onboard,94.3,4.4,157,13.2
 2026-12-01,Genco-Synergy Pvt Ltd,Registered,139.2,11.3,131,19.6
 2026-12-01,Genco-Synergy Pvt Ltd,Engaged,127.3,10.2,157,17.8
@@ -1316,14 +1316,14 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-12-01,P.T Synergy Marine Indonesia,Engaged,26.9,4.5,50,4.0
 2026-12-01,P.T Synergy Marine Indonesia,Active,94.9,33.8,11,18.2
 2026-12-01,PT Karunya Ship Management,All onboard,0.0,0.0,0,0.0
-2026-12-01,Spar Synergy Ship Management Private Limited,All onboard,347.5,20.3,139,21.3
-2026-12-01,Spar Synergy Ship Management Private Limited,Registered,394.0,33.8,137,24.2
-2026-12-01,Spar Synergy Ship Management Private Limited,Engaged,422.5,44.2,139,25.9
-2026-12-01,Spar Synergy Ship Management Private Limited,Active,785.3,90.1,73,49.3
-2026-12-01,Synergy Denmark A/S,All onboard,26.9,0.0,111,5.1
-2026-12-01,Synergy Denmark A/S,Registered,77.9,4.8,79,15.3
-2026-12-01,Synergy Denmark A/S,Engaged,71.0,7.8,111,13.5
-2026-12-01,Synergy Denmark A/S,Active,262.4,109.9,26,57.7
+2026-12-01,Spar Synergy Ship Management Private Limited,All onboard,446.5,20.6,140,21.9
+2026-12-01,Spar Synergy Ship Management Private Limited,Registered,506.4,33.8,138,24.8
+2026-12-01,Spar Synergy Ship Management Private Limited,Engaged,539.0,44.5,140,26.4
+2026-12-01,Spar Synergy Ship Management Private Limited,Active,1000.9,95.8,74,50.0
+2026-12-01,Synergy Denmark A/S,All onboard,30.3,0.0,111,5.1
+2026-12-01,Synergy Denmark A/S,Registered,88.3,4.8,79,15.3
+2026-12-01,Synergy Denmark A/S,Engaged,80.1,7.8,111,13.5
+2026-12-01,Synergy Denmark A/S,Active,301.4,109.9,26,57.7
 2026-12-01,Synergy Korea Co Ltd,All onboard,37.9,0.0,25,11.2
 2026-12-01,Synergy Korea Co Ltd,Registered,148.0,50.7,21,44.0
 2026-12-01,Synergy Korea Co Ltd,Engaged,148.4,50.7,25,44.0
@@ -1332,10 +1332,10 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-12-01,Synergy Marine (Singapore) pre ltd,Registered,32.7,4.2,46,5.7
 2026-12-01,Synergy Marine (Singapore) pre ltd,Engaged,34.2,6.2,51,5.9
 2026-12-01,Synergy Marine (Singapore) pre ltd,Active,167.5,85.9,8,37.5
-2026-12-01,Synergy Marine Bulk Pte Ltd,All onboard,79.9,0.0,458,11.6
-2026-12-01,Synergy Marine Bulk Pte Ltd,Registered,152.5,8.5,439,22.2
-2026-12-01,Synergy Marine Bulk Pte Ltd,Engaged,175.4,16.9,458,25.5
-2026-12-01,Synergy Marine Bulk Pte Ltd,Active,420.8,135.3,181,64.6
+2026-12-01,Synergy Marine Bulk Pte Ltd,All onboard,79.5,0.0,458,11.7
+2026-12-01,Synergy Marine Bulk Pte Ltd,Registered,152.7,8.5,439,22.4
+2026-12-01,Synergy Marine Bulk Pte Ltd,Engaged,175.7,16.9,458,25.8
+2026-12-01,Synergy Marine Bulk Pte Ltd,Active,421.5,135.3,181,65.2
 2026-12-01,Synergy Marine Copenhagen AS,All onboard,83.9,13.2,181,14.9
 2026-12-01,Synergy Marine Copenhagen AS,Registered,97.9,16.9,175,17.4
 2026-12-01,Synergy Marine Copenhagen AS,Engaged,102.9,16.9,181,18.2
@@ -1352,34 +1352,34 @@ date,doc,population,mean_pct,median_pct,assessable,ok_pct
 2026-12-01,Synergy Maritime Gas Pte. Ltd,Registered,296.1,236.7,20,52.4
 2026-12-01,Synergy Maritime Gas Pte. Ltd,Engaged,310.9,236.7,20,55.0
 2026-12-01,Synergy Maritime Gas Pte. Ltd,Active,344.9,286.2,18,61.1
-2026-12-01,Synergy Maritime Private Limited,All onboard,93.1,2.6,1920,14.4
-2026-12-01,Synergy Maritime Private Limited,Registered,138.4,16.9,1737,21.4
-2026-12-01,Synergy Maritime Private Limited,Engaged,141.5,16.9,1920,21.8
-2026-12-01,Synergy Maritime Private Limited,Active,306.6,93.0,845,49.6
+2026-12-01,Synergy Maritime Private Limited,All onboard,94.3,2.7,1920,14.5
+2026-12-01,Synergy Maritime Private Limited,Registered,140.2,16.9,1737,21.7
+2026-12-01,Synergy Maritime Private Limited,Engaged,143.3,17.1,1920,22.1
+2026-12-01,Synergy Maritime Private Limited,Active,308.3,94.4,852,49.8
 2026-12-01,Synergy Mideast Ship Management DMCC,All onboard,38.4,0.8,80,4.2
 2026-12-01,Synergy Mideast Ship Management DMCC,Registered,66.4,3.4,66,7.3
 2026-12-01,Synergy Mideast Ship Management DMCC,Engaged,69.1,5.0,80,7.5
 2026-12-01,Synergy Mideast Ship Management DMCC,Active,392.2,99.9,12,50.0
-2026-12-01,Synergy Navis marine Private Limited,All onboard,104.3,6.8,401,16.4
-2026-12-01,Synergy Navis marine Private Limited,Registered,132.3,16.9,368,20.9
-2026-12-01,Synergy Navis marine Private Limited,Engaged,134.5,17.5,401,21.2
-2026-12-01,Synergy Navis marine Private Limited,Active,293.9,89.1,175,48.6
-2026-12-01,Synergy Ocean Maritime Inc.,All onboard,157.5,1.8,328,25.3
-2026-12-01,Synergy Ocean Maritime Inc.,Registered,244.4,35.4,308,39.3
-2026-12-01,Synergy Ocean Maritime Inc.,Engaged,269.3,67.6,328,43.3
-2026-12-01,Synergy Ocean Maritime Inc.,Active,441.3,243.5,198,71.7
-2026-12-01,Synergy Oceanic Services India Pvt Ltd,All onboard,124.0,3.6,195,20.3
-2026-12-01,Synergy Oceanic Services India Pvt Ltd,Registered,195.4,19.9,163,32.1
-2026-12-01,Synergy Oceanic Services India Pvt Ltd,Engaged,191.4,20.0,195,31.3
-2026-12-01,Synergy Oceanic Services India Pvt Ltd,Active,441.5,142.7,81,75.3
+2026-12-01,Synergy Navis marine Private Limited,All onboard,104.5,6.8,401,16.4
+2026-12-01,Synergy Navis marine Private Limited,Registered,132.5,16.9,368,20.9
+2026-12-01,Synergy Navis marine Private Limited,Engaged,134.7,17.5,401,21.2
+2026-12-01,Synergy Navis marine Private Limited,Active,294.6,89.1,175,48.6
+2026-12-01,Synergy Ocean Maritime Inc.,All onboard,168.8,1.8,329,25.5
+2026-12-01,Synergy Ocean Maritime Inc.,Registered,245.1,35.4,308,39.6
+2026-12-01,Synergy Ocean Maritime Inc.,Engaged,287.8,67.6,329,43.5
+2026-12-01,Synergy Ocean Maritime Inc.,Active,470.9,250.2,199,71.9
+2026-12-01,Synergy Oceanic Services India Pvt Ltd,All onboard,126.3,3.6,195,20.6
+2026-12-01,Synergy Oceanic Services India Pvt Ltd,Registered,199.1,19.9,163,32.6
+2026-12-01,Synergy Oceanic Services India Pvt Ltd,Engaged,195.0,20.0,195,31.8
+2026-12-01,Synergy Oceanic Services India Pvt Ltd,Active,445.2,150.4,82,75.6
 2026-12-01,Synergy Onyx Marine Pvt Ltd,All onboard,142.0,4.1,195,14.6
 2026-12-01,Synergy Onyx Marine Pvt Ltd,Registered,190.1,15.9,177,19.6
 2026-12-01,Synergy Onyx Marine Pvt Ltd,Engaged,199.5,16.9,195,20.5
 2026-12-01,Synergy Onyx Marine Pvt Ltd,Active,475.0,101.5,79,50.6
-2026-12-01,Synergy Pacific Private Limited,All onboard,135.8,19.4,2377,23.0
-2026-12-01,Synergy Pacific Private Limited,Registered,157.9,33.8,2281,26.8
-2026-12-01,Synergy Pacific Private Limited,Engaged,164.4,33.8,2377,27.9
-2026-12-01,Synergy Pacific Private Limited,Active,253.9,84.5,1483,44.6
+2026-12-01,Synergy Pacific Private Limited,All onboard,137.6,19.8,2380,23.1
+2026-12-01,Synergy Pacific Private Limited,Registered,158.8,33.8,2283,26.9
+2026-12-01,Synergy Pacific Private Limited,Engaged,166.4,34.2,2380,27.9
+2026-12-01,Synergy Pacific Private Limited,Active,256.1,84.5,1491,44.6
 2026-12-01,Synergy Ship Arabia Inspection Company LLC,All onboard,96.1,0.0,98,11.8
 2026-12-01,Synergy Ship Arabia Inspection Company LLC,Registered,435.6,122.6,98,53.3
 2026-12-01,Synergy Ship Arabia Inspection Company LLC,Engaged,542.3,228.3,98,66.3
