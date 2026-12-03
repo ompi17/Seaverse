@@ -1,247 +1,493 @@
-vessel_type,doc,population,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
-Bulk Carrier,All DoCs,All onboard,5437,54.7,5437,2875,94.5,0.0,697,12.8,0.23,1.0,16114,4270
-Bulk Carrier,All DoCs,Registered,5437,54.7,2974,2567,171.1,15.8,697,23.4,0.42,1.83,16114,1808
-Bulk Carrier,All DoCs,Engaged,5437,54.7,2875,2875,178.6,16.9,697,24.2,0.44,1.9,16114,1708
-Bulk Carrier,All DoCs,Active,5437,54.7,1167,1167,421.5,135.3,697,59.7,1.07,4.67,16114,0
-Cable Layer,All DoCs,All onboard,21,38.1,21,3,1014.6,0.0,3,14.3,0.05,0.23,14,18
-Cable Layer,All DoCs,Registered,21,38.1,8,3,2663.3,0.0,3,37.5,0.14,0.59,14,5
-Cable Layer,All DoCs,Engaged,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
-Cable Layer,All DoCs,Active,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
-Chemical/Oil Tanker,All DoCs,All onboard,4176,72.6,4176,2974,102.6,10.9,701,16.8,0.31,1.37,16877,2479
-Chemical/Oil Tanker,All DoCs,Registered,4176,72.6,3030,2783,141.0,26.2,701,23.1,0.43,1.88,16877,1340
-Chemical/Oil Tanker,All DoCs,Engaged,4176,72.6,2974,2974,144.0,30.8,701,23.6,0.44,1.92,16877,1277
-Chemical/Oil Tanker,All DoCs,Active,4176,72.6,1697,1697,242.7,74.8,701,41.3,0.77,3.36,16877,0
-Container,All DoCs,All onboard,1005,78.4,1005,722,116.1,7.5,201,20.0,0.33,1.45,4317,669
-Container,All DoCs,Registered,1005,78.4,788,682,147.9,18.9,201,25.5,0.43,1.85,4317,452
-Container,All DoCs,Engaged,1005,78.4,722,722,161.7,29.8,201,27.8,0.47,2.02,4317,386
-Container,All DoCs,Active,1005,78.4,336,336,328.4,135.3,201,59.8,1.0,4.35,4317,0
-Crew Boat,All DoCs,All onboard,119,5.0,119,6,5.5,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,All DoCs,Registered,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Engaged,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Active,119,5.0,2,2,327.6,327.6,1,50.0,0.31,1.35,8,0
-Fast Support Intrevention Vessel,All DoCs,All onboard,17,52.9,17,7,69.6,0.0,6,35.3,0.1,0.42,21,10
-Fast Support Intrevention Vessel,All DoCs,Registered,17,52.9,9,7,131.5,112.7,6,66.7,0.18,0.79,21,2
-Fast Support Intrevention Vessel,All DoCs,Engaged,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
-Fast Support Intrevention Vessel,All DoCs,Active,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
-Gas Carrier,All DoCs,All onboard,810,79.3,810,638,107.4,9.4,164,20.2,0.32,1.4,3348,502
-Gas Carrier,All DoCs,Registered,810,79.3,642,584,135.2,18.9,164,25.5,0.41,1.76,3348,334
-Gas Carrier,All DoCs,Engaged,810,79.3,638,638,136.4,19.1,164,25.7,0.41,1.77,3348,330
-Gas Carrier,All DoCs,Active,810,79.3,308,308,269.4,105.1,164,53.2,0.85,3.68,3348,0
-Offshore Work / Support Vessel,All DoCs,All onboard,163,9.2,163,14,35.0,0.0,10,6.1,0.04,0.2,94,152
-Offshore Work / Support Vessel,All DoCs,Registered,163,9.2,15,14,380.2,264.7,10,66.7,0.49,2.12,94,4
-Offshore Work / Support Vessel,All DoCs,Engaged,163,9.2,14,14,407.3,284.5,10,71.4,0.52,2.27,94,3
-Offshore Work / Support Vessel,All DoCs,Active,163,9.2,11,11,518.4,330.8,10,90.9,0.66,2.89,94,0
-Oil Tanker,All DoCs,All onboard,1117,57.7,1117,661,95.6,1.0,160,14.3,0.23,1.01,3346,847
-Oil Tanker,All DoCs,Registered,1117,57.7,644,577,162.6,16.9,160,24.8,0.4,1.76,3346,376
-Oil Tanker,All DoCs,Engaged,1117,57.7,661,661,161.5,16.9,160,24.2,0.39,1.71,3346,391
-Oil Tanker,All DoCs,Active,1117,57.7,270,270,378.3,135.3,160,59.3,0.96,4.19,3346,0
-Self-Propelled Jack-Up Barge,All DoCs,All onboard,237,38.8,237,73,214.8,0.0,51,21.5,0.23,0.99,696,177
-Self-Propelled Jack-Up Barge,All DoCs,Registered,237,38.8,92,73,553.2,135.8,51,55.4,0.59,2.56,696,32
-Self-Propelled Jack-Up Barge,All DoCs,Engaged,237,38.8,73,73,697.2,281.8,51,69.9,0.74,3.22,696,13
-Self-Propelled Jack-Up Barge,All DoCs,Active,237,38.8,60,60,848.1,350.3,51,85.0,0.9,3.92,696,0
-Voith Mooring Tug,All DoCs,All onboard,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
-Voith Mooring Tug,All DoCs,Registered,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,All DoCs,Engaged,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,All DoCs,Active,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
-Bulk Carrier,Columbus Shipmanagement Inc. Manila,All onboard,502,31.3,502,162,29.8,0.0,50,10.0,0.1,0.43,637,427
-Bulk Carrier,Columbus Shipmanagement Inc. Manila,Registered,502,31.3,157,131,93.8,16.9,50,31.8,0.32,1.37,637,82
-Bulk Carrier,Columbus Shipmanagement Inc. Manila,Engaged,502,31.3,162,162,92.2,16.5,50,30.9,0.31,1.33,637,87
-Bulk Carrier,Columbus Shipmanagement Inc. Manila,Active,502,31.3,75,75,191.7,135.3,50,66.7,0.66,2.87,637,0
-Bulk Carrier,DS Ship Management Pte Ltd (DSSM),All onboard,161,36.6,161,53,13.8,0.0,4,2.5,0.04,0.18,85,148
-Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Registered,161,36.6,59,50,37.6,3.2,4,6.8,0.11,0.49,85,46
-Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Engaged,161,36.6,53,53,42.0,11.4,4,7.5,0.12,0.54,85,40
-Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Active,161,36.6,13,13,130.2,67.6,4,30.8,0.51,2.21,85,0
-Container,DS Ship Management Pte Ltd (DSSM),All onboard,32,50.0,32,12,267.5,0.0,7,21.9,0.14,0.62,59,24
-Container,DS Ship Management Pte Ltd (DSSM),Registered,32,50.0,16,12,535.0,38.5,7,43.8,0.29,1.25,59,8
-Container,DS Ship Management Pte Ltd (DSSM),Engaged,32,50.0,12,12,713.3,168.9,7,58.3,0.38,1.66,59,4
-Container,DS Ship Management Pte Ltd (DSSM),Active,32,50.0,8,8,1069.0,760.9,7,87.5,0.57,2.49,59,0
-Bulk Carrier,Fluyt Maritime Private Limited,All onboard,32,65.6,32,18,62.5,0.4,2,6.2,0.27,1.19,113,25
-Bulk Carrier,Fluyt Maritime Private Limited,Registered,32,65.6,21,18,95.2,6.3,2,9.5,0.42,1.82,113,14
-Bulk Carrier,Fluyt Maritime Private Limited,Engaged,32,65.6,18,18,111.1,11.1,2,11.1,0.49,2.12,113,11
-Bulk Carrier,Fluyt Maritime Private Limited,Active,32,65.6,7,7,274.6,67.6,2,28.6,1.26,5.46,113,0
-Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,827,61.5,827,567,88.5,3.8,101,12.2,0.26,1.14,2798,630
-Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,827,61.5,509,461,142.7,16.9,101,19.8,0.43,1.86,2798,312
-Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,827,61.5,567,567,129.1,13.4,101,17.8,0.38,1.67,2798,370
-Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Active,827,61.5,197,197,346.4,101.5,101,51.3,1.1,4.8,2798,0
-Bulk Carrier,Genco-Synergy Pvt Ltd,All onboard,212,67.5,212,158,89.6,4.4,27,12.7,0.32,1.41,882,172
-Bulk Carrier,Genco-Synergy Pvt Ltd,Registered,212,67.5,143,132,132.2,11.3,27,18.9,0.48,2.09,882,103
-Bulk Carrier,Genco-Synergy Pvt Ltd,Engaged,212,67.5,158,158,120.2,9.8,27,17.1,0.43,1.89,882,118
-Bulk Carrier,Genco-Synergy Pvt Ltd,Active,212,67.5,40,40,428.2,160.6,27,67.5,1.72,7.46,882,0
-Chemical/Oil Tanker,General Ship Management Pte. Ltd.,All onboard,71,54.9,71,48,211.8,2.6,11,15.5,0.81,3.53,741,58
-Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Registered,71,54.9,39,35,384.5,16.1,11,28.2,1.48,6.43,741,26
-Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Engaged,71,54.9,48,48,313.3,9.2,11,22.9,1.2,5.22,741,35
-Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Active,71,54.9,13,13,1135.9,968.5,11,84.6,4.43,19.28,741,0
-Oil Tanker,General Ship Management Pte. Ltd.,All onboard,20,45.0,20,10,61.2,0.5,2,10.0,0.11,0.47,28,18
-Oil Tanker,General Ship Management Pte. Ltd.,Registered,20,45.0,9,7,134.6,11.0,2,22.2,0.24,1.05,28,7
-Oil Tanker,General Ship Management Pte. Ltd.,Engaged,20,45.0,10,10,122.4,9.9,2,20.0,0.22,0.95,28,8
-Oil Tanker,General Ship Management Pte. Ltd.,Active,20,45.0,2,2,541.1,541.1,2,100.0,1.09,4.73,28,0
-Bulk Carrier,P.T Synergy Marine Indonesia,All onboard,45,22.2,45,10,1.9,0.0,0,0.0,0.0,0.01,1,44
-Bulk Carrier,P.T Synergy Marine Indonesia,Registered,45,22.2,10,9,8.5,4.7,0,0.0,0.01,0.03,1,9
-Bulk Carrier,P.T Synergy Marine Indonesia,Engaged,45,22.2,10,10,8.7,4.7,0,0.0,0.01,0.03,1,9
-Bulk Carrier,P.T Synergy Marine Indonesia,Active,45,22.2,1,1,19.5,19.5,0,0.0,0.08,0.34,1,0
-Chemical/Oil Tanker,P.T Synergy Marine Indonesia,All onboard,445,9.7,445,35,2.4,0.0,2,0.4,0.01,0.04,47,436
-Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Registered,445,9.7,43,33,24.4,2.8,2,4.7,0.09,0.37,47,34
-Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Engaged,445,9.7,35,35,30.0,6.6,2,5.7,0.1,0.45,47,26
-Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Active,445,9.7,9,9,89.3,33.8,2,22.2,0.41,1.77,47,0
-Oil Tanker,P.T Synergy Marine Indonesia,All onboard,56,10.7,56,5,0.0,0.0,0,0.0,0.0,0.0,0,56
-Oil Tanker,P.T Synergy Marine Indonesia,Registered,56,10.7,6,5,0.2,0.0,0,0.0,0.0,0.0,0,6
-Oil Tanker,P.T Synergy Marine Indonesia,Engaged,56,10.7,5,5,0.2,0.0,0,0.0,0.0,0.0,0,5
-Bulk Carrier,PT Karunya Ship Management,All onboard,10,0.0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10
-Bulk Carrier,Spar Synergy Ship Management Private Limited,All onboard,169,88.8,169,141,400.5,20.6,38,22.5,0.46,1.99,995,95
-Bulk Carrier,Spar Synergy Ship Management Private Limited,Registered,169,88.8,150,139,451.1,33.8,38,25.3,0.52,2.24,995,76
-Bulk Carrier,Spar Synergy Ship Management Private Limited,Engaged,169,88.8,141,141,480.0,44.2,38,27.0,0.55,2.39,995,67
-Bulk Carrier,Spar Synergy Ship Management Private Limited,Active,169,88.8,74,74,895.0,110.0,38,51.4,1.05,4.55,995,0
-Chemical/Oil Tanker,Synergy Denmark A/S,All onboard,24,20.8,24,4,0.8,0.0,0,0.0,0.0,0.0,0,24
-Chemical/Oil Tanker,Synergy Denmark A/S,Registered,24,20.8,5,3,2.0,0.8,0,0.0,0.0,0.0,0,5
-Chemical/Oil Tanker,Synergy Denmark A/S,Engaged,24,20.8,4,4,4.7,4.7,0,0.0,0.0,0.0,0,4
-Oil Tanker,Synergy Denmark A/S,All onboard,291,37.1,291,124,33.2,0.0,17,5.8,0.08,0.36,308,261
-Oil Tanker,Synergy Denmark A/S,Registered,291,37.1,108,90,86.0,5.0,17,15.7,0.22,0.96,308,79
-Oil Tanker,Synergy Denmark A/S,Engaged,291,37.1,124,124,77.8,8.4,17,13.7,0.19,0.84,308,94
-Oil Tanker,Synergy Denmark A/S,Active,291,37.1,30,30,284.2,118.4,17,56.7,0.8,3.47,308,0
-Bulk Carrier,Synergy Korea Co Ltd,All onboard,74,4.1,74,4,0.1,0.0,0,0.0,0.0,0.0,0,74
-Bulk Carrier,Synergy Korea Co Ltd,Registered,74,4.1,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
-Bulk Carrier,Synergy Korea Co Ltd,Engaged,74,4.1,4,4,2.4,2.1,0,0.0,0.0,0.0,0,4
-Container,Synergy Korea Co Ltd,All onboard,24,91.7,24,21,153.3,64.0,11,45.8,0.68,2.96,210,11
-Container,Synergy Korea Co Ltd,Registered,24,91.7,22,21,167.2,97.8,11,50.0,0.74,3.23,210,9
-Container,Synergy Korea Co Ltd,Engaged,24,91.7,21,21,175.2,118.4,11,52.4,0.78,3.38,210,8
-Container,Synergy Korea Co Ltd,Active,24,91.7,13,13,275.4,186.0,11,84.6,1.26,5.46,210,0
-Bulk Carrier,Synergy Marine (Singapore) pre ltd,All onboard,35,45.7,35,16,23.8,0.0,2,5.7,0.05,0.21,22,32
-Bulk Carrier,Synergy Marine (Singapore) pre ltd,Registered,35,45.7,16,15,51.8,6.5,2,12.5,0.11,0.47,22,13
-Bulk Carrier,Synergy Marine (Singapore) pre ltd,Engaged,35,45.7,16,16,52.0,6.5,2,12.5,0.11,0.47,22,13
-Bulk Carrier,Synergy Marine (Singapore) pre ltd,Active,35,45.7,3,3,215.3,196.9,2,66.7,0.57,2.48,22,0
-Container,Synergy Marine (Singapore) pre ltd,All onboard,43,81.4,43,33,21.4,2.5,1,2.3,0.07,0.29,37,38
-Container,Synergy Marine (Singapore) pre ltd,Registered,43,81.4,35,29,26.0,4.2,1,2.9,0.08,0.36,37,30
-Container,Synergy Marine (Singapore) pre ltd,Engaged,43,81.4,33,33,27.9,6.2,1,3.0,0.09,0.38,37,28
-Container,Synergy Marine (Singapore) pre ltd,Active,43,81.4,5,5,142.6,83.3,1,20.0,0.58,2.5,37,0
-Bulk Carrier,Synergy Marine Bulk Pte Ltd,All onboard,992,52.2,992,452,77.0,0.0,118,11.9,0.18,0.77,2244,815
-Bulk Carrier,Synergy Marine Bulk Pte Ltd,Registered,992,52.2,518,433,147.3,8.5,118,22.8,0.34,1.47,2244,341
-Bulk Carrier,Synergy Marine Bulk Pte Ltd,Engaged,992,52.2,452,452,169.0,16.9,118,26.1,0.39,1.68,2244,275
-Bulk Carrier,Synergy Marine Bulk Pte Ltd,Active,992,52.2,177,177,408.5,135.3,118,66.7,0.99,4.29,2244,0
-Chemical/Oil Tanker,Synergy Marine Copenhagen AS,All onboard,222,85.6,222,181,80.3,13.2,33,14.9,0.28,1.24,813,151
-Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Registered,222,85.6,190,175,93.7,16.9,33,17.4,0.33,1.45,813,119
-Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Engaged,222,85.6,181,181,98.5,16.9,33,18.2,0.35,1.52,813,110
-Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Active,222,85.6,71,71,227.4,84.5,33,46.5,0.89,3.87,813,0
-Bulk Carrier,Synergy Marine Germany GmbH,All onboard,29,51.7,29,15,12.6,0.0,1,3.4,0.04,0.16,14,25
-Bulk Carrier,Synergy Marine Germany GmbH,Registered,29,51.7,15,10,23.6,0.9,1,6.7,0.07,0.32,14,11
-Bulk Carrier,Synergy Marine Germany GmbH,Engaged,29,51.7,15,15,24.4,2.4,1,6.7,0.07,0.32,14,11
-Bulk Carrier,Synergy Marine Germany GmbH,Active,29,51.7,4,4,83.5,85.8,1,25.0,0.27,1.18,14,0
-Chemical/Oil Tanker,Synergy Marine Germany GmbH,All onboard,129,62.0,129,84,46.2,1.0,11,8.5,0.19,0.82,313,108
-Chemical/Oil Tanker,Synergy Marine Germany GmbH,Registered,129,62.0,80,68,73.2,8.6,11,13.8,0.3,1.32,313,59
-Chemical/Oil Tanker,Synergy Marine Germany GmbH,Engaged,129,62.0,84,84,70.9,10.9,11,13.1,0.29,1.26,313,63
-Chemical/Oil Tanker,Synergy Marine Germany GmbH,Active,129,62.0,21,21,254.6,118.4,11,52.4,1.16,5.04,313,0
-Container,Synergy Marine Germany GmbH,All onboard,21,33.3,21,6,38.4,0.0,1,4.8,0.17,0.74,46,20
-Container,Synergy Marine Germany GmbH,Registered,21,33.3,7,5,115.0,2.7,1,14.3,0.51,2.22,46,6
-Container,Synergy Marine Germany GmbH,Engaged,21,33.3,6,6,134.3,6.8,1,16.7,0.6,2.59,46,5
-Container,Synergy Marine Germany GmbH,Active,21,33.3,1,1,777.8,777.8,1,100.0,3.58,15.56,46,0
-Oil Tanker,Synergy Marine Germany GmbH,All onboard,87,69.0,87,53,14.5,0.9,2,2.3,0.04,0.19,48,78
-Oil Tanker,Synergy Marine Germany GmbH,Registered,87,69.0,60,48,20.5,3.5,2,3.3,0.06,0.27,48,51
-Oil Tanker,Synergy Marine Germany GmbH,Engaged,87,69.0,53,53,23.7,6.6,2,3.8,0.07,0.31,48,44
-Oil Tanker,Synergy Marine Germany GmbH,Active,87,69.0,9,9,90.2,50.7,2,22.2,0.41,1.8,48,0
-Bulk Carrier,Synergy Marine Shanghai Limited,All onboard,227,24.7,227,43,118.2,0.0,17,7.5,0.22,0.98,656,204
-Bulk Carrier,Synergy Marine Shanghai Limited,Registered,227,24.7,56,42,478.9,24.3,17,30.4,0.91,3.96,656,33
-Bulk Carrier,Synergy Marine Shanghai Limited,Engaged,227,24.7,43,43,623.8,57.8,17,39.5,1.19,5.16,656,20
-Bulk Carrier,Synergy Marine Shanghai Limited,Active,227,24.7,23,23,1147.0,326.1,17,73.9,2.22,9.65,656,0
-Gas Carrier,Synergy Maritime Gas Pte. Ltd,All onboard,38,81.6,38,32,264.0,25.3,13,34.2,0.75,3.27,367,18
-Gas Carrier,Synergy Maritime Gas Pte. Ltd,Registered,38,81.6,31,30,323.6,79.4,13,41.9,0.92,4.0,367,11
-Gas Carrier,Synergy Maritime Gas Pte. Ltd,Engaged,38,81.6,32,32,313.6,73.5,13,40.6,0.89,3.88,367,12
-Gas Carrier,Synergy Maritime Gas Pte. Ltd,Active,38,81.6,20,20,498.9,283.8,13,65.0,1.43,6.21,367,0
-Bulk Carrier,Synergy Maritime Private Limited,All onboard,1170,60.5,1170,675,90.3,1.2,155,13.2,0.2,0.87,3011,899
-Bulk Carrier,Synergy Maritime Private Limited,Registered,1170,60.5,708,614,149.0,14.3,155,21.9,0.33,1.44,3011,437
-Bulk Carrier,Synergy Maritime Private Limited,Engaged,1170,60.5,675,675,156.6,16.9,155,23.0,0.35,1.51,3011,404
-Bulk Carrier,Synergy Maritime Private Limited,Active,1170,60.5,271,271,372.5,135.3,155,57.2,0.86,3.76,3011,0
-Chemical/Oil Tanker,Synergy Maritime Private Limited,All onboard,919,76.0,919,697,107.1,12.8,165,18.0,0.28,1.21,3290,544
-Chemical/Oil Tanker,Synergy Maritime Private Limited,Registered,919,76.0,698,639,140.7,33.8,165,23.6,0.37,1.59,3290,323
-Chemical/Oil Tanker,Synergy Maritime Private Limited,Engaged,919,76.0,697,697,141.3,33.8,165,23.7,0.37,1.6,3290,322
-Chemical/Oil Tanker,Synergy Maritime Private Limited,Active,919,76.0,375,375,251.5,84.5,165,44.0,0.68,2.97,3290,0
-Container,Synergy Maritime Private Limited,All onboard,42,42.9,42,15,7.7,0.0,1,2.4,0.02,0.08,10,40
-Container,Synergy Maritime Private Limited,Registered,42,42.9,18,11,16.9,2.2,1,5.6,0.04,0.19,10,16
-Container,Synergy Maritime Private Limited,Engaged,42,42.9,15,15,21.5,4.3,1,6.7,0.05,0.23,10,13
-Container,Synergy Maritime Private Limited,Active,42,42.9,2,2,89.1,89.1,1,50.0,0.39,1.69,10,0
-Gas Carrier,Synergy Maritime Private Limited,All onboard,347,75.8,347,259,69.2,3.6,42,12.1,0.19,0.84,858,250
-Gas Carrier,Synergy Maritime Private Limited,Registered,347,75.8,263,234,90.8,9.8,42,16.0,0.25,1.1,858,166
-Gas Carrier,Synergy Maritime Private Limited,Engaged,347,75.8,259,259,92.7,12.1,42,16.2,0.26,1.12,858,162
-Gas Carrier,Synergy Maritime Private Limited,Active,347,75.8,97,97,231.8,84.5,42,43.3,0.69,2.99,858,0
-Oil Tanker,Synergy Maritime Private Limited,All onboard,460,63.9,460,305,119.5,2.6,73,15.9,0.24,1.06,1436,324
-Oil Tanker,Synergy Maritime Private Limited,Registered,460,63.9,294,272,186.5,22.9,73,24.8,0.38,1.65,1436,158
-Oil Tanker,Synergy Maritime Private Limited,Engaged,460,63.9,305,305,180.2,17.2,73,23.9,0.37,1.59,1436,169
-Oil Tanker,Synergy Maritime Private Limited,Active,460,63.9,136,136,389.5,118.4,73,53.7,0.82,3.57,1436,0
-Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,All onboard,144,56.9,144,80,38.0,0.8,6,4.2,0.12,0.5,213,132
-Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Registered,144,56.9,82,66,65.8,3.4,6,7.3,0.2,0.88,213,70
-Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Engaged,144,56.9,80,80,68.4,5.0,6,7.5,0.21,0.9,213,68
-Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Active,144,56.9,12,12,387.8,99.2,6,50.0,1.38,6.0,213,0
-Chemical/Oil Tanker,Synergy Navis marine Private Limited,All onboard,434,80.6,434,343,87.7,8.6,71,16.4,0.26,1.14,1466,277
-Chemical/Oil Tanker,Synergy Navis marine Private Limited,Registered,434,80.6,350,319,108.2,18.5,71,20.3,0.33,1.42,1466,193
-Chemical/Oil Tanker,Synergy Navis marine Private Limited,Engaged,434,80.6,343,343,110.9,20.6,71,20.7,0.33,1.45,1466,186
-Chemical/Oil Tanker,Synergy Navis marine Private Limited,Active,434,80.6,157,157,228.6,84.5,71,45.2,0.73,3.16,1466,0
-Oil Tanker,Synergy Navis marine Private Limited,All onboard,64,73.4,64,46,145.1,3.0,13,20.3,0.57,2.47,467,48
-Oil Tanker,Synergy Navis marine Private Limited,Registered,64,73.4,47,42,197.1,7.6,13,27.7,0.77,3.36,467,31
-Oil Tanker,Synergy Navis marine Private Limited,Engaged,64,73.4,46,46,201.9,11.6,13,28.3,0.79,3.43,467,30
-Oil Tanker,Synergy Navis marine Private Limited,Active,64,73.4,16,16,562.2,302.3,13,81.2,2.27,9.87,467,0
-Bulk Carrier,Synergy Ocean Maritime Inc.,All onboard,562,64.6,562,330,159.4,1.8,144,25.6,0.53,2.29,3799,362
-Bulk Carrier,Synergy Ocean Maritime Inc.,Registered,562,64.6,363,310,238.1,35.4,144,39.7,0.81,3.54,3799,164
-Bulk Carrier,Synergy Ocean Maritime Inc.,Engaged,562,64.6,330,330,271.5,66.1,144,43.6,0.9,3.89,3799,130
-Bulk Carrier,Synergy Ocean Maritime Inc.,Active,562,64.6,200,200,443.1,236.7,144,72.0,1.48,6.42,3799,0
-Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,102,53.9,102,55,62.3,0.3,10,9.8,0.21,0.9,272,88
-Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,102,53.9,55,43,113.8,4.3,10,18.2,0.38,1.67,272,41
-Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,102,53.9,55,55,115.4,8.5,10,18.2,0.38,1.67,272,41
-Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Active,102,53.9,14,14,425.9,150.7,10,71.4,1.51,6.57,272,0
-Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,All onboard,22,40.9,22,11,124.1,0.0,2,9.1,0.48,2.09,136,19
-Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Registered,22,40.9,9,9,299.4,13.1,2,22.2,1.18,5.11,136,6
-Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Engaged,22,40.9,11,11,248.2,15.2,2,18.2,0.96,4.18,136,8
-Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Active,22,40.9,3,3,860.2,388.9,2,66.7,3.53,15.33,136,0
-Gas Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,149,69.1,149,106,161.9,7.1,42,28.2,0.54,2.37,1042,96
-Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,149,69.1,103,89,233.6,67.6,42,40.8,0.79,3.42,1042,50
-Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,149,69.1,106,106,227.6,62.9,42,39.6,0.76,3.32,1042,53
-Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Active,149,69.1,53,53,438.9,140.5,42,79.2,1.53,6.65,1042,0
-Bulk Carrier,Synergy Onyx Marine Pvt Ltd,All onboard,154,76.0,154,121,166.1,4.8,20,13.0,0.25,1.07,487,105
-Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Registered,154,76.0,117,108,217.8,17.4,20,17.1,0.32,1.41,487,68
-Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Engaged,154,76.0,121,121,211.4,17.4,20,16.5,0.31,1.36,487,72
-Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Active,154,76.0,49,49,505.3,74.8,20,40.8,0.77,3.36,487,0
-Container,Synergy Onyx Marine Pvt Ltd,All onboard,120,75.0,120,80,197.9,5.4,26,21.7,0.68,2.98,1056,78
-Container,Synergy Onyx Marine Pvt Ltd,Registered,120,75.0,90,77,263.8,20.1,26,28.9,0.91,3.97,1056,48
-Container,Synergy Onyx Marine Pvt Ltd,Engaged,120,75.0,80,80,296.9,33.9,26,32.5,1.03,4.46,1056,38
-Container,Synergy Onyx Marine Pvt Ltd,Active,120,75.0,42,42,554.9,177.9,26,61.9,1.96,8.5,1056,0
-Chemical/Oil Tanker,Synergy Pacific Private Limited,All onboard,1766,86.9,1766,1491,138.0,23.1,400,22.7,0.43,1.89,9858,730
-Chemical/Oil Tanker,Synergy Pacific Private Limited,Registered,1766,86.9,1534,1436,158.7,33.8,400,26.1,0.5,2.17,9858,505
-Chemical/Oil Tanker,Synergy Pacific Private Limited,Engaged,1766,86.9,1491,1491,163.5,34.6,400,26.8,0.51,2.24,9858,455
-Chemical/Oil Tanker,Synergy Pacific Private Limited,Active,1766,86.9,1036,1036,229.0,67.6,400,38.6,0.74,3.22,9858,0
-Container,Synergy Pacific Private Limited,All onboard,723,83.0,723,555,108.8,14.0,154,21.3,0.31,1.36,2899,458
-Container,Synergy Pacific Private Limited,Registered,723,83.0,600,527,130.9,22.9,154,25.7,0.38,1.63,2899,335
-Container,Synergy Pacific Private Limited,Engaged,723,83.0,555,555,141.8,33.8,154,27.7,0.41,1.77,2899,290
-Container,Synergy Pacific Private Limited,Active,723,83.0,265,265,276.4,118.4,154,58.1,0.85,3.7,2899,0
-Gas Carrier,Synergy Pacific Private Limited,All onboard,276,88.8,276,241,104.5,23.4,67,24.3,0.3,1.32,1081,138
-Gas Carrier,Synergy Pacific Private Limited,Registered,276,88.8,245,231,117.6,33.8,67,27.3,0.34,1.49,1081,107
-Gas Carrier,Synergy Pacific Private Limited,Engaged,276,88.8,241,241,119.7,33.8,67,27.8,0.35,1.52,1081,103
-Gas Carrier,Synergy Pacific Private Limited,Active,276,88.8,138,138,197.5,88.0,67,48.6,0.61,2.65,1081,0
-Oil Tanker,Synergy Pacific Private Limited,All onboard,139,86.3,139,118,218.5,50.7,53,38.1,0.59,2.58,1059,62
-Oil Tanker,Synergy Pacific Private Limited,Registered,139,86.3,120,113,240.4,83.8,53,44.2,0.69,2.98,1059,44
-Oil Tanker,Synergy Pacific Private Limited,Engaged,139,86.3,118,118,257.4,84.5,53,44.9,0.7,3.04,1059,41
-Oil Tanker,Synergy Pacific Private Limited,Active,139,86.3,77,77,386.5,181.2,53,68.8,1.07,4.65,1059,0
-Crew Boat,Synergy Ship Arabia Inspection Company LLC,All onboard,119,5.0,119,6,5.5,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,Synergy Ship Arabia Inspection Company LLC,Registered,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Inspection Company LLC,Engaged,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Inspection Company LLC,Active,119,5.0,2,2,327.6,327.6,1,50.0,0.31,1.35,8,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,17,52.9,17,7,69.6,0.0,6,35.3,0.1,0.42,21,10
-Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,17,52.9,9,7,131.5,112.7,6,66.7,0.18,0.79,21,2
-Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Active,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
-Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,163,9.2,163,14,35.0,0.0,10,6.1,0.04,0.2,94,152
-Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,163,9.2,15,14,380.2,264.7,10,66.7,0.49,2.12,94,4
-Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,163,9.2,14,14,407.3,284.5,10,71.4,0.52,2.27,94,3
-Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Active,163,9.2,11,11,518.4,330.8,10,90.9,0.66,2.89,94,0
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,All onboard,237,38.8,237,73,214.8,0.0,51,21.5,0.23,0.99,696,177
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Registered,237,38.8,92,73,553.2,135.8,51,55.4,0.59,2.56,696,32
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Engaged,237,38.8,73,73,697.2,281.8,51,69.9,0.74,3.22,696,13
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Active,237,38.8,60,60,848.1,350.3,51,85.0,0.9,3.92,696,0
-Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,All onboard,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
-Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Registered,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Engaged,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Active,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
-Cable Layer,Taiwan Synergy Marine Co. Ltd.,All onboard,21,38.1,21,3,1014.6,0.0,3,14.3,0.05,0.23,14,18
-Cable Layer,Taiwan Synergy Marine Co. Ltd.,Registered,21,38.1,8,3,2663.3,0.0,3,37.5,0.14,0.59,14,5
-Cable Layer,Taiwan Synergy Marine Co. Ltd.,Engaged,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
-Cable Layer,Taiwan Synergy Marine Co. Ltd.,Active,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
-Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,134,55.2,134,55,20.7,0.0,8,6.0,0.06,0.25,98,115
-Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Registered,134,55.2,74,52,37.0,4.0,8,10.8,0.1,0.45,98,55
-Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,134,55.2,55,55,50.4,13.5,8,14.5,0.14,0.6,98,36
-Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Active,134,55.2,19,19,124.3,84.5,8,42.1,0.4,1.74,98,0
+vessel_type,doc,population,cap,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
+Bulk Carrier,All DoCs,All onboard,Uncapped,5437,54.7,5437,2875,94.5,0.0,697,12.8,0.23,1.0,16114,4270
+Bulk Carrier,All DoCs,All onboard,Capped,5437,54.7,5437,2875,21.1,0.0,697,12.8,0.23,1.0,16114,4270
+Bulk Carrier,All DoCs,Registered,Uncapped,5437,54.7,2974,2567,171.1,15.8,697,23.4,0.42,1.83,16114,1808
+Bulk Carrier,All DoCs,Registered,Capped,5437,54.7,2974,2567,37.9,15.8,697,23.4,0.42,1.83,16114,1808
+Bulk Carrier,All DoCs,Engaged,Uncapped,5437,54.7,2875,2875,178.6,16.9,697,24.2,0.44,1.9,16114,1708
+Bulk Carrier,All DoCs,Engaged,Capped,5437,54.7,2875,2875,39.8,16.9,697,24.2,0.44,1.9,16114,1708
+Bulk Carrier,All DoCs,Active,Uncapped,5437,54.7,1167,1167,421.5,135.3,697,59.7,1.07,4.67,16114,0
+Bulk Carrier,All DoCs,Active,Capped,5437,54.7,1167,1167,79.6,100.0,697,59.7,1.07,4.67,16114,0
+Cable Layer,All DoCs,All onboard,Uncapped,21,38.1,21,3,1014.6,0.0,3,14.3,0.05,0.23,14,18
+Cable Layer,All DoCs,All onboard,Capped,21,38.1,21,3,14.3,0.0,3,14.3,0.05,0.23,14,18
+Cable Layer,All DoCs,Registered,Uncapped,21,38.1,8,3,2663.3,0.0,3,37.5,0.14,0.59,14,5
+Cable Layer,All DoCs,Registered,Capped,21,38.1,8,3,37.5,0.0,3,37.5,0.14,0.59,14,5
+Cable Layer,All DoCs,Engaged,Uncapped,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
+Cable Layer,All DoCs,Engaged,Capped,21,38.1,3,3,100.0,100.0,3,100.0,0.36,1.58,14,0
+Cable Layer,All DoCs,Active,Uncapped,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
+Cable Layer,All DoCs,Active,Capped,21,38.1,3,3,100.0,100.0,3,100.0,0.36,1.58,14,0
+Chemical/Oil Tanker,All DoCs,All onboard,Uncapped,4176,72.6,4176,2974,102.6,10.9,701,16.8,0.31,1.37,16877,2479
+Chemical/Oil Tanker,All DoCs,All onboard,Capped,4176,72.6,4176,2974,31.1,10.9,701,16.8,0.31,1.37,16877,2479
+Chemical/Oil Tanker,All DoCs,Registered,Uncapped,4176,72.6,3030,2783,141.0,26.2,701,23.1,0.43,1.88,16877,1340
+Chemical/Oil Tanker,All DoCs,Registered,Capped,4176,72.6,3030,2783,42.5,26.2,701,23.1,0.43,1.88,16877,1340
+Chemical/Oil Tanker,All DoCs,Engaged,Uncapped,4176,72.6,2974,2974,144.0,30.8,701,23.6,0.44,1.92,16877,1277
+Chemical/Oil Tanker,All DoCs,Engaged,Capped,4176,72.6,2974,2974,43.6,30.8,701,23.6,0.44,1.92,16877,1277
+Chemical/Oil Tanker,All DoCs,Active,Uncapped,4176,72.6,1697,1697,242.7,74.8,701,41.3,0.77,3.36,16877,0
+Chemical/Oil Tanker,All DoCs,Active,Capped,4176,72.6,1697,1697,66.7,74.8,701,41.3,0.77,3.36,16877,0
+Container,All DoCs,All onboard,Uncapped,1005,78.4,1005,722,116.1,7.5,201,20.0,0.33,1.45,4317,669
+Container,All DoCs,All onboard,Capped,1005,78.4,1005,722,33.2,7.5,201,20.0,0.33,1.45,4317,669
+Container,All DoCs,Registered,Uncapped,1005,78.4,788,682,147.9,18.9,201,25.5,0.43,1.85,4317,452
+Container,All DoCs,Registered,Capped,1005,78.4,788,682,42.1,18.9,201,25.5,0.43,1.85,4317,452
+Container,All DoCs,Engaged,Uncapped,1005,78.4,722,722,161.7,29.8,201,27.8,0.47,2.02,4317,386
+Container,All DoCs,Engaged,Capped,1005,78.4,722,722,46.2,29.8,201,27.8,0.47,2.02,4317,386
+Container,All DoCs,Active,Uncapped,1005,78.4,336,336,328.4,135.3,201,59.8,1.0,4.35,4317,0
+Container,All DoCs,Active,Capped,1005,78.4,336,336,80.3,100.0,201,59.8,1.0,4.35,4317,0
+Crew Boat,All DoCs,All onboard,Uncapped,119,5.0,119,6,5.5,0.0,1,0.8,0.01,0.02,8,117
+Crew Boat,All DoCs,All onboard,Capped,119,5.0,119,6,1.4,0.0,1,0.8,0.01,0.02,8,117
+Crew Boat,All DoCs,Registered,Uncapped,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,All DoCs,Registered,Capped,119,5.0,6,6,27.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,All DoCs,Engaged,Uncapped,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,All DoCs,Engaged,Capped,119,5.0,6,6,27.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,All DoCs,Active,Uncapped,119,5.0,2,2,327.6,327.6,1,50.0,0.31,1.35,8,0
+Crew Boat,All DoCs,Active,Capped,119,5.0,2,2,81.7,81.7,1,50.0,0.31,1.35,8,0
+Fast Support Intrevention Vessel,All DoCs,All onboard,Uncapped,17,52.9,17,7,69.6,0.0,6,35.3,0.1,0.42,21,10
+Fast Support Intrevention Vessel,All DoCs,All onboard,Capped,17,52.9,17,7,38.6,0.0,6,35.3,0.1,0.42,21,10
+Fast Support Intrevention Vessel,All DoCs,Registered,Uncapped,17,52.9,9,7,131.5,112.7,6,66.7,0.18,0.79,21,2
+Fast Support Intrevention Vessel,All DoCs,Registered,Capped,17,52.9,9,7,72.9,100.0,6,66.7,0.18,0.79,21,2
+Fast Support Intrevention Vessel,All DoCs,Engaged,Uncapped,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Engaged,Capped,17,52.9,7,7,93.8,100.0,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Active,Uncapped,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Active,Capped,17,52.9,7,7,93.8,100.0,6,85.7,0.23,1.01,21,0
+Gas Carrier,All DoCs,All onboard,Uncapped,810,79.3,810,638,107.4,9.4,164,20.2,0.32,1.4,3348,502
+Gas Carrier,All DoCs,All onboard,Capped,810,79.3,810,638,33.3,9.4,164,20.2,0.32,1.4,3348,502
+Gas Carrier,All DoCs,Registered,Uncapped,810,79.3,642,584,135.2,18.9,164,25.5,0.41,1.76,3348,334
+Gas Carrier,All DoCs,Registered,Capped,810,79.3,642,584,41.7,18.9,164,25.5,0.41,1.76,3348,334
+Gas Carrier,All DoCs,Engaged,Uncapped,810,79.3,638,638,136.4,19.1,164,25.7,0.41,1.77,3348,330
+Gas Carrier,All DoCs,Engaged,Capped,810,79.3,638,638,42.3,19.1,164,25.7,0.41,1.77,3348,330
+Gas Carrier,All DoCs,Active,Uncapped,810,79.3,308,308,269.4,105.1,164,53.2,0.85,3.68,3348,0
+Gas Carrier,All DoCs,Active,Capped,810,79.3,308,308,74.6,100.0,164,53.2,0.85,3.68,3348,0
+Offshore Work / Support Vessel,All DoCs,All onboard,Uncapped,163,9.2,163,14,35.0,0.0,10,6.1,0.04,0.2,94,152
+Offshore Work / Support Vessel,All DoCs,All onboard,Capped,163,9.2,163,14,6.6,0.0,10,6.1,0.04,0.2,94,152
+Offshore Work / Support Vessel,All DoCs,Registered,Uncapped,163,9.2,15,14,380.2,264.7,10,66.7,0.49,2.12,94,4
+Offshore Work / Support Vessel,All DoCs,Registered,Capped,163,9.2,15,14,71.5,100.0,10,66.7,0.49,2.12,94,4
+Offshore Work / Support Vessel,All DoCs,Engaged,Uncapped,163,9.2,14,14,407.3,284.5,10,71.4,0.52,2.27,94,3
+Offshore Work / Support Vessel,All DoCs,Engaged,Capped,163,9.2,14,14,76.6,100.0,10,71.4,0.52,2.27,94,3
+Offshore Work / Support Vessel,All DoCs,Active,Uncapped,163,9.2,11,11,518.4,330.8,10,90.9,0.66,2.89,94,0
+Offshore Work / Support Vessel,All DoCs,Active,Capped,163,9.2,11,11,97.5,100.0,10,90.9,0.66,2.89,94,0
+Oil Tanker,All DoCs,All onboard,Uncapped,1117,57.7,1117,661,95.6,1.0,160,14.3,0.23,1.01,3346,847
+Oil Tanker,All DoCs,All onboard,Capped,1117,57.7,1117,661,23.2,1.0,160,14.3,0.23,1.01,3346,847
+Oil Tanker,All DoCs,Registered,Uncapped,1117,57.7,644,577,162.6,16.9,160,24.8,0.4,1.76,3346,376
+Oil Tanker,All DoCs,Registered,Capped,1117,57.7,644,577,39.3,16.9,160,24.8,0.4,1.76,3346,376
+Oil Tanker,All DoCs,Engaged,Uncapped,1117,57.7,661,661,161.5,16.9,160,24.2,0.39,1.71,3346,391
+Oil Tanker,All DoCs,Engaged,Capped,1117,57.7,661,661,39.2,16.9,160,24.2,0.39,1.71,3346,391
+Oil Tanker,All DoCs,Active,Uncapped,1117,57.7,270,270,378.3,135.3,160,59.3,0.96,4.19,3346,0
+Oil Tanker,All DoCs,Active,Capped,1117,57.7,270,270,78.9,100.0,160,59.3,0.96,4.19,3346,0
+Self-Propelled Jack-Up Barge,All DoCs,All onboard,Uncapped,237,38.8,237,73,214.8,0.0,51,21.5,0.23,0.99,696,177
+Self-Propelled Jack-Up Barge,All DoCs,All onboard,Capped,237,38.8,237,73,23.7,0.0,51,21.5,0.23,0.99,696,177
+Self-Propelled Jack-Up Barge,All DoCs,Registered,Uncapped,237,38.8,92,73,553.2,135.8,51,55.4,0.59,2.56,696,32
+Self-Propelled Jack-Up Barge,All DoCs,Registered,Capped,237,38.8,92,73,61.0,100.0,51,55.4,0.59,2.56,696,32
+Self-Propelled Jack-Up Barge,All DoCs,Engaged,Uncapped,237,38.8,73,73,697.2,281.8,51,69.9,0.74,3.22,696,13
+Self-Propelled Jack-Up Barge,All DoCs,Engaged,Capped,237,38.8,73,73,76.9,100.0,51,69.9,0.74,3.22,696,13
+Self-Propelled Jack-Up Barge,All DoCs,Active,Uncapped,237,38.8,60,60,848.1,350.3,51,85.0,0.9,3.92,696,0
+Self-Propelled Jack-Up Barge,All DoCs,Active,Capped,237,38.8,60,60,93.4,100.0,51,85.0,0.9,3.92,696,0
+Voith Mooring Tug,All DoCs,All onboard,Uncapped,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
+Voith Mooring Tug,All DoCs,All onboard,Capped,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
+Voith Mooring Tug,All DoCs,Registered,Uncapped,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,All DoCs,Registered,Capped,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,All DoCs,Engaged,Uncapped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Engaged,Capped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Active,Uncapped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Active,Capped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,All onboard,Uncapped,502,31.3,502,162,29.8,0.0,50,10.0,0.1,0.43,637,427
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,All onboard,Capped,502,31.3,502,162,13.3,0.0,50,10.0,0.1,0.43,637,427
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Registered,Uncapped,502,31.3,157,131,93.8,16.9,50,31.8,0.32,1.37,637,82
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Registered,Capped,502,31.3,157,131,41.1,16.9,50,31.8,0.32,1.37,637,82
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Engaged,Uncapped,502,31.3,162,162,92.2,16.5,50,30.9,0.31,1.33,637,87
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Engaged,Capped,502,31.3,162,162,41.2,16.5,50,30.9,0.31,1.33,637,87
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Active,Uncapped,502,31.3,75,75,191.7,135.3,50,66.7,0.66,2.87,637,0
+Bulk Carrier,Columbus Shipmanagement Inc. Manila,Active,Capped,502,31.3,75,75,81.5,100.0,50,66.7,0.66,2.87,637,0
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),All onboard,Uncapped,161,36.6,161,53,13.8,0.0,4,2.5,0.04,0.18,85,148
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),All onboard,Capped,161,36.6,161,53,8.9,0.0,4,2.5,0.04,0.18,85,148
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Registered,Uncapped,161,36.6,59,50,37.6,3.2,4,6.8,0.11,0.49,85,46
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Registered,Capped,161,36.6,59,50,24.2,3.2,4,6.8,0.11,0.49,85,46
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Engaged,Uncapped,161,36.6,53,53,42.0,11.4,4,7.5,0.12,0.54,85,40
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Engaged,Capped,161,36.6,53,53,27.0,11.4,4,7.5,0.12,0.54,85,40
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Active,Uncapped,161,36.6,13,13,130.2,67.6,4,30.8,0.51,2.21,85,0
+Bulk Carrier,DS Ship Management Pte Ltd (DSSM),Active,Capped,161,36.6,13,13,69.0,67.6,4,30.8,0.51,2.21,85,0
+Container,DS Ship Management Pte Ltd (DSSM),All onboard,Uncapped,32,50.0,32,12,267.5,0.0,7,21.9,0.14,0.62,59,24
+Container,DS Ship Management Pte Ltd (DSSM),All onboard,Capped,32,50.0,32,12,24.3,0.0,7,21.9,0.14,0.62,59,24
+Container,DS Ship Management Pte Ltd (DSSM),Registered,Uncapped,32,50.0,16,12,535.0,38.5,7,43.8,0.29,1.25,59,8
+Container,DS Ship Management Pte Ltd (DSSM),Registered,Capped,32,50.0,16,12,48.6,38.5,7,43.8,0.29,1.25,59,8
+Container,DS Ship Management Pte Ltd (DSSM),Engaged,Uncapped,32,50.0,12,12,713.3,168.9,7,58.3,0.38,1.66,59,4
+Container,DS Ship Management Pte Ltd (DSSM),Engaged,Capped,32,50.0,12,12,64.7,100.0,7,58.3,0.38,1.66,59,4
+Container,DS Ship Management Pte Ltd (DSSM),Active,Uncapped,32,50.0,8,8,1069.0,760.9,7,87.5,0.57,2.49,59,0
+Container,DS Ship Management Pte Ltd (DSSM),Active,Capped,32,50.0,8,8,96.2,100.0,7,87.5,0.57,2.49,59,0
+Bulk Carrier,Fluyt Maritime Private Limited,All onboard,Uncapped,32,65.6,32,18,62.5,0.4,2,6.2,0.27,1.19,113,25
+Bulk Carrier,Fluyt Maritime Private Limited,All onboard,Capped,32,65.6,32,18,15.9,0.4,2,6.2,0.27,1.19,113,25
+Bulk Carrier,Fluyt Maritime Private Limited,Registered,Uncapped,32,65.6,21,18,95.2,6.3,2,9.5,0.42,1.82,113,14
+Bulk Carrier,Fluyt Maritime Private Limited,Registered,Capped,32,65.6,21,18,24.2,6.3,2,9.5,0.42,1.82,113,14
+Bulk Carrier,Fluyt Maritime Private Limited,Engaged,Uncapped,32,65.6,18,18,111.1,11.1,2,11.1,0.49,2.12,113,11
+Bulk Carrier,Fluyt Maritime Private Limited,Engaged,Capped,32,65.6,18,18,28.2,11.1,2,11.1,0.49,2.12,113,11
+Bulk Carrier,Fluyt Maritime Private Limited,Active,Uncapped,32,65.6,7,7,274.6,67.6,2,28.6,1.26,5.46,113,0
+Bulk Carrier,Fluyt Maritime Private Limited,Active,Capped,32,65.6,7,7,61.6,67.6,2,28.6,1.26,5.46,113,0
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,Uncapped,827,61.5,827,567,88.5,3.8,101,12.2,0.26,1.14,2798,630
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,Capped,827,61.5,827,567,23.9,3.8,101,12.2,0.26,1.14,2798,630
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,Uncapped,827,61.5,509,461,142.7,16.9,101,19.8,0.43,1.86,2798,312
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,Capped,827,61.5,509,461,37.8,16.9,101,19.8,0.43,1.86,2798,312
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,Uncapped,827,61.5,567,567,129.1,13.4,101,17.8,0.38,1.67,2798,370
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,Capped,827,61.5,567,567,34.9,13.4,101,17.8,0.38,1.67,2798,370
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Active,Uncapped,827,61.5,197,197,346.4,101.5,101,51.3,1.1,4.8,2798,0
+Bulk Carrier,Genco-Synergy Bulk Carriers Pvt Ltd,Active,Capped,827,61.5,197,197,75.3,100.0,101,51.3,1.1,4.8,2798,0
+Bulk Carrier,Genco-Synergy Pvt Ltd,All onboard,Uncapped,212,67.5,212,158,89.6,4.4,27,12.7,0.32,1.41,882,172
+Bulk Carrier,Genco-Synergy Pvt Ltd,All onboard,Capped,212,67.5,212,158,25.1,4.4,27,12.7,0.32,1.41,882,172
+Bulk Carrier,Genco-Synergy Pvt Ltd,Registered,Uncapped,212,67.5,143,132,132.2,11.3,27,18.9,0.48,2.09,882,103
+Bulk Carrier,Genco-Synergy Pvt Ltd,Registered,Capped,212,67.5,143,132,36.6,11.3,27,18.9,0.48,2.09,882,103
+Bulk Carrier,Genco-Synergy Pvt Ltd,Engaged,Uncapped,212,67.5,158,158,120.2,9.8,27,17.1,0.43,1.89,882,118
+Bulk Carrier,Genco-Synergy Pvt Ltd,Engaged,Capped,212,67.5,158,158,33.6,9.8,27,17.1,0.43,1.89,882,118
+Bulk Carrier,Genco-Synergy Pvt Ltd,Active,Uncapped,212,67.5,40,40,428.2,160.6,27,67.5,1.72,7.46,882,0
+Bulk Carrier,Genco-Synergy Pvt Ltd,Active,Capped,212,67.5,40,40,86.2,100.0,27,67.5,1.72,7.46,882,0
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,All onboard,Uncapped,71,54.9,71,48,211.8,2.6,11,15.5,0.81,3.53,741,58
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,All onboard,Capped,71,54.9,71,48,20.5,2.6,11,15.5,0.81,3.53,741,58
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Registered,Uncapped,71,54.9,39,35,384.5,16.1,11,28.2,1.48,6.43,741,26
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Registered,Capped,71,54.9,39,35,36.2,16.1,11,28.2,1.48,6.43,741,26
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Engaged,Uncapped,71,54.9,48,48,313.3,9.2,11,22.9,1.2,5.22,741,35
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Engaged,Capped,71,54.9,48,48,30.4,9.2,11,22.9,1.2,5.22,741,35
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Active,Uncapped,71,54.9,13,13,1135.9,968.5,11,84.6,4.43,19.28,741,0
+Chemical/Oil Tanker,General Ship Management Pte. Ltd.,Active,Capped,71,54.9,13,13,91.1,100.0,11,84.6,4.43,19.28,741,0
+Oil Tanker,General Ship Management Pte. Ltd.,All onboard,Uncapped,20,45.0,20,10,61.2,0.5,2,10.0,0.11,0.47,28,18
+Oil Tanker,General Ship Management Pte. Ltd.,All onboard,Capped,20,45.0,20,10,17.1,0.5,2,10.0,0.11,0.47,28,18
+Oil Tanker,General Ship Management Pte. Ltd.,Registered,Uncapped,20,45.0,9,7,134.6,11.0,2,22.2,0.24,1.05,28,7
+Oil Tanker,General Ship Management Pte. Ltd.,Registered,Capped,20,45.0,9,7,36.6,11.0,2,22.2,0.24,1.05,28,7
+Oil Tanker,General Ship Management Pte. Ltd.,Engaged,Uncapped,20,45.0,10,10,122.4,9.9,2,20.0,0.22,0.95,28,8
+Oil Tanker,General Ship Management Pte. Ltd.,Engaged,Capped,20,45.0,10,10,34.1,9.9,2,20.0,0.22,0.95,28,8
+Oil Tanker,General Ship Management Pte. Ltd.,Active,Uncapped,20,45.0,2,2,541.1,541.1,2,100.0,1.09,4.73,28,0
+Oil Tanker,General Ship Management Pte. Ltd.,Active,Capped,20,45.0,2,2,100.0,100.0,2,100.0,1.09,4.73,28,0
+Bulk Carrier,P.T Synergy Marine Indonesia,All onboard,Uncapped,45,22.2,45,10,1.9,0.0,0,0.0,0.0,0.01,1,44
+Bulk Carrier,P.T Synergy Marine Indonesia,All onboard,Capped,45,22.2,45,10,1.9,0.0,0,0.0,0.0,0.01,1,44
+Bulk Carrier,P.T Synergy Marine Indonesia,Registered,Uncapped,45,22.2,10,9,8.5,4.7,0,0.0,0.01,0.03,1,9
+Bulk Carrier,P.T Synergy Marine Indonesia,Registered,Capped,45,22.2,10,9,8.5,4.7,0,0.0,0.01,0.03,1,9
+Bulk Carrier,P.T Synergy Marine Indonesia,Engaged,Uncapped,45,22.2,10,10,8.7,4.7,0,0.0,0.01,0.03,1,9
+Bulk Carrier,P.T Synergy Marine Indonesia,Engaged,Capped,45,22.2,10,10,8.7,4.7,0,0.0,0.01,0.03,1,9
+Bulk Carrier,P.T Synergy Marine Indonesia,Active,Uncapped,45,22.2,1,1,19.5,19.5,0,0.0,0.08,0.34,1,0
+Bulk Carrier,P.T Synergy Marine Indonesia,Active,Capped,45,22.2,1,1,19.5,19.5,0,0.0,0.08,0.34,1,0
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,All onboard,Uncapped,445,9.7,445,35,2.4,0.0,2,0.4,0.01,0.04,47,436
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,All onboard,Capped,445,9.7,445,35,1.5,0.0,2,0.4,0.01,0.04,47,436
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Registered,Uncapped,445,9.7,43,33,24.4,2.8,2,4.7,0.09,0.37,47,34
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Registered,Capped,445,9.7,43,33,15.3,2.8,2,4.7,0.09,0.37,47,34
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Engaged,Uncapped,445,9.7,35,35,30.0,6.6,2,5.7,0.1,0.45,47,26
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Engaged,Capped,445,9.7,35,35,18.8,6.6,2,5.7,0.1,0.45,47,26
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Active,Uncapped,445,9.7,9,9,89.3,33.8,2,22.2,0.41,1.77,47,0
+Chemical/Oil Tanker,P.T Synergy Marine Indonesia,Active,Capped,445,9.7,9,9,45.8,33.8,2,22.2,0.41,1.77,47,0
+Oil Tanker,P.T Synergy Marine Indonesia,All onboard,Uncapped,56,10.7,56,5,0.0,0.0,0,0.0,0.0,0.0,0,56
+Oil Tanker,P.T Synergy Marine Indonesia,All onboard,Capped,56,10.7,56,5,0.0,0.0,0,0.0,0.0,0.0,0,56
+Oil Tanker,P.T Synergy Marine Indonesia,Registered,Uncapped,56,10.7,6,5,0.2,0.0,0,0.0,0.0,0.0,0,6
+Oil Tanker,P.T Synergy Marine Indonesia,Registered,Capped,56,10.7,6,5,0.2,0.0,0,0.0,0.0,0.0,0,6
+Oil Tanker,P.T Synergy Marine Indonesia,Engaged,Uncapped,56,10.7,5,5,0.2,0.0,0,0.0,0.0,0.0,0,5
+Oil Tanker,P.T Synergy Marine Indonesia,Engaged,Capped,56,10.7,5,5,0.2,0.0,0,0.0,0.0,0.0,0,5
+Bulk Carrier,PT Karunya Ship Management,All onboard,Uncapped,10,0.0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10
+Bulk Carrier,PT Karunya Ship Management,All onboard,Capped,10,0.0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10
+Bulk Carrier,Spar Synergy Ship Management Private Limited,All onboard,Uncapped,169,88.8,169,141,400.5,20.6,38,22.5,0.46,1.99,995,95
+Bulk Carrier,Spar Synergy Ship Management Private Limited,All onboard,Capped,169,88.8,169,141,41.8,20.6,38,22.5,0.46,1.99,995,95
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Registered,Uncapped,169,88.8,150,139,451.1,33.8,38,25.3,0.52,2.24,995,76
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Registered,Capped,169,88.8,150,139,47.0,33.8,38,25.3,0.52,2.24,995,76
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Engaged,Uncapped,169,88.8,141,141,480.0,44.2,38,27.0,0.55,2.39,995,67
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Engaged,Capped,169,88.8,141,141,50.1,44.2,38,27.0,0.55,2.39,995,67
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Active,Uncapped,169,88.8,74,74,895.0,110.0,38,51.4,1.05,4.55,995,0
+Bulk Carrier,Spar Synergy Ship Management Private Limited,Active,Capped,169,88.8,74,74,75.8,100.0,38,51.4,1.05,4.55,995,0
+Chemical/Oil Tanker,Synergy Denmark A/S,All onboard,Uncapped,24,20.8,24,4,0.8,0.0,0,0.0,0.0,0.0,0,24
+Chemical/Oil Tanker,Synergy Denmark A/S,All onboard,Capped,24,20.8,24,4,0.8,0.0,0,0.0,0.0,0.0,0,24
+Chemical/Oil Tanker,Synergy Denmark A/S,Registered,Uncapped,24,20.8,5,3,2.0,0.8,0,0.0,0.0,0.0,0,5
+Chemical/Oil Tanker,Synergy Denmark A/S,Registered,Capped,24,20.8,5,3,2.0,0.8,0,0.0,0.0,0.0,0,5
+Chemical/Oil Tanker,Synergy Denmark A/S,Engaged,Uncapped,24,20.8,4,4,4.7,4.7,0,0.0,0.0,0.0,0,4
+Chemical/Oil Tanker,Synergy Denmark A/S,Engaged,Capped,24,20.8,4,4,4.7,4.7,0,0.0,0.0,0.0,0,4
+Oil Tanker,Synergy Denmark A/S,All onboard,Uncapped,291,37.1,291,124,33.2,0.0,17,5.8,0.08,0.36,308,261
+Oil Tanker,Synergy Denmark A/S,All onboard,Capped,291,37.1,291,124,12.1,0.0,17,5.8,0.08,0.36,308,261
+Oil Tanker,Synergy Denmark A/S,Registered,Uncapped,291,37.1,108,90,86.0,5.0,17,15.7,0.22,0.96,308,79
+Oil Tanker,Synergy Denmark A/S,Registered,Capped,291,37.1,108,90,29.5,5.0,17,15.7,0.22,0.96,308,79
+Oil Tanker,Synergy Denmark A/S,Engaged,Uncapped,291,37.1,124,124,77.8,8.4,17,13.7,0.19,0.84,308,94
+Oil Tanker,Synergy Denmark A/S,Engaged,Capped,291,37.1,124,124,28.4,8.4,17,13.7,0.19,0.84,308,94
+Oil Tanker,Synergy Denmark A/S,Active,Uncapped,291,37.1,30,30,284.2,118.4,17,56.7,0.8,3.47,308,0
+Oil Tanker,Synergy Denmark A/S,Active,Capped,291,37.1,30,30,79.9,100.0,17,56.7,0.8,3.47,308,0
+Bulk Carrier,Synergy Korea Co Ltd,All onboard,Uncapped,74,4.1,74,4,0.1,0.0,0,0.0,0.0,0.0,0,74
+Bulk Carrier,Synergy Korea Co Ltd,All onboard,Capped,74,4.1,74,4,0.1,0.0,0,0.0,0.0,0.0,0,74
+Bulk Carrier,Synergy Korea Co Ltd,Registered,Uncapped,74,4.1,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
+Bulk Carrier,Synergy Korea Co Ltd,Registered,Capped,74,4.1,3,0,0.0,0.0,0,0.0,0.0,0.0,0,3
+Bulk Carrier,Synergy Korea Co Ltd,Engaged,Uncapped,74,4.1,4,4,2.4,2.1,0,0.0,0.0,0.0,0,4
+Bulk Carrier,Synergy Korea Co Ltd,Engaged,Capped,74,4.1,4,4,2.4,2.1,0,0.0,0.0,0.0,0,4
+Container,Synergy Korea Co Ltd,All onboard,Uncapped,24,91.7,24,21,153.3,64.0,11,45.8,0.68,2.96,210,11
+Container,Synergy Korea Co Ltd,All onboard,Capped,24,91.7,24,21,53.5,64.0,11,45.8,0.68,2.96,210,11
+Container,Synergy Korea Co Ltd,Registered,Uncapped,24,91.7,22,21,167.2,97.8,11,50.0,0.74,3.23,210,9
+Container,Synergy Korea Co Ltd,Registered,Capped,24,91.7,22,21,58.3,88.6,11,50.0,0.74,3.23,210,9
+Container,Synergy Korea Co Ltd,Engaged,Uncapped,24,91.7,21,21,175.2,118.4,11,52.4,0.78,3.38,210,8
+Container,Synergy Korea Co Ltd,Engaged,Capped,24,91.7,21,21,61.1,100.0,11,52.4,0.78,3.38,210,8
+Container,Synergy Korea Co Ltd,Active,Uncapped,24,91.7,13,13,275.4,186.0,11,84.6,1.26,5.46,210,0
+Container,Synergy Korea Co Ltd,Active,Capped,24,91.7,13,13,91.1,100.0,11,84.6,1.26,5.46,210,0
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,All onboard,Uncapped,35,45.7,35,16,23.8,0.0,2,5.7,0.05,0.21,22,32
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,All onboard,Capped,35,45.7,35,16,12.0,0.0,2,5.7,0.05,0.21,22,32
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Registered,Uncapped,35,45.7,16,15,51.8,6.5,2,12.5,0.11,0.47,22,13
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Registered,Capped,35,45.7,16,15,26.1,6.5,2,12.5,0.11,0.47,22,13
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Engaged,Uncapped,35,45.7,16,16,52.0,6.5,2,12.5,0.11,0.47,22,13
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Engaged,Capped,35,45.7,16,16,26.2,6.5,2,12.5,0.11,0.47,22,13
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Active,Uncapped,35,45.7,3,3,215.3,196.9,2,66.7,0.57,2.48,22,0
+Bulk Carrier,Synergy Marine (Singapore) pre ltd,Active,Capped,35,45.7,3,3,77.9,100.0,2,66.7,0.57,2.48,22,0
+Container,Synergy Marine (Singapore) pre ltd,All onboard,Uncapped,43,81.4,43,33,21.4,2.5,1,2.3,0.07,0.29,37,38
+Container,Synergy Marine (Singapore) pre ltd,All onboard,Capped,43,81.4,43,33,12.7,2.5,1,2.3,0.07,0.29,37,38
+Container,Synergy Marine (Singapore) pre ltd,Registered,Uncapped,43,81.4,35,29,26.0,4.2,1,2.9,0.08,0.36,37,30
+Container,Synergy Marine (Singapore) pre ltd,Registered,Capped,43,81.4,35,29,15.3,4.2,1,2.9,0.08,0.36,37,30
+Container,Synergy Marine (Singapore) pre ltd,Engaged,Uncapped,43,81.4,33,33,27.9,6.2,1,3.0,0.09,0.38,37,28
+Container,Synergy Marine (Singapore) pre ltd,Engaged,Capped,43,81.4,33,33,16.6,6.2,1,3.0,0.09,0.38,37,28
+Container,Synergy Marine (Singapore) pre ltd,Active,Uncapped,43,81.4,5,5,142.6,83.3,1,20.0,0.58,2.5,37,0
+Container,Synergy Marine (Singapore) pre ltd,Active,Capped,43,81.4,5,5,67.9,83.3,1,20.0,0.58,2.5,37,0
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,All onboard,Uncapped,992,52.2,992,452,77.0,0.0,118,11.9,0.18,0.77,2244,815
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,All onboard,Capped,992,52.2,992,452,19.0,0.0,118,11.9,0.18,0.77,2244,815
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Registered,Uncapped,992,52.2,518,433,147.3,8.5,118,22.8,0.34,1.47,2244,341
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Registered,Capped,992,52.2,518,433,36.2,8.5,118,22.8,0.34,1.47,2244,341
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Engaged,Uncapped,992,52.2,452,452,169.0,16.9,118,26.1,0.39,1.68,2244,275
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Engaged,Capped,992,52.2,452,452,41.7,16.9,118,26.1,0.39,1.68,2244,275
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Active,Uncapped,992,52.2,177,177,408.5,135.3,118,66.7,0.99,4.29,2244,0
+Bulk Carrier,Synergy Marine Bulk Pte Ltd,Active,Capped,992,52.2,177,177,83.5,100.0,118,66.7,0.99,4.29,2244,0
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,All onboard,Uncapped,222,85.6,222,181,80.3,13.2,33,14.9,0.28,1.24,813,151
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,All onboard,Capped,222,85.6,222,181,29.8,13.2,33,14.9,0.28,1.24,813,151
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Registered,Uncapped,222,85.6,190,175,93.7,16.9,33,17.4,0.33,1.45,813,119
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Registered,Capped,222,85.6,190,175,34.6,16.9,33,17.4,0.33,1.45,813,119
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Engaged,Uncapped,222,85.6,181,181,98.5,16.9,33,18.2,0.35,1.52,813,110
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Engaged,Capped,222,85.6,181,181,36.5,16.9,33,18.2,0.35,1.52,813,110
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Active,Uncapped,222,85.6,71,71,227.4,84.5,33,46.5,0.89,3.87,813,0
+Chemical/Oil Tanker,Synergy Marine Copenhagen AS,Active,Capped,222,85.6,71,71,69.3,84.5,33,46.5,0.89,3.87,813,0
+Bulk Carrier,Synergy Marine Germany GmbH,All onboard,Uncapped,29,51.7,29,15,12.6,0.0,1,3.4,0.04,0.16,14,25
+Bulk Carrier,Synergy Marine Germany GmbH,All onboard,Capped,29,51.7,29,15,11.3,0.0,1,3.4,0.04,0.16,14,25
+Bulk Carrier,Synergy Marine Germany GmbH,Registered,Uncapped,29,51.7,15,10,23.6,0.9,1,6.7,0.07,0.32,14,11
+Bulk Carrier,Synergy Marine Germany GmbH,Registered,Capped,29,51.7,15,10,21.1,0.9,1,6.7,0.07,0.32,14,11
+Bulk Carrier,Synergy Marine Germany GmbH,Engaged,Uncapped,29,51.7,15,15,24.4,2.4,1,6.7,0.07,0.32,14,11
+Bulk Carrier,Synergy Marine Germany GmbH,Engaged,Capped,29,51.7,15,15,21.8,2.4,1,6.7,0.07,0.32,14,11
+Bulk Carrier,Synergy Marine Germany GmbH,Active,Uncapped,29,51.7,4,4,83.5,85.8,1,25.0,0.27,1.18,14,0
+Bulk Carrier,Synergy Marine Germany GmbH,Active,Capped,29,51.7,4,4,73.9,85.8,1,25.0,0.27,1.18,14,0
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,All onboard,Uncapped,129,62.0,129,84,46.2,1.0,11,8.5,0.19,0.82,313,108
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,All onboard,Capped,129,62.0,129,84,17.0,1.0,11,8.5,0.19,0.82,313,108
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Registered,Uncapped,129,62.0,80,68,73.2,8.6,11,13.8,0.3,1.32,313,59
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Registered,Capped,129,62.0,80,68,26.2,8.6,11,13.8,0.3,1.32,313,59
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Engaged,Uncapped,129,62.0,84,84,70.9,10.9,11,13.1,0.29,1.26,313,63
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Engaged,Capped,129,62.0,84,84,26.1,10.9,11,13.1,0.29,1.26,313,63
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Active,Uncapped,129,62.0,21,21,254.6,118.4,11,52.4,1.16,5.04,313,0
+Chemical/Oil Tanker,Synergy Marine Germany GmbH,Active,Capped,129,62.0,21,21,75.5,100.0,11,52.4,1.16,5.04,313,0
+Container,Synergy Marine Germany GmbH,All onboard,Uncapped,21,33.3,21,6,38.4,0.0,1,4.8,0.17,0.74,46,20
+Container,Synergy Marine Germany GmbH,All onboard,Capped,21,33.3,21,6,6.1,0.0,1,4.8,0.17,0.74,46,20
+Container,Synergy Marine Germany GmbH,Registered,Uncapped,21,33.3,7,5,115.0,2.7,1,14.3,0.51,2.22,46,6
+Container,Synergy Marine Germany GmbH,Registered,Capped,21,33.3,7,5,18.2,2.7,1,14.3,0.51,2.22,46,6
+Container,Synergy Marine Germany GmbH,Engaged,Uncapped,21,33.3,6,6,134.3,6.8,1,16.7,0.6,2.59,46,5
+Container,Synergy Marine Germany GmbH,Engaged,Capped,21,33.3,6,6,21.3,6.8,1,16.7,0.6,2.59,46,5
+Container,Synergy Marine Germany GmbH,Active,Uncapped,21,33.3,1,1,777.8,777.8,1,100.0,3.58,15.56,46,0
+Container,Synergy Marine Germany GmbH,Active,Capped,21,33.3,1,1,100.0,100.0,1,100.0,3.58,15.56,46,0
+Oil Tanker,Synergy Marine Germany GmbH,All onboard,Uncapped,87,69.0,87,53,14.5,0.9,2,2.3,0.04,0.19,48,78
+Oil Tanker,Synergy Marine Germany GmbH,All onboard,Capped,87,69.0,87,53,10.7,0.9,2,2.3,0.04,0.19,48,78
+Oil Tanker,Synergy Marine Germany GmbH,Registered,Uncapped,87,69.0,60,48,20.5,3.5,2,3.3,0.06,0.27,48,51
+Oil Tanker,Synergy Marine Germany GmbH,Registered,Capped,87,69.0,60,48,15.1,3.5,2,3.3,0.06,0.27,48,51
+Oil Tanker,Synergy Marine Germany GmbH,Engaged,Uncapped,87,69.0,53,53,23.7,6.6,2,3.8,0.07,0.31,48,44
+Oil Tanker,Synergy Marine Germany GmbH,Engaged,Capped,87,69.0,53,53,17.6,6.6,2,3.8,0.07,0.31,48,44
+Oil Tanker,Synergy Marine Germany GmbH,Active,Uncapped,87,69.0,9,9,90.2,50.7,2,22.2,0.41,1.8,48,0
+Oil Tanker,Synergy Marine Germany GmbH,Active,Capped,87,69.0,9,9,54.1,50.7,2,22.2,0.41,1.8,48,0
+Bulk Carrier,Synergy Marine Shanghai Limited,All onboard,Uncapped,227,24.7,227,43,118.2,0.0,17,7.5,0.22,0.98,656,204
+Bulk Carrier,Synergy Marine Shanghai Limited,All onboard,Capped,227,24.7,227,43,10.7,0.0,17,7.5,0.22,0.98,656,204
+Bulk Carrier,Synergy Marine Shanghai Limited,Registered,Uncapped,227,24.7,56,42,478.9,24.3,17,30.4,0.91,3.96,656,33
+Bulk Carrier,Synergy Marine Shanghai Limited,Registered,Capped,227,24.7,56,42,43.1,24.3,17,30.4,0.91,3.96,656,33
+Bulk Carrier,Synergy Marine Shanghai Limited,Engaged,Uncapped,227,24.7,43,43,623.8,57.8,17,39.5,1.19,5.16,656,20
+Bulk Carrier,Synergy Marine Shanghai Limited,Engaged,Capped,227,24.7,43,43,56.3,57.8,17,39.5,1.19,5.16,656,20
+Bulk Carrier,Synergy Marine Shanghai Limited,Active,Uncapped,227,24.7,23,23,1147.0,326.1,17,73.9,2.22,9.65,656,0
+Bulk Carrier,Synergy Marine Shanghai Limited,Active,Capped,227,24.7,23,23,85.9,100.0,17,73.9,2.22,9.65,656,0
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,All onboard,Uncapped,38,81.6,38,32,264.0,25.3,13,34.2,0.75,3.27,367,18
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,All onboard,Capped,38,81.6,38,32,46.7,25.3,13,34.2,0.75,3.27,367,18
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Registered,Uncapped,38,81.6,31,30,323.6,79.4,13,41.9,0.92,4.0,367,11
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Registered,Capped,38,81.6,31,30,57.1,79.4,13,41.9,0.92,4.0,367,11
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Engaged,Uncapped,38,81.6,32,32,313.6,73.5,13,40.6,0.89,3.88,367,12
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Engaged,Capped,38,81.6,32,32,55.4,73.5,13,40.6,0.89,3.88,367,12
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Active,Uncapped,38,81.6,20,20,498.9,283.8,13,65.0,1.43,6.21,367,0
+Gas Carrier,Synergy Maritime Gas Pte. Ltd,Active,Capped,38,81.6,20,20,85.9,100.0,13,65.0,1.43,6.21,367,0
+Bulk Carrier,Synergy Maritime Private Limited,All onboard,Uncapped,1170,60.5,1170,675,90.3,1.2,155,13.2,0.2,0.87,3011,899
+Bulk Carrier,Synergy Maritime Private Limited,All onboard,Capped,1170,60.5,1170,675,22.1,1.2,155,13.2,0.2,0.87,3011,899
+Bulk Carrier,Synergy Maritime Private Limited,Registered,Uncapped,1170,60.5,708,614,149.0,14.3,155,21.9,0.33,1.44,3011,437
+Bulk Carrier,Synergy Maritime Private Limited,Registered,Capped,1170,60.5,708,614,36.2,14.3,155,21.9,0.33,1.44,3011,437
+Bulk Carrier,Synergy Maritime Private Limited,Engaged,Uncapped,1170,60.5,675,675,156.6,16.9,155,23.0,0.35,1.51,3011,404
+Bulk Carrier,Synergy Maritime Private Limited,Engaged,Capped,1170,60.5,675,675,38.3,16.9,155,23.0,0.35,1.51,3011,404
+Bulk Carrier,Synergy Maritime Private Limited,Active,Uncapped,1170,60.5,271,271,372.5,135.3,155,57.2,0.86,3.76,3011,0
+Bulk Carrier,Synergy Maritime Private Limited,Active,Capped,1170,60.5,271,271,77.8,100.0,155,57.2,0.86,3.76,3011,0
+Chemical/Oil Tanker,Synergy Maritime Private Limited,All onboard,Uncapped,919,76.0,919,697,107.1,12.8,165,18.0,0.28,1.21,3290,544
+Chemical/Oil Tanker,Synergy Maritime Private Limited,All onboard,Capped,919,76.0,919,697,33.1,12.8,165,18.0,0.28,1.21,3290,544
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Registered,Uncapped,919,76.0,698,639,140.7,33.8,165,23.6,0.37,1.59,3290,323
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Registered,Capped,919,76.0,698,639,43.2,33.8,165,23.6,0.37,1.59,3290,323
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Engaged,Uncapped,919,76.0,697,697,141.3,33.8,165,23.7,0.37,1.6,3290,322
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Engaged,Capped,919,76.0,697,697,43.6,33.8,165,23.7,0.37,1.6,3290,322
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Active,Uncapped,919,76.0,375,375,251.5,84.5,165,44.0,0.68,2.97,3290,0
+Chemical/Oil Tanker,Synergy Maritime Private Limited,Active,Capped,919,76.0,375,375,70.0,84.5,165,44.0,0.68,2.97,3290,0
+Container,Synergy Maritime Private Limited,All onboard,Uncapped,42,42.9,42,15,7.7,0.0,1,2.4,0.02,0.08,10,40
+Container,Synergy Maritime Private Limited,All onboard,Capped,42,42.9,42,15,6.8,0.0,1,2.4,0.02,0.08,10,40
+Container,Synergy Maritime Private Limited,Registered,Uncapped,42,42.9,18,11,16.9,2.2,1,5.6,0.04,0.19,10,16
+Container,Synergy Maritime Private Limited,Registered,Capped,42,42.9,18,11,14.9,2.2,1,5.6,0.04,0.19,10,16
+Container,Synergy Maritime Private Limited,Engaged,Uncapped,42,42.9,15,15,21.5,4.3,1,6.7,0.05,0.23,10,13
+Container,Synergy Maritime Private Limited,Engaged,Capped,42,42.9,15,15,19.1,4.3,1,6.7,0.05,0.23,10,13
+Container,Synergy Maritime Private Limited,Active,Uncapped,42,42.9,2,2,89.1,89.1,1,50.0,0.39,1.69,10,0
+Container,Synergy Maritime Private Limited,Active,Capped,42,42.9,2,2,71.5,71.5,1,50.0,0.39,1.69,10,0
+Gas Carrier,Synergy Maritime Private Limited,All onboard,Uncapped,347,75.8,347,259,69.2,3.6,42,12.1,0.19,0.84,858,250
+Gas Carrier,Synergy Maritime Private Limited,All onboard,Capped,347,75.8,347,259,23.3,3.6,42,12.1,0.19,0.84,858,250
+Gas Carrier,Synergy Maritime Private Limited,Registered,Uncapped,347,75.8,263,234,90.8,9.8,42,16.0,0.25,1.1,858,166
+Gas Carrier,Synergy Maritime Private Limited,Registered,Capped,347,75.8,263,234,30.3,9.8,42,16.0,0.25,1.1,858,166
+Gas Carrier,Synergy Maritime Private Limited,Engaged,Uncapped,347,75.8,259,259,92.7,12.1,42,16.2,0.26,1.12,858,162
+Gas Carrier,Synergy Maritime Private Limited,Engaged,Capped,347,75.8,259,259,31.3,12.1,42,16.2,0.26,1.12,858,162
+Gas Carrier,Synergy Maritime Private Limited,Active,Uncapped,347,75.8,97,97,231.8,84.5,42,43.3,0.69,2.99,858,0
+Gas Carrier,Synergy Maritime Private Limited,Active,Capped,347,75.8,97,97,67.8,84.5,42,43.3,0.69,2.99,858,0
+Oil Tanker,Synergy Maritime Private Limited,All onboard,Uncapped,460,63.9,460,305,119.5,2.6,73,15.9,0.24,1.06,1436,324
+Oil Tanker,Synergy Maritime Private Limited,All onboard,Capped,460,63.9,460,305,26.3,2.6,73,15.9,0.24,1.06,1436,324
+Oil Tanker,Synergy Maritime Private Limited,Registered,Uncapped,460,63.9,294,272,186.5,22.9,73,24.8,0.38,1.65,1436,158
+Oil Tanker,Synergy Maritime Private Limited,Registered,Capped,460,63.9,294,272,40.7,22.9,73,24.8,0.38,1.65,1436,158
+Oil Tanker,Synergy Maritime Private Limited,Engaged,Uncapped,460,63.9,305,305,180.2,17.2,73,23.9,0.37,1.59,1436,169
+Oil Tanker,Synergy Maritime Private Limited,Engaged,Capped,460,63.9,305,305,39.6,17.2,73,23.9,0.37,1.59,1436,169
+Oil Tanker,Synergy Maritime Private Limited,Active,Uncapped,460,63.9,136,136,389.5,118.4,73,53.7,0.82,3.57,1436,0
+Oil Tanker,Synergy Maritime Private Limited,Active,Capped,460,63.9,136,136,74.2,100.0,73,53.7,0.82,3.57,1436,0
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,All onboard,Uncapped,144,56.9,144,80,38.0,0.8,6,4.2,0.12,0.5,213,132
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,All onboard,Capped,144,56.9,144,80,12.0,0.8,6,4.2,0.12,0.5,213,132
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Registered,Uncapped,144,56.9,82,66,65.8,3.4,6,7.3,0.2,0.88,213,70
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Registered,Capped,144,56.9,82,66,20.1,3.4,6,7.3,0.2,0.88,213,70
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Engaged,Uncapped,144,56.9,80,80,68.4,5.0,6,7.5,0.21,0.9,213,68
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Engaged,Capped,144,56.9,80,80,21.6,5.0,6,7.5,0.21,0.9,213,68
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Active,Uncapped,144,56.9,12,12,387.8,99.2,6,50.0,1.38,6.0,213,0
+Chemical/Oil Tanker,Synergy Mideast Ship Management DMCC,Active,Capped,144,56.9,12,12,75.5,90.0,6,50.0,1.38,6.0,213,0
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,All onboard,Uncapped,434,80.6,434,343,87.7,8.6,71,16.4,0.26,1.14,1466,277
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,All onboard,Capped,434,80.6,434,343,30.4,8.6,71,16.4,0.26,1.14,1466,277
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Registered,Uncapped,434,80.6,350,319,108.2,18.5,71,20.3,0.33,1.42,1466,193
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Registered,Capped,434,80.6,350,319,37.1,18.5,71,20.3,0.33,1.42,1466,193
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Engaged,Uncapped,434,80.6,343,343,110.9,20.6,71,20.7,0.33,1.45,1466,186
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Engaged,Capped,434,80.6,343,343,38.4,20.6,71,20.7,0.33,1.45,1466,186
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Active,Uncapped,434,80.6,157,157,228.6,84.5,71,45.2,0.73,3.16,1466,0
+Chemical/Oil Tanker,Synergy Navis marine Private Limited,Active,Capped,434,80.6,157,157,70.2,84.5,71,45.2,0.73,3.16,1466,0
+Oil Tanker,Synergy Navis marine Private Limited,All onboard,Uncapped,64,73.4,64,46,145.1,3.0,13,20.3,0.57,2.47,467,48
+Oil Tanker,Synergy Navis marine Private Limited,All onboard,Capped,64,73.4,64,46,27.3,3.0,13,20.3,0.57,2.47,467,48
+Oil Tanker,Synergy Navis marine Private Limited,Registered,Uncapped,64,73.4,47,42,197.1,7.6,13,27.7,0.77,3.36,467,31
+Oil Tanker,Synergy Navis marine Private Limited,Registered,Capped,64,73.4,47,42,36.6,7.6,13,27.7,0.77,3.36,467,31
+Oil Tanker,Synergy Navis marine Private Limited,Engaged,Uncapped,64,73.4,46,46,201.9,11.6,13,28.3,0.79,3.43,467,30
+Oil Tanker,Synergy Navis marine Private Limited,Engaged,Capped,64,73.4,46,46,37.9,11.6,13,28.3,0.79,3.43,467,30
+Oil Tanker,Synergy Navis marine Private Limited,Active,Uncapped,64,73.4,16,16,562.2,302.3,13,81.2,2.27,9.87,467,0
+Oil Tanker,Synergy Navis marine Private Limited,Active,Capped,64,73.4,16,16,90.8,100.0,13,81.2,2.27,9.87,467,0
+Bulk Carrier,Synergy Ocean Maritime Inc.,All onboard,Uncapped,562,64.6,562,330,159.4,1.8,144,25.6,0.53,2.29,3799,362
+Bulk Carrier,Synergy Ocean Maritime Inc.,All onboard,Capped,562,64.6,562,330,32.5,1.8,144,25.6,0.53,2.29,3799,362
+Bulk Carrier,Synergy Ocean Maritime Inc.,Registered,Uncapped,562,64.6,363,310,238.1,35.4,144,39.7,0.81,3.54,3799,164
+Bulk Carrier,Synergy Ocean Maritime Inc.,Registered,Capped,562,64.6,363,310,49.8,35.4,144,39.7,0.81,3.54,3799,164
+Bulk Carrier,Synergy Ocean Maritime Inc.,Engaged,Uncapped,562,64.6,330,330,271.5,66.1,144,43.6,0.9,3.89,3799,130
+Bulk Carrier,Synergy Ocean Maritime Inc.,Engaged,Capped,562,64.6,330,330,55.4,66.1,144,43.6,0.9,3.89,3799,130
+Bulk Carrier,Synergy Ocean Maritime Inc.,Active,Uncapped,562,64.6,200,200,443.1,236.7,144,72.0,1.48,6.42,3799,0
+Bulk Carrier,Synergy Ocean Maritime Inc.,Active,Capped,562,64.6,200,200,86.5,100.0,144,72.0,1.48,6.42,3799,0
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,Uncapped,102,53.9,102,55,62.3,0.3,10,9.8,0.21,0.9,272,88
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,Capped,102,53.9,102,55,15.4,0.3,10,9.8,0.21,0.9,272,88
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,Uncapped,102,53.9,55,43,113.8,4.3,10,18.2,0.38,1.67,272,41
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,Capped,102,53.9,55,43,26.9,4.3,10,18.2,0.38,1.67,272,41
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,Uncapped,102,53.9,55,55,115.4,8.5,10,18.2,0.38,1.67,272,41
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,Capped,102,53.9,55,55,28.5,8.5,10,18.2,0.38,1.67,272,41
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Active,Uncapped,102,53.9,14,14,425.9,150.7,10,71.4,1.51,6.57,272,0
+Bulk Carrier,Synergy Oceanic Services India Pvt Ltd,Active,Capped,102,53.9,14,14,84.5,100.0,10,71.4,1.51,6.57,272,0
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,All onboard,Uncapped,22,40.9,22,11,124.1,0.0,2,9.1,0.48,2.09,136,19
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,All onboard,Capped,22,40.9,22,11,19.7,0.0,2,9.1,0.48,2.09,136,19
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Registered,Uncapped,22,40.9,9,9,299.4,13.1,2,22.2,1.18,5.11,136,6
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Registered,Capped,22,40.9,9,9,44.3,13.1,2,22.2,1.18,5.11,136,6
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Engaged,Uncapped,22,40.9,11,11,248.2,15.2,2,18.2,0.96,4.18,136,8
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Engaged,Capped,22,40.9,11,11,39.5,15.2,2,18.2,0.96,4.18,136,8
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Active,Uncapped,22,40.9,3,3,860.2,388.9,2,66.7,3.53,15.33,136,0
+Chemical/Oil Tanker,Synergy Oceanic Services India Pvt Ltd,Active,Capped,22,40.9,3,3,94.8,100.0,2,66.7,3.53,15.33,136,0
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,Uncapped,149,69.1,149,106,161.9,7.1,42,28.2,0.54,2.37,1042,96
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,All onboard,Capped,149,69.1,149,106,37.8,7.1,42,28.2,0.54,2.37,1042,96
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,Uncapped,149,69.1,103,89,233.6,67.6,42,40.8,0.79,3.42,1042,50
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Registered,Capped,149,69.1,103,89,53.9,67.6,42,40.8,0.79,3.42,1042,50
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,Uncapped,149,69.1,106,106,227.6,62.9,42,39.6,0.76,3.32,1042,53
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Engaged,Capped,149,69.1,106,106,53.1,62.9,42,39.6,0.76,3.32,1042,53
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Active,Uncapped,149,69.1,53,53,438.9,140.5,42,79.2,1.53,6.65,1042,0
+Gas Carrier,Synergy Oceanic Services India Pvt Ltd,Active,Capped,149,69.1,53,53,89.8,100.0,42,79.2,1.53,6.65,1042,0
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,154,76.0,154,121,166.1,4.8,20,13.0,0.25,1.07,487,105
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,154,76.0,154,121,27.1,4.8,20,13.0,0.25,1.07,487,105
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,154,76.0,117,108,217.8,17.4,20,17.1,0.32,1.41,487,68
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Registered,Capped,154,76.0,117,108,34.8,17.4,20,17.1,0.32,1.41,487,68
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,154,76.0,121,121,211.4,17.4,20,16.5,0.31,1.36,487,72
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,154,76.0,121,121,34.4,17.4,20,16.5,0.31,1.36,487,72
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,154,76.0,49,49,505.3,74.8,20,40.8,0.77,3.36,487,0
+Bulk Carrier,Synergy Onyx Marine Pvt Ltd,Active,Capped,154,76.0,49,49,68.4,74.8,20,40.8,0.77,3.36,487,0
+Container,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,120,75.0,120,80,197.9,5.4,26,21.7,0.68,2.98,1056,78
+Container,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,120,75.0,120,80,32.3,5.4,26,21.7,0.68,2.98,1056,78
+Container,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,120,75.0,90,77,263.8,20.1,26,28.9,0.91,3.97,1056,48
+Container,Synergy Onyx Marine Pvt Ltd,Registered,Capped,120,75.0,90,77,43.0,20.1,26,28.9,0.91,3.97,1056,48
+Container,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,120,75.0,80,80,296.9,33.9,26,32.5,1.03,4.46,1056,38
+Container,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,120,75.0,80,80,48.5,33.9,26,32.5,1.03,4.46,1056,38
+Container,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,120,75.0,42,42,554.9,177.9,26,61.9,1.96,8.5,1056,0
+Container,Synergy Onyx Marine Pvt Ltd,Active,Capped,120,75.0,42,42,81.8,100.0,26,61.9,1.96,8.5,1056,0
+Chemical/Oil Tanker,Synergy Pacific Private Limited,All onboard,Uncapped,1766,86.9,1766,1491,138.0,23.1,400,22.7,0.43,1.89,9858,730
+Chemical/Oil Tanker,Synergy Pacific Private Limited,All onboard,Capped,1766,86.9,1766,1491,41.4,23.1,400,22.7,0.43,1.89,9858,730
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Registered,Uncapped,1766,86.9,1534,1436,158.7,33.8,400,26.1,0.5,2.17,9858,505
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Registered,Capped,1766,86.9,1534,1436,47.4,33.8,400,26.1,0.5,2.17,9858,505
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Engaged,Uncapped,1766,86.9,1491,1491,163.5,34.6,400,26.8,0.51,2.24,9858,455
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Engaged,Capped,1766,86.9,1491,1491,49.0,34.6,400,26.8,0.51,2.24,9858,455
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Active,Uncapped,1766,86.9,1036,1036,229.0,67.6,400,38.6,0.74,3.22,9858,0
+Chemical/Oil Tanker,Synergy Pacific Private Limited,Active,Capped,1766,86.9,1036,1036,64.3,67.6,400,38.6,0.74,3.22,9858,0
+Container,Synergy Pacific Private Limited,All onboard,Uncapped,723,83.0,723,555,108.8,14.0,154,21.3,0.31,1.36,2899,458
+Container,Synergy Pacific Private Limited,All onboard,Capped,723,83.0,723,555,36.6,14.0,154,21.3,0.31,1.36,2899,458
+Container,Synergy Pacific Private Limited,Registered,Uncapped,723,83.0,600,527,130.9,22.9,154,25.7,0.38,1.63,2899,335
+Container,Synergy Pacific Private Limited,Registered,Capped,723,83.0,600,527,43.8,22.9,154,25.7,0.38,1.63,2899,335
+Container,Synergy Pacific Private Limited,Engaged,Uncapped,723,83.0,555,555,141.8,33.8,154,27.7,0.41,1.77,2899,290
+Container,Synergy Pacific Private Limited,Engaged,Capped,723,83.0,555,555,47.7,33.8,154,27.7,0.41,1.77,2899,290
+Container,Synergy Pacific Private Limited,Active,Uncapped,723,83.0,265,265,276.4,118.4,154,58.1,0.85,3.7,2899,0
+Container,Synergy Pacific Private Limited,Active,Capped,723,83.0,265,265,79.3,100.0,154,58.1,0.85,3.7,2899,0
+Gas Carrier,Synergy Pacific Private Limited,All onboard,Uncapped,276,88.8,276,241,104.5,23.4,67,24.3,0.3,1.32,1081,138
+Gas Carrier,Synergy Pacific Private Limited,All onboard,Capped,276,88.8,276,241,41.7,23.4,67,24.3,0.3,1.32,1081,138
+Gas Carrier,Synergy Pacific Private Limited,Registered,Uncapped,276,88.8,245,231,117.6,33.8,67,27.3,0.34,1.49,1081,107
+Gas Carrier,Synergy Pacific Private Limited,Registered,Capped,276,88.8,245,231,46.8,33.8,67,27.3,0.34,1.49,1081,107
+Gas Carrier,Synergy Pacific Private Limited,Engaged,Uncapped,276,88.8,241,241,119.7,33.8,67,27.8,0.35,1.52,1081,103
+Gas Carrier,Synergy Pacific Private Limited,Engaged,Capped,276,88.8,241,241,47.8,33.8,67,27.8,0.35,1.52,1081,103
+Gas Carrier,Synergy Pacific Private Limited,Active,Uncapped,276,88.8,138,138,197.5,88.0,67,48.6,0.61,2.65,1081,0
+Gas Carrier,Synergy Pacific Private Limited,Active,Capped,276,88.8,138,138,71.9,88.0,67,48.6,0.61,2.65,1081,0
+Oil Tanker,Synergy Pacific Private Limited,All onboard,Uncapped,139,86.3,139,118,218.5,50.7,53,38.1,0.59,2.58,1059,62
+Oil Tanker,Synergy Pacific Private Limited,All onboard,Capped,139,86.3,139,118,52.5,50.7,53,38.1,0.59,2.58,1059,62
+Oil Tanker,Synergy Pacific Private Limited,Registered,Uncapped,139,86.3,120,113,240.4,83.8,53,44.2,0.69,2.98,1059,44
+Oil Tanker,Synergy Pacific Private Limited,Registered,Capped,139,86.3,120,113,60.0,83.8,53,44.2,0.69,2.98,1059,44
+Oil Tanker,Synergy Pacific Private Limited,Engaged,Uncapped,139,86.3,118,118,257.4,84.5,53,44.9,0.7,3.04,1059,41
+Oil Tanker,Synergy Pacific Private Limited,Engaged,Capped,139,86.3,118,118,61.9,84.5,53,44.9,0.7,3.04,1059,41
+Oil Tanker,Synergy Pacific Private Limited,Active,Uncapped,139,86.3,77,77,386.5,181.2,53,68.8,1.07,4.65,1059,0
+Oil Tanker,Synergy Pacific Private Limited,Active,Capped,139,86.3,77,77,86.9,100.0,53,68.8,1.07,4.65,1059,0
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,All onboard,Uncapped,119,5.0,119,6,5.5,0.0,1,0.8,0.01,0.02,8,117
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,All onboard,Capped,119,5.0,119,6,1.4,0.0,1,0.8,0.01,0.02,8,117
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Registered,Uncapped,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Registered,Capped,119,5.0,6,6,27.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Engaged,Uncapped,119,5.0,6,6,109.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Engaged,Capped,119,5.0,6,6,27.2,0.0,1,16.7,0.1,0.45,8,4
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Active,Uncapped,119,5.0,2,2,327.6,327.6,1,50.0,0.31,1.35,8,0
+Crew Boat,Synergy Ship Arabia Inspection Company LLC,Active,Capped,119,5.0,2,2,81.7,81.7,1,50.0,0.31,1.35,8,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,Uncapped,17,52.9,17,7,69.6,0.0,6,35.3,0.1,0.42,21,10
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,Capped,17,52.9,17,7,38.6,0.0,6,35.3,0.1,0.42,21,10
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,Uncapped,17,52.9,9,7,131.5,112.7,6,66.7,0.18,0.79,21,2
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,Capped,17,52.9,9,7,72.9,100.0,6,66.7,0.18,0.79,21,2
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,Uncapped,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,Capped,17,52.9,7,7,93.8,100.0,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Active,Uncapped,17,52.9,7,7,169.1,169.1,6,85.7,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Inspection Company LLC,Active,Capped,17,52.9,7,7,93.8,100.0,6,85.7,0.23,1.01,21,0
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,Uncapped,163,9.2,163,14,35.0,0.0,10,6.1,0.04,0.2,94,152
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,All onboard,Capped,163,9.2,163,14,6.6,0.0,10,6.1,0.04,0.2,94,152
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,Uncapped,163,9.2,15,14,380.2,264.7,10,66.7,0.49,2.12,94,4
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Registered,Capped,163,9.2,15,14,71.5,100.0,10,66.7,0.49,2.12,94,4
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,Uncapped,163,9.2,14,14,407.3,284.5,10,71.4,0.52,2.27,94,3
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Engaged,Capped,163,9.2,14,14,76.6,100.0,10,71.4,0.52,2.27,94,3
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Active,Uncapped,163,9.2,11,11,518.4,330.8,10,90.9,0.66,2.89,94,0
+Offshore Work / Support Vessel,Synergy Ship Arabia Inspection Company LLC,Active,Capped,163,9.2,11,11,97.5,100.0,10,90.9,0.66,2.89,94,0
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,All onboard,Uncapped,237,38.8,237,73,214.8,0.0,51,21.5,0.23,0.99,696,177
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,All onboard,Capped,237,38.8,237,73,23.7,0.0,51,21.5,0.23,0.99,696,177
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Registered,Uncapped,237,38.8,92,73,553.2,135.8,51,55.4,0.59,2.56,696,32
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Registered,Capped,237,38.8,92,73,61.0,100.0,51,55.4,0.59,2.56,696,32
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Engaged,Uncapped,237,38.8,73,73,697.2,281.8,51,69.9,0.74,3.22,696,13
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Engaged,Capped,237,38.8,73,73,76.9,100.0,51,69.9,0.74,3.22,696,13
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Active,Uncapped,237,38.8,60,60,848.1,350.3,51,85.0,0.9,3.92,696,0
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Inspection Company LLC,Active,Capped,237,38.8,60,60,93.4,100.0,51,85.0,0.9,3.92,696,0
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,All onboard,Uncapped,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,All onboard,Capped,20,10.0,20,1,3.0,0.0,0,0.0,0.01,0.03,2,19
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Registered,Uncapped,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Registered,Capped,20,10.0,2,1,30.4,30.4,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Engaged,Uncapped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Engaged,Capped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Active,Uncapped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Inspection Company LLC,Active,Capped,20,10.0,1,1,60.9,60.9,0,0.0,0.16,0.68,2,0
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,All onboard,Uncapped,21,38.1,21,3,1014.6,0.0,3,14.3,0.05,0.23,14,18
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,All onboard,Capped,21,38.1,21,3,14.3,0.0,3,14.3,0.05,0.23,14,18
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Registered,Uncapped,21,38.1,8,3,2663.3,0.0,3,37.5,0.14,0.59,14,5
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Registered,Capped,21,38.1,8,3,37.5,0.0,3,37.5,0.14,0.59,14,5
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Engaged,Uncapped,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Engaged,Capped,21,38.1,3,3,100.0,100.0,3,100.0,0.36,1.58,14,0
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Active,Uncapped,21,38.1,3,3,7102.1,3043.8,3,100.0,0.36,1.58,14,0
+Cable Layer,Taiwan Synergy Marine Co. Ltd.,Active,Capped,21,38.1,3,3,100.0,100.0,3,100.0,0.36,1.58,14,0
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,Uncapped,134,55.2,134,55,20.7,0.0,8,6.0,0.06,0.25,98,115
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,Capped,134,55.2,134,55,13.0,0.0,8,6.0,0.06,0.25,98,115
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Registered,Uncapped,134,55.2,74,52,37.0,4.0,8,10.8,0.1,0.45,98,55
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Registered,Capped,134,55.2,74,52,23.0,4.0,8,10.8,0.1,0.45,98,55
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,Uncapped,134,55.2,55,55,50.4,13.5,8,14.5,0.14,0.6,98,36
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Engaged,Capped,134,55.2,55,55,31.6,13.5,8,14.5,0.14,0.6,98,36
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Active,Uncapped,134,55.2,19,19,124.3,84.5,8,42.1,0.4,1.74,98,0
+Bulk Carrier,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,134,55.2,19,19,69.8,84.5,8,42.1,0.4,1.74,98,0
