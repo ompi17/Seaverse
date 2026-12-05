@@ -12,21 +12,21 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,All DoCs,All onboard,3312,13171,0.2515
 2026-11-15,2026-11-21,All DoCs,All onboard,3476,13171,0.2639
 2026-11-22,2026-11-28,All DoCs,All onboard,2656,13171,0.2017
-2026-11-29,2026-12-05,All DoCs,All onboard,4159,13171,0.3158
-2026-08-30,2026-09-05,All DoCs,Registered,490,8339,0.0588
-2026-09-06,2026-09-12,All DoCs,Registered,2887,8339,0.3462
-2026-09-13,2026-09-19,All DoCs,Registered,5957,8339,0.7144
-2026-09-20,2026-09-26,All DoCs,Registered,4593,8339,0.5508
-2026-09-27,2026-10-03,All DoCs,Registered,4301,8339,0.5158
-2026-10-04,2026-10-10,All DoCs,Registered,2851,8339,0.3419
-2026-10-11,2026-10-17,All DoCs,Registered,2586,8339,0.3101
-2026-10-18,2026-10-24,All DoCs,Registered,2752,8339,0.33
-2026-10-25,2026-10-31,All DoCs,Registered,3319,8339,0.398
-2026-11-01,2026-11-07,All DoCs,Registered,2867,8339,0.3438
-2026-11-08,2026-11-14,All DoCs,Registered,3312,8339,0.3972
-2026-11-15,2026-11-21,All DoCs,Registered,3470,8339,0.4161
-2026-11-22,2026-11-28,All DoCs,Registered,2656,8339,0.3185
-2026-11-29,2026-12-05,All DoCs,Registered,4159,8339,0.4987
+2026-11-29,2026-12-05,All DoCs,All onboard,4313,13171,0.3275
+2026-08-30,2026-09-05,All DoCs,Registered,490,8346,0.0587
+2026-09-06,2026-09-12,All DoCs,Registered,2887,8346,0.3459
+2026-09-13,2026-09-19,All DoCs,Registered,5957,8346,0.7138
+2026-09-20,2026-09-26,All DoCs,Registered,4593,8346,0.5503
+2026-09-27,2026-10-03,All DoCs,Registered,4301,8346,0.5153
+2026-10-04,2026-10-10,All DoCs,Registered,2851,8346,0.3416
+2026-10-11,2026-10-17,All DoCs,Registered,2586,8346,0.3098
+2026-10-18,2026-10-24,All DoCs,Registered,2752,8346,0.3297
+2026-10-25,2026-10-31,All DoCs,Registered,3319,8346,0.3977
+2026-11-01,2026-11-07,All DoCs,Registered,2867,8346,0.3435
+2026-11-08,2026-11-14,All DoCs,Registered,3312,8346,0.3968
+2026-11-15,2026-11-21,All DoCs,Registered,3470,8346,0.4158
+2026-11-22,2026-11-28,All DoCs,Registered,2656,8346,0.3182
+2026-11-29,2026-12-05,All DoCs,Registered,4313,8346,0.5168
 2026-08-30,2026-09-05,All DoCs,Engaged,490,8068,0.0607
 2026-09-06,2026-09-12,All DoCs,Engaged,2887,8068,0.3578
 2026-09-13,2026-09-19,All DoCs,Engaged,5957,8068,0.7383
@@ -40,7 +40,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,All DoCs,Engaged,3312,8068,0.4105
 2026-11-15,2026-11-21,All DoCs,Engaged,3476,8068,0.4308
 2026-11-22,2026-11-28,All DoCs,Engaged,2656,8068,0.3292
-2026-11-29,2026-12-05,All DoCs,Engaged,4159,8068,0.5155
+2026-11-29,2026-12-05,All DoCs,Engaged,4310,8068,0.5342
 2026-08-30,2026-09-05,All DoCs,Active,465,4033,0.1153
 2026-09-06,2026-09-12,All DoCs,Active,2887,4033,0.7158
 2026-09-13,2026-09-19,All DoCs,Active,5957,4033,1.4771
@@ -54,7 +54,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,All DoCs,Active,3312,4033,0.8212
 2026-11-15,2026-11-21,All DoCs,Active,3476,4033,0.8619
 2026-11-22,2026-11-28,All DoCs,Active,2656,4033,0.6586
-2026-11-29,2026-12-05,All DoCs,Active,4152,4033,1.0295
+2026-11-29,2026-12-05,All DoCs,Active,4299,4033,1.066
 2026-08-30,2026-09-05,Columbus Shipmanagement Inc. Manila,All onboard,2,514,0.0039
 2026-09-06,2026-09-12,Columbus Shipmanagement Inc. Manila,All onboard,69,514,0.1342
 2026-09-13,2026-09-19,Columbus Shipmanagement Inc. Manila,All onboard,99,514,0.1926
@@ -68,7 +68,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Columbus Shipmanagement Inc. Manila,All onboard,81,514,0.1576
 2026-11-15,2026-11-21,Columbus Shipmanagement Inc. Manila,All onboard,22,514,0.0428
 2026-11-22,2026-11-28,Columbus Shipmanagement Inc. Manila,All onboard,48,514,0.0934
-2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,All onboard,29,514,0.0564
+2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,All onboard,36,514,0.07
 2026-08-30,2026-09-05,Columbus Shipmanagement Inc. Manila,Registered,2,167,0.012
 2026-09-06,2026-09-12,Columbus Shipmanagement Inc. Manila,Registered,69,167,0.4132
 2026-09-13,2026-09-19,Columbus Shipmanagement Inc. Manila,Registered,99,167,0.5928
@@ -82,7 +82,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Columbus Shipmanagement Inc. Manila,Registered,81,167,0.485
 2026-11-15,2026-11-21,Columbus Shipmanagement Inc. Manila,Registered,22,167,0.1317
 2026-11-22,2026-11-28,Columbus Shipmanagement Inc. Manila,Registered,48,167,0.2874
-2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Registered,29,167,0.1737
+2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Registered,36,167,0.2156
 2026-08-30,2026-09-05,Columbus Shipmanagement Inc. Manila,Engaged,2,168,0.0119
 2026-09-06,2026-09-12,Columbus Shipmanagement Inc. Manila,Engaged,69,168,0.4107
 2026-09-13,2026-09-19,Columbus Shipmanagement Inc. Manila,Engaged,99,168,0.5893
@@ -96,7 +96,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Columbus Shipmanagement Inc. Manila,Engaged,81,168,0.4821
 2026-11-15,2026-11-21,Columbus Shipmanagement Inc. Manila,Engaged,22,168,0.131
 2026-11-22,2026-11-28,Columbus Shipmanagement Inc. Manila,Engaged,48,168,0.2857
-2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Engaged,29,168,0.1726
+2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Engaged,36,168,0.2143
 2026-08-30,2026-09-05,Columbus Shipmanagement Inc. Manila,Active,2,79,0.0253
 2026-09-06,2026-09-12,Columbus Shipmanagement Inc. Manila,Active,69,79,0.8734
 2026-09-13,2026-09-19,Columbus Shipmanagement Inc. Manila,Active,99,79,1.2532
@@ -110,7 +110,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Columbus Shipmanagement Inc. Manila,Active,81,79,1.0253
 2026-11-15,2026-11-21,Columbus Shipmanagement Inc. Manila,Active,22,79,0.2785
 2026-11-22,2026-11-28,Columbus Shipmanagement Inc. Manila,Active,48,79,0.6076
-2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Active,29,79,0.3671
+2026-11-29,2026-12-05,Columbus Shipmanagement Inc. Manila,Active,36,79,0.4557
 2026-09-13,2026-09-19,DS Ship Management Pte Ltd (DSSM),All onboard,25,189,0.1323
 2026-09-20,2026-09-26,DS Ship Management Pte Ltd (DSSM),All onboard,5,189,0.0265
 2026-09-27,2026-10-03,DS Ship Management Pte Ltd (DSSM),All onboard,15,189,0.0794
@@ -192,7 +192,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,53,822,0.0645
 2026-11-15,2026-11-21,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,112,822,0.1363
 2026-11-22,2026-11-28,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,120,822,0.146
-2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,155,822,0.1886
+2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,All onboard,166,822,0.2019
 2026-08-30,2026-09-05,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,67,510,0.1314
 2026-09-06,2026-09-12,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,466,510,0.9137
 2026-09-13,2026-09-19,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,512,510,1.0039
@@ -206,7 +206,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,53,510,0.1039
 2026-11-15,2026-11-21,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,112,510,0.2196
 2026-11-22,2026-11-28,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,120,510,0.2353
-2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,155,510,0.3039
+2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Registered,166,510,0.3255
 2026-08-30,2026-09-05,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,67,565,0.1186
 2026-09-06,2026-09-12,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,466,565,0.8248
 2026-09-13,2026-09-19,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,512,565,0.9062
@@ -220,7 +220,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,53,565,0.0938
 2026-11-15,2026-11-21,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,112,565,0.1982
 2026-11-22,2026-11-28,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,120,565,0.2124
-2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,155,565,0.2743
+2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Engaged,166,565,0.2938
 2026-08-30,2026-09-05,Genco-Synergy Bulk Carriers Pvt Ltd,Active,67,202,0.3317
 2026-09-06,2026-09-12,Genco-Synergy Bulk Carriers Pvt Ltd,Active,466,202,2.3069
 2026-09-13,2026-09-19,Genco-Synergy Bulk Carriers Pvt Ltd,Active,512,202,2.5347
@@ -234,7 +234,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Genco-Synergy Bulk Carriers Pvt Ltd,Active,53,202,0.2624
 2026-11-15,2026-11-21,Genco-Synergy Bulk Carriers Pvt Ltd,Active,112,202,0.5545
 2026-11-22,2026-11-28,Genco-Synergy Bulk Carriers Pvt Ltd,Active,120,202,0.5941
-2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Active,155,202,0.7673
+2026-11-29,2026-12-05,Genco-Synergy Bulk Carriers Pvt Ltd,Active,166,202,0.8218
 2026-09-06,2026-09-12,Genco-Synergy Pvt Ltd,All onboard,106,212,0.5
 2026-09-13,2026-09-19,Genco-Synergy Pvt Ltd,All onboard,95,212,0.4481
 2026-09-20,2026-09-26,Genco-Synergy Pvt Ltd,All onboard,105,212,0.4953
@@ -451,7 +451,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Denmark A/S,All onboard,24,315,0.0762
 2026-11-15,2026-11-21,Synergy Denmark A/S,All onboard,13,315,0.0413
 2026-11-22,2026-11-28,Synergy Denmark A/S,All onboard,7,315,0.0222
-2026-11-29,2026-12-05,Synergy Denmark A/S,All onboard,27,315,0.0857
+2026-11-29,2026-12-05,Synergy Denmark A/S,All onboard,29,315,0.0921
 2026-09-06,2026-09-12,Synergy Denmark A/S,Registered,1,111,0.009
 2026-09-13,2026-09-19,Synergy Denmark A/S,Registered,51,111,0.4595
 2026-09-20,2026-09-26,Synergy Denmark A/S,Registered,7,111,0.0631
@@ -464,7 +464,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Denmark A/S,Registered,24,111,0.2162
 2026-11-15,2026-11-21,Synergy Denmark A/S,Registered,13,111,0.1171
 2026-11-22,2026-11-28,Synergy Denmark A/S,Registered,7,111,0.0631
-2026-11-29,2026-12-05,Synergy Denmark A/S,Registered,27,111,0.2432
+2026-11-29,2026-12-05,Synergy Denmark A/S,Registered,29,111,0.2613
 2026-09-06,2026-09-12,Synergy Denmark A/S,Engaged,1,125,0.008
 2026-09-13,2026-09-19,Synergy Denmark A/S,Engaged,51,125,0.408
 2026-09-20,2026-09-26,Synergy Denmark A/S,Engaged,7,125,0.056
@@ -477,7 +477,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Denmark A/S,Engaged,24,125,0.192
 2026-11-15,2026-11-21,Synergy Denmark A/S,Engaged,13,125,0.104
 2026-11-22,2026-11-28,Synergy Denmark A/S,Engaged,7,125,0.056
-2026-11-29,2026-12-05,Synergy Denmark A/S,Engaged,27,125,0.216
+2026-11-29,2026-12-05,Synergy Denmark A/S,Engaged,29,125,0.232
 2026-09-06,2026-09-12,Synergy Denmark A/S,Active,1,29,0.0345
 2026-09-13,2026-09-19,Synergy Denmark A/S,Active,51,29,1.7586
 2026-09-20,2026-09-26,Synergy Denmark A/S,Active,7,29,0.2414
@@ -490,7 +490,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Denmark A/S,Active,24,29,0.8276
 2026-11-15,2026-11-21,Synergy Denmark A/S,Active,13,29,0.4483
 2026-11-22,2026-11-28,Synergy Denmark A/S,Active,7,29,0.2414
-2026-11-29,2026-12-05,Synergy Denmark A/S,Active,27,29,0.931
+2026-11-29,2026-12-05,Synergy Denmark A/S,Active,29,29,1.0
 2026-09-06,2026-09-12,Synergy Korea Co Ltd,All onboard,8,112,0.0714
 2026-09-13,2026-09-19,Synergy Korea Co Ltd,All onboard,58,112,0.5179
 2026-09-20,2026-09-26,Synergy Korea Co Ltd,All onboard,11,112,0.0982
@@ -537,21 +537,21 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-09-27,2026-10-03,Synergy Marine (Singapore) pre ltd,All onboard,2,78,0.0256
 2026-11-01,2026-11-07,Synergy Marine (Singapore) pre ltd,All onboard,9,78,0.1154
 2026-11-15,2026-11-21,Synergy Marine (Singapore) pre ltd,All onboard,1,78,0.0128
-2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,All onboard,5,78,0.0641
+2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,All onboard,6,78,0.0769
 2026-09-06,2026-09-12,Synergy Marine (Singapore) pre ltd,Registered,11,51,0.2157
 2026-09-13,2026-09-19,Synergy Marine (Singapore) pre ltd,Registered,12,51,0.2353
 2026-09-20,2026-09-26,Synergy Marine (Singapore) pre ltd,Registered,10,51,0.1961
 2026-09-27,2026-10-03,Synergy Marine (Singapore) pre ltd,Registered,2,51,0.0392
 2026-11-01,2026-11-07,Synergy Marine (Singapore) pre ltd,Registered,9,51,0.1765
 2026-11-15,2026-11-21,Synergy Marine (Singapore) pre ltd,Registered,1,51,0.0196
-2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,Registered,5,51,0.098
+2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,Registered,6,51,0.1176
 2026-09-06,2026-09-12,Synergy Marine (Singapore) pre ltd,Engaged,11,48,0.2292
 2026-09-13,2026-09-19,Synergy Marine (Singapore) pre ltd,Engaged,12,48,0.25
 2026-09-20,2026-09-26,Synergy Marine (Singapore) pre ltd,Engaged,10,48,0.2083
 2026-09-27,2026-10-03,Synergy Marine (Singapore) pre ltd,Engaged,2,48,0.0417
 2026-11-01,2026-11-07,Synergy Marine (Singapore) pre ltd,Engaged,9,48,0.1875
 2026-11-15,2026-11-21,Synergy Marine (Singapore) pre ltd,Engaged,1,48,0.0208
-2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,Engaged,5,48,0.1042
+2026-11-29,2026-12-05,Synergy Marine (Singapore) pre ltd,Engaged,6,48,0.125
 2026-09-06,2026-09-12,Synergy Marine (Singapore) pre ltd,Active,11,8,1.375
 2026-09-13,2026-09-19,Synergy Marine (Singapore) pre ltd,Active,12,8,1.5
 2026-09-20,2026-09-26,Synergy Marine (Singapore) pre ltd,Active,10,8,1.25
@@ -572,7 +572,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Bulk Pte Ltd,All onboard,245,968,0.2531
 2026-11-15,2026-11-21,Synergy Marine Bulk Pte Ltd,All onboard,192,968,0.1983
 2026-11-22,2026-11-28,Synergy Marine Bulk Pte Ltd,All onboard,234,968,0.2417
-2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,All onboard,332,968,0.343
+2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,All onboard,341,968,0.3523
 2026-08-30,2026-09-05,Synergy Marine Bulk Pte Ltd,Registered,10,515,0.0194
 2026-09-06,2026-09-12,Synergy Marine Bulk Pte Ltd,Registered,121,515,0.235
 2026-09-13,2026-09-19,Synergy Marine Bulk Pte Ltd,Registered,177,515,0.3437
@@ -586,7 +586,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Bulk Pte Ltd,Registered,245,515,0.4757
 2026-11-15,2026-11-21,Synergy Marine Bulk Pte Ltd,Registered,192,515,0.3728
 2026-11-22,2026-11-28,Synergy Marine Bulk Pte Ltd,Registered,234,515,0.4544
-2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Registered,332,515,0.6447
+2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Registered,341,515,0.6621
 2026-08-30,2026-09-05,Synergy Marine Bulk Pte Ltd,Engaged,10,451,0.0222
 2026-09-06,2026-09-12,Synergy Marine Bulk Pte Ltd,Engaged,121,451,0.2683
 2026-09-13,2026-09-19,Synergy Marine Bulk Pte Ltd,Engaged,177,451,0.3925
@@ -600,7 +600,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Bulk Pte Ltd,Engaged,245,451,0.5432
 2026-11-15,2026-11-21,Synergy Marine Bulk Pte Ltd,Engaged,192,451,0.4257
 2026-11-22,2026-11-28,Synergy Marine Bulk Pte Ltd,Engaged,234,451,0.5188
-2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Engaged,332,451,0.7361
+2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Engaged,338,451,0.7494
 2026-08-30,2026-09-05,Synergy Marine Bulk Pte Ltd,Active,4,177,0.0226
 2026-09-06,2026-09-12,Synergy Marine Bulk Pte Ltd,Active,121,177,0.6836
 2026-09-13,2026-09-19,Synergy Marine Bulk Pte Ltd,Active,177,177,1.0
@@ -614,7 +614,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Bulk Pte Ltd,Active,245,177,1.3842
 2026-11-15,2026-11-21,Synergy Marine Bulk Pte Ltd,Active,192,177,1.0847
 2026-11-22,2026-11-28,Synergy Marine Bulk Pte Ltd,Active,234,177,1.322
-2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Active,332,177,1.8757
+2026-11-29,2026-12-05,Synergy Marine Bulk Pte Ltd,Active,338,177,1.9096
 2026-09-06,2026-09-12,Synergy Marine Copenhagen AS,All onboard,42,229,0.1834
 2026-09-13,2026-09-19,Synergy Marine Copenhagen AS,All onboard,72,229,0.3144
 2026-09-20,2026-09-26,Synergy Marine Copenhagen AS,All onboard,18,229,0.0786
@@ -627,20 +627,20 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Copenhagen AS,All onboard,35,229,0.1528
 2026-11-15,2026-11-21,Synergy Marine Copenhagen AS,All onboard,60,229,0.262
 2026-11-22,2026-11-28,Synergy Marine Copenhagen AS,All onboard,120,229,0.524
-2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,All onboard,81,229,0.3537
-2026-09-06,2026-09-12,Synergy Marine Copenhagen AS,Registered,42,195,0.2154
-2026-09-13,2026-09-19,Synergy Marine Copenhagen AS,Registered,72,195,0.3692
-2026-09-20,2026-09-26,Synergy Marine Copenhagen AS,Registered,18,195,0.0923
-2026-09-27,2026-10-03,Synergy Marine Copenhagen AS,Registered,76,195,0.3897
-2026-10-04,2026-10-10,Synergy Marine Copenhagen AS,Registered,79,195,0.4051
-2026-10-11,2026-10-17,Synergy Marine Copenhagen AS,Registered,25,195,0.1282
-2026-10-18,2026-10-24,Synergy Marine Copenhagen AS,Registered,76,195,0.3897
-2026-10-25,2026-10-31,Synergy Marine Copenhagen AS,Registered,118,195,0.6051
-2026-11-01,2026-11-07,Synergy Marine Copenhagen AS,Registered,42,195,0.2154
-2026-11-08,2026-11-14,Synergy Marine Copenhagen AS,Registered,35,195,0.1795
-2026-11-15,2026-11-21,Synergy Marine Copenhagen AS,Registered,60,195,0.3077
-2026-11-22,2026-11-28,Synergy Marine Copenhagen AS,Registered,120,195,0.6154
-2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Registered,81,195,0.4154
+2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,All onboard,83,229,0.3624
+2026-09-06,2026-09-12,Synergy Marine Copenhagen AS,Registered,42,196,0.2143
+2026-09-13,2026-09-19,Synergy Marine Copenhagen AS,Registered,72,196,0.3673
+2026-09-20,2026-09-26,Synergy Marine Copenhagen AS,Registered,18,196,0.0918
+2026-09-27,2026-10-03,Synergy Marine Copenhagen AS,Registered,76,196,0.3878
+2026-10-04,2026-10-10,Synergy Marine Copenhagen AS,Registered,79,196,0.4031
+2026-10-11,2026-10-17,Synergy Marine Copenhagen AS,Registered,25,196,0.1276
+2026-10-18,2026-10-24,Synergy Marine Copenhagen AS,Registered,76,196,0.3878
+2026-10-25,2026-10-31,Synergy Marine Copenhagen AS,Registered,118,196,0.602
+2026-11-01,2026-11-07,Synergy Marine Copenhagen AS,Registered,42,196,0.2143
+2026-11-08,2026-11-14,Synergy Marine Copenhagen AS,Registered,35,196,0.1786
+2026-11-15,2026-11-21,Synergy Marine Copenhagen AS,Registered,60,196,0.3061
+2026-11-22,2026-11-28,Synergy Marine Copenhagen AS,Registered,120,196,0.6122
+2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Registered,83,196,0.4235
 2026-09-06,2026-09-12,Synergy Marine Copenhagen AS,Engaged,42,184,0.2283
 2026-09-13,2026-09-19,Synergy Marine Copenhagen AS,Engaged,72,184,0.3913
 2026-09-20,2026-09-26,Synergy Marine Copenhagen AS,Engaged,18,184,0.0978
@@ -653,7 +653,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Copenhagen AS,Engaged,35,184,0.1902
 2026-11-15,2026-11-21,Synergy Marine Copenhagen AS,Engaged,60,184,0.3261
 2026-11-22,2026-11-28,Synergy Marine Copenhagen AS,Engaged,120,184,0.6522
-2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Engaged,81,184,0.4402
+2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Engaged,83,184,0.4511
 2026-09-06,2026-09-12,Synergy Marine Copenhagen AS,Active,42,73,0.5753
 2026-09-13,2026-09-19,Synergy Marine Copenhagen AS,Active,72,73,0.9863
 2026-09-20,2026-09-26,Synergy Marine Copenhagen AS,Active,18,73,0.2466
@@ -666,7 +666,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Marine Copenhagen AS,Active,35,73,0.4795
 2026-11-15,2026-11-21,Synergy Marine Copenhagen AS,Active,60,73,0.8219
 2026-11-22,2026-11-28,Synergy Marine Copenhagen AS,Active,120,73,1.6438
-2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Active,81,73,1.1096
+2026-11-29,2026-12-05,Synergy Marine Copenhagen AS,Active,83,73,1.137
 2026-08-30,2026-09-05,Synergy Marine Germany GmbH,All onboard,32,267,0.1199
 2026-09-06,2026-09-12,Synergy Marine Germany GmbH,All onboard,20,267,0.0749
 2026-09-13,2026-09-19,Synergy Marine Germany GmbH,All onboard,103,267,0.3858
@@ -828,21 +828,21 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Maritime Private Limited,All onboard,179,2993,0.0598
 2026-11-15,2026-11-21,Synergy Maritime Private Limited,All onboard,614,2993,0.2051
 2026-11-22,2026-11-28,Synergy Maritime Private Limited,All onboard,509,2993,0.1701
-2026-11-29,2026-12-05,Synergy Maritime Private Limited,All onboard,824,2993,0.2753
-2026-08-30,2026-09-05,Synergy Maritime Private Limited,Registered,83,2029,0.0409
-2026-09-06,2026-09-12,Synergy Maritime Private Limited,Registered,701,2029,0.3455
-2026-09-13,2026-09-19,Synergy Maritime Private Limited,Registered,1139,2029,0.5614
-2026-09-20,2026-09-26,Synergy Maritime Private Limited,Registered,694,2029,0.342
-2026-09-27,2026-10-03,Synergy Maritime Private Limited,Registered,862,2029,0.4248
-2026-10-04,2026-10-10,Synergy Maritime Private Limited,Registered,576,2029,0.2839
-2026-10-11,2026-10-17,Synergy Maritime Private Limited,Registered,605,2029,0.2982
-2026-10-18,2026-10-24,Synergy Maritime Private Limited,Registered,714,2029,0.3519
-2026-10-25,2026-10-31,Synergy Maritime Private Limited,Registered,627,2029,0.309
-2026-11-01,2026-11-07,Synergy Maritime Private Limited,Registered,739,2029,0.3642
-2026-11-08,2026-11-14,Synergy Maritime Private Limited,Registered,179,2029,0.0882
-2026-11-15,2026-11-21,Synergy Maritime Private Limited,Registered,614,2029,0.3026
-2026-11-22,2026-11-28,Synergy Maritime Private Limited,Registered,509,2029,0.2509
-2026-11-29,2026-12-05,Synergy Maritime Private Limited,Registered,824,2029,0.4061
+2026-11-29,2026-12-05,Synergy Maritime Private Limited,All onboard,845,2993,0.2823
+2026-08-30,2026-09-05,Synergy Maritime Private Limited,Registered,83,2033,0.0408
+2026-09-06,2026-09-12,Synergy Maritime Private Limited,Registered,701,2033,0.3448
+2026-09-13,2026-09-19,Synergy Maritime Private Limited,Registered,1139,2033,0.5603
+2026-09-20,2026-09-26,Synergy Maritime Private Limited,Registered,694,2033,0.3414
+2026-09-27,2026-10-03,Synergy Maritime Private Limited,Registered,862,2033,0.424
+2026-10-04,2026-10-10,Synergy Maritime Private Limited,Registered,576,2033,0.2833
+2026-10-11,2026-10-17,Synergy Maritime Private Limited,Registered,605,2033,0.2976
+2026-10-18,2026-10-24,Synergy Maritime Private Limited,Registered,714,2033,0.3512
+2026-10-25,2026-10-31,Synergy Maritime Private Limited,Registered,627,2033,0.3084
+2026-11-01,2026-11-07,Synergy Maritime Private Limited,Registered,739,2033,0.3635
+2026-11-08,2026-11-14,Synergy Maritime Private Limited,Registered,179,2033,0.088
+2026-11-15,2026-11-21,Synergy Maritime Private Limited,Registered,614,2033,0.302
+2026-11-22,2026-11-28,Synergy Maritime Private Limited,Registered,509,2033,0.2504
+2026-11-29,2026-12-05,Synergy Maritime Private Limited,Registered,845,2033,0.4156
 2026-08-30,2026-09-05,Synergy Maritime Private Limited,Engaged,83,1985,0.0418
 2026-09-06,2026-09-12,Synergy Maritime Private Limited,Engaged,701,1985,0.3531
 2026-09-13,2026-09-19,Synergy Maritime Private Limited,Engaged,1139,1985,0.5738
@@ -856,7 +856,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Maritime Private Limited,Engaged,179,1985,0.0902
 2026-11-15,2026-11-21,Synergy Maritime Private Limited,Engaged,614,1985,0.3093
 2026-11-22,2026-11-28,Synergy Maritime Private Limited,Engaged,509,1985,0.2564
-2026-11-29,2026-12-05,Synergy Maritime Private Limited,Engaged,824,1985,0.4151
+2026-11-29,2026-12-05,Synergy Maritime Private Limited,Engaged,845,1985,0.4257
 2026-08-30,2026-09-05,Synergy Maritime Private Limited,Active,74,945,0.0783
 2026-09-06,2026-09-12,Synergy Maritime Private Limited,Active,701,945,0.7418
 2026-09-13,2026-09-19,Synergy Maritime Private Limited,Active,1139,945,1.2053
@@ -870,7 +870,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Maritime Private Limited,Active,179,945,0.1894
 2026-11-15,2026-11-21,Synergy Maritime Private Limited,Active,614,945,0.6497
 2026-11-22,2026-11-28,Synergy Maritime Private Limited,Active,509,945,0.5386
-2026-11-29,2026-12-05,Synergy Maritime Private Limited,Active,822,945,0.8698
+2026-11-29,2026-12-05,Synergy Maritime Private Limited,Active,841,945,0.8899
 2026-09-06,2026-09-12,Synergy Mideast Ship Management DMCC,All onboard,125,147,0.8503
 2026-09-13,2026-09-19,Synergy Mideast Ship Management DMCC,All onboard,5,147,0.034
 2026-09-27,2026-10-03,Synergy Mideast Ship Management DMCC,All onboard,14,147,0.0952
@@ -977,20 +977,20 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-15,2026-11-21,Synergy Ocean Maritime Inc.,All onboard,205,555,0.3694
 2026-11-22,2026-11-28,Synergy Ocean Maritime Inc.,All onboard,289,555,0.5207
 2026-11-29,2026-12-05,Synergy Ocean Maritime Inc.,All onboard,470,555,0.8468
-2026-08-30,2026-09-05,Synergy Ocean Maritime Inc.,Registered,72,365,0.1973
-2026-09-06,2026-09-12,Synergy Ocean Maritime Inc.,Registered,289,365,0.7918
-2026-09-13,2026-09-19,Synergy Ocean Maritime Inc.,Registered,200,365,0.5479
-2026-09-20,2026-09-26,Synergy Ocean Maritime Inc.,Registered,265,365,0.726
-2026-09-27,2026-10-03,Synergy Ocean Maritime Inc.,Registered,362,365,0.9918
-2026-10-04,2026-10-10,Synergy Ocean Maritime Inc.,Registered,221,365,0.6055
-2026-10-11,2026-10-17,Synergy Ocean Maritime Inc.,Registered,229,365,0.6274
-2026-10-18,2026-10-24,Synergy Ocean Maritime Inc.,Registered,260,365,0.7123
-2026-10-25,2026-10-31,Synergy Ocean Maritime Inc.,Registered,422,365,1.1562
-2026-11-01,2026-11-07,Synergy Ocean Maritime Inc.,Registered,177,365,0.4849
-2026-11-08,2026-11-14,Synergy Ocean Maritime Inc.,Registered,342,365,0.937
-2026-11-15,2026-11-21,Synergy Ocean Maritime Inc.,Registered,205,365,0.5616
-2026-11-22,2026-11-28,Synergy Ocean Maritime Inc.,Registered,289,365,0.7918
-2026-11-29,2026-12-05,Synergy Ocean Maritime Inc.,Registered,470,365,1.2877
+2026-08-30,2026-09-05,Synergy Ocean Maritime Inc.,Registered,72,366,0.1967
+2026-09-06,2026-09-12,Synergy Ocean Maritime Inc.,Registered,289,366,0.7896
+2026-09-13,2026-09-19,Synergy Ocean Maritime Inc.,Registered,200,366,0.5464
+2026-09-20,2026-09-26,Synergy Ocean Maritime Inc.,Registered,265,366,0.724
+2026-09-27,2026-10-03,Synergy Ocean Maritime Inc.,Registered,362,366,0.9891
+2026-10-04,2026-10-10,Synergy Ocean Maritime Inc.,Registered,221,366,0.6038
+2026-10-11,2026-10-17,Synergy Ocean Maritime Inc.,Registered,229,366,0.6257
+2026-10-18,2026-10-24,Synergy Ocean Maritime Inc.,Registered,260,366,0.7104
+2026-10-25,2026-10-31,Synergy Ocean Maritime Inc.,Registered,422,366,1.153
+2026-11-01,2026-11-07,Synergy Ocean Maritime Inc.,Registered,177,366,0.4836
+2026-11-08,2026-11-14,Synergy Ocean Maritime Inc.,Registered,342,366,0.9344
+2026-11-15,2026-11-21,Synergy Ocean Maritime Inc.,Registered,205,366,0.5601
+2026-11-22,2026-11-28,Synergy Ocean Maritime Inc.,Registered,289,366,0.7896
+2026-11-29,2026-12-05,Synergy Ocean Maritime Inc.,Registered,470,366,1.2842
 2026-08-30,2026-09-05,Synergy Ocean Maritime Inc.,Engaged,72,329,0.2188
 2026-09-06,2026-09-12,Synergy Ocean Maritime Inc.,Engaged,289,329,0.8784
 2026-09-13,2026-09-19,Synergy Ocean Maritime Inc.,Engaged,200,329,0.6079
@@ -1088,7 +1088,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Onyx Marine Pvt Ltd,All onboard,45,288,0.1562
 2026-11-15,2026-11-21,Synergy Onyx Marine Pvt Ltd,All onboard,9,288,0.0312
 2026-11-22,2026-11-28,Synergy Onyx Marine Pvt Ltd,All onboard,7,288,0.0243
-2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,All onboard,194,288,0.6736
+2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,All onboard,196,288,0.6806
 2026-08-30,2026-09-05,Synergy Onyx Marine Pvt Ltd,Registered,7,231,0.0303
 2026-09-06,2026-09-12,Synergy Onyx Marine Pvt Ltd,Registered,140,231,0.6061
 2026-09-13,2026-09-19,Synergy Onyx Marine Pvt Ltd,Registered,329,231,1.4242
@@ -1102,7 +1102,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Onyx Marine Pvt Ltd,Registered,45,231,0.1948
 2026-11-15,2026-11-21,Synergy Onyx Marine Pvt Ltd,Registered,9,231,0.039
 2026-11-22,2026-11-28,Synergy Onyx Marine Pvt Ltd,Registered,7,231,0.0303
-2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Registered,194,231,0.8398
+2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Registered,196,231,0.8485
 2026-08-30,2026-09-05,Synergy Onyx Marine Pvt Ltd,Engaged,7,223,0.0314
 2026-09-06,2026-09-12,Synergy Onyx Marine Pvt Ltd,Engaged,140,223,0.6278
 2026-09-13,2026-09-19,Synergy Onyx Marine Pvt Ltd,Engaged,329,223,1.4753
@@ -1116,7 +1116,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Onyx Marine Pvt Ltd,Engaged,45,223,0.2018
 2026-11-15,2026-11-21,Synergy Onyx Marine Pvt Ltd,Engaged,9,223,0.0404
 2026-11-22,2026-11-28,Synergy Onyx Marine Pvt Ltd,Engaged,7,223,0.0314
-2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Engaged,194,223,0.87
+2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Engaged,196,223,0.8789
 2026-08-30,2026-09-05,Synergy Onyx Marine Pvt Ltd,Active,7,119,0.0588
 2026-09-06,2026-09-12,Synergy Onyx Marine Pvt Ltd,Active,140,119,1.1765
 2026-09-13,2026-09-19,Synergy Onyx Marine Pvt Ltd,Active,329,119,2.7647
@@ -1130,7 +1130,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Onyx Marine Pvt Ltd,Active,45,119,0.3782
 2026-11-15,2026-11-21,Synergy Onyx Marine Pvt Ltd,Active,9,119,0.0756
 2026-11-22,2026-11-28,Synergy Onyx Marine Pvt Ltd,Active,7,119,0.0588
-2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Active,194,119,1.6303
+2026-11-29,2026-12-05,Synergy Onyx Marine Pvt Ltd,Active,196,119,1.6471
 2026-08-30,2026-09-05,Synergy Pacific Private Limited,All onboard,103,2925,0.0352
 2026-09-06,2026-09-12,Synergy Pacific Private Limited,All onboard,474,2925,0.1621
 2026-09-13,2026-09-19,Synergy Pacific Private Limited,All onboard,1710,2925,0.5846
@@ -1144,21 +1144,21 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Pacific Private Limited,All onboard,1428,2925,0.4882
 2026-11-15,2026-11-21,Synergy Pacific Private Limited,All onboard,1257,2925,0.4297
 2026-11-22,2026-11-28,Synergy Pacific Private Limited,All onboard,965,2925,0.3299
-2026-11-29,2026-12-05,Synergy Pacific Private Limited,All onboard,1479,2925,0.5056
-2026-08-30,2026-09-05,Synergy Pacific Private Limited,Registered,103,2520,0.0409
-2026-09-06,2026-09-12,Synergy Pacific Private Limited,Registered,474,2520,0.1881
-2026-09-13,2026-09-19,Synergy Pacific Private Limited,Registered,1710,2520,0.6786
-2026-09-20,2026-09-26,Synergy Pacific Private Limited,Registered,1589,2520,0.6306
-2026-09-27,2026-10-03,Synergy Pacific Private Limited,Registered,1836,2520,0.7286
-2026-10-04,2026-10-10,Synergy Pacific Private Limited,Registered,949,2520,0.3766
-2026-10-11,2026-10-17,Synergy Pacific Private Limited,Registered,818,2520,0.3246
-2026-10-18,2026-10-24,Synergy Pacific Private Limited,Registered,997,2520,0.3956
-2026-10-25,2026-10-31,Synergy Pacific Private Limited,Registered,1050,2520,0.4167
-2026-11-01,2026-11-07,Synergy Pacific Private Limited,Registered,926,2520,0.3675
-2026-11-08,2026-11-14,Synergy Pacific Private Limited,Registered,1428,2520,0.5667
-2026-11-15,2026-11-21,Synergy Pacific Private Limited,Registered,1251,2520,0.4964
-2026-11-22,2026-11-28,Synergy Pacific Private Limited,Registered,965,2520,0.3829
-2026-11-29,2026-12-05,Synergy Pacific Private Limited,Registered,1479,2520,0.5869
+2026-11-29,2026-12-05,Synergy Pacific Private Limited,All onboard,1537,2925,0.5255
+2026-08-30,2026-09-05,Synergy Pacific Private Limited,Registered,103,2521,0.0409
+2026-09-06,2026-09-12,Synergy Pacific Private Limited,Registered,474,2521,0.188
+2026-09-13,2026-09-19,Synergy Pacific Private Limited,Registered,1710,2521,0.6783
+2026-09-20,2026-09-26,Synergy Pacific Private Limited,Registered,1589,2521,0.6303
+2026-09-27,2026-10-03,Synergy Pacific Private Limited,Registered,1836,2521,0.7283
+2026-10-04,2026-10-10,Synergy Pacific Private Limited,Registered,949,2521,0.3764
+2026-10-11,2026-10-17,Synergy Pacific Private Limited,Registered,818,2521,0.3245
+2026-10-18,2026-10-24,Synergy Pacific Private Limited,Registered,997,2521,0.3955
+2026-10-25,2026-10-31,Synergy Pacific Private Limited,Registered,1050,2521,0.4165
+2026-11-01,2026-11-07,Synergy Pacific Private Limited,Registered,926,2521,0.3673
+2026-11-08,2026-11-14,Synergy Pacific Private Limited,Registered,1428,2521,0.5664
+2026-11-15,2026-11-21,Synergy Pacific Private Limited,Registered,1251,2521,0.4962
+2026-11-22,2026-11-28,Synergy Pacific Private Limited,Registered,965,2521,0.3828
+2026-11-29,2026-12-05,Synergy Pacific Private Limited,Registered,1537,2521,0.6097
 2026-08-30,2026-09-05,Synergy Pacific Private Limited,Engaged,103,2428,0.0424
 2026-09-06,2026-09-12,Synergy Pacific Private Limited,Engaged,474,2428,0.1952
 2026-09-13,2026-09-19,Synergy Pacific Private Limited,Engaged,1710,2428,0.7043
@@ -1172,7 +1172,7 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Pacific Private Limited,Engaged,1428,2428,0.5881
 2026-11-15,2026-11-21,Synergy Pacific Private Limited,Engaged,1257,2428,0.5177
 2026-11-22,2026-11-28,Synergy Pacific Private Limited,Engaged,965,2428,0.3974
-2026-11-29,2026-12-05,Synergy Pacific Private Limited,Engaged,1479,2428,0.6091
+2026-11-29,2026-12-05,Synergy Pacific Private Limited,Engaged,1537,2428,0.633
 2026-08-30,2026-09-05,Synergy Pacific Private Limited,Active,102,1572,0.0649
 2026-09-06,2026-09-12,Synergy Pacific Private Limited,Active,474,1572,0.3015
 2026-09-13,2026-09-19,Synergy Pacific Private Limited,Active,1710,1572,1.0878
@@ -1186,39 +1186,39 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-08,2026-11-14,Synergy Pacific Private Limited,Active,1428,1572,0.9084
 2026-11-15,2026-11-21,Synergy Pacific Private Limited,Active,1257,1572,0.7996
 2026-11-22,2026-11-28,Synergy Pacific Private Limited,Active,965,1572,0.6139
-2026-11-29,2026-12-05,Synergy Pacific Private Limited,Active,1474,1572,0.9377
+2026-11-29,2026-12-05,Synergy Pacific Private Limited,Active,1531,1572,0.9739
 2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,All onboard,14,567,0.0247
 2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,All onboard,11,567,0.0194
 2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,All onboard,91,567,0.1605
 2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,All onboard,488,567,0.8607
 2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,All onboard,176,567,0.3104
 2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,All onboard,33,567,0.0582
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,All onboard,50,567,0.0882
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,All onboard,85,567,0.1499
 2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Registered,14,129,0.1085
 2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Registered,11,129,0.0853
 2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Registered,91,129,0.7054
 2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Registered,488,129,3.7829
 2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Registered,176,129,1.3643
 2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Registered,33,129,0.2558
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Registered,50,129,0.3876
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Registered,85,129,0.6589
 2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Engaged,14,104,0.1346
 2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Engaged,11,104,0.1058
 2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Engaged,91,104,0.875
 2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Engaged,488,104,4.6923
 2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Engaged,176,104,1.6923
 2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Engaged,33,104,0.3173
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Engaged,50,104,0.4808
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Engaged,85,104,0.8173
 2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Active,14,84,0.1667
 2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Active,11,84,0.131
 2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Active,91,84,1.0833
 2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Active,488,84,5.8095
 2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Active,176,84,2.0952
 2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Active,33,84,0.3929
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Active,50,84,0.5952
-2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,All onboard,73,21,3.4762
-2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Registered,73,10,7.3
-2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Engaged,73,5,14.6
-2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Active,73,4,18.25
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Active,85,84,1.0119
+2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,All onboard,79,21,3.7619
+2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Registered,79,10,7.9
+2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Engaged,79,5,15.8
+2026-11-29,2026-12-05,Taiwan Synergy Marine Co. Ltd.,Active,79,4,19.75
 2026-08-30,2026-09-05,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,1,134,0.0075
 2026-09-13,2026-09-19,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,20,134,0.1493
 2026-09-20,2026-09-26,Wisdom Synergy Shipmanagement Pte Ltd,All onboard,18,134,0.1343
