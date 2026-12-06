@@ -32,12 +32,11 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   const CSV = new Set(["courses", "docs", "fb_comp", "fb_subs", "learners", "mand_people", "mand_ranks", "mand_status", "mand_titles", "offboard", "ranks", "reg_hist", "sea_daily", "sea_monthly", "sea_staff", "sea_weekly", "trend", "vessels", "vtypes"]);
   const P = { doc: null, vessel: null, pop: 'Registered' };
   const D = {}, L = [];
-  // Capped / Uncapped. Aggregates carry a `cap` column and are filtered; person rows
-  // have their final score clipped at 100. Everything else is identical either way.
+  // Aggregate datasets carry a `cap` column with both an uncapped and a capped row set.
+  // The report shows uncapped only (the capped/uncapped switch was removed), so they are filtered.
   const CAPAGG = new Set(['docs', 'vessels', 'ranks', 'vtypes', 'trend']);
-  const CAPPER = new Set(['sea_staff', 'learners', 'offboard']);
-  let CAP = 'Uncapped';
-  try { const c = localStorage.getItem('sv-cap'); if (c === 'Capped' || c === 'Uncapped') CAP = c; } catch (e) {}
+  const CAP = 'Uncapped';
+  try { localStorage.removeItem('sv-cap'); } catch (e) {}
   const VIEW = {};
   let t = null;
   const fire = () => { clearTimeout(t); t = setTimeout(() => L.forEach((f) => { try { f(); } catch (e) { console.error(e); } }), 0); };
@@ -55,35 +54,14 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     colors: ['var(--sv-accent)', 'var(--color-warn)', 'var(--color-ok)', 'var(--cds-chart-reference)', '#9a6fb0', '#2a9d8f'],
     setLink: (t) => { try { history.replaceState(null, '', '#' + t); } catch (e) {} },
     cap: () => CAP,
-    setCap(v) {
-      if (v !== 'Capped' && v !== 'Uncapped' || v === CAP) return;
-      CAP = v;
-      try { localStorage.setItem('sv-cap', v); } catch (e) {}
-      for (const k of Object.keys(VIEW)) delete VIEW[k];
-      window.dispatchEvent(new CustomEvent('sv-cap', { detail: v }));
-      fire();
-    },
     data(id) {
       if (!D[id]) load(id);
       const R = D[id];
       if (R.status !== 'ok') return R;
-      const per = CAPPER.has(id) || /^rec_\d\d$/.test(id);
-      if (!CAPAGG.has(id) && !per) return R;
-      if (CAP === 'Uncapped' && per) return R;          // person rows are already uncapped
+      if (!CAPAGG.has(id)) return R;
       const k = id + '|' + CAP;
       if (!VIEW[k]) {
-        let rows;
-        if (CAPAGG.has(id)) rows = R.data.filter((r) => r.cap === CAP);
-        else if (CAPPER.has(id)) rows = R.data.map((r) => {
-          const hi = (v) => v !== '' && v != null && +v > 100;
-          if (!hi(r.final_pct) && !hi(r.frequency_pct)) return r;
-          const o = { ...r };
-          if (hi(o.final_pct)) o.final_pct = '100';
-          if (hi(o.frequency_pct)) o.frequency_pct = '100';
-          return o;
-        });
-        else rows = R.data.map((r) => (r.h && /\d/.test(r.h)
-          ? { ...r, h: r.h.split(',').map((x) => (x !== '' && +x > 100 ? '100' : x)).join(',') } : r));
+        const rows = R.data.filter((r) => r.cap === CAP);
         VIEW[k] = { status: 'ok', data: rows };
       }
       return VIEW[k];
@@ -279,7 +257,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
   <!-- DASHBOARD (v108 layout) -->
   <section id="dash" data-page="dash">
     <div class="tdef" id="target">
-      <b>Target definition:</b> every onboard sea staff member should complete <span class="pill p1">2 courses a month</span>, measured over the rolling 90 days (<span class="lx-win">23 Aug – 20 Nov 2026</span>) and pro-rated from their first course start, or <span class="pill p2">lifetime completed ÷ assigned</span> if higher. Scores are actual %, not capped; vessel, DoC and fleet figures average the individual scores. <b>Lifetime progress</b> is also shown on its own against an <span class="pill p1">80%</span> target.
+      <b>Target definition:</b> every onboard sea staff member should complete <span class="pill p1">2 courses a month</span>, measured over the rolling 90 days (<span class="lx-win">7 Sep – 5 Dec 2026</span>) and pro-rated from their first course start, or <span class="pill p2">lifetime completed ÷ assigned</span> if higher. Scores are actual %, not capped; vessel, DoC and fleet figures average the individual scores. <b>Lifetime progress</b> is also shown on its own against an <span class="pill p1">80%</span> target.
     </div>
     <div class="gauges g3">
       <div class="kpi gauge" id="g-fleet"><div class="lab lx-glab">Fleet compliance</div><div class="gw lx-g" data-g="mean"></div><div class="val lx-k lx-gv" data-source="docs" data-field="mean_pct" data-fmt="pct">—</div>
@@ -391,7 +369,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
       <div class="card" id="rank-card"><h2>Compliance by rank</h2><p class="note">Average individual compliance for the 25 ranks with the most onboard crew. Right: average · assessable · registration coverage.</p><div class="chart lx-rank dash-skeleton" data-source="ranks"></div></div>
       <div class="card" id="vt-card"><h2>Compliance by vessel type</h2><p class="note">Average individual compliance. Right: average · assessable · registration coverage.</p><div class="chart lx-vt dash-skeleton" data-source="vtypes"></div></div>
     </div>
-    <div class="card" id="course-card" style="margin-top:var(--cds-gap-md)"><h2>Most completed courses · 90 days</h2><p class="note">Completions by onboard sea staff, 23 Aug – 20 Nov 2026.</p><div class="chart lx-courses dash-skeleton" data-source="courses"></div></div>
+    <div class="card" id="course-card" style="margin-top:var(--cds-gap-md)"><h2>Most completed courses · 90 days</h2><p class="note">Completions by onboard sea staff, 7 Sep – 5 Dec 2026.</p><div class="chart lx-courses dash-skeleton" data-source="courses"></div></div>
     <div class="card lx-cs" id="cstat-card" style="margin-top:var(--cds-gap-md)">
       <h2>Course status by personnel</h2>
       <div class="bar">
@@ -572,7 +550,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     <h2>Individual score (same model as v24)</h2>
     <ul>
       <li><b>First course start (E)</b>: the earliest course start. Records brought over from the previous provider without a start date count as starting on 1 Nov 2025 (the Seaverse roll-out).</li>
-      <li><b>Eligible days</b>: from the later of the 90-day window start and E, up to the reporting date (20 Nov 2026), both days included. <b>Expected</b> = eligible days ÷ 15.22 (2 courses a month = 2 per 30.44 days).</li>
+      <li><b>Eligible days</b>: from the later of the 90-day window start and E, up to the reporting date (5 Dec 2026), both days included. <b>Expected</b> = eligible days ÷ 15.22 (2 courses a month = 2 per 30.44 days).</li>
       <li><b>A · Frequency</b>: courses completed in those eligible days ÷ expected × 100%. Not capped. Completions an admin marked complete (because of an app glitch) count like any other.</li>
       <li><b>B · Lifetime</b>: completed ÷ assigned × 100%.</li>
       <li><b>Final</b> = the higher of A and B. Compliant at 100% or more.</li>
@@ -595,11 +573,6 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     <p><b>DoCs on target</b> is out of all DoCs in the group (1 when a single DoC is selected). <b>Vessels on target</b> is out of all active fleet vessels in the group or the selected DoC; a vessel counts as on target when its crew's average final score is 100% or more, so a vessel with no assessable crew counts as not on target.</p>
     <h2>Registered vs onboard since the rollout</h2>
     <p>From 28 Oct 2026, the first published day, the chart shows the onboard and registered sea staff recorded on each reporting day (solid lines, shaded band). Before that, the lines are rebuilt weekly back to the October 2025 rollout for <b>today's onboard crew</b> (dashed): the top line counts those who had an account by that date, and the lower line those who had registered, dated by their first Seaverse course start, or their last login if they never started one. The database does not keep who was onboard on past dates, so the rebuilt part is not a historical onboard count. The shaded gap is onboard crew not yet registered. Range buttons and the drag window on the strip below zoom into any period; when zoomed, the vertical scale fits the period on screen. The chart follows the DoC selector.</p>
-    <h2>Capped % and uncapped %</h2>
-    <p>The switch at the top right of every page decides how per-person scores are averaged. It changes no underlying data and no individual's pass or fail — only the averages and anything derived from them.</p>
-    <p><b>Uncapped %</b> averages each person's score as it stands. Because frequency % is completions ÷ expected over a short window, somebody who finishes two courses in their first days can score many hundreds of per cent, and a handful of those lift a fleet average well past 100%. Today the whole-group average on registered crew is 161.3% while the median is 19.0% — the gap is the distortion.</p>
-    <p><b>Capped %</b> clips every person's final score, and their frequency %, at 100% before averaging, so nobody counts for more than being on target. The same group reads 40.8%. Medians, counts of people at or above 100%, band membership for an individual, completion totals and every other figure are identical in both modes: a person at 100% and a person at 2,000% are both simply on target.</p>
-    <p>What does move with the switch: the fleet, DoC, vessel, rank and vessel-type averages; the 13-week compliance trend; the four-weeks-ago comparison; a vessel's or DoC's band, which is read off its average; and so the counts of vessels and DoCs on target — under capping a vessel averages 100% only when every assessable crew member is at or above target, which is a far stricter test (8 vessels rather than 250). Downloads record which mode was active.</p>
     <h2>One course: the rollout tracker and vessel states</h2>
     <p>Selecting a single course on Ranks &amp; Courses opens a rollout view above the list. The tiles and the curve count the people the course is assigned to, in the group chosen on the switch (Onboard by default; assigned to join, on leave, trainees and office, or everyone). <b>Pace</b> is the average completions a day over the last three days, and the days remaining assume that pace holds.</p>
     <p><b>Vessels by completion</b> places every vessel that has at least one person assigned the course into one of three states, judged on that same group of people: <b>Complete</b> — every one of them has finished; <b>Not started</b> — none of them has started; <b>Partly done</b> — anything in between. <b>Total vessels</b> counts the vessels with someone assigned, so a vessel where nobody has been assigned the course is in none of the three and in no total: for assignment coverage use the Assigned figures in the tiles and in the Progress-by table. Clicking a DoC drills into it; clicking a count lists only the vessels in that state, which also narrows the people below and every download taken from this view. <b>Show list as</b> switches the list between the people and one row per vessel with its assigned, started and completed counts; clicking a vessel row opens its crew. All of it follows the filters above and the reporting date.</p>
@@ -608,7 +581,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     <h2>Vessels</h2>
     <p>Every active vessel is listed, including those with no crew registered or onboard on Seaverse. DoC is the company the vessel is registered to.</p>
     <h2>Data</h2>
-    <p>Seaverse database export of 22 Oct 2026 plus the daily incremental updates to 6 Dec 2026, 07:32 IST / 02:02 UTC (the later run of each day, which includes the earlier one); reporting date 20 Nov 2026 (the last full day), with the 13-week trend at weekly reporting dates before it. Completions migrated from the previous provider count by their completion date but don't set the engagement date.</p>
+    <p>Seaverse database export of 22 Oct 2026 plus the daily incremental updates to 6 Dec 2026, 07:32 IST / 02:02 UTC (the later run of each day, which includes the earlier one); reporting date 5 Dec 2026 (the last full day), with the 13-week trend at weekly reporting dates before it. Completions migrated from the previous provider count by their completion date but don't set the engagement date.</p>
   </section>
 </div>
 
@@ -1651,7 +1624,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 body{font:12px/1.45 -apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2328;margin:0 auto;padding:24px;max-width:1600px}h1{font-size:19px;margin:0}.mu{color:#59636e;margin:4px 0 12px}
 table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa;text-align:center;padding:5px;border-bottom:1px solid #d0d7de;white-space:nowrap}th:first-child{text-align:left}td{padding:4px 5px;border-bottom:1px solid #eaeef2;white-space:nowrap}td.n{text-align:center;font-variant-numeric:tabular-nums}tr.t td{font-weight:600;background:#f6f8fa}th:nth-child(even){background:#eef1f4}td:nth-child(even){background:#00000008}
 @media print{body{padding:0;max-width:none}tr{break-inside:avoid}@page{size:A4 landscape;margin:10mm}}</style></head><body>
-<h1>${xe(title)}</h1><p class="mu">${xe(ctx.path)} · counting ${xe(ctx.pop)} · ${xe(window.dash.cap() === 'Capped' ? 'capped %' : 'uncapped %')} · filters: ${xe(ctx.f)} · reporting date ${REPORT.date} · window ${REPORT.window}</p>
+<h1>${xe(title)}</h1><p class="mu">${xe(ctx.path)} · counting ${xe(ctx.pop)} · filters: ${xe(ctx.f)} · reporting date ${REPORT.date} · window ${REPORT.window}</p>
 <table><thead><tr>${rows[0].map((h) => `<th>${xe(h)}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map((r, i) => `<tr${i === 0 && window.SV._hv.level !== 'vessel' && !window.SV._hv.person ? ' class="t"' : ''}>${r.map((v) => `<td${v !== '' && v != null && !isNaN(+v) ? ' class="n"' : ''}>${xe(v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></body></html>`;
   }
   async function saveFile(filename, data, btn) {
@@ -1672,7 +1645,7 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
     const T = screenRows(); if (!T) return; const ctx = context();
     const base = ('seaverse_' + ctx.path.replace(/ › /g, '_')).replace(/[^A-Za-z0-9 _-]+/g, '').trim().replace(/\s+/g, '_').slice(0, 80) + '_' + REPORT.iso;
     const k = b.dataset.dl;
-    if (k === 'xlsx') { const meta = [[T.title], [`${ctx.path} · counting ${ctx.pop} · ${window.dash.cap() === 'Capped' ? 'capped %' : 'uncapped %'} · filters: ${ctx.f} · reporting date ${REPORT.date} · window ${REPORT.window}`], []]; saveFile(base + '.xlsx', xlsx(T.title, [...meta, ...T.rows], meta.length), b); }
+    if (k === 'xlsx') { const meta = [[T.title], [`${ctx.path} · counting ${ctx.pop} · filters: ${ctx.f} · reporting date ${REPORT.date} · window ${REPORT.window}`], []]; saveFile(base + '.xlsx', xlsx(T.title, [...meta, ...T.rows], meta.length), b); }
     else if (k === 'csv') saveFile(base + '.csv', csvOf(T.rows), b);
     else saveFile(base + '.html', htmlDoc(T.title, T.rows, ctx), b);
   }));
@@ -3095,12 +3068,9 @@ html,body{background:var(--page);color:var(--color-fg)}
 
 /* toggles (Registered / Engaged…, crew, theme) */
 .sv .seg{background:var(--sv-tabbar)}
-.sv .seg button[aria-checked=true],.sv-theme button[aria-checked=true],.sv-cap button[aria-checked=true]{background:var(--sv-accent);color:#fff;box-shadow:0 1px 3px color-mix(in srgb,var(--sv-accent) 40%,transparent)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sv .seg button[aria-checked=true],:root:not([data-theme="light"]) .sv-theme button[aria-checked=true],:root:not([data-theme="light"]) .sv-cap button[aria-checked=true]{color:#0e1319}}
-:root[data-theme="dark"] .sv .seg button[aria-checked=true],:root[data-theme="dark"] .sv-theme button[aria-checked=true],:root[data-theme="dark"] .sv-cap button[aria-checked=true]{color:#0e1319}
-.sv-cap{display:inline-flex;gap:0;background:var(--sv-panel-2);border:1px solid var(--color-border-line);border-radius:9px;padding:2px}
-.sv-cap button{font:12px var(--font-anthropic-sans);color:var(--color-fg-muted);background:transparent;border:0;border-radius:7px;padding:3px 9px;cursor:pointer}
-.sv-cap button[aria-checked=true]{font-weight:600}
+.sv .seg button[aria-checked=true],.sv-theme button[aria-checked=true]{background:var(--sv-accent);color:#fff;box-shadow:0 1px 3px color-mix(in srgb,var(--sv-accent) 40%,transparent)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sv .seg button[aria-checked=true],:root:not([data-theme="light"]) .sv-theme button[aria-checked=true]{color:#0e1319}}
+:root[data-theme="dark"] .sv .seg button[aria-checked=true],:root[data-theme="dark"] .sv-theme button[aria-checked=true]{color:#0e1319}
 
 /* download buttons: one colour per format */
 .sv .dlbar .dl{font-weight:600}
@@ -3135,19 +3105,6 @@ html,body{background:var(--page);color:var(--color-fg)}
   let top = root.querySelector('.sv-top');
   if (!top) { top = document.createElement('div'); top.className = 'sv-top'; root.prepend(top); }
   top.appendChild(box); set(cur);
-})();
-(() => {
-  const root = document.getElementById('dash-root'); if (!root || !window.dash || !window.dash.setCap) return;
-  let top = root.querySelector('.sv-top');
-  if (!top) { top = document.createElement('div'); top.className = 'sv-top'; root.prepend(top); }
-  const box = document.createElement('div'); box.className = 'sv-cap'; box.setAttribute('role', 'radiogroup'); box.setAttribute('aria-label', 'How compliance percentages are averaged');
-  const mark = () => box.querySelectorAll('button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.c === window.dash.cap())));
-  [['Uncapped', 'Uncapped %', 'Average each person\u2019s score as it stands, so one person far over target can lift the average'],
-   ['Capped', 'Capped %', 'Clip every person\u2019s score at 100% before averaging, so nobody counts for more than being on target']]
-    .forEach(([c, l, t]) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.c = c; b.setAttribute('role', 'radio'); b.title = t; b.textContent = l;
-      b.onclick = () => { window.dash.setCap(c); mark(); }; box.append(b); });
-  top.insertBefore(box, top.firstChild); mark();
-  window.addEventListener('sv-cap', mark);
 })();
 </script>
 <p class="sa-foot">Seaverse Dashboard · internal use only.</p>
