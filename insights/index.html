@@ -158,6 +158,12 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
 .sv table.hier th{position:sticky;top:0;z-index:1}
 .sv .method{max-width:60rem}.sv .method p{line-height:1.55}
 .sv td.num,.sv th.num{text-align:center;font-variant-numeric:tabular-nums}
+.sv .loopbar{display:flex;flex-wrap:wrap;gap:10px 26px;margin:2px 0 10px}
+.sv .loopcell{display:flex;flex-direction:column;gap:1px}
+.sv .loopv{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.sv .loopv[data-s="v"]{color:var(--color-ok)}.sv .loopv[data-s="x"]{color:var(--color-bad)}
+.sv .loopv[data-s="1"],.sv .loopv[data-s="n"]{color:var(--color-warn)}
+.sv .loopl{font-size:11.5px;color:var(--color-fg-muted,#59636e)}
 </style>
 <style>/* Seaverse theme: calm slate-and-sea palette, clear tiles and tables. Follows the device's light/dark setting unless the viewer picks one. */
 :root{
@@ -385,8 +391,9 @@ html,body{background:var(--page);color:var(--color-fg)}
       <div class="tablebox" style="max-height:26rem"><table class="hier o-ntbl"></table></div>
       <div class="o-ndet" hidden><h2 style="margin-top:var(--cds-gap-md)" class="o-ndh"></h2><div class="tablebox" style="max-height:22rem"><table class="hier o-ndtbl"></table></div></div>
     </div>
-    <div class="card" id="fbact"><div class="bar"><h2 style="margin:0">Course feedback needing action</h2>
-        <span><label class="note-inline">Action <select class="o-fa"></select></label> <label class="note-inline">Owner <select class="o-fo"></select></label> <label class="note-inline">Search <input type="search" class="o-fq" placeholder="Course, vessel, name or words"></label></span></div>
+    <div class="card" id="fbact"><div class="bar"><h2 style="margin:0">Course feedback: action and closure</h2>
+        <span><label class="note-inline">Status <select class="o-fs"></select></label> <label class="note-inline">Action <select class="o-fa"></select></label> <label class="note-inline">Owner <select class="o-fo"></select></label> <label class="note-inline">Search <input type="search" class="o-fq" placeholder="Ref, course, vessel, name or words"></label></span></div>
+      <div class="o-floop loopbar"></div>
       <p class="note o-fnote"></p><div class="chart o-fchart"></div><div class="tablebox" style="max-height:30rem"><table class="hier o-ftbl"></table></div></div>
     <div class="card"><div class="bar"><h2 style="margin:0">Self-signup requests</h2><label class="note-inline">Show <select class="o-sst"><option value="Pending approval">Pending approval</option><option value="">All</option><option>Email not verified</option><option>Approved</option><option>Rejected</option></select></label></div>
       <p class="note o-snote"></p><div class="tablebox" style="max-height:24rem"><table class="hier o-stbl"></table></div></div>
@@ -418,7 +425,11 @@ html,body{background:var(--page);color:var(--color-fg)}
     <h2>Users with the most negative feedback</h2>
     <p>On the LMS operations tab. Each feedback submission is checked for negative signals: overall stars 2 or less; clarity “slightly” or “not clear”; usefulness “slightly” or “not useful”; structure “poorly” or “very poorly”; duration “too long” or “too short”; pacing too fast or slow; or a comment on the feedback-needing-action list. People are ranked by a concern score that weights these 3 (stars, issue), 2 (clarity, usefulness, structure) or 1 (duration, pacing). Someone who gives the same answer on 90% or more of their negative submissions, with at least 5 and an average of 4.5 stars or more, is flagged as a same-answer pattern.</p>
     <h2>Course feedback needing action</h2>
-    <p>On the LMS operations tab. Every written feedback comment is checked by keyword rules; a comment is listed when it reports a problem or makes a concrete request, and plain praise is left out. Types: quiz or answer marked wrong, quiz format, content error or outdated, platform or playback problem, onboard internet or data access, language or translation, shorten or re-pace, add or improve content, and low rating (2 stars or less) with a comment. Each type has a suggested owner. The rules can miss a comment or include one that needs no action, and the list does not track whether an item has been dealt with.</p>
+    <p>On the LMS operations tab. Every written feedback comment is checked by keyword rules; a comment is listed when it reports a problem or makes a concrete request, and plain praise is left out. Types: quiz or answer marked wrong, quiz format, content error or outdated, platform or playback problem, onboard internet or data access, language or translation, shorten or re-pace, add or improve content, and low rating (2 stars or less) with a comment. Each type has a suggested owner. The rules can miss a comment or include one that needs no action.</p>
+    <h2>The feedback loop</h2>
+    <p>What Sea Learning did about each comment is tracked in the Seaverse Feedback Register, a workbook in SharePoint (QMS &gt; Feedback). Every written comment carries a permanent reference, FB-00001 upwards, issued in the order received and never reused. The register holds one row per comment needing action; the database columns are locked and refreshed on every update, and the team fills eight columns of their own: Ack sent, Ack date, Handled by, Finding type, Action taken, Tracker ref, Target date and Status.</p>
+    <p>The loop runs in four steps. Acknowledge: write to the seafarer, copying support@seaverse.net, with the FB reference in the subject. Classify: Error (correct the content now), Enhancement (log it for the next iteration of the course) or No action needed (record why). Act: correct the content, or log the enhancement in the content tracker and record that reference. Close: set Status to Closed once the change is live, or once an acknowledgement was all that was needed.</p>
+    <p>Status on this tab is what the team recorded in the register, defaulting to Open where nothing has been entered. A comment counts as acknowledged when Ack sent is Yes, or when an acknowledgement email carrying its reference is found in the mailbox. Age counts days from the comment to the reporting date for anything not yet closed. The acknowledgement emails are matched on the FB reference in the subject line, so a reply sent without one does not register here even though it was sent.</p>
     <h2>Data</h2>
     <p class="ins-datanote"></p>
   </section>
@@ -427,7 +438,7 @@ html,body{background:var(--page);color:var(--color-fg)}
 
 
 </div>
-<script>window.INS_META = [{"k": "rep", "v": "2026-12-08"}, {"k": "snap", "v": "2026-10-16"}, {"k": "login_asof", "v": "2026-10-16"}, {"k": "plans", "v": 111}, {"k": "plan_links", "v": 2371}]; window.INS_V = '202612080205';</script>
+<script>window.INS_META = [{"k": "rep", "v": "2026-12-08"}, {"k": "snap", "v": "2026-10-16"}, {"k": "login_asof", "v": "2026-10-16"}, {"k": "plans", "v": 111}, {"k": "plan_links", "v": 2371}, {"k": "fbloop", "v": "127|3|1|126|63"}]; window.INS_V = '202612080205';</script>
 <script>(() => {
   const root = document.querySelector('.sv');
   const $ = (s, r = root) => r.querySelector(s), $$ = (s, r = root) => [...r.querySelectorAll(s)];
@@ -1036,6 +1047,8 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
         const uq = (k) => [...new Set(O.fa.map((r) => r[k]))].sort();
         $('.o-fa').replaceChildren(el('option', { value: '' }, 'All types'), ...uq('action').map((t) => el('option', { value: t }, t)));
         $('.o-fo').replaceChildren(el('option', { value: '' }, 'All owners'), ...uq('owner').map((t) => el('option', { value: t }, t)));
+        $('.o-fs').replaceChildren(el('option', { value: '' }, 'All statuses'), el('option', { value: 'notclosed' }, 'Not closed'),
+          ...['Open', 'Acknowledged', 'In progress', 'Closed'].map((t) => el('option', { value: t }, t)));
         const topics = [...new Set(O.sp.map((r) => r.topic))].sort();
         $('.o-top').replaceChildren(el('option', { value: '' }, 'All topics'), ...topics.map((t) => el('option', { value: t }, t)));
       }
@@ -1054,11 +1067,30 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
         ['Bulk imports', int(O.im.length), `${int(cnt(O.im, (r) => r.status !== 'success'))} failed`],
         ['Accounts deleted', int(d3.sum(O.del, (r) => +r.n)), O.del.length ? `${new Date(d3.min(O.del, (r) => r.month) + '-01').toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })} to ${new Date(d3.max(O.del, (r) => r.month) + '-01').toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}` : ''],
       ]);
-      const fa = $('.o-fa').value, fo = $('.o-fo').value, fq = $('.o-fq').value.trim().toLowerCase();
-      const fr = O.fa.filter((r) => (!fa || r.action === fa || (r.also || '').split('; ').includes(fa)) && (!fo || r.owner === fo) && (!fq || (r.course + ' ' + r.comment + ' ' + r.name + ' ' + r.vessel + ' ' + r.doc + ' ' + r.employee_id).toLowerCase().includes(fq)));
-      $('.o-fnote').textContent = `${int(fr.length)} of ${int(O.fa.length)} comments. Written feedback that reports a problem or asks for a change, sorted newest first, with a suggested owner. Picked by keyword rules, so check each before acting; this list does not track what has been done.`;
+      const fa = $('.o-fa').value, fo = $('.o-fo').value, fq = $('.o-fq').value.trim().toLowerCase(), fs = $('.o-fs').value;
+      const fr = O.fa.filter((r) => (!fa || r.action === fa || (r.also || '').split('; ').includes(fa)) && (!fo || r.owner === fo)
+        && (!fs || (fs === 'notclosed' ? r.status !== 'Closed' : r.status === fs))
+        && (!fq || (r.ref + ' ' + r.course + ' ' + r.comment + ' ' + r.name + ' ' + r.vessel + ' ' + r.doc + ' ' + r.employee_id + ' ' + (r.handled_by || '') + ' ' + (r.tracker_ref || '')).toLowerCase().includes(fq)));
+      // where the loop stands, over the whole actionable set
+      const tot = O.fa.length, ack = O.fa.filter((r) => r.acked === 'Yes').length;
+      const cls = O.fa.filter((r) => r.status === 'Closed').length;
+      const prog = O.fa.filter((r) => r.status === 'In progress').length;
+      const stale = O.fa.filter((r) => r.status !== 'Closed' && +r.age_days >= 30).length;
+      $('.o-floop').replaceChildren(...[
+        ['Needing action', tot, ''], ['Acknowledged', ack, ack ? 'v' : 'x'],
+        ['In progress', prog, prog ? '1' : 'm'], ['Closed', cls, cls ? 'v' : 'x'],
+        ['Open 30+ days', stale, stale ? 'x' : 'v'],
+      ].map(([l, v, st]) => el('span', { class: 'loopcell' },
+        el('span', { class: 'loopv', 'data-s': st }, int(v)), el('span', { class: 'loopl' }, l))));
+      $('.o-fnote').textContent = `${int(fr.length)} of ${int(tot)} comments. Written feedback that reports a problem or asks for a change, each with a permanent FB reference, a suggested owner and what the team has recorded against it in the Seaverse Feedback Register. Picked by keyword rules, so check each before acting. Status is Open until someone records otherwise.`;
       bars($('.o-fchart'), d3.rollups(O.fa, (v) => v.length, (r) => r.action).map(([label, n]) => ({ label, n })).sort((a, b) => b.n - a.n), { aria: 'Feedback needing action by type', lw: 230 });
-      table($('.o-ftbl'), [{ h: 'Date', k: 'date', f: (r) => fmtD(r.date), x: (r) => r.date }, { h: 'Course', k: 'course', num: false, w: 1 }, { h: 'Action needed', k: 'action', num: false, f: (r) => chip(r.action, r.owner === 'LMS team' ? 'x' : r.owner === 'Content team' ? '1' : 'm') },
+      const SCH = { Closed: 'v', 'In progress': '1', Acknowledged: 'n', Open: 'x' };
+      table($('.o-ftbl'), [{ h: 'Ref', k: 'ref', num: false }, { h: 'Date', k: 'date', f: (r) => fmtD(r.date), x: (r) => r.date }, { h: 'Course', k: 'course', num: false, w: 1 }, { h: 'Action needed', k: 'action', num: false, f: (r) => chip(r.action, r.owner === 'LMS team' ? 'x' : r.owner === 'Content team' ? '1' : 'm') },
+        { h: 'Status', k: 'status', num: false, f: (r) => chip(r.status, SCH[r.status] || 'm') },
+        { h: 'Ack', k: 'acked', num: false }, { h: 'Age, days', k: 'age_days', cls: 'num' },
+        { h: 'Handled by', k: 'handled_by', num: false }, { h: 'Finding', k: 'finding_type', num: false },
+        { h: 'Action taken', k: 'action_taken', num: false, w: 1 }, { h: 'Tracker ref', k: 'tracker_ref', num: false },
+        { h: 'Target', k: 'target_date', num: false },
         { h: 'Owner', k: 'owner', num: false }, { h: 'Comment', k: 'comment', num: false, w: 1 }, { h: 'Stars', k: 'rating', cls: 'num' }, { h: 'Also', k: 'also', num: false, w: 1 },
         { h: 'Name', k: 'name', num: false }, { h: 'Employee ID', k: 'employee_id', num: false }, { h: 'Rank', k: 'rank', num: false }, { h: 'Vessel', k: 'vessel', num: false }, { h: 'DoC', k: 'doc', num: false, w: 1 }, { h: 'Category', k: 'category', num: false }], fr, { sortK: 'date' });
       // ---- users with the most negative feedback ----
@@ -1101,10 +1133,10 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
       table(t1, [{ h: 'Sent on', k: 'month', f: (r) => fmtD(r.month) }, { h: 'Status', k: 'status', num: false }, { h: 'Emails', k: 'n', cls: 'num' }], O.rm, { sortK: 'month' });
       table(t2, [{ h: 'Month', k: 'month', num: false }, { h: 'Accounts deleted', k: 'n', cls: 'num' }], O.del, { sortK: 'month' });
       $('.o-misc').replaceChildren(el('p', { class: 'note' }, 'Report and summary emails sent by the platform:'), el('div', { class: 'tablebox', style: 'max-height:14rem' }, t1), el('p', { class: 'note', style: 'margin-top:var(--cds-gap-md)' }, 'User accounts deleted by admins:'), el('div', { class: 'tablebox' }, t2));
-      if (!wired) { wired = true; ['.o-sst', '.o-top', '.o-vf', '.o-fa', '.o-fo', '.o-ns', '.o-nsig'].forEach((s) => $(s).addEventListener('change', render)); $('.o-fq').addEventListener('input', render); $('.o-nq').addEventListener('input', render);
+      if (!wired) { wired = true; ['.o-sst', '.o-top', '.o-vf', '.o-fa', '.o-fo', '.o-fs', '.o-ns', '.o-nsig'].forEach((s) => $(s).addEventListener('change', render)); $('.o-fq').addEventListener('input', render); $('.o-nq').addEventListener('input', render);
         addDl('.o-ntbl', () => ({ title: 'Users with the most negative feedback', rows: $('.o-ntbl')._rows(), ctx: `Show: ${$('.o-ns').options[$('.o-ns').selectedIndex].text} · signal: ${$('.o-nsig').value || 'any'}${$('.o-nq').value ? ' · search: ' + $('.o-nq').value : ''} · feedback to ${repD}` }));
         addDl('.o-ndtbl', () => ({ title: 'Negative feedback of ' + (O.nu.find((r) => r.employee_id === nSel) || {}).name, rows: $('.o-ndtbl')._rows(), ctx: `Feedback to ${repD}` }), 'Download this person’s feedback:');
-        addDl('.o-ftbl', () => ({ title: 'Course feedback needing action', rows: $('.o-ftbl')._rows(), ctx: `Action: ${$('.o-fa').value || 'all'} · owner: ${$('.o-fo').value || 'all'}${$('.o-fq').value ? ' · search: ' + $('.o-fq').value : ''} · feedback to ${repD}` }));
+        addDl('.o-ftbl', () => ({ title: 'Course feedback needing action', rows: $('.o-ftbl')._rows(), ctx: `Status: ${$('.o-fs').value || 'all'} · action: ${$('.o-fa').value || 'all'} · owner: ${$('.o-fo').value || 'all'}${$('.o-fq').value ? ' · search: ' + $('.o-fq').value : ''} · feedback to ${repD}` }));
         const opt = (sel) => $(sel).options[$(sel).selectedIndex].text;
         addDl('.o-stbl', () => ({ title: 'Self-signup requests', rows: $('.o-stbl')._rows(), ctx: `Show: ${opt('.o-sst')} · ${SNAP()}` }));
         addDl('.o-ptbl', () => ({ title: 'Support requests', rows: $('.o-ptbl')._rows(), ctx: `Topic: ${opt('.o-top')} · ${SNAP()}` }));
@@ -1129,7 +1161,7 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
   }
   addReset('.p-by', 'doc', 'Back to DoC');
   addReset('.o-ns', 'noreps', 'Back to default (hide same-answer patterns)'); addReset('.o-nsig', '', 'Any signal'); addReset('.o-nq', '', 'Clear search');
-  addReset('.o-fa', '', 'All types'); addReset('.o-fo', '', 'All owners'); addReset('.o-fq', '', 'Clear search');
+  addReset('.o-fs', '', 'All statuses'); addReset('.o-fa', '', 'All types'); addReset('.o-fo', '', 'All owners'); addReset('.o-fq', '', 'Clear search');
   addReset('.o-sst', 'Pending approval', 'Back to pending approval'); addReset('.o-top', '', 'All topics'); addReset('.o-vf', 'issue', 'Back to vessels with an issue');
   const h = (location.hash || '').slice(1);
   show(['plan', 'comp', 'cert', 'act', 'cont', 'ops', 'how'].includes(h) ? h : 'plan');
