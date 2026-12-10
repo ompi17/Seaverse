@@ -1,8 +1,8 @@
 date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-16,All DoCs,All onboard,Uncapped,129.0,0.0,6756,14.1
 2026-09-16,All DoCs,All onboard,Capped,21.3,0.0,6756,14.1
-2026-09-16,All DoCs,Registered,Uncapped,200.3,6.0,6118,22.1
-2026-09-16,All DoCs,Registered,Capped,32.2,6.0,6118,22.1
+2026-09-16,All DoCs,Registered,Uncapped,200.1,6.0,6120,22.1
+2026-09-16,All DoCs,Registered,Capped,32.2,6.0,6120,22.1
 2026-09-16,All DoCs,Engaged,Uncapped,249.7,16.9,6756,27.4
 2026-09-16,All DoCs,Engaged,Capped,41.2,16.9,6756,27.4
 2026-09-16,All DoCs,Active,Uncapped,538.2,126.8,3057,60.5
@@ -155,8 +155,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-16,Synergy Mideast Ship Management DMCC,Active,Capped,75.1,100.0,33,60.6
 2026-09-16,Synergy Navis marine Private Limited,All onboard,Uncapped,109.2,5.1,364,20.4
 2026-09-16,Synergy Navis marine Private Limited,All onboard,Capped,30.2,5.1,364,20.4
-2026-09-16,Synergy Navis marine Private Limited,Registered,Uncapped,131.7,13.8,338,25.3
-2026-09-16,Synergy Navis marine Private Limited,Registered,Capped,36.3,13.8,338,25.3
+2026-09-16,Synergy Navis marine Private Limited,Registered,Uncapped,130.2,12.2,340,25.0
+2026-09-16,Synergy Navis marine Private Limited,Registered,Capped,35.9,12.2,340,25.0
 2026-09-16,Synergy Navis marine Private Limited,Engaged,Uncapped,150.4,20.1,364,28.0
 2026-09-16,Synergy Navis marine Private Limited,Engaged,Capped,41.5,20.1,364,28.0
 2026-09-16,Synergy Navis marine Private Limited,Active,Uncapped,307.9,122.6,172,59.3
@@ -215,8 +215,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-16,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,75.2,84.5,25,44.0
 2026-09-23,All DoCs,All onboard,Uncapped,117.6,0.0,6847,14.5
 2026-09-23,All DoCs,All onboard,Capped,21.7,0.0,6847,14.5
-2026-09-23,All DoCs,Registered,Uncapped,182.5,6.9,6209,22.6
-2026-09-23,All DoCs,Registered,Capped,32.9,6.9,6209,22.6
+2026-09-23,All DoCs,Registered,Uncapped,182.4,6.8,6211,22.6
+2026-09-23,All DoCs,Registered,Capped,32.9,6.8,6211,22.6
 2026-09-23,All DoCs,Engaged,Uncapped,224.6,17.1,6847,27.7
 2026-09-23,All DoCs,Engaged,Capped,41.4,17.1,6847,27.7
 2026-09-23,All DoCs,Active,Uncapped,482.2,135.3,3101,61.1
@@ -369,8 +369,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-23,Synergy Mideast Ship Management DMCC,Active,Capped,70.4,80.5,33,54.5
 2026-09-23,Synergy Navis marine Private Limited,All onboard,Uncapped,169.3,5.1,367,21.4
 2026-09-23,Synergy Navis marine Private Limited,All onboard,Capped,30.7,5.1,367,21.4
-2026-09-23,Synergy Navis marine Private Limited,Registered,Uncapped,206.4,15.2,341,26.6
-2026-09-23,Synergy Navis marine Private Limited,Registered,Capped,36.9,15.2,341,26.6
+2026-09-23,Synergy Navis marine Private Limited,Registered,Uncapped,203.9,14.3,343,26.2
+2026-09-23,Synergy Navis marine Private Limited,Registered,Capped,36.5,14.3,343,26.2
 2026-09-23,Synergy Navis marine Private Limited,Engaged,Uncapped,231.2,20.0,367,29.2
 2026-09-23,Synergy Navis marine Private Limited,Engaged,Capped,41.9,20.0,367,29.2
 2026-09-23,Synergy Navis marine Private Limited,Active,Uncapped,477.1,131.1,174,61.5
@@ -429,8 +429,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-23,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,78.8,84.5,25,40.0
 2026-09-30,All DoCs,All onboard,Uncapped,118.9,0.8,6996,15.2
 2026-09-30,All DoCs,All onboard,Capped,22.8,0.8,6996,15.2
-2026-09-30,All DoCs,Registered,Uncapped,184.7,9.4,6358,23.7
-2026-09-30,All DoCs,Registered,Capped,34.7,9.4,6358,23.7
+2026-09-30,All DoCs,Registered,Uncapped,184.6,9.3,6360,23.7
+2026-09-30,All DoCs,Registered,Capped,34.7,9.3,6360,23.7
 2026-09-30,All DoCs,Engaged,Uncapped,222.3,19.2,6996,28.4
 2026-09-30,All DoCs,Engaged,Capped,42.6,19.2,6996,28.4
 2026-09-30,All DoCs,Active,Uncapped,454.3,124.2,3335,59.6
@@ -583,8 +583,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-30,Synergy Mideast Ship Management DMCC,Active,Capped,73.4,84.5,31,51.6
 2026-09-30,Synergy Navis marine Private Limited,All onboard,Uncapped,128.9,5.2,369,20.4
 2026-09-30,Synergy Navis marine Private Limited,All onboard,Capped,30.5,5.2,369,20.4
-2026-09-30,Synergy Navis marine Private Limited,Registered,Uncapped,156.4,15.2,343,25.3
-2026-09-30,Synergy Navis marine Private Limited,Registered,Capped,37.0,15.2,343,25.3
+2026-09-30,Synergy Navis marine Private Limited,Registered,Uncapped,154.5,14.3,345,25.0
+2026-09-30,Synergy Navis marine Private Limited,Registered,Capped,36.6,14.3,345,25.0
 2026-09-30,Synergy Navis marine Private Limited,Engaged,Uncapped,175.1,20.0,369,27.6
 2026-09-30,Synergy Navis marine Private Limited,Engaged,Capped,41.4,20.0,369,27.6
 2026-09-30,Synergy Navis marine Private Limited,Active,Uncapped,363.3,121.8,173,59.0
@@ -643,8 +643,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-30,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,78.1,84.5,27,44.4
 2026-10-07,All DoCs,All onboard,Uncapped,116.1,0.8,7089,15.3
 2026-10-07,All DoCs,All onboard,Capped,23.3,0.8,7089,15.3
-2026-10-07,All DoCs,Registered,Uncapped,180.4,11.0,6451,23.9
-2026-10-07,All DoCs,Registered,Capped,35.6,11.0,6451,23.9
+2026-10-07,All DoCs,Registered,Uncapped,180.3,11.0,6453,23.9
+2026-10-07,All DoCs,Registered,Capped,35.5,11.0,6453,23.9
 2026-10-07,All DoCs,Engaged,Uncapped,214.2,20.0,7089,28.2
 2026-10-07,All DoCs,Engaged,Capped,42.9,20.0,7089,28.2
 2026-10-07,All DoCs,Active,Uncapped,434.1,118.4,3405,58.7
@@ -797,8 +797,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-07,Synergy Mideast Ship Management DMCC,Active,Capped,72.7,84.5,31,45.2
 2026-10-07,Synergy Navis marine Private Limited,All onboard,Uncapped,150.9,6.0,375,20.6
 2026-10-07,Synergy Navis marine Private Limited,All onboard,Capped,31.8,6.0,375,20.6
-2026-10-07,Synergy Navis marine Private Limited,Registered,Uncapped,183.7,16.9,349,25.6
-2026-10-07,Synergy Navis marine Private Limited,Registered,Capped,38.6,16.9,349,25.6
+2026-10-07,Synergy Navis marine Private Limited,Registered,Uncapped,181.5,16.9,351,25.2
+2026-10-07,Synergy Navis marine Private Limited,Registered,Capped,38.2,16.9,351,25.2
 2026-10-07,Synergy Navis marine Private Limited,Engaged,Uncapped,201.6,21.2,375,27.5
 2026-10-07,Synergy Navis marine Private Limited,Engaged,Capped,42.5,21.2,375,27.5
 2026-10-07,Synergy Navis marine Private Limited,Active,Uncapped,408.0,106.2,181,56.9
@@ -857,8 +857,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-07,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,77.6,84.5,26,46.2
 2026-10-14,All DoCs,All onboard,Uncapped,101.8,0.8,7141,14.7
 2026-10-14,All DoCs,All onboard,Capped,23.3,0.8,7141,14.7
-2026-10-14,All DoCs,Registered,Uncapped,158.2,12.0,6503,23.0
-2026-10-14,All DoCs,Registered,Capped,35.7,12.0,6503,23.0
+2026-10-14,All DoCs,Registered,Uncapped,158.1,11.9,6505,22.9
+2026-10-14,All DoCs,Registered,Capped,35.7,11.9,6505,22.9
 2026-10-14,All DoCs,Engaged,Uncapped,186.5,20.6,7141,26.9
 2026-10-14,All DoCs,Engaged,Capped,42.7,20.6,7141,26.9
 2026-10-14,All DoCs,Active,Uncapped,375.6,106.2,3438,55.9
@@ -1011,8 +1011,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-14,Synergy Mideast Ship Management DMCC,Active,Capped,72.0,84.5,31,38.7
 2026-10-14,Synergy Navis marine Private Limited,All onboard,Uncapped,115.0,5.8,376,19.8
 2026-10-14,Synergy Navis marine Private Limited,All onboard,Capped,31.3,5.8,376,19.8
-2026-10-14,Synergy Navis marine Private Limited,Registered,Uncapped,139.0,16.9,350,24.6
-2026-10-14,Synergy Navis marine Private Limited,Registered,Capped,38.0,16.9,350,24.6
+2026-10-14,Synergy Navis marine Private Limited,Registered,Uncapped,137.4,16.6,352,24.3
+2026-10-14,Synergy Navis marine Private Limited,Registered,Capped,37.6,16.6,352,24.3
 2026-10-14,Synergy Navis marine Private Limited,Engaged,Uncapped,153.2,20.3,376,26.3
 2026-10-14,Synergy Navis marine Private Limited,Engaged,Capped,41.8,20.3,376,26.3
 2026-10-14,Synergy Navis marine Private Limited,Active,Uncapped,311.6,101.5,179,55.3
@@ -1071,8 +1071,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-14,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,78.5,84.5,24,41.7
 2026-10-21,All DoCs,All onboard,Uncapped,98.3,0.9,7243,14.4
 2026-10-21,All DoCs,All onboard,Capped,23.1,0.9,7243,14.4
-2026-10-21,All DoCs,Registered,Uncapped,152.7,12.0,6605,22.5
-2026-10-21,All DoCs,Registered,Capped,35.5,12.0,6605,22.5
+2026-10-21,All DoCs,Registered,Uncapped,152.6,12.0,6607,22.5
+2026-10-21,All DoCs,Registered,Capped,35.5,12.0,6607,22.5
 2026-10-21,All DoCs,Engaged,Uncapped,177.4,19.0,7243,26.0
 2026-10-21,All DoCs,Engaged,Capped,41.8,19.0,7243,26.0
 2026-10-21,All DoCs,Active,Uncapped,367.6,114.9,3376,55.8
@@ -1225,8 +1225,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-21,Synergy Mideast Ship Management DMCC,Active,Capped,72.2,85.3,27,40.7
 2026-10-21,Synergy Navis marine Private Limited,All onboard,Uncapped,106.7,6.1,379,19.8
 2026-10-21,Synergy Navis marine Private Limited,All onboard,Capped,31.2,6.1,379,19.8
-2026-10-21,Synergy Navis marine Private Limited,Registered,Uncapped,128.8,16.9,353,24.6
-2026-10-21,Synergy Navis marine Private Limited,Registered,Capped,37.8,16.9,353,24.6
+2026-10-21,Synergy Navis marine Private Limited,Registered,Uncapped,127.3,16.9,355,24.3
+2026-10-21,Synergy Navis marine Private Limited,Registered,Capped,37.4,16.9,355,24.3
 2026-10-21,Synergy Navis marine Private Limited,Engaged,Uncapped,141.1,20.0,379,26.1
 2026-10-21,Synergy Navis marine Private Limited,Engaged,Capped,41.3,20.0,379,26.1
 2026-10-21,Synergy Navis marine Private Limited,Active,Uncapped,283.8,101.5,182,54.4
@@ -1285,8 +1285,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-21,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,74.0,84.5,23,34.8
 2026-10-28,All DoCs,All onboard,Uncapped,100.5,0.9,7361,14.7
 2026-10-28,All DoCs,All onboard,Capped,23.6,0.9,7361,14.7
-2026-10-28,All DoCs,Registered,Uncapped,156.1,13.8,6723,23.0
-2026-10-28,All DoCs,Registered,Capped,36.2,13.8,6723,23.0
+2026-10-28,All DoCs,Registered,Uncapped,156.0,13.8,6725,23.0
+2026-10-28,All DoCs,Registered,Capped,36.2,13.8,6725,23.0
 2026-10-28,All DoCs,Engaged,Uncapped,178.5,19.2,7361,26.1
 2026-10-28,All DoCs,Engaged,Capped,41.9,19.2,7361,26.1
 2026-10-28,All DoCs,Active,Uncapped,366.5,117.1,3462,55.6
@@ -1439,8 +1439,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-28,Synergy Mideast Ship Management DMCC,Active,Capped,71.2,84.5,25,40.0
 2026-10-28,Synergy Navis marine Private Limited,All onboard,Uncapped,97.9,6.0,379,19.0
 2026-10-28,Synergy Navis marine Private Limited,All onboard,Capped,30.8,6.0,379,19.0
-2026-10-28,Synergy Navis marine Private Limited,Registered,Uncapped,117.8,16.9,353,23.6
-2026-10-28,Synergy Navis marine Private Limited,Registered,Capped,37.3,16.9,353,23.6
+2026-10-28,Synergy Navis marine Private Limited,Registered,Uncapped,116.4,16.6,355,23.3
+2026-10-28,Synergy Navis marine Private Limited,Registered,Capped,36.9,16.6,355,23.3
 2026-10-28,Synergy Navis marine Private Limited,Engaged,Uncapped,129.4,19.0,379,25.1
 2026-10-28,Synergy Navis marine Private Limited,Engaged,Capped,40.7,19.0,379,25.1
 2026-10-28,Synergy Navis marine Private Limited,Active,Uncapped,264.1,101.5,178,53.4
@@ -1499,8 +1499,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-28,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,73.1,84.5,22,36.4
 2026-11-04,All DoCs,All onboard,Uncapped,104.7,1.0,7461,15.0
 2026-11-04,All DoCs,All onboard,Capped,24.1,1.0,7461,15.0
-2026-11-04,All DoCs,Registered,Uncapped,162.7,15.5,6823,23.5
-2026-11-04,All DoCs,Registered,Capped,37.1,15.5,6823,23.5
+2026-11-04,All DoCs,Registered,Uncapped,162.7,15.5,6825,23.4
+2026-11-04,All DoCs,Registered,Capped,37.1,15.5,6825,23.4
 2026-11-04,All DoCs,Engaged,Uncapped,183.5,19.8,7461,26.3
 2026-11-04,All DoCs,Engaged,Capped,42.3,19.8,7461,26.3
 2026-11-04,All DoCs,Active,Uncapped,375.2,117.1,3526,55.7
@@ -1653,8 +1653,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-04,Synergy Mideast Ship Management DMCC,Active,Capped,75.8,85.7,22,45.5
 2026-11-04,Synergy Navis marine Private Limited,All onboard,Uncapped,92.3,5.3,380,17.6
 2026-11-04,Synergy Navis marine Private Limited,All onboard,Capped,29.9,5.3,380,17.6
-2026-11-04,Synergy Navis marine Private Limited,Registered,Uncapped,111.9,15.5,354,21.8
-2026-11-04,Synergy Navis marine Private Limited,Registered,Capped,36.4,15.5,354,21.8
+2026-11-04,Synergy Navis marine Private Limited,Registered,Uncapped,110.6,15.3,356,21.6
+2026-11-04,Synergy Navis marine Private Limited,Registered,Capped,36.0,15.3,356,21.6
 2026-11-04,Synergy Navis marine Private Limited,Engaged,Uncapped,121.7,16.9,380,23.2
 2026-11-04,Synergy Navis marine Private Limited,Engaged,Capped,39.4,16.9,380,23.2
 2026-11-04,Synergy Navis marine Private Limited,Active,Uncapped,257.1,100.7,172,51.2
@@ -1713,8 +1713,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-04,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,75.2,84.5,24,45.8
 2026-11-11,All DoCs,All onboard,Uncapped,113.1,1.1,7561,14.8
 2026-11-11,All DoCs,All onboard,Capped,24.3,1.1,7561,14.8
-2026-11-11,All DoCs,Registered,Uncapped,176.2,16.9,6923,23.1
-2026-11-11,All DoCs,Registered,Capped,37.4,16.9,6923,23.1
+2026-11-11,All DoCs,Registered,Uncapped,176.1,16.9,6925,23.1
+2026-11-11,All DoCs,Registered,Capped,37.4,16.9,6925,23.1
 2026-11-11,All DoCs,Engaged,Uncapped,195.7,20.2,7561,25.6
 2026-11-11,All DoCs,Engaged,Capped,42.1,20.2,7561,25.6
 2026-11-11,All DoCs,Active,Uncapped,400.0,101.5,3580,54.1
@@ -1867,8 +1867,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-11,Synergy Mideast Ship Management DMCC,Active,Capped,70.2,86.1,19,47.4
 2026-11-11,Synergy Navis marine Private Limited,All onboard,Uncapped,84.1,5.2,380,16.4
 2026-11-11,Synergy Navis marine Private Limited,All onboard,Capped,29.0,5.2,380,16.4
-2026-11-11,Synergy Navis marine Private Limited,Registered,Uncapped,103.9,15.4,354,20.3
-2026-11-11,Synergy Navis marine Private Limited,Registered,Capped,35.4,15.4,354,20.3
+2026-11-11,Synergy Navis marine Private Limited,Registered,Uncapped,102.7,15.0,356,20.1
+2026-11-11,Synergy Navis marine Private Limited,Registered,Capped,35.0,15.0,356,20.1
 2026-11-11,Synergy Navis marine Private Limited,Engaged,Uncapped,110.9,16.9,380,21.6
 2026-11-11,Synergy Navis marine Private Limited,Engaged,Capped,38.2,16.9,380,21.6
 2026-11-11,Synergy Navis marine Private Limited,Active,Uncapped,238.2,84.6,168,48.8
@@ -1927,8 +1927,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-11,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,69.6,76.1,26,42.3
 2026-11-18,All DoCs,All onboard,Uncapped,108.1,1.6,7680,14.7
 2026-11-18,All DoCs,All onboard,Capped,24.6,1.6,7680,14.7
-2026-11-18,All DoCs,Registered,Uncapped,168.2,16.9,7042,23.0
-2026-11-18,All DoCs,Registered,Capped,37.8,16.9,7042,23.0
+2026-11-18,All DoCs,Registered,Uncapped,168.1,16.9,7044,23.0
+2026-11-18,All DoCs,Registered,Capped,37.8,16.9,7044,23.0
 2026-11-18,All DoCs,Engaged,Uncapped,184.0,20.0,7680,25.1
 2026-11-18,All DoCs,Engaged,Capped,41.8,20.0,7680,25.1
 2026-11-18,All DoCs,Active,Uncapped,378.4,106.2,3599,53.5
@@ -2081,8 +2081,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-18,Synergy Mideast Ship Management DMCC,Active,Capped,67.9,79.2,17,41.2
 2026-11-18,Synergy Navis marine Private Limited,All onboard,Uncapped,93.1,6.3,383,16.2
 2026-11-18,Synergy Navis marine Private Limited,All onboard,Capped,29.4,6.3,383,16.2
-2026-11-18,Synergy Navis marine Private Limited,Registered,Uncapped,115.0,16.3,357,20.1
-2026-11-18,Synergy Navis marine Private Limited,Registered,Capped,35.8,16.3,357,20.1
+2026-11-18,Synergy Navis marine Private Limited,Registered,Uncapped,113.7,16.2,359,19.9
+2026-11-18,Synergy Navis marine Private Limited,Registered,Capped,35.4,16.2,359,19.9
 2026-11-18,Synergy Navis marine Private Limited,Engaged,Uncapped,121.8,17.2,383,21.1
 2026-11-18,Synergy Navis marine Private Limited,Engaged,Capped,38.4,17.2,383,21.1
 2026-11-18,Synergy Navis marine Private Limited,Active,Uncapped,261.0,84.5,170,47.6
@@ -2141,8 +2141,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-18,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,69.7,76.1,26,42.3
 2026-11-25,All DoCs,All onboard,Uncapped,93.9,1.7,7746,14.9
 2026-11-25,All DoCs,All onboard,Capped,24.7,1.7,7746,14.9
-2026-11-25,All DoCs,Registered,Uncapped,146.2,16.9,7108,23.2
-2026-11-25,All DoCs,Registered,Capped,38.1,16.9,7108,23.2
+2026-11-25,All DoCs,Registered,Uncapped,146.1,16.9,7110,23.2
+2026-11-25,All DoCs,Registered,Capped,38.1,16.9,7110,23.2
 2026-11-25,All DoCs,Engaged,Uncapped,158.6,19.9,7746,25.1
 2026-11-25,All DoCs,Engaged,Capped,41.8,19.9,7746,25.1
 2026-11-25,All DoCs,Active,Uncapped,324.9,105.0,3620,53.8
@@ -2295,8 +2295,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-25,Synergy Mideast Ship Management DMCC,Active,Capped,67.1,79.2,15,33.3
 2026-11-25,Synergy Navis marine Private Limited,All onboard,Uncapped,87.3,6.2,385,17.0
 2026-11-25,Synergy Navis marine Private Limited,All onboard,Capped,29.5,6.2,385,17.0
-2026-11-25,Synergy Navis marine Private Limited,Registered,Uncapped,108.1,16.9,359,21.1
-2026-11-25,Synergy Navis marine Private Limited,Registered,Capped,36.3,16.9,359,21.1
+2026-11-25,Synergy Navis marine Private Limited,Registered,Uncapped,106.8,16.6,361,20.8
+2026-11-25,Synergy Navis marine Private Limited,Registered,Capped,35.9,16.6,361,20.8
 2026-11-25,Synergy Navis marine Private Limited,Engaged,Uncapped,113.6,18.8,385,22.1
 2026-11-25,Synergy Navis marine Private Limited,Engaged,Capped,38.4,18.8,385,22.1
 2026-11-25,Synergy Navis marine Private Limited,Active,Uncapped,243.9,95.3,170,50.0
@@ -2355,8 +2355,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-25,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,67.9,76.1,26,38.5
 2026-12-02,All DoCs,All onboard,Uncapped,104.9,2.1,7953,15.6
 2026-12-02,All DoCs,All onboard,Capped,26.1,2.1,7953,15.6
-2026-12-02,All DoCs,Registered,Uncapped,163.4,17.7,7315,24.4
-2026-12-02,All DoCs,Registered,Capped,40.4,17.7,7315,24.4
+2026-12-02,All DoCs,Registered,Uncapped,163.3,17.7,7317,24.4
+2026-12-02,All DoCs,Registered,Capped,40.4,17.7,7317,24.4
 2026-12-02,All DoCs,Engaged,Uncapped,172.6,22.7,7953,25.7
 2026-12-02,All DoCs,Engaged,Capped,43.0,22.7,7953,25.7
 2026-12-02,All DoCs,Active,Uncapped,337.8,101.5,3909,52.3
@@ -2509,8 +2509,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-02,Synergy Mideast Ship Management DMCC,Active,Capped,64.0,79.2,15,33.3
 2026-12-02,Synergy Navis marine Private Limited,All onboard,Uncapped,96.9,7.0,390,17.2
 2026-12-02,Synergy Navis marine Private Limited,All onboard,Capped,29.7,7.0,390,17.2
-2026-12-02,Synergy Navis marine Private Limited,Registered,Uncapped,120.1,16.9,364,21.3
-2026-12-02,Synergy Navis marine Private Limited,Registered,Capped,36.5,16.9,364,21.3
+2026-12-02,Synergy Navis marine Private Limited,Registered,Uncapped,118.6,16.9,366,21.1
+2026-12-02,Synergy Navis marine Private Limited,Registered,Capped,36.1,16.9,366,21.1
 2026-12-02,Synergy Navis marine Private Limited,Engaged,Uncapped,124.5,18.8,390,22.1
 2026-12-02,Synergy Navis marine Private Limited,Engaged,Capped,38.2,18.8,390,22.1
 2026-12-02,Synergy Navis marine Private Limited,Active,Uncapped,267.4,96.6,173,49.7
@@ -2573,8 +2573,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-02,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,68.8,84.5,21,42.9
 2026-12-09,All DoCs,All onboard,Uncapped,107.6,2.6,8089,16.4
 2026-12-09,All DoCs,All onboard,Capped,27.3,2.6,8089,16.4
-2026-12-09,All DoCs,Registered,Uncapped,167.5,21.1,7451,25.6
-2026-12-09,All DoCs,Registered,Capped,42.2,21.1,7451,25.6
+2026-12-09,All DoCs,Registered,Uncapped,167.4,21.1,7453,25.6
+2026-12-09,All DoCs,Registered,Capped,42.1,21.1,7453,25.6
 2026-12-09,All DoCs,Engaged,Uncapped,173.9,26.5,8089,26.5
 2026-12-09,All DoCs,Engaged,Capped,44.1,26.5,8089,26.5
 2026-12-09,All DoCs,Active,Uncapped,325.2,101.5,4167,51.4
@@ -2727,8 +2727,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-09,Synergy Mideast Ship Management DMCC,Active,Capped,57.8,50.7,13,23.1
 2026-12-09,Synergy Navis marine Private Limited,All onboard,Uncapped,86.6,5.5,394,17.8
 2026-12-09,Synergy Navis marine Private Limited,All onboard,Capped,29.7,5.5,394,17.8
-2026-12-09,Synergy Navis marine Private Limited,Registered,Uncapped,107.2,16.2,368,22.1
-2026-12-09,Synergy Navis marine Private Limited,Registered,Capped,36.4,16.2,368,22.1
+2026-12-09,Synergy Navis marine Private Limited,Registered,Uncapped,105.9,16.2,370,21.8
+2026-12-09,Synergy Navis marine Private Limited,Registered,Capped,36.0,16.2,370,21.8
 2026-12-09,Synergy Navis marine Private Limited,Engaged,Uncapped,110.1,16.9,394,22.6
 2026-12-09,Synergy Navis marine Private Limited,Engaged,Capped,37.7,16.9,394,22.6
 2026-12-09,Synergy Navis marine Private Limited,Active,Uncapped,248.5,101.5,165,53.9

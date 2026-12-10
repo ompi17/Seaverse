@@ -1,12 +1,12 @@
 rank,doc,population,cap,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
-Able Bodied Seaman,All DoCs,All onboard,Uncapped,1903,55.8,1903,1046,118.1,0.8,247,13.0,0.21,0.91,5119,1416
-Able Bodied Seaman,All DoCs,All onboard,Capped,1903,55.8,1903,1046,21.1,0.8,247,13.0,0.21,0.91,5119,1416
-Able Bodied Seaman,All DoCs,Registered,Uncapped,1903,55.8,1062,931,211.2,16.9,247,23.3,0.37,1.63,5119,576
-Able Bodied Seaman,All DoCs,Registered,Capped,1903,55.8,1062,931,37.4,16.9,247,23.3,0.37,1.63,5119,576
-Able Bodied Seaman,All DoCs,Engaged,Uncapped,1903,55.8,1046,1046,214.9,16.9,247,23.6,0.38,1.66,5119,559
-Able Bodied Seaman,All DoCs,Engaged,Capped,1903,55.8,1046,1046,38.4,16.9,247,23.6,0.38,1.66,5119,559
-Able Bodied Seaman,All DoCs,Active,Uncapped,1903,55.8,487,487,451.6,101.5,247,50.7,0.82,3.55,5119,0
-Able Bodied Seaman,All DoCs,Active,Capped,1903,55.8,487,487,72.4,100.0,247,50.7,0.82,3.55,5119,0
+Able Bodied Seaman,All DoCs,All onboard,Uncapped,1903,55.9,1903,1046,118.1,0.8,247,13.0,0.21,0.91,5119,1416
+Able Bodied Seaman,All DoCs,All onboard,Capped,1903,55.9,1903,1046,21.1,0.8,247,13.0,0.21,0.91,5119,1416
+Able Bodied Seaman,All DoCs,Registered,Uncapped,1903,55.9,1063,931,211.0,16.9,247,23.2,0.37,1.63,5119,577
+Able Bodied Seaman,All DoCs,Registered,Capped,1903,55.9,1063,931,37.3,16.9,247,23.2,0.37,1.63,5119,577
+Able Bodied Seaman,All DoCs,Engaged,Uncapped,1903,55.9,1046,1046,214.9,16.9,247,23.6,0.38,1.66,5119,559
+Able Bodied Seaman,All DoCs,Engaged,Capped,1903,55.9,1046,1046,38.4,16.9,247,23.6,0.38,1.66,5119,559
+Able Bodied Seaman,All DoCs,Active,Uncapped,1903,55.9,487,487,451.6,101.5,247,50.7,0.82,3.55,5119,0
+Able Bodied Seaman,All DoCs,Active,Capped,1903,55.9,487,487,72.4,100.0,247,50.7,0.82,3.55,5119,0
 Bosun,All DoCs,All onboard,Uncapped,411,51.3,411,232,50.6,0.9,47,11.4,0.13,0.59,713,328
 Bosun,All DoCs,All onboard,Capped,411,51.3,411,232,19.6,0.9,47,11.4,0.13,0.59,713,328
 Bosun,All DoCs,Registered,Uncapped,411,51.3,211,190,97.5,15.7,47,22.3,0.26,1.14,713,128
@@ -15,14 +15,14 @@ Bosun,All DoCs,Engaged,Uncapped,411,51.3,232,232,89.6,13.4,47,20.3,0.24,1.04,713
 Bosun,All DoCs,Engaged,Capped,411,51.3,232,232,34.7,13.4,47,20.3,0.24,1.04,713,149
 Bosun,All DoCs,Active,Uncapped,411,51.3,83,83,232.6,118.4,47,56.6,0.67,2.91,713,0
 Bosun,All DoCs,Active,Capped,411,51.3,83,83,79.3,100.0,47,56.6,0.67,2.91,713,0
-Chief Cook,All DoCs,All onboard,Uncapped,608,53.3,608,334,51.5,1.2,64,10.5,0.15,0.64,1145,472
-Chief Cook,All DoCs,All onboard,Capped,608,53.3,608,334,19.8,1.2,64,10.5,0.15,0.64,1145,472
-Chief Cook,All DoCs,Registered,Uncapped,608,53.3,324,280,95.3,16.9,64,19.8,0.27,1.2,1145,189
-Chief Cook,All DoCs,Registered,Capped,608,53.3,324,280,35.9,16.9,64,19.8,0.27,1.2,1145,189
-Chief Cook,All DoCs,Engaged,Uncapped,608,53.3,334,334,93.7,17.0,64,19.2,0.27,1.16,1145,198
-Chief Cook,All DoCs,Engaged,Capped,608,53.3,334,334,36.1,17.0,64,19.2,0.27,1.16,1145,198
-Chief Cook,All DoCs,Active,Uncapped,608,53.3,136,136,211.3,94.8,64,47.1,0.65,2.85,1145,0
-Chief Cook,All DoCs,Active,Capped,608,53.3,136,136,69.8,94.8,64,47.1,0.65,2.85,1145,0
+Chief Cook,All DoCs,All onboard,Uncapped,608,53.5,608,334,51.5,1.2,64,10.5,0.15,0.64,1145,472
+Chief Cook,All DoCs,All onboard,Capped,608,53.5,608,334,19.8,1.2,64,10.5,0.15,0.64,1145,472
+Chief Cook,All DoCs,Registered,Uncapped,608,53.5,325,281,95.1,16.9,64,19.7,0.27,1.19,1145,190
+Chief Cook,All DoCs,Registered,Capped,608,53.5,325,281,35.9,16.9,64,19.7,0.27,1.19,1145,190
+Chief Cook,All DoCs,Engaged,Uncapped,608,53.5,334,334,93.7,17.0,64,19.2,0.27,1.16,1145,198
+Chief Cook,All DoCs,Engaged,Capped,608,53.5,334,334,36.1,17.0,64,19.2,0.27,1.16,1145,198
+Chief Cook,All DoCs,Active,Uncapped,608,53.5,136,136,211.3,94.8,64,47.1,0.65,2.85,1145,0
+Chief Cook,All DoCs,Active,Capped,608,53.5,136,136,69.8,94.8,64,47.1,0.65,2.85,1145,0
 Chief Engineer,All DoCs,All onboard,Uncapped,609,64.5,609,384,125.5,3.6,123,20.2,0.45,1.96,3522,400
 Chief Engineer,All DoCs,All onboard,Capped,609,64.5,609,384,30.6,3.6,123,20.2,0.45,1.96,3522,400
 Chief Engineer,All DoCs,Registered,Uncapped,609,64.5,393,359,194.0,33.8,123,31.3,0.7,3.03,3522,184
@@ -171,14 +171,14 @@ Motorman,All DoCs,Engaged,Uncapped,7,28.6,2,2,75.3,75.3,1,50.0,0.31,1.35,8,1
 Motorman,All DoCs,Engaged,Capped,7,28.6,2,2,57.6,57.6,1,50.0,0.31,1.35,8,1
 Motorman,All DoCs,Active,Uncapped,7,28.6,1,1,135.3,135.3,1,100.0,0.62,2.71,8,0
 Motorman,All DoCs,Active,Capped,7,28.6,1,1,100.0,100.0,1,100.0,0.62,2.71,8,0
-Oiler,All DoCs,All onboard,Uncapped,1512,55.1,1512,839,92.6,1.1,185,12.2,0.24,1.06,4749,1127
-Oiler,All DoCs,All onboard,Capped,1512,55.1,1512,839,21.6,1.1,185,12.2,0.24,1.06,4749,1127
-Oiler,All DoCs,Registered,Uncapped,1512,55.1,833,731,167.3,16.9,185,22.2,0.44,1.93,4749,449
-Oiler,All DoCs,Registered,Capped,1512,55.1,833,731,38.5,16.9,185,22.2,0.44,1.93,4749,449
-Oiler,All DoCs,Engaged,Uncapped,1512,55.1,839,839,166.8,16.9,185,22.1,0.44,1.91,4749,454
-Oiler,All DoCs,Engaged,Capped,1512,55.1,839,839,39.0,16.9,185,22.1,0.44,1.91,4749,454
-Oiler,All DoCs,Active,Uncapped,1512,55.1,385,385,349.0,84.5,185,48.1,0.96,4.17,4749,0
-Oiler,All DoCs,Active,Capped,1512,55.1,385,385,70.3,84.5,185,48.1,0.96,4.17,4749,0
+Oiler,All DoCs,All onboard,Uncapped,1512,55.2,1512,839,92.6,1.1,185,12.2,0.24,1.06,4749,1127
+Oiler,All DoCs,All onboard,Capped,1512,55.2,1512,839,21.6,1.1,185,12.2,0.24,1.06,4749,1127
+Oiler,All DoCs,Registered,Uncapped,1512,55.2,835,731,166.9,16.9,185,22.2,0.44,1.92,4749,451
+Oiler,All DoCs,Registered,Capped,1512,55.2,835,731,38.4,16.9,185,22.2,0.44,1.92,4749,451
+Oiler,All DoCs,Engaged,Uncapped,1512,55.2,839,839,166.8,16.9,185,22.1,0.44,1.91,4749,454
+Oiler,All DoCs,Engaged,Capped,1512,55.2,839,839,39.0,16.9,185,22.1,0.44,1.91,4749,454
+Oiler,All DoCs,Active,Uncapped,1512,55.2,385,385,349.0,84.5,185,48.1,0.96,4.17,4749,0
+Oiler,All DoCs,Active,Capped,1512,55.2,385,385,70.3,84.5,185,48.1,0.96,4.17,4749,0
 Ordinary Seaman,All DoCs,All onboard,Uncapped,915,62.2,915,551,134.1,1.6,126,13.8,0.25,1.07,2893,664
 Ordinary Seaman,All DoCs,All onboard,Capped,915,62.2,915,551,22.3,1.6,126,13.8,0.25,1.07,2893,664
 Ordinary Seaman,All DoCs,Registered,Uncapped,915,62.2,569,497,215.3,14.9,126,22.1,0.4,1.72,2893,319
@@ -187,14 +187,14 @@ Ordinary Seaman,All DoCs,Engaged,Uncapped,915,62.2,551,551,222.7,16.9,126,22.9,0
 Ordinary Seaman,All DoCs,Engaged,Capped,915,62.2,551,551,37.0,16.9,126,22.9,0.41,1.78,2893,300
 Ordinary Seaman,All DoCs,Active,Uncapped,915,62.2,251,251,479.0,101.5,126,50.2,0.9,3.9,2893,0
 Ordinary Seaman,All DoCs,Active,Capped,915,62.2,251,251,71.4,100.0,126,50.2,0.9,3.9,2893,0
-Pumpman,All DoCs,All onboard,Uncapped,193,67.4,193,133,58.8,5.2,30,15.5,0.19,0.82,469,124
-Pumpman,All DoCs,All onboard,Capped,193,67.4,193,133,24.3,5.2,30,15.5,0.19,0.82,469,124
-Pumpman,All DoCs,Registered,Uncapped,193,67.4,130,117,86.9,16.9,30,23.1,0.28,1.22,469,61
-Pumpman,All DoCs,Registered,Capped,193,67.4,130,117,35.6,16.9,30,23.1,0.28,1.22,469,61
-Pumpman,All DoCs,Engaged,Uncapped,193,67.4,133,133,85.4,16.9,30,22.6,0.27,1.19,469,64
-Pumpman,All DoCs,Engaged,Capped,193,67.4,133,133,35.3,16.9,30,22.6,0.27,1.19,469,64
-Pumpman,All DoCs,Active,Uncapped,193,67.4,69,69,158.4,50.7,30,43.5,0.53,2.3,469,0
-Pumpman,All DoCs,Active,Capped,193,67.4,69,69,61.9,50.7,30,43.5,0.53,2.3,469,0
+Pumpman,All DoCs,All onboard,Uncapped,193,67.9,193,133,58.8,5.2,30,15.5,0.19,0.82,469,124
+Pumpman,All DoCs,All onboard,Capped,193,67.9,193,133,24.3,5.2,30,15.5,0.19,0.82,469,124
+Pumpman,All DoCs,Registered,Uncapped,193,67.9,131,118,86.2,16.9,30,22.9,0.28,1.21,469,62
+Pumpman,All DoCs,Registered,Capped,193,67.9,131,118,35.4,16.9,30,22.9,0.28,1.21,469,62
+Pumpman,All DoCs,Engaged,Uncapped,193,67.9,133,133,85.4,16.9,30,22.6,0.27,1.19,469,64
+Pumpman,All DoCs,Engaged,Capped,193,67.9,133,133,35.3,16.9,30,22.6,0.27,1.19,469,64
+Pumpman,All DoCs,Active,Uncapped,193,67.9,69,69,158.4,50.7,30,43.5,0.53,2.3,469,0
+Pumpman,All DoCs,Active,Capped,193,67.9,69,69,61.9,50.7,30,43.5,0.53,2.3,469,0
 Radio Officer / Radio Operator,All DoCs,All onboard,Uncapped,13,46.2,13,6,1436.2,0.0,5,38.5,0.66,2.89,111,7
 Radio Officer / Radio Operator,All DoCs,All onboard,Capped,13,46.2,13,6,42.8,0.0,5,38.5,0.66,2.89,111,7
 Radio Officer / Radio Operator,All DoCs,Registered,Uncapped,13,46.2,6,6,3111.7,1509.2,5,83.3,1.44,6.26,111,0
@@ -219,22 +219,22 @@ Second Officer,All DoCs,Engaged,Uncapped,633,79.6,488,488,133.5,33.8,160,32.8,0.
 Second Officer,All DoCs,Engaged,Capped,633,79.6,488,488,49.9,33.8,160,32.8,0.4,1.75,2519,169
 Second Officer,All DoCs,Active,Uncapped,633,79.6,319,319,198.5,101.5,160,50.2,0.61,2.67,2519,0
 Second Officer,All DoCs,Active,Capped,633,79.6,319,319,70.5,100.0,160,50.2,0.61,2.67,2519,0
-Third Engineer,All DoCs,All onboard,Uncapped,631,71.9,631,419,92.1,3.5,107,17.0,0.3,1.32,2457,438
-Third Engineer,All DoCs,All onboard,Capped,631,71.9,631,419,26.3,3.5,107,17.0,0.3,1.32,2457,438
-Third Engineer,All DoCs,Registered,Uncapped,631,71.9,454,406,127.6,16.9,107,23.6,0.42,1.83,2457,262
-Third Engineer,All DoCs,Registered,Capped,631,71.9,454,406,36.2,16.9,107,23.6,0.42,1.83,2457,262
-Third Engineer,All DoCs,Engaged,Uncapped,631,71.9,419,419,138.7,17.2,107,25.5,0.46,1.98,2457,226
-Third Engineer,All DoCs,Engaged,Capped,631,71.9,419,419,39.6,17.2,107,25.5,0.46,1.98,2457,226
-Third Engineer,All DoCs,Active,Uncapped,631,71.9,193,193,289.2,101.5,107,55.4,0.99,4.31,2457,0
-Third Engineer,All DoCs,Active,Capped,631,71.9,193,193,73.9,100.0,107,55.4,0.99,4.31,2457,0
-Third Officer,All DoCs,All onboard,Uncapped,662,79.8,662,494,171.1,16.9,151,22.8,0.34,1.46,2861,357
-Third Officer,All DoCs,All onboard,Capped,662,79.8,662,494,35.1,16.9,151,22.8,0.34,1.46,2861,357
-Third Officer,All DoCs,Registered,Uncapped,662,79.8,528,480,214.3,23.3,151,28.6,0.42,1.83,2861,223
-Third Officer,All DoCs,Registered,Capped,662,79.8,528,480,43.8,23.3,151,28.6,0.42,1.83,2861,223
-Third Officer,All DoCs,Engaged,Uncapped,662,79.8,494,494,229.2,33.8,151,30.6,0.45,1.96,2861,189
-Third Officer,All DoCs,Engaged,Capped,662,79.8,494,494,47.0,33.8,151,30.6,0.45,1.96,2861,189
-Third Officer,All DoCs,Active,Uncapped,662,79.8,305,305,365.0,98.2,151,49.5,0.73,3.17,2861,0
-Third Officer,All DoCs,Active,Capped,662,79.8,305,305,69.8,98.2,151,49.5,0.73,3.17,2861,0
+Third Engineer,All DoCs,All onboard,Uncapped,629,71.9,629,417,92.2,3.5,106,16.9,0.3,1.32,2451,437
+Third Engineer,All DoCs,All onboard,Capped,629,71.9,629,417,26.2,3.5,106,16.9,0.3,1.32,2451,437
+Third Engineer,All DoCs,Registered,Uncapped,629,71.9,452,404,128.0,16.9,106,23.5,0.42,1.83,2451,261
+Third Engineer,All DoCs,Registered,Capped,629,71.9,452,404,36.1,16.9,106,23.5,0.42,1.83,2451,261
+Third Engineer,All DoCs,Engaged,Uncapped,629,71.9,417,417,139.1,17.2,106,25.4,0.46,1.99,2451,225
+Third Engineer,All DoCs,Engaged,Capped,629,71.9,417,417,39.5,17.2,106,25.4,0.46,1.99,2451,225
+Third Engineer,All DoCs,Active,Uncapped,629,71.9,192,192,290.2,105.1,106,55.2,0.99,4.32,2451,0
+Third Engineer,All DoCs,Active,Capped,629,71.9,192,192,73.8,100.0,106,55.2,0.99,4.32,2451,0
+Third Officer,All DoCs,All onboard,Uncapped,664,79.8,664,496,170.7,16.9,152,22.9,0.34,1.46,2867,358
+Third Officer,All DoCs,All onboard,Capped,664,79.8,664,496,35.1,16.9,152,22.9,0.34,1.46,2867,358
+Third Officer,All DoCs,Registered,Uncapped,664,79.8,530,482,213.7,23.3,152,28.7,0.42,1.83,2867,224
+Third Officer,All DoCs,Registered,Capped,664,79.8,530,482,43.8,23.3,152,28.7,0.42,1.83,2867,224
+Third Officer,All DoCs,Engaged,Uncapped,664,79.8,496,496,228.5,33.8,152,30.6,0.45,1.95,2867,190
+Third Officer,All DoCs,Engaged,Capped,664,79.8,496,496,47.0,33.8,152,30.6,0.45,1.95,2867,190
+Third Officer,All DoCs,Active,Uncapped,664,79.8,306,306,364.1,98.5,152,49.7,0.73,3.17,2867,0
+Third Officer,All DoCs,Active,Capped,664,79.8,306,306,69.9,98.5,152,49.7,0.73,3.17,2867,0
 Trainee Electrical Officer,All DoCs,All onboard,Uncapped,9,88.9,9,6,41.4,8.6,1,11.1,0.1,0.41,11,6
 Trainee Electrical Officer,All DoCs,All onboard,Capped,9,88.9,9,6,38.1,8.6,1,11.1,0.1,0.41,11,6
 Trainee Electrical Officer,All DoCs,Registered,Uncapped,9,88.9,8,6,46.6,29.2,1,12.5,0.11,0.47,11,5
@@ -2817,22 +2817,22 @@ Second Officer,Synergy Maritime Private Limited,Engaged,Uncapped,154,88.3,136,13
 Second Officer,Synergy Maritime Private Limited,Engaged,Capped,154,88.3,136,136,51.9,33.8,48,35.3,0.36,1.56,626,32
 Second Officer,Synergy Maritime Private Limited,Active,Uncapped,154,88.3,104,104,175.8,84.5,48,46.2,0.47,2.04,626,0
 Second Officer,Synergy Maritime Private Limited,Active,Capped,154,88.3,104,104,64.6,84.5,48,46.2,0.47,2.04,626,0
-Third Engineer,Synergy Maritime Private Limited,All onboard,Uncapped,158,81.0,158,118,103.0,4.3,27,17.1,0.29,1.25,583,116
-Third Engineer,Synergy Maritime Private Limited,All onboard,Capped,158,81.0,158,118,26.1,4.3,27,17.1,0.29,1.25,583,116
-Third Engineer,Synergy Maritime Private Limited,Registered,Uncapped,158,81.0,128,114,126.9,9.6,27,21.1,0.35,1.54,583,86
-Third Engineer,Synergy Maritime Private Limited,Registered,Capped,158,81.0,128,114,31.9,9.6,27,21.1,0.35,1.54,583,86
-Third Engineer,Synergy Maritime Private Limited,Engaged,Uncapped,158,81.0,118,118,137.9,12.1,27,22.9,0.38,1.67,583,76
-Third Engineer,Synergy Maritime Private Limited,Engaged,Capped,158,81.0,118,118,34.9,12.1,27,22.9,0.38,1.67,583,76
-Third Engineer,Synergy Maritime Private Limited,Active,Uncapped,158,81.0,42,42,370.4,127.4,27,64.3,1.08,4.69,583,0
-Third Engineer,Synergy Maritime Private Limited,Active,Capped,158,81.0,42,42,81.1,100.0,27,64.3,1.08,4.69,583,0
-Third Officer,Synergy Maritime Private Limited,All onboard,Uncapped,158,88.0,158,129,136.1,16.9,43,27.2,0.27,1.19,558,73
-Third Officer,Synergy Maritime Private Limited,All onboard,Capped,158,88.0,158,129,38.0,16.9,43,27.2,0.27,1.19,558,73
-Third Officer,Synergy Maritime Private Limited,Registered,Uncapped,158,88.0,139,127,154.7,16.9,43,30.9,0.31,1.36,558,54
-Third Officer,Synergy Maritime Private Limited,Registered,Capped,158,88.0,139,127,43.2,16.9,43,30.9,0.31,1.36,558,54
-Third Officer,Synergy Maritime Private Limited,Engaged,Uncapped,158,88.0,129,129,166.7,20.6,43,33.3,0.34,1.46,558,44
-Third Officer,Synergy Maritime Private Limited,Engaged,Capped,158,88.0,129,129,46.6,20.6,43,33.3,0.34,1.46,558,44
-Third Officer,Synergy Maritime Private Limited,Active,Uncapped,158,88.0,85,85,249.0,101.5,43,50.6,0.51,2.22,558,0
-Third Officer,Synergy Maritime Private Limited,Active,Capped,158,88.0,85,85,66.7,100.0,43,50.6,0.51,2.22,558,0
+Third Engineer,Synergy Maritime Private Limited,All onboard,Uncapped,157,80.9,157,117,103.6,4.3,27,17.2,0.29,1.26,583,115
+Third Engineer,Synergy Maritime Private Limited,All onboard,Capped,157,80.9,157,117,26.2,4.3,27,17.2,0.29,1.26,583,115
+Third Engineer,Synergy Maritime Private Limited,Registered,Uncapped,157,80.9,127,113,127.8,9.6,27,21.3,0.36,1.55,583,85
+Third Engineer,Synergy Maritime Private Limited,Registered,Capped,157,80.9,127,113,32.1,9.6,27,21.3,0.36,1.55,583,85
+Third Engineer,Synergy Maritime Private Limited,Engaged,Uncapped,157,80.9,117,117,139.1,12.1,27,23.1,0.39,1.69,583,75
+Third Engineer,Synergy Maritime Private Limited,Engaged,Capped,157,80.9,117,117,35.2,12.1,27,23.1,0.39,1.69,583,75
+Third Engineer,Synergy Maritime Private Limited,Active,Uncapped,157,80.9,42,42,370.4,127.4,27,64.3,1.08,4.69,583,0
+Third Engineer,Synergy Maritime Private Limited,Active,Capped,157,80.9,42,42,81.1,100.0,27,64.3,1.08,4.69,583,0
+Third Officer,Synergy Maritime Private Limited,All onboard,Uncapped,159,88.1,159,130,135.2,16.9,43,27.0,0.27,1.19,558,74
+Third Officer,Synergy Maritime Private Limited,All onboard,Capped,159,88.1,159,130,37.8,16.9,43,27.0,0.27,1.19,558,74
+Third Officer,Synergy Maritime Private Limited,Registered,Uncapped,159,88.1,140,128,153.6,16.9,43,30.7,0.31,1.35,558,55
+Third Officer,Synergy Maritime Private Limited,Registered,Capped,159,88.1,140,128,42.9,16.9,43,30.7,0.31,1.35,558,55
+Third Officer,Synergy Maritime Private Limited,Engaged,Uncapped,159,88.1,130,130,165.4,18.8,43,33.1,0.33,1.45,558,45
+Third Officer,Synergy Maritime Private Limited,Engaged,Capped,159,88.1,130,130,46.2,18.8,43,33.1,0.33,1.45,558,45
+Third Officer,Synergy Maritime Private Limited,Active,Uncapped,159,88.1,85,85,249.0,101.5,43,50.6,0.51,2.22,558,0
+Third Officer,Synergy Maritime Private Limited,Active,Capped,159,88.1,85,85,66.7,100.0,43,50.6,0.51,2.22,558,0
 Trainee Electrical Officer,Synergy Maritime Private Limited,All onboard,Uncapped,3,100.0,3,3,46.5,49.9,0,0.0,0.05,0.23,2,2
 Trainee Electrical Officer,Synergy Maritime Private Limited,All onboard,Capped,3,100.0,3,3,46.5,49.9,0,0.0,0.05,0.23,2,2
 Trainee Electrical Officer,Synergy Maritime Private Limited,Registered,Uncapped,3,100.0,3,3,46.5,49.9,0,0.0,0.05,0.23,2,2
@@ -3031,14 +3031,14 @@ Wiper,Synergy Mideast Ship Management DMCC,Registered,Uncapped,4,25.0,1,1,16.2,1
 Wiper,Synergy Mideast Ship Management DMCC,Registered,Capped,4,25.0,1,1,16.2,16.2,0,0.0,0.0,0.0,0,1
 Wiper,Synergy Mideast Ship Management DMCC,Engaged,Uncapped,4,25.0,1,1,16.2,16.2,0,0.0,0.0,0.0,0,1
 Wiper,Synergy Mideast Ship Management DMCC,Engaged,Capped,4,25.0,1,1,16.2,16.2,0,0.0,0.0,0.0,0,1
-Able Bodied Seaman,Synergy Navis marine Private Limited,All onboard,Uncapped,65,70.8,65,44,34.3,1.7,5,7.7,0.09,0.4,77,53
-Able Bodied Seaman,Synergy Navis marine Private Limited,All onboard,Capped,65,70.8,65,44,17.1,1.7,5,7.7,0.09,0.4,77,53
-Able Bodied Seaman,Synergy Navis marine Private Limited,Registered,Uncapped,65,70.8,46,41,48.2,3.0,5,10.9,0.13,0.57,77,34
-Able Bodied Seaman,Synergy Navis marine Private Limited,Registered,Capped,65,70.8,46,41,23.8,3.0,5,10.9,0.13,0.57,77,34
-Able Bodied Seaman,Synergy Navis marine Private Limited,Engaged,Uncapped,65,70.8,44,44,50.7,4.5,5,11.4,0.14,0.59,77,32
-Able Bodied Seaman,Synergy Navis marine Private Limited,Engaged,Capped,65,70.8,44,44,25.3,4.5,5,11.4,0.14,0.59,77,32
-Able Bodied Seaman,Synergy Navis marine Private Limited,Active,Uncapped,65,70.8,12,12,168.6,84.5,5,41.7,0.5,2.17,77,0
-Able Bodied Seaman,Synergy Navis marine Private Limited,Active,Capped,65,70.8,12,12,75.2,84.5,5,41.7,0.5,2.17,77,0
+Able Bodied Seaman,Synergy Navis marine Private Limited,All onboard,Uncapped,65,72.3,65,44,34.3,1.7,5,7.7,0.09,0.4,77,53
+Able Bodied Seaman,Synergy Navis marine Private Limited,All onboard,Capped,65,72.3,65,44,17.1,1.7,5,7.7,0.09,0.4,77,53
+Able Bodied Seaman,Synergy Navis marine Private Limited,Registered,Uncapped,65,72.3,47,41,47.2,2.6,5,10.6,0.13,0.55,77,35
+Able Bodied Seaman,Synergy Navis marine Private Limited,Registered,Capped,65,72.3,47,41,23.3,2.6,5,10.6,0.13,0.55,77,35
+Able Bodied Seaman,Synergy Navis marine Private Limited,Engaged,Uncapped,65,72.3,44,44,50.7,4.5,5,11.4,0.14,0.59,77,32
+Able Bodied Seaman,Synergy Navis marine Private Limited,Engaged,Capped,65,72.3,44,44,25.3,4.5,5,11.4,0.14,0.59,77,32
+Able Bodied Seaman,Synergy Navis marine Private Limited,Active,Uncapped,65,72.3,12,12,168.6,84.5,5,41.7,0.5,2.17,77,0
+Able Bodied Seaman,Synergy Navis marine Private Limited,Active,Capped,65,72.3,12,12,75.2,84.5,5,41.7,0.5,2.17,77,0
 Bosun,Synergy Navis marine Private Limited,All onboard,Uncapped,5,100.0,5,5,18.1,3.4,0,0.0,0.03,0.14,2,4
 Bosun,Synergy Navis marine Private Limited,All onboard,Capped,5,100.0,5,5,18.1,3.4,0,0.0,0.03,0.14,2,4
 Bosun,Synergy Navis marine Private Limited,Registered,Uncapped,5,100.0,5,5,18.1,3.4,0,0.0,0.03,0.14,2,4
@@ -3047,14 +3047,14 @@ Bosun,Synergy Navis marine Private Limited,Engaged,Uncapped,5,100.0,5,5,18.1,3.4
 Bosun,Synergy Navis marine Private Limited,Engaged,Capped,5,100.0,5,5,18.1,3.4,0,0.0,0.03,0.14,2,4
 Bosun,Synergy Navis marine Private Limited,Active,Uncapped,5,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
 Bosun,Synergy Navis marine Private Limited,Active,Capped,5,100.0,1,1,33.8,33.8,0,0.0,0.16,0.68,2,0
-Chief Cook,Synergy Navis marine Private Limited,All onboard,Uncapped,21,76.2,21,18,71.6,16.2,6,28.6,0.28,1.21,75,13
-Chief Cook,Synergy Navis marine Private Limited,All onboard,Capped,21,76.2,21,18,37.7,16.2,6,28.6,0.28,1.21,75,13
-Chief Cook,Synergy Navis marine Private Limited,Registered,Uncapped,21,76.2,16,16,92.6,33.1,6,37.5,0.36,1.59,75,8
-Chief Cook,Synergy Navis marine Private Limited,Registered,Capped,21,76.2,16,16,48.1,33.1,6,37.5,0.36,1.59,75,8
-Chief Cook,Synergy Navis marine Private Limited,Engaged,Uncapped,21,76.2,18,18,83.6,20.4,6,33.3,0.32,1.41,75,10
-Chief Cook,Synergy Navis marine Private Limited,Engaged,Capped,21,76.2,18,18,44.0,20.4,6,33.3,0.32,1.41,75,10
-Chief Cook,Synergy Navis marine Private Limited,Active,Uncapped,21,76.2,8,8,175.8,101.5,6,75.0,0.73,3.17,75,0
-Chief Cook,Synergy Navis marine Private Limited,Active,Capped,21,76.2,8,8,86.8,100.0,6,75.0,0.73,3.17,75,0
+Chief Cook,Synergy Navis marine Private Limited,All onboard,Uncapped,21,81.0,21,18,71.6,16.2,6,28.6,0.28,1.21,75,13
+Chief Cook,Synergy Navis marine Private Limited,All onboard,Capped,21,81.0,21,18,37.7,16.2,6,28.6,0.28,1.21,75,13
+Chief Cook,Synergy Navis marine Private Limited,Registered,Uncapped,21,81.0,17,17,88.4,20.9,6,35.3,0.34,1.49,75,9
+Chief Cook,Synergy Navis marine Private Limited,Registered,Capped,21,81.0,17,17,46.5,20.9,6,35.3,0.34,1.49,75,9
+Chief Cook,Synergy Navis marine Private Limited,Engaged,Uncapped,21,81.0,18,18,83.6,20.4,6,33.3,0.32,1.41,75,10
+Chief Cook,Synergy Navis marine Private Limited,Engaged,Capped,21,81.0,18,18,44.0,20.4,6,33.3,0.32,1.41,75,10
+Chief Cook,Synergy Navis marine Private Limited,Active,Uncapped,21,81.0,8,8,175.8,101.5,6,75.0,0.73,3.17,75,0
+Chief Cook,Synergy Navis marine Private Limited,Active,Capped,21,81.0,8,8,86.8,100.0,6,75.0,0.73,3.17,75,0
 Chief Engineer,Synergy Navis marine Private Limited,All onboard,Uncapped,21,85.7,21,17,182.7,25.0,8,38.1,0.79,3.43,213,12
 Chief Engineer,Synergy Navis marine Private Limited,All onboard,Capped,21,85.7,21,17,44.4,25.0,8,38.1,0.79,3.43,213,12
 Chief Engineer,Synergy Navis marine Private Limited,Registered,Uncapped,21,85.7,18,16,213.1,34.0,8,44.4,0.92,4.0,213,9
@@ -3143,14 +3143,14 @@ Motorman,Synergy Navis marine Private Limited,Engaged,Uncapped,1,100.0,1,1,135.3
 Motorman,Synergy Navis marine Private Limited,Engaged,Capped,1,100.0,1,1,100.0,100.0,1,100.0,0.62,2.71,8,0
 Motorman,Synergy Navis marine Private Limited,Active,Uncapped,1,100.0,1,1,135.3,135.3,1,100.0,0.62,2.71,8,0
 Motorman,Synergy Navis marine Private Limited,Active,Capped,1,100.0,1,1,100.0,100.0,1,100.0,0.62,2.71,8,0
-Oiler,Synergy Navis marine Private Limited,All onboard,Uncapped,65,72.3,65,45,28.7,3.0,5,7.7,0.11,0.48,93,47
-Oiler,Synergy Navis marine Private Limited,All onboard,Capped,65,72.3,65,45,20.0,3.0,5,7.7,0.11,0.48,93,47
-Oiler,Synergy Navis marine Private Limited,Registered,Uncapped,65,72.3,47,41,39.4,16.0,5,10.6,0.15,0.67,93,29
-Oiler,Synergy Navis marine Private Limited,Registered,Capped,65,72.3,47,41,27.4,16.0,5,10.6,0.15,0.67,93,29
-Oiler,Synergy Navis marine Private Limited,Engaged,Uncapped,65,72.3,45,45,41.5,16.9,5,11.1,0.16,0.7,93,27
-Oiler,Synergy Navis marine Private Limited,Engaged,Capped,65,72.3,45,45,28.9,16.9,5,11.1,0.16,0.7,93,27
-Oiler,Synergy Navis marine Private Limited,Active,Uncapped,65,72.3,18,18,88.3,50.7,5,27.8,0.4,1.75,93,0
-Oiler,Synergy Navis marine Private Limited,Active,Capped,65,72.3,18,18,56.9,50.7,5,27.8,0.4,1.75,93,0
+Oiler,Synergy Navis marine Private Limited,All onboard,Uncapped,65,75.4,65,45,28.7,3.0,5,7.7,0.11,0.48,93,47
+Oiler,Synergy Navis marine Private Limited,All onboard,Capped,65,75.4,65,45,20.0,3.0,5,7.7,0.11,0.48,93,47
+Oiler,Synergy Navis marine Private Limited,Registered,Uncapped,65,75.4,49,41,37.8,15.2,5,10.2,0.15,0.64,93,31
+Oiler,Synergy Navis marine Private Limited,Registered,Capped,65,75.4,49,41,26.3,15.2,5,10.2,0.15,0.64,93,31
+Oiler,Synergy Navis marine Private Limited,Engaged,Uncapped,65,75.4,45,45,41.5,16.9,5,11.1,0.16,0.7,93,27
+Oiler,Synergy Navis marine Private Limited,Engaged,Capped,65,75.4,45,45,28.9,16.9,5,11.1,0.16,0.7,93,27
+Oiler,Synergy Navis marine Private Limited,Active,Uncapped,65,75.4,18,18,88.3,50.7,5,27.8,0.4,1.75,93,0
+Oiler,Synergy Navis marine Private Limited,Active,Capped,65,75.4,18,18,56.9,50.7,5,27.8,0.4,1.75,93,0
 Ordinary Seaman,Synergy Navis marine Private Limited,All onboard,Uncapped,40,77.5,40,31,67.1,2.1,6,15.0,0.21,0.91,108,31
 Ordinary Seaman,Synergy Navis marine Private Limited,All onboard,Capped,40,77.5,40,31,20.6,2.1,6,15.0,0.21,0.91,108,31
 Ordinary Seaman,Synergy Navis marine Private Limited,Registered,Uncapped,40,77.5,31,29,86.3,4.3,6,19.4,0.27,1.18,108,22
@@ -3159,14 +3159,14 @@ Ordinary Seaman,Synergy Navis marine Private Limited,Engaged,Uncapped,40,77.5,31
 Ordinary Seaman,Synergy Navis marine Private Limited,Engaged,Capped,40,77.5,31,31,26.6,5.2,6,19.4,0.27,1.18,108,22
 Ordinary Seaman,Synergy Navis marine Private Limited,Active,Uncapped,40,77.5,9,9,286.2,123.9,6,66.7,0.93,4.06,108,0
 Ordinary Seaman,Synergy Navis marine Private Limited,Active,Capped,40,77.5,9,9,79.8,100.0,6,66.7,0.93,4.06,108,0
-Pumpman,Synergy Navis marine Private Limited,All onboard,Uncapped,21,76.2,21,18,15.4,5.2,1,4.8,0.06,0.24,15,16
-Pumpman,Synergy Navis marine Private Limited,All onboard,Capped,21,76.2,21,18,15.3,5.2,1,4.8,0.06,0.24,15,16
-Pumpman,Synergy Navis marine Private Limited,Registered,Uncapped,21,76.2,16,15,19.2,5.2,1,6.2,0.07,0.32,15,11
-Pumpman,Synergy Navis marine Private Limited,Registered,Capped,21,76.2,16,15,19.1,5.2,1,6.2,0.07,0.32,15,11
-Pumpman,Synergy Navis marine Private Limited,Engaged,Uncapped,21,76.2,18,18,17.9,5.2,1,5.6,0.06,0.28,15,13
-Pumpman,Synergy Navis marine Private Limited,Engaged,Capped,21,76.2,18,18,17.8,5.2,1,5.6,0.06,0.28,15,13
-Pumpman,Synergy Navis marine Private Limited,Active,Uncapped,21,76.2,5,5,50.9,50.7,1,20.0,0.23,1.01,15,0
-Pumpman,Synergy Navis marine Private Limited,Active,Capped,21,76.2,5,5,50.6,50.7,1,20.0,0.23,1.01,15,0
+Pumpman,Synergy Navis marine Private Limited,All onboard,Uncapped,21,81.0,21,18,15.4,5.2,1,4.8,0.06,0.24,15,16
+Pumpman,Synergy Navis marine Private Limited,All onboard,Capped,21,81.0,21,18,15.3,5.2,1,4.8,0.06,0.24,15,16
+Pumpman,Synergy Navis marine Private Limited,Registered,Uncapped,21,81.0,17,16,18.1,5.2,1,5.9,0.07,0.3,15,12
+Pumpman,Synergy Navis marine Private Limited,Registered,Capped,21,81.0,17,16,18.0,5.2,1,5.9,0.07,0.3,15,12
+Pumpman,Synergy Navis marine Private Limited,Engaged,Uncapped,21,81.0,18,18,17.9,5.2,1,5.6,0.06,0.28,15,13
+Pumpman,Synergy Navis marine Private Limited,Engaged,Capped,21,81.0,18,18,17.8,5.2,1,5.6,0.06,0.28,15,13
+Pumpman,Synergy Navis marine Private Limited,Active,Uncapped,21,81.0,5,5,50.9,50.7,1,20.0,0.23,1.01,15,0
+Pumpman,Synergy Navis marine Private Limited,Active,Capped,21,81.0,5,5,50.6,50.7,1,20.0,0.23,1.01,15,0
 Second Engineer,Synergy Navis marine Private Limited,All onboard,Uncapped,22,81.8,22,17,217.2,5.6,6,27.3,0.63,2.75,179,14
 Second Engineer,Synergy Navis marine Private Limited,All onboard,Capped,22,81.8,22,17,33.7,5.6,6,27.3,0.63,2.75,179,14
 Second Engineer,Synergy Navis marine Private Limited,Registered,Uncapped,22,81.8,18,17,265.5,16.2,6,33.3,0.77,3.36,179,10
@@ -3855,22 +3855,22 @@ Second Officer,Synergy Pacific Private Limited,Engaged,Uncapped,142,97.9,136,136
 Second Officer,Synergy Pacific Private Limited,Engaged,Capped,142,97.9,136,136,59.9,67.6,56,41.2,0.41,1.78,717,24
 Second Officer,Synergy Pacific Private Limited,Active,Uncapped,142,97.9,112,112,155.0,96.8,56,50.0,0.5,2.17,717,0
 Second Officer,Synergy Pacific Private Limited,Active,Capped,142,97.9,112,112,70.8,96.0,56,50.0,0.5,2.17,717,0
-Third Engineer,Synergy Pacific Private Limited,All onboard,Uncapped,137,93.4,137,118,137.6,19.1,34,24.8,0.54,2.35,953,61
-Third Engineer,Synergy Pacific Private Limited,All onboard,Capped,137,93.4,137,118,40.3,19.1,34,24.8,0.54,2.35,953,61
-Third Engineer,Synergy Pacific Private Limited,Registered,Uncapped,137,93.4,128,118,147.2,21.1,34,26.6,0.58,2.52,953,52
-Third Engineer,Synergy Pacific Private Limited,Registered,Capped,137,93.4,128,118,43.1,21.1,34,26.6,0.58,2.52,953,52
-Third Engineer,Synergy Pacific Private Limited,Engaged,Uncapped,137,93.4,118,118,159.7,33.8,34,28.8,0.63,2.73,953,42
-Third Engineer,Synergy Pacific Private Limited,Engaged,Capped,137,93.4,118,118,46.8,33.8,34,28.8,0.63,2.73,953,42
-Third Engineer,Synergy Pacific Private Limited,Active,Uncapped,137,93.4,76,76,242.1,81.7,34,44.7,0.98,4.24,953,0
-Third Engineer,Synergy Pacific Private Limited,Active,Capped,137,93.4,76,76,66.8,81.7,34,44.7,0.98,4.24,953,0
-Third Officer,Synergy Pacific Private Limited,All onboard,Uncapped,163,95.1,163,149,230.2,33.8,49,30.1,0.39,1.7,817,40
-Third Officer,Synergy Pacific Private Limited,All onboard,Capped,163,95.1,163,149,49.8,33.8,49,30.1,0.39,1.7,817,40
-Third Officer,Synergy Pacific Private Limited,Registered,Uncapped,163,95.1,155,148,242.1,38.7,49,31.6,0.41,1.78,817,32
-Third Officer,Synergy Pacific Private Limited,Registered,Capped,163,95.1,155,148,52.4,38.7,49,31.6,0.41,1.78,817,32
-Third Officer,Synergy Pacific Private Limited,Engaged,Uncapped,163,95.1,149,149,251.9,50.7,49,32.9,0.43,1.85,817,26
-Third Officer,Synergy Pacific Private Limited,Engaged,Capped,163,95.1,149,149,54.5,50.7,49,32.9,0.43,1.85,817,26
-Third Officer,Synergy Pacific Private Limited,Active,Uncapped,163,95.1,123,123,302.9,67.6,49,39.8,0.52,2.25,817,0
-Third Officer,Synergy Pacific Private Limited,Active,Capped,163,95.1,123,123,63.8,67.6,49,39.8,0.52,2.25,817,0
+Third Engineer,Synergy Pacific Private Limited,All onboard,Uncapped,136,93.4,136,117,137.8,19.1,33,24.3,0.54,2.35,947,61
+Third Engineer,Synergy Pacific Private Limited,All onboard,Capped,136,93.4,136,117,39.9,19.1,33,24.3,0.54,2.35,947,61
+Third Engineer,Synergy Pacific Private Limited,Registered,Uncapped,136,93.4,127,117,147.6,20.6,33,26.0,0.58,2.52,947,52
+Third Engineer,Synergy Pacific Private Limited,Registered,Capped,136,93.4,127,117,42.7,20.6,33,26.0,0.58,2.52,947,52
+Third Engineer,Synergy Pacific Private Limited,Engaged,Uncapped,136,93.4,117,117,160.2,33.8,33,28.2,0.63,2.74,947,42
+Third Engineer,Synergy Pacific Private Limited,Engaged,Capped,136,93.4,117,117,46.3,33.8,33,28.2,0.63,2.74,947,42
+Third Engineer,Synergy Pacific Private Limited,Active,Uncapped,136,93.4,75,75,244.0,78.9,33,44.0,0.98,4.27,947,0
+Third Engineer,Synergy Pacific Private Limited,Active,Capped,136,93.4,75,75,66.3,78.9,33,44.0,0.98,4.27,947,0
+Third Officer,Synergy Pacific Private Limited,All onboard,Uncapped,164,95.1,164,150,229.5,33.8,50,30.5,0.39,1.7,823,40
+Third Officer,Synergy Pacific Private Limited,All onboard,Capped,164,95.1,164,150,50.1,33.8,50,30.5,0.39,1.7,823,40
+Third Officer,Synergy Pacific Private Limited,Registered,Uncapped,164,95.1,156,149,241.2,39.4,50,32.1,0.41,1.78,823,32
+Third Officer,Synergy Pacific Private Limited,Registered,Capped,164,95.1,156,149,52.7,39.4,50,32.1,0.41,1.78,823,32
+Third Officer,Synergy Pacific Private Limited,Engaged,Uncapped,164,95.1,150,150,250.9,50.7,50,33.3,0.43,1.86,823,26
+Third Officer,Synergy Pacific Private Limited,Engaged,Capped,164,95.1,150,150,54.8,50.7,50,33.3,0.43,1.86,823,26
+Third Officer,Synergy Pacific Private Limited,Active,Uncapped,164,95.1,124,124,301.3,67.6,50,40.3,0.52,2.24,823,0
+Third Officer,Synergy Pacific Private Limited,Active,Capped,164,95.1,124,124,64.1,67.6,50,40.3,0.52,2.24,823,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,All onboard,Uncapped,1,100.0,1,1,129.5,129.5,1,100.0,0.31,1.35,4,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,All onboard,Capped,1,100.0,1,1,100.0,100.0,1,100.0,0.31,1.35,4,0
 Trainee Electrical Officer,Synergy Pacific Private Limited,Registered,Uncapped,1,100.0,1,1,129.5,129.5,1,100.0,0.31,1.35,4,0
