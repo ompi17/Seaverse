@@ -301,7 +301,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     </div>
     <div class="card" id="daily-card" style="margin-top:var(--cds-gap-md)">
       <h2>Daily completions · per person and total</h2>
-      <p class="note lx-dailynote">Last 90 days. Uses the DoC selector above.</p>
+      <p class="note lx-dailynote">Last 90 days.</p>
       <h3 class="sub-h">Avg completions per person per day</h3>
       <p class="note">Dashed line = 0.066, the daily equivalent of 2 courses a month.</p>
       <div class="chart lx-dayavg dash-skeleton" data-source="sea_daily"></div>
@@ -309,8 +309,8 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
       <div class="chart lx-daytot dash-skeleton" data-source="sea_daily"></div>
     </div>
     <div class="card" id="reg-card" style="margin-top:var(--cds-gap-md)">
-      <h2>Registered vs onboard sea staff · since the rollout</h2>
-      <p class="note lx-regnote">Onboard sea staff and how many of them have registered, on each reporting day. Uses the DoC selector above.</p>
+      <h2>Registered vs onboard sea staff · since 1 Oct 2026</h2>
+      <p class="note lx-regnote">Onboard sea staff and how many of them have registered, on each reporting day.</p>
       <div class="bar" style="margin:var(--cds-gap-xs) 0;gap:var(--cds-gap-sm);flex-wrap:wrap">
         <div class="seg lx-regseg" role="radiogroup" aria-label="Range">
           <button role="radio" data-r="all" aria-checked="true">All</button><button role="radio" data-r="6">6 months</button><button role="radio" data-r="3">3 months</button><button role="radio" data-r="1">1 month</button><button role="radio" data-r="rec">Recorded daily</button>
@@ -564,7 +564,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     <h2>Dashboard tab</h2>
     <p>The Dashboard tab uses the same per-person scores as the Fleet summary. Gauges, bands and the DoC chart follow the counting toggle and the DoC selector. Lifetime progress (completed ÷ assigned, pooled) is shown separately against an 80% target. The lower half of the Dashboard tab shows courses completed per person per week (target 0.46, i.e. 2 a month) and per month (target 2.0), the 13-week compliance trend, and daily completions for the last 90 days, all for today's onboard crew. Login volume isn't shown, because the export has no login data.</p>
     <p>This dashboard covers <b>Synergy Ship Arabia Marine Vessel Management Company</b> alone: every figure, list and chart on it is that DoC's own crew and vessels, and nothing here includes the rest of the group. <b>Vessels on target</b> is out of the DoC's active fleet vessels; a vessel counts as on target when its crew's average final score is 100% or more, so a vessel with no assessable crew counts as not on target.</p>
-    <h2>Registered vs onboard since the rollout</h2>
+    <h2>Registered vs onboard since 1 Oct 2026</h2>
     <p>From 28 Oct 2026, the first published day, the chart shows the onboard and registered sea staff recorded on each reporting day (solid lines, shaded band). Before that, the lines are rebuilt weekly back to the October 2025 rollout for <b>today's onboard crew</b> (dashed): the top line counts those who had an account by that date, and the lower line those who had registered, dated by their first Seaverse course start, or their last login if they never started one. The database does not keep who was onboard on past dates, so the rebuilt part is not a historical onboard count. The shaded gap is onboard crew not yet registered. Range buttons and the drag window on the strip below zoom into any period; when zoomed, the vertical scale fits the period on screen. The chart follows the DoC selector.</p>
     <h2>One course: the rollout tracker and vessel states</h2>
     <p>Selecting a single course on Ranks &amp; Courses opens a rollout view above the list. The tiles and the curve count the people the course is assigned to, in the group chosen on the switch (Onboard by default; assigned to join, on leave, trainees and office, or everyone). <b>Pace</b> is the average completions a day over the last three days, and the days remaining assume that pace holds.</p>
@@ -1108,9 +1108,9 @@ window.ALLLBL = 'Synergy Ship Arabia Marine Vessel Management Company';
     const last = inWin[inWin.length - 1] || rows[rows.length - 1], first = inWin[0] || rows[0];
     const dReg = last.reg - first.reg, dCov = last.cov - first.cov;
     document.querySelector('.lx-regrange').textContent = `Showing ${fd(dom[0])} – ${fd(dom[1])}` + (inWin.length > 1 ? ` · registered ${dReg >= 0 ? '+' : '−'}${F.int(Math.abs(dReg))}, coverage ${dCov >= 0 ? '+' : '−'}${Math.abs(dCov).toFixed(1)} pts` : '');
-    note.textContent = `${doc === ALL ? 'Whole group' : doc}: ${F.int(rows[rows.length - 1].reg)} of ${F.int(rows[rows.length - 1].on)} onboard sea staff registered (${F.pct(rows[rows.length - 1].cov)}) on ${fd(rows[rows.length - 1].d)}. ` +
+    note.textContent = `${doc === ALL ? ALLLBL : doc}: ${F.int(rows[rows.length - 1].reg)} of ${F.int(rows[rows.length - 1].on)} onboard sea staff registered (${F.pct(rows[rows.length - 1].cov)}) on ${fd(rows[rows.length - 1].d)}. ` +
       (rows.some((r) => !r.rec) ? `Before ${r0 ? fd(r0.d) : 'daily records'} (dashed, weekly) the lines are rebuilt for today's onboard crew: invited = account created, registered = first course start (or last login). ` : '') +
-      (r0 ? `From ${fd(r0.d)} (solid, shaded) they are the onboard and registered figures recorded each reporting day. ` : '') + 'Uses the DoC selector above.';
+      (r0 ? `From ${fd(r0.d)} (solid, shaded) they are the onboard and registered figures recorded each reporting day. ` : '') + '';
     const W = box.clientWidth || 400, H = 280, m = { t: 22, r: 170, b: 24, l: 52 };
     const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Registered versus onboard sea staff');
     const x = d3.scaleUtc(+dom[0] === +dom[1] ? [new Date(+dom[0] - 864e5), new Date(+dom[1] + 864e5)] : dom, [m.l, W - m.r]);
@@ -1252,7 +1252,7 @@ window.ALLLBL = 'Synergy Ship Arabia Marine Vessel Management Company';
     if (R.status === 'error') { [bA, bT].forEach((b) => { b.classList.remove('dash-skeleton'); fail(b); }); return; }
     if (R.status !== 'ok') return; [bA, bT].forEach((b) => b.classList.remove('dash-skeleton'));
     const rows = R.data.filter((r) => r.doc === doc && r.population === pop).map((r) => ({ d: new Date(r.date + 'T00:00:00Z'), v: num(r.per_person) || 0, c: num(r.completions) || 0, n: num(r.people) }));
-    document.querySelector('.lx-dailynote').textContent = `Last 90 days to 20 Nov · ${doc === ALL ? 'all DoCs' : doc} · ${window.SV.popLabel(pop).toLowerCase()} (${F.int(rows[0] ? rows[0].n : 0)} people). Uses the DoC selector above.`;
+    document.querySelector('.lx-dailynote').textContent = `Last 90 days to 10 Dec · ${doc === ALL ? ALLLBL : doc} · ${window.SV.popLabel(pop).toLowerCase()} (${F.int(rows[0] ? rows[0].n : 0)} people).`;
     const line = (box, key, target, fmtY, label) => {
       box.querySelector('svg')?.remove(); if (!rows.length) return;
       const W = box.clientWidth || 400, H = 220, m = { t: 12, r: 12, b: 24, l: 48 };

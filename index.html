@@ -1253,7 +1253,7 @@ html,body{margin:0;background:var(--page);color:var(--color-fg)}
     if (R.status === 'error') { [bA, bT].forEach((b) => { b.classList.remove('dash-skeleton'); fail(b); }); return; }
     if (R.status !== 'ok') return; [bA, bT].forEach((b) => b.classList.remove('dash-skeleton'));
     const rows = R.data.filter((r) => r.doc === doc && r.population === pop).map((r) => ({ d: new Date(r.date + 'T00:00:00Z'), v: num(r.per_person) || 0, c: num(r.completions) || 0, n: num(r.people) }));
-    document.querySelector('.lx-dailynote').textContent = `Last 90 days to 20 Nov · ${doc === ALL ? 'all DoCs' : doc} · ${window.SV.popLabel(pop).toLowerCase()} (${F.int(rows[0] ? rows[0].n : 0)} people). Uses the DoC selector above.`;
+    document.querySelector('.lx-dailynote').textContent = `Last 90 days to 10 Dec · ${doc === ALL ? 'all DoCs' : doc} · ${window.SV.popLabel(pop).toLowerCase()} (${F.int(rows[0] ? rows[0].n : 0)} people). Uses the DoC selector above.`;
     const line = (box, key, target, fmtY, label) => {
       box.querySelector('svg')?.remove(); if (!rows.length) return;
       const W = box.clientWidth || 400, H = 220, m = { t: 12, r: 12, b: 24, l: 48 };
