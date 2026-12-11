@@ -319,7 +319,7 @@ html,body{background:var(--page);color:var(--color-fg)}
     <button class="tab" role="tab" data-tab="act">Logins &amp; app use</button>
     <button class="tab" role="tab" data-tab="cont">Content</button>
     <button class="tab" role="tab" data-tab="ops">LMS operations</button>
-    <button class="tab" role="tab" data-tab="crew">Crew intake</button>
+    <button class="tab" role="tab" data-tab="odoo">Odoo Data</button>
     <button class="tab" role="tab" data-tab="how">How it's measured</button>
   </div>
 
@@ -408,7 +408,7 @@ html,body{background:var(--page);color:var(--color-fg)}
     </div>
   </section>
 
-  <section data-page="crew" hidden>
+  <section data-page="odoo" hidden>
     <div class="kpis o-ckpi"></div>
     <div class="card"><div class="bar"><h2 style="margin:0">Synergy Ship Arabia · crew sign-on and Seaverse enrolment</h2>
         <span><label class="note-inline">Show <select class="o-cf"></select></label> <label class="note-inline">Search <input type="search" class="o-cq" placeholder="Name, crew ID, vessel or rank"></label></span></div>
@@ -428,7 +428,7 @@ html,body{background:var(--page);color:var(--color-fg)}
     <p>Active learning plans and the conditions that put people in them (rank, vessel type, or a group). For each plan: how many people in the current filters are enrolled, onboard and off-board, and how many of the plan's compulsory courses are done and in date. Opening a plan lists its courses; that course table follows the Category and DoC filters. <b>People with no plan</b> are in scope but enrolled in no active plan, so nothing is assigned to them.</p>
     <h2>Filters</h2>
     <p>Filters are shared by the Learning plans, Compulsory training, Certificates and Logins tabs. Each list only offers values that exist with the other filters; picking a vessel also sets its DoC; × clears that filter (clearing a DoC also clears its vessel). Clicking a DoC row sets the DoC filter and shows its vessels; clicking a vessel shows its people. Use All crew / Onboard / Off-board beside the table to split a DoC or vessel by where people are now (off-board people are listed under their last vessel). When a single vessel is selected, people lists are in shipboard rank order (Master first, then deck officers, engine officers, electrical, deck ratings, engine ratings and catering), with people of the same rank listed by their first Seaverse course date (the <b>Engaged on</b> column). Clicking a column heading sorts by that column instead; clicking Rank returns to rank order.</p>
-    <h2>Crew intake</h2>
+    <h2>Odoo Data</h2>
     <p>Crew sign-on and sign-off for the <b>Synergy Ship Arabia</b> DoC, from the Odoo crewing system. Odoo delivers two packages a day alongside the Seaverse export, each carrying only what changed, so this table is a running store: an assignment is a person, a vessel and a sign-on date, and a later package fills in the sign-off when they leave. Nothing here comes from Seaverse except the enrolment columns.</p>
     <p>The table answers one question: who is aboard now and not yet learning. <b>In Seaverse</b> matches the Odoo crew ID to a Seaverse employee ID. <b>Registered</b> means that account has completed registration. <b>Action</b> follows from the two: <i>Create Seaverse account</i> when there is no account, <i>Chase registration</i> when the account exists but was never registered, <i>Enrolled</i> when both are done, and <i>Signed off</i> for anyone whose current assignment has ended. <b>Days</b> counts from sign-on to the reporting date, so a large number against an unenrolled person is time already lost.</p>
     <p><b>Placement</b> separates three cases. <i>Vessel</i> is a ship Seaverse holds. <i>Shore or other</i> is an assignment Odoo names but Seaverse has no vessel for, such as Operations-Vessel Support; those people may still need accounts but cannot be placed on a ship. <i>Not stated</i> is an assignment that arrived with no vessel at all, which is a gap in the feed rather than a shore job. A <b>Seaverse vessel</b> marked <i>differs</i> means the account sits on a different ship from the sign-on, so the crew change has not reached Seaverse.</p>
@@ -639,9 +639,9 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
     TAB = t;
     $$('.tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
     $('[data-page=people]').hidden = !PEOPLE.has(t);
-    for (const p of ['cont', 'ops', 'crew', 'how']) $(`[data-page=${p}]`).hidden = p !== t;
+    for (const p of ['cont', 'ops', 'odoo', 'how']) $(`[data-page=${p}]`).hidden = p !== t;
     try { history.replaceState(null, '', '#' + t); } catch (e) {}
-    if (PEOPLE.has(t)) P.render(); else if (t === 'cont') Cont.render(); else if (t === 'ops') Ops.render(); else if (t === 'crew') Crew.render();
+    if (PEOPLE.has(t)) P.render(); else if (t === 'cont') Cont.render(); else if (t === 'ops') Ops.render(); else if (t === 'odoo') Odoo.render();
   }
   $$('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
 
@@ -1184,8 +1184,9 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
   addReset('.o-fs', '', 'All statuses'); addReset('.o-fa', '', 'All types'); addReset('.o-fo', '', 'All owners'); addReset('.o-fq', '', 'Clear search');
   addReset('.o-sst', 'Pending approval', 'Back to pending approval'); addReset('.o-top', '', 'All topics'); addReset('.o-vf', 'issue', 'Back to vessels with an issue');
 
-  // ---------- crew intake: Odoo sign-on for Synergy Ship Arabia, against Seaverse enrolment ----------
-  const Crew = (() => {
+  // ---------- Odoo Data: crewing sign-on for Synergy Ship Arabia, against Seaverse enrolment ----------
+  // Named for its source: feeds from two further ERP systems are expected, each as its own tab.
+  const Odoo = (() => {
     const CH = { 'Create Seaverse account': 'x', 'Chase registration': '1', Enrolled: 'v', 'Signed off': 'm' };
     let D = null, X = null;
     async function render() {
@@ -1262,7 +1263,7 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
   })();
 
   const h = (location.hash || '').slice(1);
-  show(['plan', 'comp', 'cert', 'act', 'cont', 'ops', 'crew', 'how'].includes(h) ? h : 'plan');
+  show(['plan', 'comp', 'cert', 'act', 'cont', 'ops', 'odoo', 'how'].includes(h) ? h : (h === 'crew' ? 'odoo' : 'plan'));
 })();
 </script>
 <script>(() => {
