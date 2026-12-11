@@ -414,6 +414,11 @@ html,body{background:var(--page);color:var(--color-fg)}
         <span><label class="note-inline">Show <select class="o-cf"></select></label> <label class="note-inline">Search <input type="search" class="o-cq" placeholder="Name, crew ID, vessel or rank"></label></span></div>
       <p class="note o-cnote"></p>
       <div class="tablebox" style="max-height:34rem"><table class="hier o-ctbl"></table></div></div>
+
+    <div class="card"><div class="bar"><h2 style="margin:0">Where Odoo and Seaverse disagree</h2>
+        <span><label class="note-inline">Show <select class="o-xf"></select></label> <label class="note-inline">Search <input type="search" class="o-xq" placeholder="Name, crew ID or vessel"></label></span></div>
+      <p class="note o-xnote"></p>
+      <div class="tablebox" style="max-height:34rem"><table class="hier o-xtbl"></table></div></div>
   </section>
 
   <section data-page="how" hidden class="method">
@@ -426,7 +431,9 @@ html,body{background:var(--page);color:var(--color-fg)}
     <h2>Crew intake</h2>
     <p>Crew sign-on and sign-off for the <b>Synergy Ship Arabia</b> DoC, from the Odoo crewing system. Odoo delivers two packages a day alongside the Seaverse export, each carrying only what changed, so this table is a running store: an assignment is a person, a vessel and a sign-on date, and a later package fills in the sign-off when they leave. Nothing here comes from Seaverse except the enrolment columns.</p>
     <p>The table answers one question: who is aboard now and not yet learning. <b>In Seaverse</b> matches the Odoo crew ID to a Seaverse employee ID. <b>Registered</b> means that account has completed registration. <b>Action</b> follows from the two: <i>Create Seaverse account</i> when there is no account, <i>Chase registration</i> when the account exists but was never registered, <i>Enrolled</i> when both are done, and <i>Signed off</i> for anyone whose current assignment has ended. <b>Days</b> counts from sign-on to the reporting date, so a large number against an unenrolled person is time already lost.</p>
-    <p><b>Placement</b> separates three cases. <i>Vessel</i> is a ship Seaverse holds. <i>Shore or other</i> is an assignment Odoo names but Seaverse has no vessel for, such as Operations-Vessel Support; those people may still need accounts but cannot be placed on a ship. <i>Not stated</i> is an assignment that arrived with no vessel at all, which is a gap in the feed rather than a shore job. A <b>Seaverse vessel</b> marked <i>differs</i> means the account sits on a different ship from the sign-on, so the crew change has not reached Seaverse.</p><p><b>Rank (Odoo)</b> comes from the crewing system's employee file, which arrives only in the initial export, so it is as at that export rather than updated daily. Only the Arabia DoC is in this feed.</p>
+    <p><b>Placement</b> separates three cases. <i>Vessel</i> is a ship Seaverse holds. <i>Shore or other</i> is an assignment Odoo names but Seaverse has no vessel for, such as Operations-Vessel Support; those people may still need accounts but cannot be placed on a ship. <i>Not stated</i> is an assignment that arrived with no vessel at all, which is a gap in the feed rather than a shore job. A <b>Seaverse vessel</b> marked <i>differs</i> means the account sits on a different ship from the sign-on, so the crew change has not reached Seaverse.</p>
+    <p><b>Where Odoo and Seaverse disagree</b> lists one row per disagreement, for the people who are aboard in Odoo <i>and</i> have a Seaverse account; someone with no account is an enrolment job rather than a clash, and is in the table above. <i>Different vessel</i> and <i>Seaverse does not show them onboard</i> both mean the crew change has not reached Seaverse. <i>Different rank</i> compares the two after allowing for the labels each system uses: Odoo's Able Seaman and Seaverse's Able Bodied Seaman are the same job, and pairs like that are listed apart as <i>Same role, different label</i> so the real differences are not buried. <i>Name differs</i> compares the words of each name in any order, so it catches a missing surname or a changed spelling but not a reordering. A shore posting is not counted as a crew-status clash, since Seaverse showing such a person onshore is correct.</p>
+    <p><b>Rank (Odoo)</b> comes from the crewing system's employee file, which arrives only in the initial export, so it is as at that export rather than updated daily. Only the Arabia DoC is in this feed.</p>
     <h2>Compulsory training</h2>
     <p>Learning plans assign courses by rank and vessel type, with each course tagged <b>Assigned</b> (compulsory, the matrix's C) or <b>Recommended</b> (R). A person's compulsory courses are the Assigned courses of every active plan they are enrolled in. <b>Done</b> = completed at least once, on Seaverse or with the previous provider. <b>Up to date</b> = done and not past its validity (courses with no expiry count once done).</p>
     <h2>Certificates and validity</h2>
@@ -1180,10 +1187,10 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
   // ---------- crew intake: Odoo sign-on for Synergy Ship Arabia, against Seaverse enrolment ----------
   const Crew = (() => {
     const CH = { 'Create Seaverse account': 'x', 'Chase registration': '1', Enrolled: 'v', 'Signed off': 'm' };
-    let D = null;
+    let D = null, X = null;
     async function render() {
       if (!D) {
-        D = await get('ins_odoo.csv');
+        [D, X] = await Promise.all([get('ins_odoo.csv'), get('ins_odoo_clash.csv')]);
         D.forEach((r) => { r.days = r.days === '' ? null : +r.days; });
         $('.o-cf').replaceChildren(
           el('option', { value: 'todo' }, 'Needs action'), el('option', { value: 'aboard' }, 'Aboard now'),
@@ -1192,6 +1199,16 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
         $('.o-cf').value = 'todo';
         $('.o-cf').addEventListener('change', draw);
         $('.o-cq').addEventListener('input', draw);
+        const KINDS = [...new Set(X.map((r) => r.kind))];
+        $('.o-xf').replaceChildren(el('option', { value: 'real' }, 'Real differences'), el('option', { value: '' }, 'Everything'),
+          ...KINDS.map((t) => el('option', { value: t }, t)));
+        $('.o-xf').value = 'real';
+        $('.o-xf').addEventListener('change', draw);
+        $('.o-xq').addEventListener('input', draw);
+        addDl('.o-ctbl', () => ({ title: 'Synergy Ship Arabia · crew intake', rows: $('.o-ctbl')._rows(),
+          ctx: `Show: ${$('.o-cf').selectedOptions[0].textContent} · from the Odoo crewing feed · page updated ${document.getElementById('asof').textContent.replace(/^Updated /, '')}` }));
+        addDl('.o-xtbl', () => ({ title: 'Odoo and Seaverse differences', rows: $('.o-xtbl')._rows(),
+          ctx: `Show: ${$('.o-xf').selectedOptions[0].textContent} · page updated ${document.getElementById('asof').textContent.replace(/^Updated /, '')}` }));
       }
       draw();
     }
@@ -1221,6 +1238,24 @@ table{border-collapse:collapse;width:100%;font-size:11.5px}th{background:#f6f8fa
         { h: 'Seaverse vessel', k: 'sv_vessel', num: false,
           f: (r) => r.vessel_match === 'No' ? chip(r.sv_vessel + ' — differs', 'x') : (r.sv_vessel || '') },
         { h: 'Seaverse rank', k: 'sv_rank', num: false },
+      ], rows, { sortK: 'days', sortD: -1 });
+      drawClash();
+    }
+    function drawClash() {
+      const f = $('.o-xf').value, q = $('.o-xq').value.trim().toLowerCase();
+      const LABEL = 'Same role, different label';
+      let rows = f === 'real' ? X.filter((r) => r.kind !== LABEL) : (f ? X.filter((r) => r.kind === f) : X);
+      if (q) rows = rows.filter((r) => (r.name + ' ' + r.crew_id + ' ' + r.vessel).toLowerCase().includes(q));
+      const real = X.filter((r) => r.kind !== LABEL);
+      $('.o-xnote').textContent = `${int(rows.length)} of ${int(X.length)} differences over ${int(new Set(rows.map((r) => r.crew_id)).size)} people. `
+        + `${int(real.length)} are real differences and ${int(X.length - real.length)} are the same role under a different label. `
+        + `Only people who are aboard in Odoo and have a Seaverse account; one row per field that disagrees.`;
+      table($('.o-xtbl'), [
+        { h: 'Difference', k: 'kind', num: false, f: (r) => chip(r.kind, r.kind === LABEL ? 'm' : r.kind === 'Different vessel' || r.kind === 'Seaverse does not show them onboard' ? 'x' : '1') },
+        { h: 'Field', k: 'field', num: false },
+        { h: 'Crew ID', k: 'crew_id', num: false }, { h: 'Name', k: 'name', num: false, w: 1 },
+        { h: 'In Odoo', k: 'odoo', num: false, w: 1 }, { h: 'In Seaverse', k: 'seaverse', num: false, w: 1 },
+        { h: 'Signed on', k: 'sign_on', num: false }, { h: 'Days', k: 'days', cls: 'num' },
       ], rows, { sortK: 'days', sortD: -1 });
     }
     return { render };
