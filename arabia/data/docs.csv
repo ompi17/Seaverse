@@ -1,0 +1,17 @@
+doc,population,cap,vessels,v_onboard,v_registered,v_engaged,v_assessable,v_active,v_on_target,onboard,registered,reg_not_started,engaged,engaged_unreg,active90,crew_on_target,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d,coverage_pct,b_on,b_near,b_below,b_low,b_no,docs_assessable,docs_on_target,docs_total,mean_4w_ago,lifetime_pool_pct
+All DoCs,All onboard,Uncapped,35,35,22,20,20,16,6,697,142,30,112,0,91,70,697,112,137.1,0.0,70,10.0,0.12,0.52,1064,606,20.4,6,1,1,8,4,1.0,1.0,1,262.9,2.4
+All DoCs,All onboard,Capped,35,35,22,20,20,16,0,697,142,30,112,0,91,70,697,112,11.9,0.0,70,10.0,0.12,0.52,1064,606,20.4,0,0,2,14,4,1.0,0.0,1,8.7,2.4
+All DoCs,Registered,Uncapped,35,35,22,20,20,16,9,697,142,30,112,0,91,70,142,112,673.1,96.7,70,49.3,0.58,2.53,1064,51,20.4,9,1,4,2,4,1.0,1.0,1,1290.2,11.3
+All DoCs,Registered,Capped,35,35,22,20,20,16,1,697,142,30,112,0,91,70,142,112,58.6,96.7,70,49.3,0.58,2.53,1064,51,20.4,1,4,5,6,4,1.0,0.0,1,42.8,11.3
+All DoCs,Engaged,Uncapped,35,35,22,20,20,16,11,697,142,30,112,0,91,70,112,112,853.5,224.0,70,62.5,0.74,3.21,1064,21,20.4,11,1,2,2,4,1.0,1.0,1,2181.1,14.3
+All DoCs,Engaged,Capped,35,35,22,20,20,16,2,697,142,30,112,0,91,70,112,112,74.4,100.0,70,62.5,0.74,3.21,1064,21,20.4,2,6,5,3,4,1.0,0.0,1,72.3,14.3
+All DoCs,Active,Uncapped,35,35,22,20,16,16,11,697,142,30,112,0,91,70,91,91,1050.3,271.8,70,76.9,0.91,3.95,1064,0,20.4,11,1,3,1,0,1.0,1.0,1,2860.4,17.5
+All DoCs,Active,Capped,35,35,22,20,16,16,3,697,142,30,112,0,91,70,91,91,91.4,100.0,70,76.9,0.91,3.95,1064,0,20.4,3,8,4,1,0,1.0,0.0,1,92.6,17.5
+Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,35,35,22,20,20,16,6,697,142,30,112,0,91,70,697,112,137.1,0.0,70,10.0,0.12,0.52,1064,606,20.4,6,1,1,8,4,1.0,1.0,1,262.9,2.4
+Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,35,35,22,20,20,16,0,697,142,30,112,0,91,70,697,112,11.9,0.0,70,10.0,0.12,0.52,1064,606,20.4,0,0,2,14,4,1.0,0.0,1,8.7,2.4
+Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,35,35,22,20,20,16,9,697,142,30,112,0,91,70,142,112,673.1,96.7,70,49.3,0.58,2.53,1064,51,20.4,9,1,4,2,4,1.0,1.0,1,1290.2,11.3
+Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,35,35,22,20,20,16,1,697,142,30,112,0,91,70,142,112,58.6,96.7,70,49.3,0.58,2.53,1064,51,20.4,1,4,5,6,4,1.0,0.0,1,42.8,11.3
+Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,35,35,22,20,20,16,11,697,142,30,112,0,91,70,112,112,853.5,224.0,70,62.5,0.74,3.21,1064,21,20.4,11,1,2,2,4,1.0,1.0,1,2181.1,14.3
+Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,35,35,22,20,20,16,2,697,142,30,112,0,91,70,112,112,74.4,100.0,70,62.5,0.74,3.21,1064,21,20.4,2,6,5,3,4,1.0,0.0,1,72.3,14.3
+Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,35,35,22,20,16,16,11,697,142,30,112,0,91,70,91,91,1050.3,271.8,70,76.9,0.91,3.95,1064,0,20.4,11,1,3,1,0,1.0,1.0,1,2860.4,17.5
+Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,35,35,22,20,16,16,3,697,142,30,112,0,91,70,91,91,91.4,100.0,70,76.9,0.91,3.95,1064,0,20.4,3,8,4,1,0,1.0,0.0,1,92.6,17.5

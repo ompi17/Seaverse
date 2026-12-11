@@ -1,0 +1,281 @@
+vessel,population,cap,doc,vessel_type,onboard,registered,reg_not_started,engaged,engaged_unreg,active90,crew_on_target,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d,coverage_pct,band
+JANA 11,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,11,0,0.0,0.0,0,0.0,0.0,0.0,0,11,0.0,No assessable crew
+JANA 11,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,11,0,0.0,0.0,0,0.0,0.0,0.0,0,11,0.0,No assessable crew
+JANA 11,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 11,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 11,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 11,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 11,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 11,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 13,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 13,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 13,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 19,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,8,1,0.0,0.0,0,0.0,0.0,0.0,0,8,12.5,No activity
+JANA 19,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,8,1,0.0,0.0,0,0.0,0.0,0.0,0,8,12.5,No activity
+JANA 19,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 19,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 19,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 19,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 19,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,0,0,,,0,,,,0,0,12.5,No assessable crew
+JANA 19,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,0,0,,,0,,,,0,0,12.5,No assessable crew
+JANA 41,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,10.0,No assessable crew
+JANA 41,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,10.0,No assessable crew
+JANA 41,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No assessable crew
+JANA 41,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No assessable crew
+JANA 41,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 41,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 41,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 41,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,1,0,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 42,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,10,1,5.2,0.0,0,0.0,0.02,0.07,2,9,10.0,Low activity
+JANA 42,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,10,1,5.2,0.0,0,0.0,0.02,0.07,2,9,10.0,Low activity
+JANA 42,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 42,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 42,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 42,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 42,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 42,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Voith Mooring Tug,10,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.16,0.68,2,0,10.0,Below target
+JANA 505,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,38,4,11.7,0.0,2,5.3,0.03,0.12,13,35,21.1,Low activity
+JANA 505,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,38,4,6.0,0.0,2,5.3,0.03,0.12,13,35,21.1,Low activity
+JANA 505,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,8,4,55.6,0.0,2,25.0,0.13,0.55,13,5,21.1,Below target
+JANA 505,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,8,4,28.4,0.0,2,25.0,0.13,0.55,13,5,21.1,Low activity
+JANA 505,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,4,4,111.2,98.1,2,50.0,0.25,1.1,13,1,21.1,On target
+JANA 505,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,4,4,56.8,63.6,2,50.0,0.25,1.1,13,1,21.1,Below target
+JANA 505,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,3,3,148.3,169.1,2,66.7,0.34,1.47,13,0,21.1,On target
+JANA 505,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,38,8,4,4,0,3,2,3,3,75.7,100.0,2,66.7,0.34,1.47,13,0,21.1,Near target
+JANA 506,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,41,11,466.9,0.0,10,24.4,0.74,3.23,391,30,34.1,On target
+JANA 506,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,41,11,26.2,0.0,10,24.4,0.74,3.23,391,30,34.1,Low activity
+JANA 506,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,14,11,1367.3,913.1,10,71.4,2.17,9.45,391,3,34.1,On target
+JANA 506,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,14,11,76.9,100.0,10,71.4,2.17,9.45,391,3,34.1,Near target
+JANA 506,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,11,11,1740.2,1217.5,10,90.9,2.76,12.02,391,0,34.1,On target
+JANA 506,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,11,11,97.8,100.0,10,90.9,2.76,12.02,391,0,34.1,Near target
+JANA 506,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,11,11,1740.2,1217.5,10,90.9,2.76,12.02,391,0,34.1,On target
+JANA 506,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,14,3,11,0,11,10,11,11,97.8,100.0,10,90.9,2.76,12.02,391,0,34.1,Near target
+JANA 507,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,44,7,20.3,0.0,3,6.8,0.03,0.13,17,40,25.0,Low activity
+JANA 507,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,44,7,7.7,0.0,3,6.8,0.03,0.13,17,40,25.0,Low activity
+JANA 507,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,11,7,81.1,0.0,3,27.3,0.12,0.52,17,7,25.0,Near target
+JANA 507,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,11,7,30.7,0.0,3,27.3,0.12,0.52,17,7,25.0,Low activity
+JANA 507,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,7,7,127.5,38.0,3,42.9,0.19,0.82,17,3,25.0,On target
+JANA 507,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,7,7,48.3,38.0,3,42.9,0.19,0.82,17,3,25.0,Low activity
+JANA 507,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,4,4,223.1,258.2,3,75.0,0.33,1.44,17,0,25.0,On target
+JANA 507,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,44,11,4,7,0,4,3,4,4,84.5,100.0,3,75.0,0.33,1.44,17,0,25.0,Near target
+JANA 508,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,37,2,1.5,0.0,0,0.0,0.0,0.01,1,36,16.2,Low activity
+JANA 508,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,37,2,1.5,0.0,0,0.0,0.0,0.01,1,36,16.2,Low activity
+JANA 508,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,6,2,9.1,0.0,0,0.0,0.01,0.06,1,5,16.2,Low activity
+JANA 508,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,6,2,9.1,0.0,0,0.0,0.01,0.06,1,5,16.2,Low activity
+JANA 508,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,2,2,27.2,27.2,0,0.0,0.04,0.17,1,1,16.2,Low activity
+JANA 508,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,2,2,27.2,27.2,0,0.0,0.04,0.17,1,1,16.2,Low activity
+JANA 508,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,1,1,54.4,54.4,0,0.0,0.08,0.34,1,0,16.2,Below target
+JANA 508,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,37,6,4,2,0,1,0,1,1,54.4,54.4,0,0.0,0.08,0.34,1,0,16.2,Below target
+JANA 509,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,47,15,479.5,0.0,15,31.9,0.25,1.11,154,32,34.0,On target
+JANA 509,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,47,15,31.9,0.0,15,31.9,0.25,1.11,154,32,34.0,Low activity
+JANA 509,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,16,15,1408.6,460.9,15,93.8,0.75,3.26,154,1,34.0,On target
+JANA 509,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,16,15,93.8,100.0,15,93.8,0.75,3.26,154,1,34.0,Near target
+JANA 509,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,15,15,1502.5,487.0,15,100.0,0.8,3.47,154,0,34.0,On target
+JANA 509,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,15,15,100.0,100.0,15,100.0,0.8,3.47,154,0,34.0,On target
+JANA 509,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,15,15,1502.5,487.0,15,100.0,0.8,3.47,154,0,34.0,On target
+JANA 509,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,47,16,1,15,0,15,15,15,15,100.0,100.0,15,100.0,0.8,3.47,154,0,34.0,On target
+JANA 9,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,10,1,41.0,0.0,1,10.0,0.05,0.24,7,9,10.0,Low activity
+JANA 9,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,10,1,10.0,0.0,1,10.0,0.05,0.24,7,9,10.0,Low activity
+JANA 9,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,409.7,409.7,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 9,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,100.0,100.0,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 9,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,409.7,409.7,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 9,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,100.0,100.0,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 9,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,409.7,409.7,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 9,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,1,1,1,1,100.0,100.0,1,100.0,0.54,2.37,7,0,10.0,On target
+JANA 30,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,11,0,0.0,0.0,0,0.0,0.0,0.0,0,11,0.0,No assessable crew
+JANA 30,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,11,0,0.0,0.0,0,0.0,0.0,0.0,0,11,0.0,No assessable crew
+JANA 30,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 30,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 30,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 30,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 30,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 30,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,11,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,17,0,0.0,0.0,0,0.0,0.0,0.0,0,17,0.0,No assessable crew
+JANA 31,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,17,0,0.0,0.0,0,0.0,0.0,0.0,0,17,0.0,No assessable crew
+JANA 31,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 31,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 501,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,51,18,194.2,0.0,8,15.7,0.12,0.5,76,41,43.1,On target
+JANA 501,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,51,18,18.0,0.0,8,15.7,0.12,0.5,76,41,43.1,Low activity
+JANA 501,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,22,18,450.3,1.8,8,36.4,0.27,1.17,76,12,43.1,On target
+JANA 501,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,22,18,41.7,1.8,8,36.4,0.27,1.17,76,12,43.1,Low activity
+JANA 501,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,18,18,550.3,53.3,8,44.4,0.33,1.43,76,8,43.1,On target
+JANA 501,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,18,18,51.0,53.3,8,44.4,0.33,1.43,76,8,43.1,Below target
+JANA 501,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,10,10,989.5,288.1,8,80.0,0.59,2.57,76,0,43.1,On target
+JANA 501,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,51,22,4,18,0,10,8,10,10,90.7,100.0,8,80.0,0.59,2.57,76,0,43.1,Near target
+JANA 10,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 10,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 10,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 10,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 10,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 10,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 10,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 10,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 12,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 12,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 12,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 14,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 14,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 14,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 15,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,8,1,0.0,0.0,0,0.0,0.0,0.0,0,8,12.5,No activity
+JANA 15,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,8,1,0.0,0.0,0,0.0,0.0,0.0,0,8,12.5,No activity
+JANA 15,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 15,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 15,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 15,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,12.5,No activity
+JANA 15,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,0,0,,,0,,,,0,0,12.5,No assessable crew
+JANA 15,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,8,1,0,1,0,0,0,0,0,,,0,,,,0,0,12.5,No assessable crew
+JANA 16,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,10,1,0.0,0.0,0,0.0,0.0,0.0,0,10,10.0,No activity
+JANA 16,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,10,1,0.0,0.0,0,0.0,0.0,0.0,0,10,10.0,No activity
+JANA 16,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No activity
+JANA 16,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No activity
+JANA 16,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No activity
+JANA 16,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,1,1,0.0,0.0,0,0.0,0.0,0.0,0,1,10.0,No activity
+JANA 16,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 16,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,1,0,1,0,0,0,0,0,,,0,,,,0,0,10.0,No assessable crew
+JANA 17,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 17,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,10,0,0.0,0.0,0,0.0,0.0,0.0,0,10,0.0,No assessable crew
+JANA 17,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 17,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 17,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 17,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 17,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 17,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,10,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,13,0,0.0,0.0,0,0.0,0.0,0.0,0,13,0.0,No assessable crew
+JANA 18,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,13,0,0.0,0.0,0,0.0,0.0,0.0,0,13,0.0,No assessable crew
+JANA 18,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 18,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,13,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,22,0,0.0,0.0,0,0.0,0.0,0.0,0,22,0.0,No assessable crew
+JANA 20,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,22,0,0.0,0.0,0,0.0,0.0,0.0,0,22,0.0,No assessable crew
+JANA 20,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 20,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,22,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 21,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,17,7,53.7,0.0,4,23.5,0.1,0.42,21,10,52.9,Below target
+JANA 21,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,17,7,36.3,0.0,4,23.5,0.1,0.42,21,10,52.9,Low activity
+JANA 21,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,9,7,101.5,87.0,4,44.4,0.18,0.79,21,2,52.9,On target
+JANA 21,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,9,7,68.6,87.0,4,44.4,0.18,0.79,21,2,52.9,Below target
+JANA 21,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,7,7,130.4,130.4,4,57.1,0.23,1.01,21,0,52.9,On target
+JANA 21,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,7,7,88.2,100.0,4,57.1,0.23,1.01,21,0,52.9,Near target
+JANA 21,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,7,7,130.4,130.4,4,57.1,0.23,1.01,21,0,52.9,On target
+JANA 21,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Fast Support Intrevention Vessel,17,9,2,7,0,7,4,7,7,88.2,100.0,4,57.1,0.23,1.01,21,0,52.9,Near target
+JANA 32,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,9,2,0.0,0.0,0,0.0,0.0,0.0,0,9,22.2,No activity
+JANA 32,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,9,2,0.0,0.0,0,0.0,0.0,0.0,0,9,22.2,No activity
+JANA 32,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,2,2,0.0,0.0,0,0.0,0.0,0.0,0,2,22.2,No activity
+JANA 32,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,2,2,0.0,0.0,0,0.0,0.0,0.0,0,2,22.2,No activity
+JANA 32,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,2,2,0.0,0.0,0,0.0,0.0,0.0,0,2,22.2,No activity
+JANA 32,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,2,2,0.0,0.0,0,0.0,0.0,0.0,0,2,22.2,No activity
+JANA 32,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,0,0,,,0,,,,0,0,22.2,No assessable crew
+JANA 32,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,2,0,2,0,0,0,0,0,,,0,,,,0,0,22.2,No assessable crew
+JANA 33,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,18,0,0.0,0.0,0,0.0,0.0,0.0,0,18,0.0,No assessable crew
+JANA 33,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,18,0,0.0,0.0,0,0.0,0.0,0.0,0,18,0.0,No assessable crew
+JANA 33,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 33,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 33,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 33,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 33,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 33,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,18,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 35,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,9,0,0.0,0.0,0,0.0,0.0,0.0,0,9,0.0,No assessable crew
+JANA 35,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 35,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,9,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 36,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,17,1,3.1,0.0,0,0.0,0.0,0.02,1,16,5.9,Low activity
+JANA 36,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,17,1,3.1,0.0,0,0.0,0.0,0.02,1,16,5.9,Low activity
+JANA 36,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 36,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 36,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 36,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 36,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 36,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,1,0,1,0,1,0,1,1,52.5,52.5,0,0.0,0.08,0.34,1,0,5.9,Below target
+JANA 37,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,24,0,0.0,0.0,0,0.0,0.0,0.0,0,24,0.0,No assessable crew
+JANA 37,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,24,0,0.0,0.0,0,0.0,0.0,0.0,0,24,0.0,No assessable crew
+JANA 37,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 37,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 37,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 37,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 37,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 37,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,24,0,0,0,0,0,0,0,0,,,0,,,,0,0,0.0,No assessable crew
+JANA 503,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,41,5,78.8,0.0,2,4.9,0.13,0.58,70,36,17.1,Near target
+JANA 503,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,41,5,10.5,0.0,2,4.9,0.13,0.58,70,36,17.1,Low activity
+JANA 503,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,7,5,461.4,92.2,2,28.6,0.78,3.38,70,2,17.1,On target
+JANA 503,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,7,5,61.7,92.2,2,28.6,0.78,3.38,70,2,17.1,Below target
+JANA 503,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,5,5,645.9,92.2,2,40.0,1.09,4.73,70,0,17.1,On target
+JANA 503,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,5,5,86.4,92.2,2,40.0,1.09,4.73,70,0,17.1,Near target
+JANA 503,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,5,5,645.9,92.2,2,40.0,1.09,4.73,70,0,17.1,On target
+JANA 503,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,41,7,2,5,0,5,2,5,5,86.4,92.2,2,40.0,1.09,4.73,70,0,17.1,Near target
+JANA 504,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,43,4,7.4,0.0,1,2.3,0.02,0.08,10,39,14.0,Low activity
+JANA 504,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,43,4,6.2,0.0,1,2.3,0.02,0.08,10,39,14.0,Low activity
+JANA 504,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,6,4,53.3,40.0,1,16.7,0.13,0.56,10,2,14.0,Below target
+JANA 504,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,6,4,44.1,40.0,1,16.7,0.13,0.56,10,2,14.0,Low activity
+JANA 504,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,4,4,80.0,69.0,1,25.0,0.19,0.85,10,0,14.0,Near target
+JANA 504,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,4,4,66.2,69.0,1,25.0,0.19,0.85,10,0,14.0,Below target
+JANA 504,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,4,4,80.0,69.0,1,25.0,0.19,0.85,10,0,14.0,Near target
+JANA 504,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,43,6,2,4,0,4,1,4,4,66.2,69.0,1,25.0,0.19,0.85,10,0,14.0,Below target
+JANA 51,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,17,10,215.6,95.1,7,41.2,0.37,1.61,81,8,58.8,On target
+JANA 51,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,17,10,52.5,95.1,7,41.2,0.37,1.61,81,8,58.8,Below target
+JANA 51,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,10,10,366.6,231.4,7,70.0,0.63,2.74,81,1,58.8,On target
+JANA 51,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,10,10,89.3,100.0,7,70.0,0.63,2.74,81,1,58.8,Near target
+JANA 51,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,10,10,366.6,231.4,7,70.0,0.63,2.74,81,1,58.8,On target
+JANA 51,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,10,10,89.3,100.0,7,70.0,0.63,2.74,81,1,58.8,Near target
+JANA 51,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,9,9,407.3,245.5,7,77.8,0.7,3.04,81,0,58.8,On target
+JANA 51,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,17,10,0,10,0,9,7,9,9,99.3,100.0,7,77.8,0.7,3.04,81,0,58.8,Near target
+JANA 8,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,11,2,4.3,0.0,0,0.0,0.01,0.03,1,10,18.2,Low activity
+JANA 8,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,11,2,4.3,0.0,0,0.0,0.01,0.03,1,10,18.2,Low activity
+JANA 8,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,2,2,23.8,23.8,0,0.0,0.04,0.17,1,1,18.2,Low activity
+JANA 8,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,2,2,23.8,23.8,0,0.0,0.04,0.17,1,1,18.2,Low activity
+JANA 8,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,2,2,23.8,23.8,0,0.0,0.04,0.17,1,1,18.2,Low activity
+JANA 8,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,2,2,23.8,23.8,0,0.0,0.04,0.17,1,1,18.2,Low activity
+JANA 8,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0,18.2,Low activity
+JANA 8,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Crew Boat,11,2,0,2,0,1,0,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0,18.2,Low activity
+JANA 34,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,16,0,0.0,0.0,0,0.0,0.0,0.0,0,16,6.2,No assessable crew
+JANA 34,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,16,0,0.0,0.0,0,0.0,0.0,0.0,0,16,6.2,No assessable crew
+JANA 34,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1,6.2,No assessable crew
+JANA 34,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,1,0,0.0,0.0,0,0.0,0.0,0.0,0,1,6.2,No assessable crew
+JANA 34,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,0,0,,,0,,,,0,0,6.2,No assessable crew
+JANA 34,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,0,0,,,0,,,,0,0,6.2,No assessable crew
+JANA 34,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,0,0,,,0,,,,0,0,6.2,No assessable crew
+JANA 34,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Offshore Work / Support Vessel,16,1,1,0,0,0,0,0,0,,,0,,,,0,0,6.2,No assessable crew
+JANA 510,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,16,4,164.7,0.0,3,18.8,0.24,1.06,50,12,31.2,On target
+JANA 510,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,16,4,22.1,0.0,3,18.8,0.24,1.06,50,12,31.2,Low activity
+JANA 510,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,5,4,527.1,271.8,3,60.0,0.78,3.38,50,1,31.2,On target
+JANA 510,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,5,4,70.9,100.0,3,60.0,0.78,3.38,50,1,31.2,Below target
+JANA 510,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,4,4,658.8,660.7,3,75.0,0.97,4.23,50,0,31.2,On target
+JANA 510,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,4,4,88.6,100.0,3,75.0,0.97,4.23,50,0,31.2,Near target
+JANA 510,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,4,4,658.8,660.7,3,75.0,0.97,4.23,50,0,31.2,On target
+JANA 510,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,16,5,1,4,0,4,3,4,4,88.6,100.0,3,75.0,0.97,4.23,50,0,31.2,Near target
+JANA 511,All onboard,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,23,15,1360.1,169.1,14,60.9,0.57,2.48,169,9,69.6,On target
+JANA 511,All onboard,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,23,15,60.9,100.0,14,60.9,0.57,2.48,169,9,69.6,Below target
+JANA 511,Registered,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,16,15,1955.2,443.9,14,87.5,0.82,3.57,169,2,69.6,On target
+JANA 511,Registered,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,16,15,87.5,100.0,14,87.5,0.82,3.57,169,2,69.6,Near target
+JANA 511,Engaged,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,15,15,2085.5,507.3,14,93.3,0.88,3.81,169,1,69.6,On target
+JANA 511,Engaged,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,15,15,93.3,100.0,14,93.3,0.88,3.81,169,1,69.6,Near target
+JANA 511,Active,Uncapped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,14,14,2234.5,516.0,14,100.0,0.94,4.08,169,0,69.6,On target
+JANA 511,Active,Capped,Synergy Ship Arabia Marine Vessel Management Company,Self-Propelled Jack-Up Barge,23,16,1,15,0,14,14,14,14,100.0,100.0,14,100.0,0.94,4.08,169,0,69.6,On target

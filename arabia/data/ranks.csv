@@ -1,0 +1,261 @@
+rank,doc,population,cap,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
+Able Bodied Seaman,All DoCs,All onboard,Uncapped,143,27.3,143,33,167.0,0.0,19,13.3,0.16,0.71,299,117
+Able Bodied Seaman,All DoCs,All onboard,Capped,143,27.3,143,33,16.7,0.0,19,13.3,0.16,0.71,299,117
+Able Bodied Seaman,All DoCs,Registered,Uncapped,143,27.3,39,33,612.4,98.2,19,48.7,0.6,2.59,299,13
+Able Bodied Seaman,All DoCs,Registered,Capped,143,27.3,39,33,61.4,98.2,19,48.7,0.6,2.59,299,13
+Able Bodied Seaman,All DoCs,Engaged,Uncapped,143,27.3,33,33,723.8,173.9,19,57.6,0.7,3.06,299,7
+Able Bodied Seaman,All DoCs,Engaged,Capped,143,27.3,33,33,72.6,100.0,19,57.6,0.7,3.06,299,7
+Able Bodied Seaman,All DoCs,Active,Uncapped,143,27.3,26,26,918.5,260.9,19,73.1,0.89,3.89,299,0
+Able Bodied Seaman,All DoCs,Active,Capped,143,27.3,26,26,92.0,100.0,19,73.1,0.89,3.89,299,0
+Chief Cook,All DoCs,All onboard,Uncapped,86,3.5,86,2,95.3,0.0,2,2.3,0.02,0.07,17,84
+Chief Cook,All DoCs,All onboard,Capped,86,3.5,86,2,2.3,0.0,2,2.3,0.02,0.07,17,84
+Chief Cook,All DoCs,Registered,Uncapped,86,3.5,3,2,2732.8,589.1,2,66.7,0.44,1.92,17,1
+Chief Cook,All DoCs,Registered,Capped,86,3.5,3,2,66.7,100.0,2,66.7,0.44,1.92,17,1
+Chief Cook,All DoCs,Engaged,Uncapped,86,3.5,2,2,4099.2,4099.2,2,100.0,0.66,2.87,17,0
+Chief Cook,All DoCs,Engaged,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.66,2.87,17,0
+Chief Cook,All DoCs,Active,Uncapped,86,3.5,2,2,4099.2,4099.2,2,100.0,0.66,2.87,17,0
+Chief Cook,All DoCs,Active,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.66,2.87,17,0
+Chief Engineer,All DoCs,All onboard,Uncapped,43,16.3,43,6,24.2,0.0,3,7.0,0.02,0.09,11,39
+Chief Engineer,All DoCs,All onboard,Capped,43,16.3,43,6,8.0,0.0,3,7.0,0.02,0.09,11,39
+Chief Engineer,All DoCs,Registered,Uncapped,43,16.3,7,6,148.7,43.5,3,42.9,0.12,0.53,11,3
+Chief Engineer,All DoCs,Registered,Capped,43,16.3,7,6,49.2,43.5,3,42.9,0.12,0.53,11,3
+Chief Engineer,All DoCs,Engaged,Uncapped,43,16.3,6,6,173.5,130.4,3,50.0,0.14,0.62,11,2
+Chief Engineer,All DoCs,Engaged,Capped,43,16.3,6,6,57.4,71.8,3,50.0,0.14,0.62,11,2
+Chief Engineer,All DoCs,Active,Uncapped,43,16.3,4,4,260.0,244.6,3,75.0,0.21,0.93,11,0
+Chief Engineer,All DoCs,Active,Capped,43,16.3,4,4,85.9,100.0,3,75.0,0.21,0.93,11,0
+Chief Officer,All DoCs,All onboard,Uncapped,41,26.8,41,10,95.0,0.0,7,17.1,0.19,0.82,100,32
+Chief Officer,All DoCs,All onboard,Capped,41,26.8,41,10,20.4,0.0,7,17.1,0.19,0.82,100,32
+Chief Officer,All DoCs,Registered,Uncapped,41,26.8,11,10,354.0,144.9,7,63.6,0.71,3.07,100,2
+Chief Officer,All DoCs,Registered,Capped,41,26.8,11,10,76.1,100.0,7,63.6,0.71,3.07,100,2
+Chief Officer,All DoCs,Engaged,Uncapped,41,26.8,10,10,389.4,187.8,7,70.0,0.78,3.38,100,1
+Chief Officer,All DoCs,Engaged,Capped,41,26.8,10,10,83.7,100.0,7,70.0,0.78,3.38,100,1
+Chief Officer,All DoCs,Active,Uncapped,41,26.8,9,9,432.6,230.6,7,77.8,0.86,3.76,100,0
+Chief Officer,All DoCs,Active,Capped,41,26.8,9,9,93.0,100.0,7,77.8,0.86,3.76,100,0
+Crane Operator,All DoCs,All onboard,Uncapped,25,40.0,25,8,214.4,0.0,7,28.0,0.14,0.62,46,18
+Crane Operator,All DoCs,All onboard,Capped,25,40.0,25,8,28.1,0.0,7,28.0,0.14,0.62,46,18
+Crane Operator,All DoCs,Registered,Uncapped,25,40.0,10,8,536.0,254.7,7,70.0,0.36,1.56,46,3
+Crane Operator,All DoCs,Registered,Capped,25,40.0,10,8,70.2,100.0,7,70.0,0.36,1.56,46,3
+Crane Operator,All DoCs,Engaged,Uncapped,25,40.0,8,8,670.0,261.6,7,87.5,0.45,1.94,46,1
+Crane Operator,All DoCs,Engaged,Capped,25,40.0,8,8,87.7,100.0,7,87.5,0.45,1.94,46,1
+Crane Operator,All DoCs,Active,Uncapped,25,40.0,7,7,765.4,262.4,7,100.0,0.51,2.22,46,0
+Crane Operator,All DoCs,Active,Capped,25,40.0,7,7,100.0,100.0,7,100.0,0.51,2.22,46,0
+Electro Technical Officer,All DoCs,All onboard,Uncapped,26,26.9,26,5,320.8,0.0,3,11.5,0.51,2.2,169,21
+Electro Technical Officer,All DoCs,All onboard,Capped,26,26.9,26,5,16.6,0.0,3,11.5,0.51,2.2,169,21
+Electro Technical Officer,All DoCs,Registered,Uncapped,26,26.9,7,5,1191.6,92.2,3,42.9,1.88,8.16,169,2
+Electro Technical Officer,All DoCs,Registered,Capped,26,26.9,7,5,61.6,92.2,3,42.9,1.88,8.16,169,2
+Electro Technical Officer,All DoCs,Engaged,Uncapped,26,26.9,5,5,1668.2,543.5,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,All DoCs,Engaged,Capped,26,26.9,5,5,86.2,100.0,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,All DoCs,Active,Uncapped,26,26.9,5,5,1668.2,543.5,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,All DoCs,Active,Capped,26,26.9,5,5,86.2,100.0,3,60.0,2.63,11.43,169,0
+Fitter,All DoCs,All onboard,Uncapped,2,50.0,2,1,78.7,78.7,1,50.0,0.12,0.51,3,1
+Fitter,All DoCs,All onboard,Capped,2,50.0,2,1,50.0,50.0,1,50.0,0.12,0.51,3,1
+Fitter,All DoCs,Registered,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,All DoCs,Registered,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+Fitter,All DoCs,Engaged,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,All DoCs,Engaged,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+Fitter,All DoCs,Active,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,All DoCs,Active,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+General Steward,All DoCs,All onboard,Uncapped,103,4.9,103,3,0.5,0.0,0,0.0,0.0,0.0,1,102
+General Steward,All DoCs,All onboard,Capped,103,4.9,103,3,0.5,0.0,0,0.0,0.0,0.0,1,102
+General Steward,All DoCs,Registered,Uncapped,103,4.9,5,3,9.5,0.0,0,0.0,0.02,0.07,1,4
+General Steward,All DoCs,Registered,Capped,103,4.9,5,3,9.5,0.0,0,0.0,0.02,0.07,1,4
+General Steward,All DoCs,Engaged,Uncapped,103,4.9,3,3,15.9,0.0,0,0.0,0.03,0.11,1,2
+General Steward,All DoCs,Engaged,Capped,103,4.9,3,3,15.9,0.0,0,0.0,0.03,0.11,1,2
+General Steward,All DoCs,Active,Uncapped,103,4.9,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0
+General Steward,All DoCs,Active,Capped,103,4.9,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0
+H2S Technician,All DoCs,All onboard,Uncapped,11,54.5,11,5,483.3,0.0,4,36.4,0.53,2.31,75,6
+H2S Technician,All DoCs,All onboard,Capped,11,54.5,11,5,38.8,0.0,4,36.4,0.53,2.31,75,6
+H2S Technician,All DoCs,Registered,Uncapped,11,54.5,6,5,886.1,386.5,4,66.7,0.97,4.23,75,1
+H2S Technician,All DoCs,Registered,Capped,11,54.5,6,5,71.1,100.0,4,66.7,0.97,4.23,75,1
+H2S Technician,All DoCs,Engaged,Uncapped,11,54.5,5,5,1063.3,434.8,4,80.0,1.17,5.07,75,0
+H2S Technician,All DoCs,Engaged,Capped,11,54.5,5,5,85.3,100.0,4,80.0,1.17,5.07,75,0
+H2S Technician,All DoCs,Active,Uncapped,11,54.5,5,5,1063.3,434.8,4,80.0,1.17,5.07,75,0
+H2S Technician,All DoCs,Active,Capped,11,54.5,5,5,85.3,100.0,4,80.0,1.17,5.07,75,0
+Master,All DoCs,All onboard,Uncapped,41,22.0,41,6,16.9,0.0,2,4.9,0.02,0.11,13,38
+Master,All DoCs,All onboard,Capped,41,22.0,41,6,5.8,0.0,2,4.9,0.02,0.11,13,38
+Master,All DoCs,Registered,Uncapped,41,22.0,9,6,77.0,0.0,2,22.2,0.11,0.49,13,6
+Master,All DoCs,Registered,Capped,41,22.0,9,6,26.4,0.0,2,22.2,0.11,0.49,13,6
+Master,All DoCs,Engaged,Uncapped,41,22.0,6,6,115.5,19.0,2,33.3,0.17,0.73,13,3
+Master,All DoCs,Engaged,Capped,41,22.0,6,6,39.7,19.0,2,33.3,0.17,0.73,13,3
+Master,All DoCs,Active,Uncapped,41,22.0,3,3,231.1,245.5,2,66.7,0.34,1.47,13,0
+Master,All DoCs,Active,Capped,41,22.0,3,3,79.3,100.0,2,66.7,0.34,1.47,13,0
+Mechanic,All DoCs,All onboard,Uncapped,42,35.7,42,12,157.8,0.0,9,21.4,0.25,1.1,136,32
+Mechanic,All DoCs,All onboard,Capped,42,35.7,42,12,23.6,0.0,9,21.4,0.25,1.1,136,32
+Mechanic,All DoCs,Registered,Uncapped,42,35.7,15,12,441.8,169.1,9,60.0,0.71,3.07,136,5
+Mechanic,All DoCs,Registered,Capped,42,35.7,15,12,66.0,100.0,9,60.0,0.71,3.07,136,5
+Mechanic,All DoCs,Engaged,Uncapped,42,35.7,12,12,552.3,267.1,9,75.0,0.88,3.83,136,2
+Mechanic,All DoCs,Engaged,Capped,42,35.7,12,12,82.5,100.0,9,75.0,0.88,3.83,136,2
+Mechanic,All DoCs,Active,Uncapped,42,35.7,10,10,662.4,271.8,9,90.0,1.06,4.6,136,0
+Mechanic,All DoCs,Active,Capped,42,35.7,10,10,98.7,100.0,9,90.0,1.06,4.6,136,0
+Motorman,All DoCs,All onboard,Uncapped,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Motorman,All DoCs,All onboard,Capped,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Oiler,All DoCs,All onboard,Uncapped,57,3.5,57,2,15.6,0.0,1,1.8,0.03,0.11,19,55
+Oiler,All DoCs,All onboard,Capped,57,3.5,57,2,2.7,0.0,1,1.8,0.03,0.11,19,55
+Oiler,All DoCs,Registered,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,All DoCs,Registered,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Oiler,All DoCs,Engaged,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,All DoCs,Engaged,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Oiler,All DoCs,Active,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,All DoCs,Active,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Radio Officer / Radio Operator,All DoCs,All onboard,Uncapped,13,53.8,13,7,2237.1,54.4,6,46.2,0.83,3.59,138,6
+Radio Officer / Radio Operator,All DoCs,All onboard,Capped,13,53.8,13,7,50.3,54.4,6,46.2,0.83,3.59,138,6
+Radio Officer / Radio Operator,All DoCs,Registered,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,All DoCs,Registered,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,All DoCs,Engaged,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,All DoCs,Engaged,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,All DoCs,Active,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,All DoCs,Active,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Second Engineer,All DoCs,All onboard,Uncapped,24,20.8,24,4,38.6,0.0,3,12.5,0.08,0.34,24,21
+Second Engineer,All DoCs,All onboard,Capped,24,20.8,24,4,12.5,0.0,3,12.5,0.08,0.34,24,21
+Second Engineer,All DoCs,Registered,Uncapped,24,20.8,5,4,185.2,155.3,3,60.0,0.37,1.62,24,2
+Second Engineer,All DoCs,Registered,Capped,24,20.8,5,4,60.2,100.0,3,60.0,0.37,1.62,24,2
+Second Engineer,All DoCs,Engaged,Uncapped,24,20.8,4,4,231.5,199.9,3,75.0,0.47,2.03,24,1
+Second Engineer,All DoCs,Engaged,Capped,24,20.8,4,4,75.3,100.0,3,75.0,0.47,2.03,24,1
+Second Engineer,All DoCs,Active,Uncapped,24,20.8,3,3,308.2,244.6,3,100.0,0.62,2.71,24,0
+Second Engineer,All DoCs,Active,Capped,24,20.8,3,3,100.0,100.0,3,100.0,0.62,2.71,24,0
+Second Officer,All DoCs,All onboard,Uncapped,24,33.3,24,4,24.5,0.0,1,4.2,0.02,0.1,7,20
+Second Officer,All DoCs,All onboard,Capped,24,33.3,24,4,12.8,0.0,1,4.2,0.02,0.1,7,20
+Second Officer,All DoCs,Registered,Uncapped,24,33.3,8,4,73.4,13.6,1,12.5,0.07,0.3,7,4
+Second Officer,All DoCs,Registered,Capped,24,33.3,8,4,38.3,13.6,1,12.5,0.07,0.3,7,4
+Second Officer,All DoCs,Engaged,Uncapped,24,33.3,4,4,146.7,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,All DoCs,Engaged,Capped,24,33.3,4,4,76.6,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,All DoCs,Active,Uncapped,24,33.3,4,4,146.7,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,All DoCs,Active,Capped,24,33.3,4,4,76.6,89.6,1,25.0,0.14,0.59,7,0
+Third Engineer,All DoCs,All onboard,Uncapped,14,50.0,14,4,38.8,0.0,2,14.3,0.03,0.14,6,12
+Third Engineer,All DoCs,All onboard,Capped,14,50.0,14,4,14.4,0.0,2,14.3,0.03,0.14,6,12
+Third Engineer,All DoCs,Registered,Uncapped,14,50.0,7,4,77.6,0.0,2,28.6,0.07,0.29,6,5
+Third Engineer,All DoCs,Registered,Capped,14,50.0,7,4,28.8,0.0,2,28.6,0.07,0.29,6,5
+Third Engineer,All DoCs,Engaged,Uncapped,14,50.0,4,4,135.9,119.6,2,50.0,0.12,0.51,6,2
+Third Engineer,All DoCs,Engaged,Capped,14,50.0,4,4,50.3,50.6,2,50.0,0.12,0.51,6,2
+Third Engineer,All DoCs,Active,Uncapped,14,50.0,2,2,271.1,271.1,2,100.0,0.23,1.01,6,0
+Third Engineer,All DoCs,Active,Capped,14,50.0,2,2,100.0,100.0,2,100.0,0.23,1.01,6,0
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,143,27.3,143,33,167.0,0.0,19,13.3,0.16,0.71,299,117
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,143,27.3,143,33,16.7,0.0,19,13.3,0.16,0.71,299,117
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,143,27.3,39,33,612.4,98.2,19,48.7,0.6,2.59,299,13
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,143,27.3,39,33,61.4,98.2,19,48.7,0.6,2.59,299,13
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,143,27.3,33,33,723.8,173.9,19,57.6,0.7,3.06,299,7
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,143,27.3,33,33,72.6,100.0,19,57.6,0.7,3.06,299,7
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,143,27.3,26,26,918.5,260.9,19,73.1,0.89,3.89,299,0
+Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,143,27.3,26,26,92.0,100.0,19,73.1,0.89,3.89,299,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,86,3.5,86,2,95.3,0.0,2,2.3,0.02,0.07,17,84
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,86,3.5,86,2,2.3,0.0,2,2.3,0.02,0.07,17,84
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,86,3.5,3,2,2732.8,589.1,2,66.7,0.44,1.92,17,1
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,86,3.5,3,2,66.7,100.0,2,66.7,0.44,1.92,17,1
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,86,3.5,2,2,4099.2,4099.2,2,100.0,0.66,2.87,17,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.66,2.87,17,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,86,3.5,2,2,4099.2,4099.2,2,100.0,0.66,2.87,17,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.66,2.87,17,0
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,43,16.3,43,6,24.2,0.0,3,7.0,0.02,0.09,11,39
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,43,16.3,43,6,8.0,0.0,3,7.0,0.02,0.09,11,39
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,43,16.3,7,6,148.7,43.5,3,42.9,0.12,0.53,11,3
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,43,16.3,7,6,49.2,43.5,3,42.9,0.12,0.53,11,3
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,43,16.3,6,6,173.5,130.4,3,50.0,0.14,0.62,11,2
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,43,16.3,6,6,57.4,71.8,3,50.0,0.14,0.62,11,2
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,43,16.3,4,4,260.0,244.6,3,75.0,0.21,0.93,11,0
+Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,43,16.3,4,4,85.9,100.0,3,75.0,0.21,0.93,11,0
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,41,26.8,41,10,95.0,0.0,7,17.1,0.19,0.82,100,32
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,41,26.8,41,10,20.4,0.0,7,17.1,0.19,0.82,100,32
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,41,26.8,11,10,354.0,144.9,7,63.6,0.71,3.07,100,2
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,41,26.8,11,10,76.1,100.0,7,63.6,0.71,3.07,100,2
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,41,26.8,10,10,389.4,187.8,7,70.0,0.78,3.38,100,1
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,41,26.8,10,10,83.7,100.0,7,70.0,0.78,3.38,100,1
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,41,26.8,9,9,432.6,230.6,7,77.8,0.86,3.76,100,0
+Chief Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,41,26.8,9,9,93.0,100.0,7,77.8,0.86,3.76,100,0
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,25,40.0,25,8,214.4,0.0,7,28.0,0.14,0.62,46,18
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,25,40.0,25,8,28.1,0.0,7,28.0,0.14,0.62,46,18
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,25,40.0,10,8,536.0,254.7,7,70.0,0.36,1.56,46,3
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,25,40.0,10,8,70.2,100.0,7,70.0,0.36,1.56,46,3
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,25,40.0,8,8,670.0,261.6,7,87.5,0.45,1.94,46,1
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,25,40.0,8,8,87.7,100.0,7,87.5,0.45,1.94,46,1
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,25,40.0,7,7,765.4,262.4,7,100.0,0.51,2.22,46,0
+Crane Operator,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,25,40.0,7,7,100.0,100.0,7,100.0,0.51,2.22,46,0
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,26,26.9,26,5,320.8,0.0,3,11.5,0.51,2.2,169,21
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,26,26.9,26,5,16.6,0.0,3,11.5,0.51,2.2,169,21
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,26,26.9,7,5,1191.6,92.2,3,42.9,1.88,8.16,169,2
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,26,26.9,7,5,61.6,92.2,3,42.9,1.88,8.16,169,2
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,26,26.9,5,5,1668.2,543.5,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,26,26.9,5,5,86.2,100.0,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,26,26.9,5,5,1668.2,543.5,3,60.0,2.63,11.43,169,0
+Electro Technical Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,26,26.9,5,5,86.2,100.0,3,60.0,2.63,11.43,169,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,2,50.0,2,1,78.7,78.7,1,50.0,0.12,0.51,3,1
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,2,50.0,2,1,50.0,50.0,1,50.0,0.12,0.51,3,1
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,2,50.0,1,1,157.4,157.4,1,100.0,0.23,1.01,3,0
+Fitter,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,2,50.0,1,1,100.0,100.0,1,100.0,0.23,1.01,3,0
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,103,4.9,103,3,0.5,0.0,0,0.0,0.0,0.0,1,102
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,103,4.9,103,3,0.5,0.0,0,0.0,0.0,0.0,1,102
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,103,4.9,5,3,9.5,0.0,0,0.0,0.02,0.07,1,4
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,103,4.9,5,3,9.5,0.0,0,0.0,0.02,0.07,1,4
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,103,4.9,3,3,15.9,0.0,0,0.0,0.03,0.11,1,2
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,103,4.9,3,3,15.9,0.0,0,0.0,0.03,0.11,1,2
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,103,4.9,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0
+General Steward,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,103,4.9,1,1,47.6,47.6,0,0.0,0.08,0.34,1,0
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,11,54.5,11,5,483.3,0.0,4,36.4,0.53,2.31,75,6
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,11,54.5,11,5,38.8,0.0,4,36.4,0.53,2.31,75,6
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,11,54.5,6,5,886.1,386.5,4,66.7,0.97,4.23,75,1
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,11,54.5,6,5,71.1,100.0,4,66.7,0.97,4.23,75,1
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,11,54.5,5,5,1063.3,434.8,4,80.0,1.17,5.07,75,0
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,11,54.5,5,5,85.3,100.0,4,80.0,1.17,5.07,75,0
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,11,54.5,5,5,1063.3,434.8,4,80.0,1.17,5.07,75,0
+H2S Technician,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,11,54.5,5,5,85.3,100.0,4,80.0,1.17,5.07,75,0
+Master,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,41,22.0,41,6,16.9,0.0,2,4.9,0.02,0.11,13,38
+Master,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,41,22.0,41,6,5.8,0.0,2,4.9,0.02,0.11,13,38
+Master,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,41,22.0,9,6,77.0,0.0,2,22.2,0.11,0.49,13,6
+Master,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,41,22.0,9,6,26.4,0.0,2,22.2,0.11,0.49,13,6
+Master,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,41,22.0,6,6,115.5,19.0,2,33.3,0.17,0.73,13,3
+Master,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,41,22.0,6,6,39.7,19.0,2,33.3,0.17,0.73,13,3
+Master,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,41,22.0,3,3,231.1,245.5,2,66.7,0.34,1.47,13,0
+Master,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,41,22.0,3,3,79.3,100.0,2,66.7,0.34,1.47,13,0
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,42,35.7,42,12,157.8,0.0,9,21.4,0.25,1.1,136,32
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,42,35.7,42,12,23.6,0.0,9,21.4,0.25,1.1,136,32
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,42,35.7,15,12,441.8,169.1,9,60.0,0.71,3.07,136,5
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,42,35.7,15,12,66.0,100.0,9,60.0,0.71,3.07,136,5
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,42,35.7,12,12,552.3,267.1,9,75.0,0.88,3.83,136,2
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,42,35.7,12,12,82.5,100.0,9,75.0,0.88,3.83,136,2
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,42,35.7,10,10,662.4,271.8,9,90.0,1.06,4.6,136,0
+Mechanic,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,42,35.7,10,10,98.7,100.0,9,90.0,1.06,4.6,136,0
+Motorman,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Motorman,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,2,0.0,2,0,0.0,0.0,0,0.0,0.0,0.0,0,2
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,57,3.5,57,2,15.6,0.0,1,1.8,0.03,0.11,19,55
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,57,3.5,57,2,2.7,0.0,1,1.8,0.03,0.11,19,55
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,57,3.5,2,2,443.6,443.6,1,50.0,0.74,3.21,19,0
+Oiler,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,57,3.5,2,2,76.2,76.2,1,50.0,0.74,3.21,19,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,13,53.8,13,7,2237.1,54.4,6,46.2,0.83,3.59,138,6
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,13,53.8,13,7,50.3,54.4,6,46.2,0.83,3.59,138,6
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,13,53.8,7,7,4154.6,1816.4,6,85.7,1.53,6.67,138,0
+Radio Officer / Radio Operator,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,13,53.8,7,7,93.5,100.0,6,85.7,1.53,6.67,138,0
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,24,20.8,24,4,38.6,0.0,3,12.5,0.08,0.34,24,21
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,24,20.8,24,4,12.5,0.0,3,12.5,0.08,0.34,24,21
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,24,20.8,5,4,185.2,155.3,3,60.0,0.37,1.62,24,2
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,24,20.8,5,4,60.2,100.0,3,60.0,0.37,1.62,24,2
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,24,20.8,4,4,231.5,199.9,3,75.0,0.47,2.03,24,1
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,24,20.8,4,4,75.3,100.0,3,75.0,0.47,2.03,24,1
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,24,20.8,3,3,308.2,244.6,3,100.0,0.62,2.71,24,0
+Second Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,24,20.8,3,3,100.0,100.0,3,100.0,0.62,2.71,24,0
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,24,33.3,24,4,24.5,0.0,1,4.2,0.02,0.1,7,20
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,24,33.3,24,4,12.8,0.0,1,4.2,0.02,0.1,7,20
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,24,33.3,8,4,73.4,13.6,1,12.5,0.07,0.3,7,4
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,24,33.3,8,4,38.3,13.6,1,12.5,0.07,0.3,7,4
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,24,33.3,4,4,146.7,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,24,33.3,4,4,76.6,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,24,33.3,4,4,146.7,89.6,1,25.0,0.14,0.59,7,0
+Second Officer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,24,33.3,4,4,76.6,89.6,1,25.0,0.14,0.59,7,0
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,14,50.0,14,4,38.8,0.0,2,14.3,0.03,0.14,6,12
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,14,50.0,14,4,14.4,0.0,2,14.3,0.03,0.14,6,12
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,14,50.0,7,4,77.6,0.0,2,28.6,0.07,0.29,6,5
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,14,50.0,7,4,28.8,0.0,2,28.6,0.07,0.29,6,5
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,14,50.0,4,4,135.9,119.6,2,50.0,0.12,0.51,6,2
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,14,50.0,4,4,50.3,50.6,2,50.0,0.12,0.51,6,2
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,14,50.0,2,2,271.1,271.1,2,100.0,0.23,1.01,6,0
+Third Engineer,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,14,50.0,2,2,100.0,100.0,2,100.0,0.23,1.01,6,0
