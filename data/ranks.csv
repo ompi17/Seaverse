@@ -15,14 +15,14 @@ Bosun,All DoCs,Engaged,Uncapped,414,51.9,235,235,88.7,13.2,46,19.6,0.22,0.97,674
 Bosun,All DoCs,Engaged,Capped,414,51.9,235,235,33.9,13.2,46,19.6,0.22,0.97,674,154
 Bosun,All DoCs,Active,Uncapped,414,51.9,81,81,237.2,117.1,46,56.8,0.65,2.81,674,0
 Bosun,All DoCs,Active,Capped,414,51.9,81,81,78.3,100.0,46,56.8,0.65,2.81,674,0
-Chief Cook,All DoCs,All onboard,Uncapped,664,49.4,664,336,54.0,0.0,60,9.0,0.13,0.58,1134,528
-Chief Cook,All DoCs,All onboard,Capped,664,49.4,664,336,18.1,0.0,60,9.0,0.13,0.58,1134,528
-Chief Cook,All DoCs,Registered,Uncapped,664,49.4,328,283,108.0,16.9,60,18.3,0.27,1.17,1134,193
-Chief Cook,All DoCs,Registered,Capped,664,49.4,328,283,35.5,16.9,60,18.3,0.27,1.17,1134,193
-Chief Cook,All DoCs,Engaged,Uncapped,664,49.4,336,336,106.6,16.9,60,17.9,0.26,1.14,1134,200
-Chief Cook,All DoCs,Engaged,Capped,664,49.4,336,336,35.8,16.9,60,17.9,0.26,1.14,1134,200
-Chief Cook,All DoCs,Active,Uncapped,664,49.4,136,136,244.4,93.8,60,44.1,0.65,2.82,1134,0
-Chief Cook,All DoCs,Active,Capped,664,49.4,136,136,69.5,93.8,60,44.1,0.65,2.82,1134,0
+Chief Cook,All DoCs,All onboard,Uncapped,664,49.5,664,336,54.0,0.0,60,9.0,0.13,0.58,1134,528
+Chief Cook,All DoCs,All onboard,Capped,664,49.5,664,336,18.1,0.0,60,9.0,0.13,0.58,1134,528
+Chief Cook,All DoCs,Registered,Uncapped,664,49.5,329,283,107.7,16.9,60,18.2,0.27,1.17,1134,194
+Chief Cook,All DoCs,Registered,Capped,664,49.5,329,283,35.4,16.9,60,18.2,0.27,1.17,1134,194
+Chief Cook,All DoCs,Engaged,Uncapped,664,49.5,336,336,106.6,16.9,60,17.9,0.26,1.14,1134,200
+Chief Cook,All DoCs,Engaged,Capped,664,49.5,336,336,35.8,16.9,60,17.9,0.26,1.14,1134,200
+Chief Cook,All DoCs,Active,Uncapped,664,49.5,136,136,244.4,93.8,60,44.1,0.65,2.82,1134,0
+Chief Cook,All DoCs,Active,Capped,664,49.5,136,136,69.5,93.8,60,44.1,0.65,2.82,1134,0
 Chief Engineer,All DoCs,All onboard,Uncapped,613,64.3,613,382,126.2,3.6,120,19.6,0.45,1.94,3514,406
 Chief Engineer,All DoCs,All onboard,Capped,613,64.3,613,382,30.1,3.6,120,19.6,0.45,1.94,3514,406
 Chief Engineer,All DoCs,Registered,Uncapped,613,64.3,394,358,196.0,33.8,120,30.5,0.69,3.02,3514,187
@@ -1444,7 +1444,7 @@ Third Officer,Spar Synergy Ship Management Private Limited,Registered,Capped,7,1
 Third Officer,Spar Synergy Ship Management Private Limited,Engaged,Uncapped,7,100.0,7,7,52.3,20.2,2,28.6,0.22,0.97,20,3
 Third Officer,Spar Synergy Ship Management Private Limited,Engaged,Capped,7,100.0,7,7,44.7,20.2,2,28.6,0.22,0.97,20,3
 Third Officer,Spar Synergy Ship Management Private Limited,Active,Uncapped,7,100.0,4,4,85.4,84.5,2,50.0,0.39,1.69,20,0
-Third Officer,Spar Synergy Ship Management Private Limited,Active,Capped,7,100.0,4,4,71.9,83.8,2,50.0,0.39,1.69,20,0
+Third Officer,Spar Synergy Ship Management Private Limited,Active,Capped,7,100.0,4,4,72.0,83.8,2,50.0,0.39,1.69,20,0
 Trainee Fitter,Spar Synergy Ship Management Private Limited,All onboard,Uncapped,1,100.0,1,1,84.0,84.0,0,0.0,0.0,0.0,0,1
 Trainee Fitter,Spar Synergy Ship Management Private Limited,All onboard,Capped,1,100.0,1,1,84.0,84.0,0,0.0,0.0,0.0,0,1
 Trainee Fitter,Spar Synergy Ship Management Private Limited,Registered,Uncapped,1,100.0,1,1,84.0,84.0,0,0.0,0.0,0.0,0,1
@@ -2767,7 +2767,7 @@ Master,Synergy Maritime Private Limited,Registered,Uncapped,142,85.2,121,113,156
 Master,Synergy Maritime Private Limited,Registered,Capped,142,85.2,121,113,49.8,33.8,39,32.2,0.5,2.19,785,31
 Master,Synergy Maritime Private Limited,Engaged,Uncapped,142,85.2,114,114,166.5,33.8,39,34.2,0.54,2.33,785,24
 Master,Synergy Maritime Private Limited,Engaged,Capped,142,85.2,114,114,52.9,33.8,39,34.2,0.54,2.33,785,24
-Master,Synergy Maritime Private Limited,Active,Uncapped,142,85.2,90,90,208.3,82.3,39,43.3,0.68,2.95,785,0
+Master,Synergy Maritime Private Limited,Active,Uncapped,142,85.2,90,90,208.4,82.3,39,43.3,0.68,2.95,785,0
 Master,Synergy Maritime Private Limited,Active,Capped,142,85.2,90,90,64.5,82.3,39,43.3,0.68,2.95,785,0
 Messman,Synergy Maritime Private Limited,All onboard,Uncapped,1,100.0,1,1,4.9,4.9,0,0.0,0.0,0.0,0,1
 Messman,Synergy Maritime Private Limited,All onboard,Capped,1,100.0,1,1,4.9,4.9,0,0.0,0.0,0.0,0,1
@@ -3907,14 +3907,14 @@ Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Engaged,
 Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,143,30.1,37,37,78.7,100.0,25,67.6,0.83,3.63,397,6
 Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,143,30.1,31,31,2537.2,380.5,25,80.6,1.0,4.33,397,0
 Able Bodied Seaman,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,143,30.1,31,31,93.9,100.0,25,80.6,1.0,4.33,397,0
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,86,3.5,86,2,86.3,0.0,2,2.3,0.02,0.08,21,84
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,86,3.5,86,2,2.3,0.0,2,2.3,0.02,0.08,21,84
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,86,3.5,3,2,2473.0,570.7,2,66.7,0.54,2.37,21,1
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,86,3.5,3,2,66.7,100.0,2,66.7,0.54,2.37,21,1
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,86,3.5,2,2,3709.5,3709.5,2,100.0,0.82,3.55,21,0
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.82,3.55,21,0
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,86,3.5,2,2,3709.5,3709.5,2,100.0,0.82,3.55,21,0
-Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,86,3.5,2,2,100.0,100.0,2,100.0,0.82,3.55,21,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,86,4.7,86,2,86.3,0.0,2,2.3,0.02,0.08,21,84
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,86,4.7,86,2,2.3,0.0,2,2.3,0.02,0.08,21,84
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,86,4.7,4,2,1854.8,285.4,2,50.0,0.41,1.78,21,2
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,86,4.7,4,2,50.0,50.0,2,50.0,0.41,1.78,21,2
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,86,4.7,2,2,3709.5,3709.5,2,100.0,0.82,3.55,21,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,86,4.7,2,2,100.0,100.0,2,100.0,0.82,3.55,21,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,86,4.7,2,2,3709.5,3709.5,2,100.0,0.82,3.55,21,0
+Chief Cook,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,86,4.7,2,2,100.0,100.0,2,100.0,0.82,3.55,21,0
 Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,43,16.3,43,6,20.8,0.0,3,7.0,0.02,0.09,11,39
 Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,43,16.3,43,6,8.0,0.0,3,7.0,0.02,0.09,11,39
 Chief Engineer,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,43,16.3,7,6,128.0,42.3,3,42.9,0.12,0.53,11,3
