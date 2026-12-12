@@ -6,31 +6,31 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-15,2026-11-21,All DoCs,All onboard,176,697,0.2525
 2026-11-22,2026-11-28,All DoCs,All onboard,33,697,0.0473
 2026-11-29,2026-12-05,All DoCs,All onboard,103,697,0.1478
-2026-12-06,2026-12-12,All DoCs,All onboard,176,697,0.2525
-2026-10-11,2026-10-17,All DoCs,Registered,14,143,0.0979
-2026-10-18,2026-10-24,All DoCs,Registered,11,143,0.0769
-2026-11-01,2026-11-07,All DoCs,Registered,91,143,0.6364
-2026-11-08,2026-11-14,All DoCs,Registered,488,143,3.4126
-2026-11-15,2026-11-21,All DoCs,Registered,176,143,1.2308
-2026-11-22,2026-11-28,All DoCs,Registered,33,143,0.2308
-2026-11-29,2026-12-05,All DoCs,Registered,103,143,0.7203
-2026-12-06,2026-12-12,All DoCs,Registered,176,143,1.2308
-2026-10-11,2026-10-17,All DoCs,Engaged,14,112,0.125
-2026-10-18,2026-10-24,All DoCs,Engaged,11,112,0.0982
-2026-11-01,2026-11-07,All DoCs,Engaged,91,112,0.8125
-2026-11-08,2026-11-14,All DoCs,Engaged,488,112,4.3571
-2026-11-15,2026-11-21,All DoCs,Engaged,176,112,1.5714
-2026-11-22,2026-11-28,All DoCs,Engaged,33,112,0.2946
-2026-11-29,2026-12-05,All DoCs,Engaged,103,112,0.9196
-2026-12-06,2026-12-12,All DoCs,Engaged,176,112,1.5714
-2026-10-11,2026-10-17,All DoCs,Active,14,91,0.1538
-2026-10-18,2026-10-24,All DoCs,Active,11,91,0.1209
-2026-11-01,2026-11-07,All DoCs,Active,91,91,1.0
-2026-11-08,2026-11-14,All DoCs,Active,488,91,5.3626
-2026-11-15,2026-11-21,All DoCs,Active,176,91,1.9341
-2026-11-22,2026-11-28,All DoCs,Active,33,91,0.3626
-2026-11-29,2026-12-05,All DoCs,Active,103,91,1.1319
-2026-12-06,2026-12-12,All DoCs,Active,176,91,1.9341
+2026-12-06,2026-12-12,All DoCs,All onboard,372,697,0.5337
+2026-10-11,2026-10-17,All DoCs,Registered,14,151,0.0927
+2026-10-18,2026-10-24,All DoCs,Registered,11,151,0.0728
+2026-11-01,2026-11-07,All DoCs,Registered,91,151,0.6026
+2026-11-08,2026-11-14,All DoCs,Registered,488,151,3.2318
+2026-11-15,2026-11-21,All DoCs,Registered,176,151,1.1656
+2026-11-22,2026-11-28,All DoCs,Registered,33,151,0.2185
+2026-11-29,2026-12-05,All DoCs,Registered,103,151,0.6821
+2026-12-06,2026-12-12,All DoCs,Registered,372,151,2.4636
+2026-10-11,2026-10-17,All DoCs,Engaged,14,120,0.1167
+2026-10-18,2026-10-24,All DoCs,Engaged,11,120,0.0917
+2026-11-01,2026-11-07,All DoCs,Engaged,91,120,0.7583
+2026-11-08,2026-11-14,All DoCs,Engaged,488,120,4.0667
+2026-11-15,2026-11-21,All DoCs,Engaged,176,120,1.4667
+2026-11-22,2026-11-28,All DoCs,Engaged,33,120,0.275
+2026-11-29,2026-12-05,All DoCs,Engaged,103,120,0.8583
+2026-12-06,2026-12-12,All DoCs,Engaged,372,120,3.1
+2026-10-11,2026-10-17,All DoCs,Active,14,100,0.14
+2026-10-18,2026-10-24,All DoCs,Active,11,100,0.11
+2026-11-01,2026-11-07,All DoCs,Active,91,100,0.91
+2026-11-08,2026-11-14,All DoCs,Active,488,100,4.88
+2026-11-15,2026-11-21,All DoCs,Active,176,100,1.76
+2026-11-22,2026-11-28,All DoCs,Active,33,100,0.33
+2026-11-29,2026-12-05,All DoCs,Active,103,100,1.03
+2026-12-06,2026-12-12,All DoCs,Active,372,100,3.72
 2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,All onboard,14,697,0.0201
 2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,All onboard,11,697,0.0158
 2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,All onboard,91,697,0.1306
@@ -38,28 +38,28 @@ week_start,week_end,doc,population,completions,people,per_person
 2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,All onboard,176,697,0.2525
 2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,All onboard,33,697,0.0473
 2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,All onboard,103,697,0.1478
-2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,All onboard,176,697,0.2525
-2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Registered,14,143,0.0979
-2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Registered,11,143,0.0769
-2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Registered,91,143,0.6364
-2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Registered,488,143,3.4126
-2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Registered,176,143,1.2308
-2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Registered,33,143,0.2308
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Registered,103,143,0.7203
-2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Registered,176,143,1.2308
-2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Engaged,14,112,0.125
-2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Engaged,11,112,0.0982
-2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Engaged,91,112,0.8125
-2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Engaged,488,112,4.3571
-2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Engaged,176,112,1.5714
-2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Engaged,33,112,0.2946
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Engaged,103,112,0.9196
-2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Engaged,176,112,1.5714
-2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Active,14,91,0.1538
-2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Active,11,91,0.1209
-2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Active,91,91,1.0
-2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Active,488,91,5.3626
-2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Active,176,91,1.9341
-2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Active,33,91,0.3626
-2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Active,103,91,1.1319
-2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Active,176,91,1.9341
+2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,All onboard,372,697,0.5337
+2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Registered,14,151,0.0927
+2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Registered,11,151,0.0728
+2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Registered,91,151,0.6026
+2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Registered,488,151,3.2318
+2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Registered,176,151,1.1656
+2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Registered,33,151,0.2185
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Registered,103,151,0.6821
+2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Registered,372,151,2.4636
+2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Engaged,14,120,0.1167
+2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Engaged,11,120,0.0917
+2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Engaged,91,120,0.7583
+2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Engaged,488,120,4.0667
+2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Engaged,176,120,1.4667
+2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Engaged,33,120,0.275
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Engaged,103,120,0.8583
+2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Engaged,372,120,3.1
+2026-10-11,2026-10-17,Synergy Ship Arabia Marine Vessel Management Company,Active,14,100,0.14
+2026-10-18,2026-10-24,Synergy Ship Arabia Marine Vessel Management Company,Active,11,100,0.11
+2026-11-01,2026-11-07,Synergy Ship Arabia Marine Vessel Management Company,Active,91,100,0.91
+2026-11-08,2026-11-14,Synergy Ship Arabia Marine Vessel Management Company,Active,488,100,4.88
+2026-11-15,2026-11-21,Synergy Ship Arabia Marine Vessel Management Company,Active,176,100,1.76
+2026-11-22,2026-11-28,Synergy Ship Arabia Marine Vessel Management Company,Active,33,100,0.33
+2026-11-29,2026-12-05,Synergy Ship Arabia Marine Vessel Management Company,Active,103,100,1.03
+2026-12-06,2026-12-12,Synergy Ship Arabia Marine Vessel Management Company,Active,372,100,3.72
