@@ -1570,13 +1570,23 @@ function showGenerateModal(docId){
     const isAdd=mode&&mode.value==='add';
     const bankTarget=Math.ceil(present*1.5);
     const box=document.getElementById('genInfoBox')||document.getElementById('genBankSize').closest('div');
+    const warn='<i class="fas fa-triangle-exclamation" style="color:var(--warning);margin-right:4px;"></i>';
+    const bulb='<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>';
     if(isAdd){
-      const addCount=Math.max(bankTarget-existCount,0);
-      box.innerHTML = addCount>0
-        ? '<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>Will add <strong id="genBankSize">'+addCount+'</strong> new questions to the existing '+existCount+', bringing the bank to <strong>'+(existCount+addCount)+'</strong> (150% of presented).'
-        : '<i class="fas fa-check" style="color:var(--success);margin-right:4px;"></i>The bank already has <strong id="genBankSize">'+existCount+'</strong> questions, meeting the target of '+bankTarget+'. Increase the presented count to grow the bank.';
+      const wanted=Math.max(bankTarget-existCount,0);
+      const canAdd=Math.min(wanted,availableSourceQuestions(docId));
+      if(wanted===0){
+        box.innerHTML='<i class="fas fa-check" style="color:var(--success);margin-right:4px;"></i>The bank already has <strong id="genBankSize">'+existCount+'</strong> questions, meeting the target of '+bankTarget+'. Increase the presented count to grow the bank.';
+      } else if(canAdd<wanted){
+        box.innerHTML=warn+'Only <strong id="genBankSize">'+canAdd+'</strong> more source-based question'+(canAdd===1?'':'s')+' available (target is '+bankTarget+'). The rest need a fuller source document — nothing is fabricated.';
+      } else {
+        box.innerHTML=bulb+'Will add <strong id="genBankSize">'+canAdd+'</strong> new questions to the existing '+existCount+', bringing the bank to <strong>'+(existCount+canAdd)+'</strong> (150% of presented).';
+      }
     } else {
-      box.innerHTML='<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>Will generate <strong id="genBankSize">'+bankTarget+'</strong> questions (150% of presented count) across 4 formats.';
+      const canMake=Math.min(bankTarget,(SEED_QUESTIONS[docId]||[]).length);
+      box.innerHTML = canMake<bankTarget
+        ? warn+'This source yields <strong id="genBankSize">'+canMake+'</strong> questions — short of the 150% target ('+bankTarget+'). All available source questions will be used; no placeholders are created.'
+        : bulb+'Will generate <strong id="genBankSize">'+bankTarget+'</strong> questions (150% of presented count) across 4 formats.';
     }
   }
   openModal();
@@ -1610,6 +1620,15 @@ function generateQuestions(docId){
     openModal();
     return;
   }
+  // Source exhausted: target not met and no unused source questions remain.
+  if(mode==='add'&&availableSourceQuestions(docId)===0){
+    mc.innerHTML=`
+    <h3>No more source questions</h3>
+    <p style="font-size:13px;color:var(--text2);margin:8px 0 16px;">All <strong>${existing.length}</strong> source-based questions for this manual are already in the bank — short of the 150% target (<strong>${bankTarget}</strong>). Nothing is fabricated. Upload a fuller source document for <strong>${doc.title}</strong>, then regenerate to add real questions.</p>
+    <div class="modal-actions"><button class="btn btn-secondary" onclick="closeModal()">Close</button><button class="btn btn-primary" onclick="closeModal();uploadSourcePdf('${docId}')"><i class="fas fa-cloud-arrow-up" style="margin-right:4px;"></i>Upload Source</button></div>`;
+    openModal();
+    return;
+  }
   mc.innerHTML=`
     <h3>${mode==='add'?'Adding Questions':'Generating Question Bank'}</h3>
     <div class="gen-progress">
@@ -1638,22 +1657,28 @@ function finaliseGeneration(docId,genCount,mode){
     removedIds=getQuestionsForDoc(docId).map(q=>q.id);
     state.questions=state.questions.filter(q=>q.docId!==docId);
   }
-  const addedQs=generateUniqueQuestions(docId,genCount,doc.type);
+  const addedQs=generateUniqueQuestions(docId,genCount);
   state.questions.push(...addedQs);
   doc.generated=true;
   persistBankBulk(docId,addedQs,removedIds); // one atomic write: tombstone replaced, save the new ones
   const qs=getQuestionsForDoc(docId);
   const addedCount=addedQs.length;
+  const target=Math.ceil(doc.presentCount*1.5);
+  const short=qs.length<target; // source pool could not fill the 150% target
   const mc=document.getElementById('modalContent');
   mc.innerHTML=`
     <h3>Question Bank ${mode==='add'?'Updated':'Generated'}</h3>
     <div style="text-align:center;padding:16px;">
       <div style="width:60px;height:60px;border-radius:50%;background:rgba(45,159,91,.12);color:var(--success);font-size:24px;display:grid;place-items:center;margin:0 auto 16px;"><i class="fas fa-check"></i></div>
-      <p style="font-size:16px;font-weight:600;margin-bottom:8px;">${mode==='add'?addedCount+' questions added':qs.length+' questions generated'}</p>
+      <p style="font-size:16px;font-weight:600;margin-bottom:8px;">${mode==='add'?addedCount+' question'+(addedCount===1?'':'s')+' added':qs.length+' questions generated'}</p>
       <p style="font-size:13px;color:var(--text2);margin-bottom:8px;">${qs.length} total in bank · ${doc.presentCount} presented per attempt</p>
       <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;">
         ${QUESTION_TYPES.map(t=>{const c=qs.filter(q=>q.type===t.id).length;return `<span class="badge ${t.badge}">${t.name}: ${c}</span>`;}).join('')}
       </div>
+      ${short?`<div style="margin-top:16px;padding:10px 14px;background:rgba(232,168,23,.08);border:1px solid var(--warning);border-radius:var(--r-sm);font-size:12px;color:var(--text);text-align:left;">
+        <i class="fas fa-triangle-exclamation" style="color:var(--warning);margin-right:6px;"></i>
+        The source for this manual yields <strong>${qs.length}</strong> questions — short of the 150% target (<strong>${target}</strong>). All available source questions are in the bank; no placeholder questions are created. Upload a fuller source document and regenerate to reach the target.
+      </div>`:''}
     </div>
     <div class="modal-actions">
       <button class="btn btn-primary" onclick="closeModal();setView('questionbank');">View Question Bank</button>
@@ -1665,30 +1690,24 @@ function finaliseGeneration(docId,genCount,mode){
 let _qidSeq=0;
 function newQId(docId){ return `gen_${docId}_${Date.now().toString(36)}_${_qidSeq++}`; }
 
-// Generate exactly `need` NEW questions for a doc that are not already in its bank:
-// unused real seed questions first, then unique template questions (each varies by
-// index, so the bank can always be grown to the 150% target without duplicates).
-function generateUniqueQuestions(docId,need,manualType){
-  const mt=MANUAL_TYPES[manualType]||{name:manualType};
+// Count of real source-based questions still available to add to a doc's bank
+// (unused seed questions). Generation never exceeds this — we do not fabricate.
+function availableSourceQuestions(docId){
+  const existingTexts=new Set(getQuestionsForDoc(docId).map(q=>q.text));
+  return (SEED_QUESTIONS[docId]||[]).filter(s=>!existingTexts.has(s.text)).length;
+}
+
+// Return up to `need` NEW questions for a doc, drawn ONLY from real source-based
+// questions not already in its bank. Never pads with placeholders: if the source
+// pool is smaller than `need`, it returns fewer and the caller flags the shortfall.
+function generateUniqueQuestions(docId,need){
   const existingTexts=new Set(getQuestionsForDoc(docId).map(q=>q.text));
   const out=[];
-  // 1) unused real seed questions first (real maritime content)
   shuffleArray((SEED_QUESTIONS[docId]||[]).filter(s=>!existingTexts.has(s.text))).forEach(s=>{
     if(out.length>=need) return;
     existingTexts.add(s.text);
     out.push({...s,docId,id:newQId(docId)});
   });
-  // 2) fill the remainder with unique template questions, balanced across formats
-  const types=['mcq','tf','match','seq'];
-  let idx=1, guard=0;
-  while(out.length<need && guard++<10000){
-    const q=createTemplateQ(docId,types[out.length%types.length],mt.name,idx++);
-    if(existingTexts.has(q.text)) continue;
-    existingTexts.add(q.text);
-    q.docId=docId;
-    q.id=newQId(docId);
-    out.push(q);
-  }
   return out;
 }
 
