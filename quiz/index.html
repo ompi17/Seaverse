@@ -9,21 +9,27 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 <style>
 :root{
-  --navy:#2C435E;--navy-dark:#1E2F42;--orange:#E87A35;--orange-hover:#D56B28;
-  --cream:#F5EFE6;--white:#FFFFFF;--muted:rgba(44,67,94,.55);--border:#E0D8CE;
-  --bg:var(--cream);--surface:var(--white);--elevated:#FFFFFF;--text:var(--navy);--text2:var(--muted);
+  --navy:#1E3A76;--navy-dark:#152B5A;--orange:#E87A35;--orange-hover:#D56B28;
+  --cream:#F3F4F6;--white:#FFFFFF;--muted:#6B7280;--border:#E5E7EB;
+  --bg:var(--cream);--surface:var(--white);--elevated:#FFFFFF;--text:#0F1729;--text2:var(--muted);
   --success:#2D9F5B;--warning:#E8A817;--danger:#D94040;--info:#3B7DD8;
+  --header-bg:#1E3A76;
   --font-d:'DM Serif Display',Georgia,serif;--font-b:'Inter',system-ui,sans-serif;
   --r-sm:6px;--r-md:10px;--r-lg:16px;color-scheme:light;
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#151E2B;--surface:#1E2B3A;--elevated:#263548;--text:#DDD6CC;--text2:rgba(221,214,204,.55);--border:#334155;--cream:#151E2B;color-scheme:dark;
+  --bg:#0F172A;--surface:#172035;--elevated:#1D2D3F;--text:#F8FAFC;--text2:#94A3B8;--border:#1E293B;--cream:#0F172A;
+  --navy:#5B8DEF;--muted:#94A3B8;color-scheme:dark;
 }}
+:root[data-theme="dark"]{
+  --bg:#0F172A;--surface:#172035;--elevated:#1D2D3F;--text:#F8FAFC;--text2:#94A3B8;--border:#1E293B;--cream:#0F172A;
+  --navy:#5B8DEF;--muted:#94A3B8;color-scheme:dark;
+}
 *{margin:0;padding:0;box-sizing:border-box;}
 html,body{height:100%;overflow:hidden;}
 body{font-family:var(--font-b);color:var(--text);background:var(--bg);display:flex;flex-direction:column;}
 
-.header{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:56px;background:var(--navy);color:#fff;flex-shrink:0;z-index:100;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:56px;background:var(--header-bg);color:#fff;flex-shrink:0;z-index:100;}
 .header .logo{display:flex;align-items:center;gap:10px;font-family:var(--font-d);font-size:20px;letter-spacing:.02em;}
 .header .logo i{color:var(--orange);font-size:22px;}
 .header nav{display:flex;gap:2px;}
@@ -279,9 +285,12 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 <div class="header">
   <div class="logo"><i class="fas fa-anchor"></i> Seaverse PJF Quiz Engine</div>
   <nav id="headerNav"></nav>
-  <div class="mode-toggle" id="modeToggle">
-    <button onclick="setMode('admin')" id="modeAdmin">Admin</button>
-    <button onclick="setMode('user')" id="modeUser">Seafarer</button>
+  <div style="display:flex;align-items:center;gap:8px;">
+    <button onclick="toggleTheme()" id="themeToggle" title="Toggle dark/light mode" style="background:none;border:none;color:rgba(255,255,255,.65);font-size:16px;cursor:pointer;padding:6px 8px;border-radius:var(--r-sm);transition:.15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.65)'"><i class="fas fa-moon"></i></button>
+    <div class="mode-toggle" id="modeToggle">
+      <button onclick="setMode('admin')" id="modeAdmin">Admin</button>
+      <button onclick="setMode('user')" id="modeUser">Seafarer</button>
+    </div>
   </div>
 </div>
 
@@ -1229,6 +1238,28 @@ function formatTypeName(tp){
 // ============================================================
 //  MODE & NAVIGATION
 // ============================================================
+function toggleTheme(){
+  const html=document.documentElement;
+  const current=html.getAttribute('data-theme');
+  const isDark=current==='dark'||(current!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
+  const next=isDark?'light':'dark';
+  html.setAttribute('data-theme',next);
+  try{localStorage.setItem('seaverse-theme',next);}catch(e){}
+  updateThemeIcon();
+}
+function updateThemeIcon(){
+  const btn=document.getElementById('themeToggle');
+  if(!btn) return;
+  const html=document.documentElement;
+  const theme=html.getAttribute('data-theme');
+  const isDark=theme==='dark'||(theme!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
+  btn.innerHTML=isDark?'<i class="fas fa-sun"></i>':'<i class="fas fa-moon"></i>';
+}
+function initTheme(){
+  try{const saved=localStorage.getItem('seaverse-theme');if(saved) document.documentElement.setAttribute('data-theme',saved);}catch(e){}
+  updateThemeIcon();
+}
+
 function setMode(m){
   state.mode=m;
   const adminBtn=document.getElementById('modeAdmin');
@@ -2217,7 +2248,10 @@ function renderMyQuizzes(){
       else{statusHtml='<span class="badge fail">Failed — Retake</span>';tileClass='failed';}
     }
 
-    return `<div class="quiz-tile ${tileClass}" ${hasQuestions?`onclick="startQuiz('${doc.id}')"`:'style="opacity:.6;cursor:default;"'}>
+    const tileClick=!hasQuestions?'style="opacity:.6;cursor:default;"'
+      :lastResult?`onclick="handleQuizTileClick('${doc.id}')"`
+      :`onclick="startQuiz('${doc.id}')"`;
+    return `<div class="quiz-tile ${tileClass}" ${tileClick}>
       <div class="qt-status">${statusHtml}</div>
       <div class="qt-icon"><i class="fas ${mt.icon}"></i></div>
       <div class="qt-title">${mt.name}</div>
@@ -2290,6 +2324,68 @@ function logoutUser(){
   state.view='login';
   renderSidebar();
   renderMain();
+}
+
+// ============================================================
+//  QUIZ TILE CLICK HANDLER
+// ============================================================
+function handleQuizTileClick(docId){
+  const u=state.currentUser;
+  if(!u) return;
+  const uid=u.empId||u.docId||'';
+  const doc=state.documents.find(d=>d.id===docId);
+  if(!doc) return;
+  const userResults=state.results.filter(r=>r.userId===uid&&r.docId===docId);
+  const lastResult=userResults.length>0?userResults[userResults.length-1]:null;
+  if(!lastResult){startQuiz(docId);return;}
+  showQuizOptionsModal(docId,lastResult,doc);
+}
+
+function showQuizOptionsModal(docId,lastResult,doc){
+  const circumference=2*Math.PI*58;
+  const offset=circumference-(lastResult.score/100)*circumference;
+  const passed=lastResult.passed;
+  const mc=document.getElementById('modalContent');
+  mc.style.maxWidth='480px';
+  mc.innerHTML=`
+    <div style="text-align:center;padding:8px 0 16px;">
+      <div class="result-ring">
+        <svg viewBox="0 0 140 140">
+          <circle cx="70" cy="70" r="58" fill="none" stroke="var(--border)" stroke-width="8"/>
+          <circle cx="70" cy="70" r="58" fill="none" stroke="${passed?'var(--success)':'var(--danger)'}" stroke-width="8"
+            stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" stroke-linecap="round"
+            transform="rotate(-90 70 70)" style="transition:stroke-dashoffset 1s ease;"/>
+          <text x="70" y="64" text-anchor="middle" font-size="28" font-weight="700" fill="var(--text)">${lastResult.score}%</text>
+          <text x="70" y="82" text-anchor="middle" font-size="12" fill="var(--text2)">${passed?'Passed':'Failed'}</text>
+        </svg>
+      </div>
+      <h3 style="font-family:var(--font-d);font-size:20px;margin:8px 0 4px;">${MANUAL_TYPES[doc.type]?MANUAL_TYPES[doc.type].name:doc.type}</h3>
+      <div style="display:inline-block;padding:5px 16px;border-radius:16px;font-weight:600;font-size:13px;${passed?'background:rgba(45,159,91,.12);color:var(--success);':'background:rgba(217,64,64,.12);color:var(--danger);'}">
+        ${passed?'<i class="fas fa-check-circle"></i> Completed':'<i class="fas fa-times-circle"></i> Below pass mark of '+doc.passPercent+'%'}
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0;text-align:center;">
+      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:var(--r-md);padding:12px;">
+        <div style="font-size:20px;font-weight:700;color:${passed?'var(--success)':'var(--danger)'};">${lastResult.correct}/${lastResult.total}</div>
+        <div style="font-size:11px;color:var(--text2);margin-top:2px;">Correct</div>
+      </div>
+      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:var(--r-md);padding:12px;">
+        <div style="font-size:20px;font-weight:700;">${doc.passPercent}%</div>
+        <div style="font-size:11px;color:var(--text2);margin-top:2px;">Pass Mark</div>
+      </div>
+      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:var(--r-md);padding:12px;">
+        <div style="font-size:20px;font-weight:700;">${lastResult.date||'—'}</div>
+        <div style="font-size:11px;color:var(--text2);margin-top:2px;">Last Attempt</div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--text2);text-align:center;margin-bottom:16px;">
+      ${passed?'You have already passed this quiz. Would you like to retake it with a new set of questions?':'You did not meet the pass percentage. Retake the quiz to try again.'}
+    </p>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeModal();document.getElementById('modalContent').style.maxWidth='600px';">Close</button>
+      <button class="btn btn-primary" onclick="closeModal();document.getElementById('modalContent').style.maxWidth='600px';startQuiz('${docId}');"><i class="fas fa-redo"></i> Retake Quiz</button>
+    </div>`;
+  openModal();
 }
 
 // ============================================================
@@ -2850,6 +2946,7 @@ function sendToLMS(result){
 //  INIT
 // ============================================================
 function initApp(){
+  initTheme();
   checkUrlParams();
   if(state.mode==='user'&&!state.currentUser) state.view='login';
   if(state.seafarerOnly){
