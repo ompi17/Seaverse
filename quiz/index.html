@@ -186,6 +186,35 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .q-dot.answered{border-color:var(--navy);background:var(--navy);color:#fff;}
 .q-dot.unanswered{border-color:var(--orange);background:rgba(232,122,53,.08);color:var(--orange);}
 
+/* Login / Auth screens */
+.login-container{display:flex;align-items:center;justify-content:center;min-height:calc(100vh - 56px);padding:24px;}
+.login-card{width:100%;max-width:420px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;box-shadow:0 4px 24px rgba(0,0,0,.06);}
+.login-logo{text-align:center;font-family:var(--font-d);font-size:24px;color:var(--navy);margin-bottom:4px;}
+.login-logo i{color:var(--orange);margin-right:6px;}
+.login-sub{text-align:center;font-size:13px;color:var(--text2);margin-bottom:24px;}
+.login-or{text-align:center;font-size:12px;color:var(--text2);font-weight:600;margin:8px 0;}
+.login-hint{text-align:center;font-size:11px;color:var(--text2);margin-top:12px;}
+.field-prefilled{background:rgba(45,159,91,.06) !important;border-color:rgba(45,159,91,.4) !important;}
+.field-optional{border-style:dashed !important;}
+.tag-opt{font-size:10px;font-weight:400;color:var(--text2);}
+.returning-card{width:100%;max-width:480px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;box-shadow:0 4px 24px rgba(0,0,0,.06);}
+.ret-user{padding:12px 16px;background:var(--bg);border-radius:var(--r-md);margin-bottom:16px;display:flex;align-items:center;gap:14px;}
+.ret-avatar{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-size:18px;font-weight:700;display:grid;place-items:center;}
+.ret-name{font-size:16px;font-weight:600;color:var(--navy);}
+.ret-meta{font-size:12px;color:var(--text2);}
+.ret-progress{margin-bottom:16px;}
+.ret-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.ret-row:last-child{border-bottom:none;}
+.expired-banner{background:rgba(217,64,64,.06);border:1px solid rgba(217,64,64,.2);border-radius:var(--r-md);padding:10px 14px;margin-bottom:16px;font-size:12px;color:var(--danger);display:flex;align-items:flex-start;gap:8px;}
+.expired-banner i{margin-top:1px;}
+.btn-restart{width:100%;padding:12px;border-radius:var(--r-md);border:1.5px solid var(--border);background:var(--bg);color:var(--text2);font:500 13px var(--font-b);cursor:pointer;transition:.15s;margin-top:8px;}
+.btn-restart:hover{border-color:var(--orange);color:var(--orange);}
+.restart-warn{font-size:11px;color:var(--text2);text-align:center;margin-top:8px;}
+.login-loading{display:none;text-align:center;padding:16px;font-size:13px;color:var(--text2);}
+.login-loading.show{display:block;}
+.login-loading i{animation:spin 1s linear infinite;margin-right:6px;}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
 /* Results modal */
 .result-ring{width:140px;height:140px;margin:0 auto 20px;}
 .result-ring svg{width:100%;height:100%;}
@@ -355,13 +384,35 @@ const QUESTION_TYPES = [
 ];
 
 // ============================================================
+//  GOOGLE SHEETS API
+// ============================================================
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwGJ9WvJ4-H5i07sgDNO9DIcQNdHupKovARFYjEFzVttAkiw8gf7uqpMe4SLJnrTuikjQ/exec';
+
+function normalizeId(val){
+  if(!val) return '';
+  return String(val).replace(/[\s\-_\/\\.,'#]+/g,'').toUpperCase();
+}
+
+async function apiCall(action, params={}){
+  const url=new URL(APPS_SCRIPT_URL);
+  url.searchParams.set('action',action);
+  Object.entries(params).forEach(([k,v])=>url.searchParams.set(k,String(v)));
+  const resp=await fetch(url.toString());
+  return resp.json();
+}
+
+// ============================================================
 //  STATE
 // ============================================================
 let state = {
   mode:'admin',
   view:'dashboard',
   lang:'en',
+  seafarerOnly:false,
   currentUser:null,
+  loginField:'',
+  loginValue:'',
+  returningData:null,
   documents:[],
   questions:[],
   results:[],
@@ -402,7 +453,31 @@ const LANG = {
     admin:'Admin',seafarer:'Seafarer',
     drag_reorder:'Drag tiles to reorder or use arrows',
     dashboard:'Dashboard',source_docs:'Source Documents',question_bank:'Question Bank',
-    quiz_matrix:'Quiz Matrix',reports:'Reports'
+    quiz_matrix:'Quiz Matrix',reports:'Reports',
+    login_welcome:'Welcome',
+    login_sub:'Enter your Employee ID or document number to continue',
+    emp_id_label:'Employee ID',
+    doc_id_label:'Passport # / CDC #',
+    login_or:'— OR —',
+    login_hint:'Spaces, dashes, and case are ignored',
+    login_btn:'Continue',
+    register_title:'Register',
+    register_new:'new',
+    register_sub:'Complete your profile to begin PJF quizzes',
+    emp_optional:'(optional — use Temp ID if not assigned)',
+    doc_optional:'(optional)',
+    start_my_quizzes:'Start my quizzes',
+    returning_progress:'Your progress',
+    returning_completed:'completed',
+    continue_where:'Continue where I left off',
+    restart_all:'Restart all quizzes',
+    restart_warn:'Restart resets progress. History is kept for audit.',
+    expired_msg:'Your last quiz was completed over 90 days ago. A fresh assessment is required per PJF policy.',
+    prev_progress:'Previous progress (expired)',
+    start_fresh:'Start fresh assessment',
+    prev_audit:'Previous scores are preserved in audit history',
+    loading_msg:'Looking you up...',
+    not_found_msg:'No account found. Please register below.'
   },
   id:{
     pjf_portal:'Portal Kuis Familiarisasi Pra-Bergabung',
@@ -435,7 +510,31 @@ const LANG = {
     admin:'Admin',seafarer:'Pelaut',
     drag_reorder:'Seret ubin untuk mengurutkan atau gunakan panah',
     dashboard:'Dasbor',source_docs:'Dokumen Sumber',question_bank:'Bank Soal',
-    quiz_matrix:'Matriks Kuis',reports:'Laporan'
+    quiz_matrix:'Matriks Kuis',reports:'Laporan',
+    login_welcome:'Selamat Datang',
+    login_sub:'Masukkan ID Karyawan atau nomor dokumen Anda untuk melanjutkan',
+    emp_id_label:'ID Karyawan',
+    doc_id_label:'Paspor # / CDC #',
+    login_or:'— ATAU —',
+    login_hint:'Spasi, tanda hubung, dan huruf besar/kecil diabaikan',
+    login_btn:'Lanjutkan',
+    register_title:'Registrasi',
+    register_new:'baru',
+    register_sub:'Lengkapi profil Anda untuk memulai kuis PJF',
+    emp_optional:'(opsional — gunakan ID Sementara jika belum ada)',
+    doc_optional:'(opsional)',
+    start_my_quizzes:'Mulai kuis saya',
+    returning_progress:'Progres Anda',
+    returning_completed:'selesai',
+    continue_where:'Lanjutkan dari terakhir',
+    restart_all:'Mulai ulang semua kuis',
+    restart_warn:'Memulai ulang menghapus progres. Riwayat disimpan untuk audit.',
+    expired_msg:'Kuis terakhir Anda diselesaikan lebih dari 90 hari yang lalu. Penilaian baru diperlukan sesuai kebijakan PJF.',
+    prev_progress:'Progres sebelumnya (kedaluwarsa)',
+    start_fresh:'Mulai penilaian baru',
+    prev_audit:'Skor sebelumnya disimpan dalam riwayat audit',
+    loading_msg:'Mencari data Anda...',
+    not_found_msg:'Akun tidak ditemukan. Silakan daftar di bawah.'
   }
 };
 
@@ -1137,9 +1236,11 @@ function formatTypeName(tp){
 // ============================================================
 function setMode(m){
   state.mode=m;
-  document.getElementById('modeAdmin').classList.toggle('active',m==='admin');
-  document.getElementById('modeUser').classList.toggle('active',m==='user');
-  if(m==='user' && !state.currentUser) state.view='register';
+  const adminBtn=document.getElementById('modeAdmin');
+  const userBtn=document.getElementById('modeUser');
+  if(adminBtn) adminBtn.classList.toggle('active',m==='admin');
+  if(userBtn) userBtn.classList.toggle('active',m==='user');
+  if(m==='user' && !state.currentUser) state.view='login';
   else if(m==='user') state.view='myquizzes';
   else state.view='dashboard';
   renderSidebar();
@@ -1161,7 +1262,9 @@ function renderSidebar(){
     `;
   } else {
     if(!state.currentUser){
-      sb.innerHTML=`<div class="section-label">${t('seafarer')}</div><a class="active"><i class="fas fa-user-plus"></i> ${t('seafarer_reg')}</a>`;
+      if(state.view==='login') sb.innerHTML=`<div class="section-label">${t('seafarer')}</div><a class="active"><i class="fas fa-sign-in-alt"></i> ${t('login_welcome')}</a>`;
+      else if(state.view==='returning') sb.innerHTML=`<div class="section-label">${t('seafarer')}</div><a class="active"><i class="fas fa-user-check"></i> ${t('continue_where')}</a>`;
+      else sb.innerHTML=`<div class="section-label">${t('seafarer')}</div><a class="active"><i class="fas fa-user-plus"></i> ${t('seafarer_reg')}</a>`;
     } else {
       sb.innerHTML=`
         <div class="section-label">PJF</div>
@@ -1183,6 +1286,8 @@ function renderMain(){
     case 'questionbank': m.innerHTML=renderQuestionBank();break;
     case 'matrix': m.innerHTML=renderMatrix();break;
     case 'reports': m.innerHTML=renderReports();break;
+    case 'login': m.innerHTML=renderLogin();break;
+    case 'returning': m.innerHTML=renderReturning();break;
     case 'register': m.innerHTML=renderRegistration();break;
     case 'myquizzes': m.innerHTML=renderMyQuizzes();break;
     case 'myresults': m.innerHTML=renderMyResults();break;
@@ -1798,41 +1903,275 @@ function exportCSV(){
 }
 
 // ============================================================
+//  USER — LOGIN (Identification)
+// ============================================================
+function renderLogin(){
+  return `
+    <div class="login-container">
+      <div class="login-card">
+        <div class="login-logo"><i class="fas fa-anchor"></i> Seaverse</div>
+        <div class="login-sub">${t('pjf_portal')}</div>
+        <h2 style="font-family:var(--font-d);font-size:20px;margin-bottom:4px;">${t('login_welcome')}</h2>
+        <p class="desc" style="margin-bottom:16px;">${t('login_sub')}</p>
+        <div class="form-group"><label>${t('emp_id_label')}</label><input id="loginEmpId" placeholder="e.g. SYN-12345"></div>
+        <div class="login-or">${t('login_or')}</div>
+        <div class="form-group"><label>${t('doc_id_label')}</label><input id="loginDocId" placeholder="e.g. J1234567"></div>
+        <div class="login-loading" id="loginLoading"><i class="fas fa-spinner"></i> ${t('loading_msg')}</div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;" id="loginBtn" onclick="lookupUser()">
+          <i class="fas fa-arrow-right"></i> ${t('login_btn')}
+        </button>
+        <div class="login-hint">${t('login_hint')}</div>
+      </div>
+    </div>`;
+}
+
+async function lookupUser(){
+  const empId=document.getElementById('loginEmpId').value.trim();
+  const docId=document.getElementById('loginDocId').value.trim();
+  if(!empId&&!docId){alert('Please enter at least one ID field.');return;}
+
+  document.getElementById('loginLoading').classList.add('show');
+  document.getElementById('loginBtn').disabled=true;
+
+  try{
+    const data=await apiCall('lookup',{empId,docId});
+    document.getElementById('loginLoading').classList.remove('show');
+    document.getElementById('loginBtn').disabled=false;
+
+    if(data.status==='not_found'){
+      state.loginField=empId?'empId':'docId';
+      state.loginValue=empId||docId;
+      state.view='register';
+      renderSidebar();
+      renderMain();
+    } else if(data.status==='found'){
+      const u=data.user;
+      state.returningData=data;
+      state.loginField=empId?'empId':'docId';
+      state.loginValue=empId||docId;
+      state.view='returning';
+      renderSidebar();
+      renderMain();
+    } else {
+      alert(data.message||'Lookup error');
+    }
+  } catch(e){
+    document.getElementById('loginLoading').classList.remove('show');
+    document.getElementById('loginBtn').disabled=false;
+    alert('Network error. Please check your connection and try again.');
+    console.error('Lookup error:',e);
+  }
+}
+
+// ============================================================
+//  USER — RETURNING USER
+// ============================================================
+function renderReturning(){
+  const data=state.returningData;
+  if(!data) return renderLogin();
+  const u=data.user;
+  const scores=data.scores||[];
+  const expired=data.expired;
+  const rankObj=RANKS.find(r=>r.id===u.rank);
+  const rankName=rankObj?rankObj.name:u.rank;
+  const vesselObj=VESSEL_TYPES.find(v=>v.id===u.vesselType);
+  const vesselName=vesselObj?vesselObj.name:u.vesselType;
+  const division=rankObj?rankObj.division:'';
+
+  const manuals=getApplicableManuals(u.vesselType,u.rank);
+  const completedManuals=scores.filter(s=>s.result==='Pass').map(s=>s.manual.toUpperCase());
+  const completedCount=manuals.filter(code=>completedManuals.includes(code.toUpperCase())).length;
+
+  const progressRows=manuals.map(code=>{
+    const mt=MANUAL_TYPES[code];
+    const s=scores.find(sc=>sc.manual.toUpperCase()===code.toUpperCase());
+    let badge='';
+    if(expired&&s){
+      badge=`<span class="badge fail" style="font-size:10px;">${s.score} — Expired</span>`;
+    } else if(s && s.result==='Pass'){
+      badge=`<span class="badge pass" style="font-size:10px;">${s.score} — Pass</span>`;
+    } else if(s && s.result==='Fail'){
+      badge=`<span class="badge fail" style="font-size:10px;">${s.score} — Fail</span>`;
+    } else {
+      badge=`<span class="badge pending" style="font-size:10px;">Not started</span>`;
+    }
+    return `<div class="ret-row"><span>${mt?mt.name:code}</span>${badge}</div>`;
+  }).join('');
+
+  if(expired){
+    return `
+      <div class="login-container">
+        <div class="returning-card">
+          <div class="ret-user">
+            <div class="ret-avatar">${u.name.charAt(0).toUpperCase()}</div>
+            <div><div class="ret-name">${u.name}</div><div class="ret-meta">${rankName} · ${vesselName} · EMP: ${u.empId||'—'}</div></div>
+          </div>
+          <div class="expired-banner"><i class="fas fa-exclamation-triangle"></i><div>${t('expired_msg')}</div></div>
+          <div style="font-size:12px;color:var(--text2);font-weight:500;margin-bottom:6px;">${t('prev_progress')}</div>
+          <div class="ret-progress" style="opacity:.5;">${progressRows}</div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="restartQuizzes()">
+            <i class="fas fa-redo"></i> ${t('start_fresh')}
+          </button>
+          <div class="login-hint">${t('prev_audit')}</div>
+        </div>
+      </div>`;
+  }
+
+  return `
+    <div class="login-container">
+      <div class="returning-card">
+        <div class="ret-user">
+          <div class="ret-avatar">${u.name.charAt(0).toUpperCase()}</div>
+          <div><div class="ret-name">${u.name}</div><div class="ret-meta">${rankName} · ${vesselName} · ${division?division.charAt(0).toUpperCase()+division.slice(1)+' · ':''}EMP: ${u.empId||'—'}</div></div>
+        </div>
+        <div style="font-size:13px;color:var(--navy);font-weight:500;margin-bottom:6px;">${t('returning_progress')} (${completedCount} ${t('of')} ${manuals.length} ${t('returning_completed')})</div>
+        <div class="ret-progress">${progressRows}</div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:12px;" onclick="resumeQuizzes()">
+          <i class="fas fa-play"></i> ${t('continue_where')}
+        </button>
+        <button class="btn-restart" onclick="restartQuizzes()">
+          <i class="fas fa-redo"></i> ${t('restart_all')}
+        </button>
+        <div class="restart-warn">${t('restart_warn')}</div>
+      </div>
+    </div>`;
+}
+
+function resumeQuizzes(){
+  const data=state.returningData;
+  if(!data) return;
+  const u=data.user;
+  state.currentUser={
+    name:u.name,
+    rank:u.rank,
+    empId:u.empId,
+    docId:u.docId,
+    vessel:u.vesselType,
+    division:u.division||'',
+    currentAttempt:u.currentAttempt||1
+  };
+
+  const scores=data.scores||[];
+  const allManualCodes=Object.keys(MANUAL_TYPES);
+  scores.forEach(s=>{
+    const matchedCode=allManualCodes.find(c=>c.toUpperCase()===s.manual.toUpperCase())||s.manual;
+    const doc=getDocForManual(matchedCode,u.vesselType);
+    if(doc && s.result==='Pass'){
+      const existing=state.results.find(r=>r.userId===u.empId&&r.docId===doc.id&&r.passed);
+      if(!existing){
+        state.results.push({
+          id:'r_cloud_'+Date.now()+'_'+Math.random().toString(36).substr(2,4),
+          userId:u.empId||u.docId,
+          userName:u.name,
+          rank:u.rank,
+          vessel:u.vesselType,
+          docId:doc.id,
+          score:parseInt(s.score)||0,
+          passed:true,
+          total:parseInt(s.questionsTotal)||0,
+          correct:parseInt(s.questionsCorrect)||0,
+          date:s.date?s.date.split('T')[0]:''
+        });
+      }
+    }
+  });
+
+  state.view='myquizzes';
+  renderSidebar();
+  renderMain();
+}
+
+async function restartQuizzes(){
+  const data=state.returningData;
+  if(!data) return;
+  const u=data.user;
+
+  try{
+    await apiCall('restart',{empId:u.empId,docId:u.docId});
+  } catch(e){
+    console.error('Restart API error:',e);
+  }
+
+  state.currentUser={
+    name:u.name,
+    rank:u.rank,
+    empId:u.empId,
+    docId:u.docId,
+    vessel:u.vesselType,
+    division:u.division||'',
+    currentAttempt:(u.currentAttempt||1)+1
+  };
+
+  state.view='myquizzes';
+  renderSidebar();
+  renderMain();
+}
+
+// ============================================================
 //  USER — REGISTRATION
 // ============================================================
 function renderRegistration(){
+  const isEmp=state.loginField==='empId';
+  const prefillEmp=isEmp?state.loginValue:'';
+  const prefillDoc=!isEmp?state.loginValue:'';
+
   return `
-    <div class="reg-container">
-      <div class="reg-logo"><i class="fas fa-anchor"></i> Seaverse</div>
-      <div class="reg-sub">${t('pjf_portal')}</div>
-      <div class="reg-card">
-        <h2>${t('seafarer_reg')}</h2>
-        <p class="sub">${t('reg_sub')}</p>
-        <div class="form-group"><label>${t('full_name')}</label><input id="regName" placeholder="${t('name_ph')}"></div>
+    <div class="login-container">
+      <div class="login-card" style="max-width:460px;">
+        <div class="login-logo"><i class="fas fa-anchor"></i> Seaverse</div>
+        <div class="login-sub">${t('pjf_portal')}</div>
+        <h2 style="font-family:var(--font-d);font-size:20px;margin-bottom:4px;">${t('register_title')} <span class="badge active" style="font-size:10px;">${t('register_new')}</span></h2>
+        <p class="desc" style="margin-bottom:16px;">${t('register_sub')}</p>
+        <div class="form-group">
+          <label>${t('emp_id_label')} ${!isEmp?'<span class="tag-opt">'+t('emp_optional')+'</span>':''}</label>
+          <input id="regEmpId" value="${prefillEmp}" placeholder="e.g. SYN-12345" class="${isEmp?'field-prefilled':''}" ${!isEmp?'':'readonly'}>
+        </div>
+        <div class="form-group">
+          <label>${t('doc_id_label')} ${isEmp?'<span class="tag-opt">'+t('doc_optional')+'</span>':''}</label>
+          <input id="regDocId" value="${prefillDoc}" placeholder="e.g. J1234567" class="${!isEmp?'field-prefilled':''}" ${isEmp?'':'readonly'}>
+        </div>
+        <div class="form-group"><label>${t('full_name')} *</label><input id="regName" placeholder="${t('name_ph')}"></div>
         <div class="form-row">
-          <div class="form-group"><label>${t('rank')}</label>
+          <div class="form-group"><label>${t('rank')} *</label>
             <select id="regRank"><option value="">${t('select_rank')}</option>${RANKS.map(r=>`<option value="${r.id}">${r.name} (${r.division.charAt(0).toUpperCase()+r.division.slice(1)})</option>`).join('')}</select>
           </div>
-          <div class="form-group"><label>${t('emp_id')}</label><input id="regEmpId" placeholder="${t('emp_ph')}"></div>
+          <div class="form-group"><label>${t('vessel_type')} *</label>
+            <select id="regVessel"><option value="">${t('select_vessel')}</option>${VESSEL_TYPES.map(v=>`<option value="${v.id}">${v.name}</option>`).join('')}</select>
+          </div>
         </div>
-        <div class="form-group"><label>${t('vessel_type')}</label>
-          <select id="regVessel"><option value="">${t('select_vessel')}</option>${VESSEL_TYPES.map(v=>`<option value="${v.id}">${v.name}</option>`).join('')}</select>
-        </div>
-        <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;" onclick="registerUser()">
-          <i class="fas fa-arrow-right"></i> ${t('continue_quiz')}
+        <div class="login-loading" id="regLoading"><i class="fas fa-spinner"></i> ${t('loading_msg')}</div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;" id="regBtn" onclick="registerUser()">
+          <i class="fas fa-check"></i> ${t('start_my_quizzes')}
         </button>
       </div>
     </div>`;
 }
 
-function registerUser(){
+async function registerUser(){
+  const empId=document.getElementById('regEmpId').value.trim();
+  const docId=document.getElementById('regDocId').value.trim();
   const name=document.getElementById('regName').value.trim();
   const rank=document.getElementById('regRank').value;
-  const empId=document.getElementById('regEmpId').value.trim();
   const vessel=document.getElementById('regVessel').value;
-  if(!name||!rank||!empId||!vessel){alert('Please fill in all fields.');return;}
+  if(!name||!rank||!vessel){alert('Please fill in Name, Rank, and Vessel Type.');return;}
+  if(!empId&&!docId){alert('At least one ID field is required.');return;}
+
+  const division=(RANKS.find(r=>r.id===rank)||{}).division||'';
+
+  document.getElementById('regLoading').classList.add('show');
+  document.getElementById('regBtn').disabled=true;
+
+  try{
+    await apiCall('register',{empId,docId,name,rank,vesselType:vessel,division});
+  } catch(e){
+    console.error('Register API error:',e);
+  }
+
+  document.getElementById('regLoading').classList.remove('show');
+  document.getElementById('regBtn').disabled=false;
+
   state.lang='en';
-  state.currentUser={name,rank,empId,vessel};
+  state.currentUser={name,rank,empId,docId,vessel,division,currentAttempt:1};
   state.view='myquizzes';
   renderSidebar();
   renderMain();
@@ -1843,16 +2182,17 @@ function registerUser(){
 // ============================================================
 function renderMyQuizzes(){
   const u=state.currentUser;
-  if(!u) return renderRegistration();
+  if(!u) return renderLogin();
   const manuals=getApplicableManuals(u.vessel,u.rank);
   const division=getDivision(u.rank);
   const rankName=(RANKS.find(r=>r.id===u.rank)||{}).name||u.rank;
   const vesselName=(VESSEL_TYPES.find(v=>v.id===u.vessel)||{}).name||u.vessel;
+  const uid=u.empId||u.docId||'';
 
   const quizTiles=manuals.map(code=>{
     const mt=MANUAL_TYPES[code];
     const doc=getDocForManual(code,u.vessel);
-    const userResults=state.results.filter(r=>r.userId===u.empId && r.docId===(doc?doc.id:''));
+    const userResults=state.results.filter(r=>r.userId===uid && r.docId===(doc?doc.id:''));
     const lastResult=userResults.length>0?userResults[userResults.length-1]:null;
     const qs=doc?getQuestionsForDoc(doc.id):[];
     const hasQuestions=qs.length>0 && doc && doc.generated;
@@ -1876,7 +2216,7 @@ function renderMyQuizzes(){
 
   const completedCount=manuals.filter(code=>{
     const doc=getDocForManual(code,u.vessel);
-    return doc && state.results.some(r=>r.userId===u.empId&&r.docId===doc.id&&r.passed);
+    return doc && state.results.some(r=>r.userId===uid&&r.docId===doc.id&&r.passed);
   }).length;
 
   return `
@@ -1884,7 +2224,7 @@ function renderMyQuizzes(){
       <div class="ub-avatar">${u.name.charAt(0).toUpperCase()}</div>
       <div class="ub-info">
         <div class="ub-name">${u.name}</div>
-        <div class="ub-detail">${rankName} · ${vesselName} · ${division.charAt(0).toUpperCase()+division.slice(1)} ${t('division_label')} · ID: ${u.empId}</div>
+        <div class="ub-detail">${rankName} · ${vesselName} · ${division.charAt(0).toUpperCase()+division.slice(1)} ${t('division_label')}${u.empId?' · ID: '+u.empId:''}${u.docId?' · Doc: '+u.docId:''}</div>
       </div>
       <div style="display:flex;align-items:center;gap:8px;">
         <div class="lang-switcher">
@@ -1907,8 +2247,9 @@ function renderMyQuizzes(){
 
 function renderMyResults(){
   const u=state.currentUser;
-  if(!u) return renderRegistration();
-  const myResults=state.results.filter(r=>r.userId===u.empId);
+  if(!u) return renderLogin();
+  const uid=u.empId||u.docId||'';
+  const myResults=state.results.filter(r=>r.userId===uid);
   return `
     <h1 style="font-family:var(--font-d);font-size:26px;margin-bottom:20px;">${t('my_results')}</h1>
     ${myResults.length===0?'<p style="color:var(--text2);">No quiz attempts yet. Complete your quizzes from the My Quizzes page.</p>':''}
@@ -1929,8 +2270,11 @@ function renderMyResults(){
 
 function logoutUser(){
   state.currentUser=null;
+  state.returningData=null;
+  state.loginField='';
+  state.loginValue='';
   state.lang='en';
-  state.view='register';
+  state.view='login';
   renderSidebar();
   renderMain();
 }
@@ -2281,7 +2625,7 @@ function submitQuiz(){
 
   const result={
     id:'r_'+Date.now(),
-    userId:state.currentUser?state.currentUser.empId:'ADMIN',
+    userId:state.currentUser?(state.currentUser.empId||state.currentUser.docId||''):'ADMIN',
     userName:state.currentUser?state.currentUser.name:'Admin Test',
     rank:state.currentUser?state.currentUser.rank:'',
     vessel:state.currentUser?state.currentUser.vessel:'',
@@ -2292,6 +2636,21 @@ function submitQuiz(){
     answers:state.userAnswers
   };
   state.results.push(result);
+
+  if(state.currentUser){
+    const doc=state.documents.find(d=>d.id===quiz.docId);
+    const manualCode=doc?doc.type:'';
+    apiCall('saveResult',{
+      empId:state.currentUser.empId||'',
+      docId:state.currentUser.docId||'',
+      manual:manualCode,
+      score:score,
+      result:passed?'Pass':'Fail',
+      questionsTotal:quiz.questions.length,
+      questionsCorrect:correct,
+      attempt:state.currentUser.currentAttempt||1
+    }).catch(e=>console.error('Save result error:',e));
+  }
 
   showResultsModal(score,passed,correct,quiz.questions.length,timeTaken,review,quiz.doc);
 }
@@ -2432,6 +2791,15 @@ document.getElementById('modalOverlay').addEventListener('click',function(e){if(
 // ============================================================
 function checkUrlParams(){
   const p=new URLSearchParams(window.location.search);
+
+  if(p.get('role')==='seafarer'){
+    state.seafarerOnly=true;
+    state.mode='user';
+    state.view='login';
+    const toggle=document.getElementById('modeToggle');
+    if(toggle) toggle.style.display='none';
+  }
+
   if(p.get('view')==='quiz'){
     const vessel=p.get('vessel');
     const rank=p.get('rank');
@@ -2465,7 +2833,13 @@ function sendToLMS(result){
 // ============================================================
 function initApp(){
   checkUrlParams();
-  if(state.mode==='user'&&!state.currentUser) state.view='register';
+  if(state.mode==='user'&&!state.currentUser) state.view='login';
+  if(state.seafarerOnly){
+    const sb=document.getElementById('sidebar');
+    if(sb) sb.style.display='none';
+    const main=document.getElementById('main');
+    if(main) main.style.flex='1';
+  }
   renderSidebar();
   renderMain();
 }
