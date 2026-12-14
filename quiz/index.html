@@ -1805,13 +1805,16 @@ function saveEditedQuestion(qId){
       q.items=q.items.map((_,i)=>document.getElementById('eqItem'+i).value);
       break;
   }
+  saveQuestionOverride(q);
   closeModal();
   renderMain();
 }
 
 function deleteQuestion(qId){
   if(!confirm('Delete this question from the bank?')) return;
-  state.questions=state.questions.filter(q=>q.id!==qId);
+  const q=state.questions.find(x=>x.id===qId);
+  state.questions=state.questions.filter(x=>x.id!==qId);
+  if(q) deleteQuestionOverride(q.id,q.docId);
   renderMain();
 }
 
@@ -1851,20 +1854,35 @@ function saveQuestionOverride(q){
     .catch(e=>console.error('Save question error:',e));
 }
 
-// Load saved question overrides from the Sheet and apply them over the seed bank by id.
+// Persist a deletion as a tombstone so the question stays gone after reload.
+function deleteQuestionOverride(id,docId){
+  apiCall('deleteQuestion',{id,docId})
+    .then(res=>{ if(res&&res.status==='error') console.warn('Delete question API:',res.message); })
+    .catch(e=>console.error('Delete question error:',e));
+}
+
+// Load saved overrides from the Sheet and apply them over the seed bank by id:
+// a row flagged deleted removes that question; any other row replaces it.
 async function loadQuestionOverrides(){
   try{
     const res=await apiCall('getQuestions');
     if(!res||res.status==='error'||!Array.isArray(res.questions)) return;
-    let applied=0;
+    let changed=0;
     res.questions.forEach(row=>{
+      const deleted=row.deleted===true||String(row.deleted).toLowerCase()==='true';
+      if(deleted){
+        const before=state.questions.length;
+        state.questions=state.questions.filter(x=>x.id!==row.id);
+        if(state.questions.length!==before) changed++;
+        return;
+      }
       try{
         const q=JSON.parse(row.question);
         const i=state.questions.findIndex(x=>x.id===q.id);
-        if(i>=0){ state.questions[i]=q; applied++; }
+        if(i>=0){ state.questions[i]=q; changed++; }
       }catch(e){}
     });
-    if(applied>0) renderMain();
+    if(changed>0) renderMain();
   }catch(e){ /* offline or endpoint missing — keep the seed bank */ }
 }
 
