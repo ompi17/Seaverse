@@ -1838,8 +1838,34 @@ function regenerateSingleQuestion(qId){
     } while((existing.has(newQ.text)||newQ.text===q.text)&&n<1000); // shortcut: bail after 1000 tries, unreachable since text varies by idx
   }
   const qi=state.questions.findIndex(x=>x.id===qId);
-  if(qi>=0) state.questions[qi]=newQ;
+  if(qi>=0){ state.questions[qi]=newQ; saveQuestionOverride(newQ); }
   renderMain();
+}
+
+// Persist a regenerated question to the Google Sheet as an override keyed by its id.
+// Fire-and-forget; the bank still works if the backend has not been updated with the
+// saveQuestion/getQuestions actions yet (regenerations just stay local until it is).
+function saveQuestionOverride(q){
+  apiCall('saveQuestion',{id:q.id,docId:q.docId,question:JSON.stringify(q)})
+    .then(res=>{ if(res&&res.status==='error') console.warn('Save question API:',res.message); })
+    .catch(e=>console.error('Save question error:',e));
+}
+
+// Load saved question overrides from the Sheet and apply them over the seed bank by id.
+async function loadQuestionOverrides(){
+  try{
+    const res=await apiCall('getQuestions');
+    if(!res||res.status==='error'||!Array.isArray(res.questions)) return;
+    let applied=0;
+    res.questions.forEach(row=>{
+      try{
+        const q=JSON.parse(row.question);
+        const i=state.questions.findIndex(x=>x.id===q.id);
+        if(i>=0){ state.questions[i]=q; applied++; }
+      }catch(e){}
+    });
+    if(applied>0) renderMain();
+  }catch(e){ /* offline or endpoint missing — keep the seed bank */ }
 }
 
 // ============================================================
@@ -2970,6 +2996,7 @@ function initApp(){
   }
   renderSidebar();
   renderMain();
+  loadQuestionOverrides();
 }
 
 initApp();
