@@ -388,11 +388,6 @@ const QUESTION_TYPES = [
 // ============================================================
 const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwGJ9WvJ4-H5i07sgDNO9DIcQNdHupKovARFYjEFzVttAkiw8gf7uqpMe4SLJnrTuikjQ/exec';
 
-function normalizeId(val){
-  if(!val) return '';
-  return String(val).replace(/[\s\-_\/\\.,'#]+/g,'').toUpperCase();
-}
-
 async function apiCall(action, params={}){
   const url=new URL(APPS_SCRIPT_URL);
   url.searchParams.set('action',action);
@@ -2053,21 +2048,23 @@ function resumeQuizzes(){
 
   const scores=data.scores||[];
   const allManualCodes=Object.keys(MANUAL_TYPES);
+  const uid=u.empId||u.docId;
   scores.forEach(s=>{
     const matchedCode=allManualCodes.find(c=>c.toUpperCase()===s.manual.toUpperCase())||s.manual;
     const doc=getDocForManual(matchedCode,u.vesselType);
-    if(doc && s.result==='Pass'){
-      const existing=state.results.find(r=>r.userId===u.empId&&r.docId===doc.id&&r.passed);
+    if(doc){
+      const passed=s.result==='Pass';
+      const existing=state.results.find(r=>r.userId===uid&&r.docId===doc.id);
       if(!existing){
         state.results.push({
           id:'r_cloud_'+Date.now()+'_'+Math.random().toString(36).substr(2,4),
-          userId:u.empId||u.docId,
+          userId:uid,
           userName:u.name,
           rank:u.rank,
           vessel:u.vesselType,
           docId:doc.id,
           score:parseInt(s.score)||0,
-          passed:true,
+          passed:passed,
           total:parseInt(s.questionsTotal)||0,
           correct:parseInt(s.questionsCorrect)||0,
           date:s.date?s.date.split('T')[0]:''
@@ -2087,9 +2084,15 @@ async function restartQuizzes(){
   const u=data.user;
 
   try{
-    await apiCall('restart',{empId:u.empId,docId:u.docId});
+    const res=await apiCall('restart',{empId:u.empId,docId:u.docId});
+    if(res.status==='error'){
+      alert(res.message||'Restart failed. Please try again.');
+      return;
+    }
   } catch(e){
+    alert('Restart failed. Please check your connection and try again.');
     console.error('Restart API error:',e);
+    return;
   }
 
   state.currentUser={
@@ -2162,9 +2165,19 @@ async function registerUser(){
   document.getElementById('regBtn').disabled=true;
 
   try{
-    await apiCall('register',{empId,docId,name,rank,vesselType:vessel,division});
+    const res=await apiCall('register',{empId,docId,name,rank,vesselType:vessel,division});
+    if(res.status==='error'){
+      document.getElementById('regLoading').classList.remove('show');
+      document.getElementById('regBtn').disabled=false;
+      alert(res.message||'Registration failed. Please try again.');
+      return;
+    }
   } catch(e){
+    document.getElementById('regLoading').classList.remove('show');
+    document.getElementById('regBtn').disabled=false;
+    alert('Registration failed. Please check your connection and try again.');
     console.error('Register API error:',e);
+    return;
   }
 
   document.getElementById('regLoading').classList.remove('show');
@@ -2649,7 +2662,12 @@ function submitQuiz(){
       questionsTotal:quiz.questions.length,
       questionsCorrect:correct,
       attempt:state.currentUser.currentAttempt||1
-    }).catch(e=>console.error('Save result error:',e));
+    }).then(res=>{
+      if(res&&res.status==='error') console.warn('Save result API error:',res.message);
+    }).catch(e=>{
+      console.error('Save result error:',e);
+      alert('Score saved locally but could not sync to cloud. Check your connection.');
+    });
   }
 
   showResultsModal(score,passed,correct,quiz.questions.length,timeTaken,review,quiz.doc);
