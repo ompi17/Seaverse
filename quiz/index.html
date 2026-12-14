@@ -1822,16 +1822,20 @@ function regenerateSingleQuestion(qId){
   const mt=MANUAL_TYPES[doc?doc.type:'']||{name:'Manual'};
   // Texts already in the bank — never regenerate into a duplicate of another question
   const existing=new Set(state.questions.filter(x=>x.id!==qId && x.docId===q.docId).map(x=>x.text));
-  // Prefer a real seed question of the same type that is not already in the bank
-  const unusedSeeds=(SEED_QUESTIONS[q.docId]||[]).filter(s=>s.type===q.type && s.text!==q.text && !existing.has(s.text));
+  // Pick a random question of ANY type from the document's source pool, excluding the current one and any already in the bank.
+  // Each seed carries its own chapter/page, so the quiz shows the correct reference for the new question.
+  const pool=(SEED_QUESTIONS[q.docId]||[]).filter(s=>s.text!==q.text && !existing.has(s.text));
   let newQ;
-  if(unusedSeeds.length>0){
-    newQ={...unusedSeeds[Math.floor(Math.random()*unusedSeeds.length)],id:q.id,docId:q.docId};
+  if(pool.length>0){
+    newQ={...pool[Math.floor(Math.random()*pool.length)],id:q.id,docId:q.docId};
   }else{
-    // Seed pool exhausted — vary the template by chapter index until it is new and non-duplicate
+    // Source pool exhausted — synthesise a fresh, non-duplicate question of a random type
+    const types=['mcq','tf','match','seq'];
     let n=parseInt((q.id.match(/\d+$/)||[1])[0])+1;
-    do{ newQ=createTemplateQ(q.docId,q.type,mt.name,n++); newQ.id=q.id; newQ.docId=q.docId; }
-    while((existing.has(newQ.text)||newQ.text===q.text)&&n<1000); // shortcut: bail after 1000 tries, unreachable since text varies by idx
+    do{
+      newQ=createTemplateQ(q.docId,types[Math.floor(Math.random()*types.length)],mt.name,n++);
+      newQ.id=q.id; newQ.docId=q.docId;
+    } while((existing.has(newQ.text)||newQ.text===q.text)&&n<1000); // shortcut: bail after 1000 tries, unreachable since text varies by idx
   }
   const qi=state.questions.findIndex(x=>x.id===qId);
   if(qi>=0) state.questions[qi]=newQ;
