@@ -1633,14 +1633,15 @@ function generateQuestions(docId){
 
 function finaliseGeneration(docId,genCount,mode){
   const doc=state.documents.find(d=>d.id===docId);
+  let removedIds=[];
   if(mode==='replace'){
+    removedIds=getQuestionsForDoc(docId).map(q=>q.id);
     state.questions=state.questions.filter(q=>q.docId!==docId);
   }
-  const addedQs = mode==='add'
-    ? generateUniqueQuestions(docId,genCount,doc.type)   // only NEW, non-duplicate questions
-    : generateTemplateQuestions(docId,genCount,doc.type); // fresh bank (doc was just cleared)
+  const addedQs=generateUniqueQuestions(docId,genCount,doc.type);
   state.questions.push(...addedQs);
   doc.generated=true;
+  persistBankBulk(docId,addedQs,removedIds); // one atomic write: tombstone replaced, save the new ones
   const qs=getQuestionsForDoc(docId);
   const addedCount=addedQs.length;
   const mc=document.getElementById('modalContent');
@@ -1659,56 +1660,36 @@ function finaliseGeneration(docId,genCount,mode){
     </div>`;
 }
 
-// Generate up to `need` NEW questions for a doc that are not already in its bank:
+// Unique, never-reused question id (timestamp + sequence) so a replace never
+// collides with a previously persisted id — keeps tombstone/save writes distinct.
+let _qidSeq=0;
+function newQId(docId){ return `gen_${docId}_${Date.now().toString(36)}_${_qidSeq++}`; }
+
+// Generate exactly `need` NEW questions for a doc that are not already in its bank:
 // unused real seed questions first, then unique template questions (each varies by
 // index, so the bank can always be grown to the 150% target without duplicates).
 function generateUniqueQuestions(docId,need,manualType){
   const mt=MANUAL_TYPES[manualType]||{name:manualType};
   const existingTexts=new Set(getQuestionsForDoc(docId).map(q=>q.text));
-  let nextId=state.questions.filter(q=>q.docId===docId)
-    .reduce((mx,q)=>{const n=parseInt((q.id.match(/\d+$/)||[0])[0]);return n>mx?n:mx;},0)+1;
   const out=[];
   // 1) unused real seed questions first (real maritime content)
   shuffleArray((SEED_QUESTIONS[docId]||[]).filter(s=>!existingTexts.has(s.text))).forEach(s=>{
     if(out.length>=need) return;
     existingTexts.add(s.text);
-    out.push({...s,docId,id:`gen_${docId}_${nextId++}`});
+    out.push({...s,docId,id:newQId(docId)});
   });
   // 2) fill the remainder with unique template questions, balanced across formats
   const types=['mcq','tf','match','seq'];
-  let guard=0;
+  let idx=1, guard=0;
   while(out.length<need && guard++<10000){
-    const q=createTemplateQ(docId,types[out.length%types.length],mt.name,nextId);
-    if(existingTexts.has(q.text)){ nextId++; continue; }
+    const q=createTemplateQ(docId,types[out.length%types.length],mt.name,idx++);
+    if(existingTexts.has(q.text)) continue;
     existingTexts.add(q.text);
-    q.docId=docId; // id is already gen_${docId}_${nextId}
+    q.docId=docId;
+    q.id=newQId(docId);
     out.push(q);
-    nextId++;
   }
   return out;
-}
-
-function generateTemplateQuestions(docId,count,manualType){
-  const mt=MANUAL_TYPES[manualType]||{name:manualType};
-  const seed=SEED_QUESTIONS[docId];
-  const qs=[];
-  let idx=1;
-  if(seed&&seed.length>0){
-    seed.forEach(q=>{qs.push({...q,id:`gen_${docId}_${idx}`,docId});idx++;});
-  }
-  if(qs.length<count){
-    const types=['mcq','tf','match','seq'];
-    const need=count-qs.length;
-    const perType=Math.floor(need/types.length);
-    const remainder=need%types.length;
-    types.forEach((t,ti)=>{
-      const n=perType+(ti<remainder?1:0);
-      for(let i=0;i<n;i++){
-        qs.push(createTemplateQ(docId,t,mt.name,idx++));
-      }
-    });
-  }
-  return shuffleArray(qs);
 }
 
 function createTemplateQ(docId,type,manualName,idx){
@@ -1896,8 +1877,24 @@ function deleteQuestionOverride(id,docId){
     .catch(e=>console.error('Delete question error:',e));
 }
 
+// Persist a whole bank change in ONE request (POST), so bulk generation never
+// fires dozens of concurrent writes that would race on the sheet.
+// upserts = questions to save, deleteIds = ids to tombstone.
+async function persistBankBulk(docId,upserts,deleteIds){
+  try{
+    const resp=await fetch(APPS_SCRIPT_URL,{
+      method:'POST',
+      // No custom headers → text/plain → no CORS preflight (Apps Script can't answer one).
+      body:JSON.stringify({action:'saveQuestions',docId,upserts:upserts||[],deletes:deleteIds||[]})
+    });
+    const res=await resp.json();
+    if(res&&res.status==='error') console.warn('Persist bank API:',res.message);
+  }catch(e){ console.error('Persist bank error:',e); }
+}
+
 // Load saved overrides from the Sheet and apply them over the seed bank by id:
-// a row flagged deleted removes that question; any other row replaces it.
+// a row flagged deleted removes that question; a row whose id exists replaces it;
+// a row with a new id (a generated/added question) is appended to the bank.
 async function loadQuestionOverrides(){
   try{
     const res=await apiCall('getQuestions');
@@ -1914,7 +1911,8 @@ async function loadQuestionOverrides(){
       try{
         const q=JSON.parse(row.question);
         const i=state.questions.findIndex(x=>x.id===q.id);
-        if(i>=0){ state.questions[i]=q; changed++; }
+        if(i>=0){ state.questions[i]=q; } else { state.questions.push(q); }
+        changed++;
       }catch(e){}
     });
     if(changed>0) renderMain();
