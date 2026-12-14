@@ -1,81 +1,81 @@
 vessel_type,doc,population,cap,onboard,coverage_pct,people,assessable,mean_pct,median_pct,at_target,ok_pct,per_week,per_month,c90,zero_90d
-Crew Boat,All DoCs,All onboard,Uncapped,119,5.0,119,6,3.6,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,All DoCs,All onboard,Capped,119,5.0,119,6,1.2,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,All DoCs,Registered,Uncapped,119,5.0,6,6,70.9,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Registered,Capped,119,5.0,6,6,24.1,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Engaged,Uncapped,119,5.0,6,6,70.9,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Engaged,Capped,119,5.0,6,6,24.1,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,All DoCs,Active,Uncapped,119,5.0,2,2,212.7,212.7,1,50.0,0.31,1.35,8,0
-Crew Boat,All DoCs,Active,Capped,119,5.0,2,2,72.4,72.4,1,50.0,0.31,1.35,8,0
-Fast Support Intrevention Vessel,All DoCs,All onboard,Uncapped,17,52.9,17,7,50.8,0.0,4,23.5,0.1,0.42,21,10
-Fast Support Intrevention Vessel,All DoCs,All onboard,Capped,17,52.9,17,7,35.6,0.0,4,23.5,0.1,0.42,21,10
-Fast Support Intrevention Vessel,All DoCs,Registered,Uncapped,17,52.9,9,7,96.0,82.3,4,44.4,0.18,0.79,21,2
-Fast Support Intrevention Vessel,All DoCs,Registered,Capped,17,52.9,9,7,67.3,82.3,4,44.4,0.18,0.79,21,2
-Fast Support Intrevention Vessel,All DoCs,Engaged,Uncapped,17,52.9,7,7,123.4,123.4,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,All DoCs,Engaged,Capped,17,52.9,7,7,86.5,100.0,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,All DoCs,Active,Uncapped,17,52.9,7,7,123.4,123.4,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,All DoCs,Active,Capped,17,52.9,7,7,86.5,100.0,4,57.1,0.23,1.01,21,0
-Offshore Work / Support Vessel,All DoCs,All onboard,Uncapped,160,8.8,160,13,22.2,0.0,7,4.4,0.04,0.18,83,150
+Crew Boat,All DoCs,All onboard,Uncapped,119,5.0,119,6,3.9,0.0,1,0.8,0.01,0.03,9,117
+Crew Boat,All DoCs,All onboard,Capped,119,5.0,119,6,1.2,0.0,1,0.8,0.01,0.03,9,117
+Crew Boat,All DoCs,Registered,Uncapped,119,5.0,6,6,77.2,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,All DoCs,Registered,Capped,119,5.0,6,6,23.9,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,All DoCs,Engaged,Uncapped,119,5.0,6,6,77.2,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,All DoCs,Engaged,Capped,119,5.0,6,6,23.9,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,All DoCs,Active,Uncapped,119,5.0,2,2,231.7,231.7,1,50.0,0.35,1.52,9,0
+Crew Boat,All DoCs,Active,Capped,119,5.0,2,2,71.8,71.8,1,50.0,0.35,1.52,9,0
+Fast Support Intrevention Vessel,All DoCs,All onboard,Uncapped,17,52.9,17,7,49.5,0.0,4,23.5,0.1,0.42,21,10
+Fast Support Intrevention Vessel,All DoCs,All onboard,Capped,17,52.9,17,7,35.3,0.0,4,23.5,0.1,0.42,21,10
+Fast Support Intrevention Vessel,All DoCs,Registered,Uncapped,17,52.9,9,7,93.4,80.1,4,44.4,0.18,0.79,21,2
+Fast Support Intrevention Vessel,All DoCs,Registered,Capped,17,52.9,9,7,66.7,80.1,4,44.4,0.18,0.79,21,2
+Fast Support Intrevention Vessel,All DoCs,Engaged,Uncapped,17,52.9,7,7,120.1,120.1,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Engaged,Capped,17,52.9,7,7,85.7,100.0,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Active,Uncapped,17,52.9,7,7,120.1,120.1,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,All DoCs,Active,Capped,17,52.9,7,7,85.7,100.0,4,57.1,0.23,1.01,21,0
+Offshore Work / Support Vessel,All DoCs,All onboard,Uncapped,160,8.8,160,13,21.6,0.0,7,4.4,0.04,0.18,83,150
 Offshore Work / Support Vessel,All DoCs,All onboard,Capped,160,8.8,160,13,5.8,0.0,7,4.4,0.04,0.18,83,150
-Offshore Work / Support Vessel,All DoCs,Registered,Uncapped,160,8.8,14,13,254.1,138.3,7,50.0,0.46,2.01,83,4
-Offshore Work / Support Vessel,All DoCs,Registered,Capped,160,8.8,14,13,66.5,96.1,7,50.0,0.46,2.01,83,4
-Offshore Work / Support Vessel,All DoCs,Engaged,Uncapped,160,8.8,13,13,273.6,184.5,7,53.8,0.5,2.16,83,3
-Offshore Work / Support Vessel,All DoCs,Engaged,Capped,160,8.8,13,13,71.6,100.0,7,53.8,0.5,2.16,83,3
-Offshore Work / Support Vessel,All DoCs,Active,Uncapped,160,8.8,10,10,355.7,242.1,7,70.0,0.65,2.81,83,0
-Offshore Work / Support Vessel,All DoCs,Active,Capped,160,8.8,10,10,93.1,100.0,7,70.0,0.65,2.81,83,0
-Self-Propelled Jack-Up Barge,All DoCs,All onboard,Uncapped,381,31.8,381,96,547.4,0.0,70,18.4,0.26,1.12,1262,298
-Self-Propelled Jack-Up Barge,All DoCs,All onboard,Capped,381,31.8,381,96,20.4,0.0,70,18.4,0.26,1.12,1262,298
-Self-Propelled Jack-Up Barge,All DoCs,Registered,Uncapped,381,31.8,121,96,1723.7,223.8,70,57.9,0.81,3.53,1262,38
-Self-Propelled Jack-Up Barge,All DoCs,Registered,Capped,381,31.8,121,96,64.1,100.0,70,57.9,0.81,3.53,1262,38
-Self-Propelled Jack-Up Barge,All DoCs,Engaged,Uncapped,381,31.8,96,96,2172.5,287.7,70,72.9,1.02,4.45,1262,13
-Self-Propelled Jack-Up Barge,All DoCs,Engaged,Capped,381,31.8,96,96,80.8,100.0,70,72.9,1.02,4.45,1262,13
-Self-Propelled Jack-Up Barge,All DoCs,Active,Uncapped,381,31.8,83,83,2512.7,450.9,70,84.3,1.18,5.14,1262,0
-Self-Propelled Jack-Up Barge,All DoCs,Active,Capped,381,31.8,83,83,93.3,100.0,70,84.3,1.18,5.14,1262,0
+Offshore Work / Support Vessel,All DoCs,Registered,Uncapped,160,8.8,14,13,247.0,134.2,7,50.0,0.46,2.01,83,4
+Offshore Work / Support Vessel,All DoCs,Registered,Capped,160,8.8,14,13,66.0,94.8,7,50.0,0.46,2.01,83,4
+Offshore Work / Support Vessel,All DoCs,Engaged,Uncapped,160,8.8,13,13,266.0,179.0,7,53.8,0.5,2.16,83,3
+Offshore Work / Support Vessel,All DoCs,Engaged,Capped,160,8.8,13,13,71.1,100.0,7,53.8,0.5,2.16,83,3
+Offshore Work / Support Vessel,All DoCs,Active,Uncapped,160,8.8,10,10,345.9,234.7,7,70.0,0.65,2.81,83,0
+Offshore Work / Support Vessel,All DoCs,Active,Capped,160,8.8,10,10,92.4,100.0,7,70.0,0.65,2.81,83,0
+Self-Propelled Jack-Up Barge,All DoCs,All onboard,Uncapped,381,31.8,381,96,430.5,0.0,71,18.6,0.26,1.14,1284,297
+Self-Propelled Jack-Up Barge,All DoCs,All onboard,Capped,381,31.8,381,96,20.6,0.0,71,18.6,0.26,1.14,1284,297
+Self-Propelled Jack-Up Barge,All DoCs,Registered,Uncapped,381,31.8,121,96,1355.7,223.8,71,58.7,0.83,3.59,1284,37
+Self-Propelled Jack-Up Barge,All DoCs,Registered,Capped,381,31.8,121,96,64.8,100.0,71,58.7,0.83,3.59,1284,37
+Self-Propelled Jack-Up Barge,All DoCs,Engaged,Uncapped,381,31.8,96,96,1708.7,278.5,71,74.0,1.04,4.52,1284,12
+Self-Propelled Jack-Up Barge,All DoCs,Engaged,Capped,381,31.8,96,96,81.6,100.0,71,74.0,1.04,4.52,1284,12
+Self-Propelled Jack-Up Barge,All DoCs,Active,Uncapped,381,31.8,84,84,1952.7,437.6,71,84.5,1.19,5.17,1284,0
+Self-Propelled Jack-Up Barge,All DoCs,Active,Capped,381,31.8,84,84,93.2,100.0,71,84.5,1.19,5.17,1284,0
 Voith Mooring Tug,All DoCs,All onboard,Uncapped,20,10.0,20,1,2.5,0.0,0,0.0,0.01,0.03,2,19
 Voith Mooring Tug,All DoCs,All onboard,Capped,20,10.0,20,1,2.5,0.0,0,0.0,0.01,0.03,2,19
-Voith Mooring Tug,All DoCs,Registered,Uncapped,20,10.0,2,1,25.4,25.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,All DoCs,Registered,Capped,20,10.0,2,1,25.4,25.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,All DoCs,Engaged,Uncapped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,All DoCs,Engaged,Capped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,All DoCs,Active,Uncapped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,All DoCs,Active,Capped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,119,5.0,119,6,3.6,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,119,5.0,119,6,1.2,0.0,1,0.8,0.01,0.02,8,117
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,119,5.0,6,6,70.9,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,119,5.0,6,6,24.1,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,119,5.0,6,6,70.9,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,119,5.0,6,6,24.1,0.0,1,16.7,0.1,0.45,8,4
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,119,5.0,2,2,212.7,212.7,1,50.0,0.31,1.35,8,0
-Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,119,5.0,2,2,72.4,72.4,1,50.0,0.31,1.35,8,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,17,52.9,17,7,50.8,0.0,4,23.5,0.1,0.42,21,10
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,17,52.9,17,7,35.6,0.0,4,23.5,0.1,0.42,21,10
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,17,52.9,9,7,96.0,82.3,4,44.4,0.18,0.79,21,2
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,17,52.9,9,7,67.3,82.3,4,44.4,0.18,0.79,21,2
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,17,52.9,7,7,123.4,123.4,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,17,52.9,7,7,86.5,100.0,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,17,52.9,7,7,123.4,123.4,4,57.1,0.23,1.01,21,0
-Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,17,52.9,7,7,86.5,100.0,4,57.1,0.23,1.01,21,0
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,160,8.8,160,13,22.2,0.0,7,4.4,0.04,0.18,83,150
+Voith Mooring Tug,All DoCs,Registered,Uncapped,20,10.0,2,1,24.9,24.9,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,All DoCs,Registered,Capped,20,10.0,2,1,24.9,24.9,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,All DoCs,Engaged,Uncapped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Engaged,Capped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Active,Uncapped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,All DoCs,Active,Capped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,119,5.0,119,6,3.9,0.0,1,0.8,0.01,0.03,9,117
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,119,5.0,119,6,1.2,0.0,1,0.8,0.01,0.03,9,117
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,119,5.0,6,6,77.2,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,119,5.0,6,6,23.9,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,119,5.0,6,6,77.2,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,119,5.0,6,6,23.9,0.0,1,16.7,0.12,0.51,9,4
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,119,5.0,2,2,231.7,231.7,1,50.0,0.35,1.52,9,0
+Crew Boat,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,119,5.0,2,2,71.8,71.8,1,50.0,0.35,1.52,9,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,17,52.9,17,7,49.5,0.0,4,23.5,0.1,0.42,21,10
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,17,52.9,17,7,35.3,0.0,4,23.5,0.1,0.42,21,10
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,17,52.9,9,7,93.4,80.1,4,44.4,0.18,0.79,21,2
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,17,52.9,9,7,66.7,80.1,4,44.4,0.18,0.79,21,2
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,17,52.9,7,7,120.1,120.1,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,17,52.9,7,7,85.7,100.0,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,17,52.9,7,7,120.1,120.1,4,57.1,0.23,1.01,21,0
+Fast Support Intrevention Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,17,52.9,7,7,85.7,100.0,4,57.1,0.23,1.01,21,0
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,160,8.8,160,13,21.6,0.0,7,4.4,0.04,0.18,83,150
 Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,160,8.8,160,13,5.8,0.0,7,4.4,0.04,0.18,83,150
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,160,8.8,14,13,254.1,138.3,7,50.0,0.46,2.01,83,4
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,160,8.8,14,13,66.5,96.1,7,50.0,0.46,2.01,83,4
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,160,8.8,13,13,273.6,184.5,7,53.8,0.5,2.16,83,3
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,160,8.8,13,13,71.6,100.0,7,53.8,0.5,2.16,83,3
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,160,8.8,10,10,355.7,242.1,7,70.0,0.65,2.81,83,0
-Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,160,8.8,10,10,93.1,100.0,7,70.0,0.65,2.81,83,0
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,381,31.8,381,96,547.4,0.0,70,18.4,0.26,1.12,1262,298
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,381,31.8,381,96,20.4,0.0,70,18.4,0.26,1.12,1262,298
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,381,31.8,121,96,1723.7,223.8,70,57.9,0.81,3.53,1262,38
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,381,31.8,121,96,64.1,100.0,70,57.9,0.81,3.53,1262,38
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,381,31.8,96,96,2172.5,287.7,70,72.9,1.02,4.45,1262,13
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,381,31.8,96,96,80.8,100.0,70,72.9,1.02,4.45,1262,13
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,381,31.8,83,83,2512.7,450.9,70,84.3,1.18,5.14,1262,0
-Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,381,31.8,83,83,93.3,100.0,70,84.3,1.18,5.14,1262,0
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,160,8.8,14,13,247.0,134.2,7,50.0,0.46,2.01,83,4
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,160,8.8,14,13,66.0,94.8,7,50.0,0.46,2.01,83,4
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,160,8.8,13,13,266.0,179.0,7,53.8,0.5,2.16,83,3
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,160,8.8,13,13,71.1,100.0,7,53.8,0.5,2.16,83,3
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,160,8.8,10,10,345.9,234.7,7,70.0,0.65,2.81,83,0
+Offshore Work / Support Vessel,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,160,8.8,10,10,92.4,100.0,7,70.0,0.65,2.81,83,0
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,381,31.8,381,96,430.5,0.0,71,18.6,0.26,1.14,1284,297
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,381,31.8,381,96,20.6,0.0,71,18.6,0.26,1.14,1284,297
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,381,31.8,121,96,1355.7,223.8,71,58.7,0.83,3.59,1284,37
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,381,31.8,121,96,64.8,100.0,71,58.7,0.83,3.59,1284,37
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,381,31.8,96,96,1708.7,278.5,71,74.0,1.04,4.52,1284,12
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,381,31.8,96,96,81.6,100.0,71,74.0,1.04,4.52,1284,12
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,381,31.8,84,84,1952.7,437.6,71,84.5,1.19,5.17,1284,0
+Self-Propelled Jack-Up Barge,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,381,31.8,84,84,93.2,100.0,71,84.5,1.19,5.17,1284,0
 Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Uncapped,20,10.0,20,1,2.5,0.0,0,0.0,0.01,0.03,2,19
 Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,All onboard,Capped,20,10.0,20,1,2.5,0.0,0,0.0,0.01,0.03,2,19
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,20,10.0,2,1,25.4,25.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,20,10.0,2,1,25.4,25.4,0,0.0,0.08,0.34,2,1
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
-Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,20,10.0,1,1,50.7,50.7,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Registered,Uncapped,20,10.0,2,1,24.9,24.9,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Registered,Capped,20,10.0,2,1,24.9,24.9,0,0.0,0.08,0.34,2,1
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Uncapped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Engaged,Capped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Active,Uncapped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
+Voith Mooring Tug,Synergy Ship Arabia Marine Vessel Management Company,Active,Capped,20,10.0,1,1,49.9,49.9,0,0.0,0.16,0.68,2,0
