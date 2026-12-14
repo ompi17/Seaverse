@@ -1571,8 +1571,10 @@ function showGenerateModal(docId){
     const bankTarget=Math.ceil(present*1.5);
     const box=document.getElementById('genInfoBox')||document.getElementById('genBankSize').closest('div');
     if(isAdd){
-      const addCount=Math.max(bankTarget-existCount,Math.ceil(present*0.5));
-      box.innerHTML='<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>Will add <strong id="genBankSize">'+addCount+'</strong> new questions to the existing '+existCount+', bringing the bank to <strong>'+(existCount+addCount)+'</strong>.';
+      const addCount=Math.max(bankTarget-existCount,0);
+      box.innerHTML = addCount>0
+        ? '<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>Will add <strong id="genBankSize">'+addCount+'</strong> new questions to the existing '+existCount+', bringing the bank to <strong>'+(existCount+addCount)+'</strong> (150% of presented).'
+        : '<i class="fas fa-check" style="color:var(--success);margin-right:4px;"></i>The bank already has <strong id="genBankSize">'+existCount+'</strong> questions, meeting the target of '+bankTarget+'. Increase the presented count to grow the bank.';
     } else {
       box.innerHTML='<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>Will generate <strong id="genBankSize">'+bankTarget+'</strong> questions (150% of presented count) across 4 formats.';
     }
@@ -1594,12 +1596,20 @@ function generateQuestions(docId){
   const bankTarget=Math.ceil(present*1.5);
   let genCount;
   if(mode==='add'){
-    genCount=Math.max(bankTarget-existing.length,Math.ceil(present*0.5));
+    genCount=Math.max(bankTarget-existing.length,0);
   } else {
     genCount=bankTarget;
   }
 
   const mc=document.getElementById('modalContent');
+  if(mode==='add'&&genCount===0){
+    mc.innerHTML=`
+    <h3>Nothing to add</h3>
+    <p style="font-size:13px;color:var(--text2);margin:8px 0 16px;">The bank already has <strong>${existing.length}</strong> questions, which meets the target of <strong>${bankTarget}</strong> (150% of ${present} presented). Increase the presented count if you want a larger bank.</p>
+    <div class="modal-actions"><button class="btn btn-primary" onclick="closeModal();setView('questionbank');">View Question Bank</button></div>`;
+    openModal();
+    return;
+  }
   mc.innerHTML=`
     <h3>${mode==='add'?'Adding Questions':'Generating Question Bank'}</h3>
     <div class="gen-progress">
@@ -1626,17 +1636,13 @@ function finaliseGeneration(docId,genCount,mode){
   if(mode==='replace'){
     state.questions=state.questions.filter(q=>q.docId!==docId);
   }
-  const existingIds=new Set(getQuestionsForDoc(docId).map(q=>q.text));
-  let templateQs=generateTemplateQuestions(docId,genCount,doc.type);
-  if(mode==='add'){
-    templateQs=templateQs.filter(q=>!existingIds.has(q.text));
-    const maxId=state.questions.filter(q=>q.docId===docId).reduce((mx,q)=>{const n=parseInt((q.id.match(/\d+$/)||[0])[0]);return n>mx?n:mx;},0);
-    templateQs.forEach((q,i)=>{q.id=`gen_${docId}_${maxId+i+1}`;});
-  }
-  state.questions.push(...templateQs);
+  const addedQs = mode==='add'
+    ? generateUniqueQuestions(docId,genCount,doc.type)   // only NEW, non-duplicate questions
+    : generateTemplateQuestions(docId,genCount,doc.type); // fresh bank (doc was just cleared)
+  state.questions.push(...addedQs);
   doc.generated=true;
   const qs=getQuestionsForDoc(docId);
-  const addedCount=templateQs.length;
+  const addedCount=addedQs.length;
   const mc=document.getElementById('modalContent');
   mc.innerHTML=`
     <h3>Question Bank ${mode==='add'?'Updated':'Generated'}</h3>
@@ -1651,6 +1657,35 @@ function finaliseGeneration(docId,genCount,mode){
     <div class="modal-actions">
       <button class="btn btn-primary" onclick="closeModal();setView('questionbank');">View Question Bank</button>
     </div>`;
+}
+
+// Generate up to `need` NEW questions for a doc that are not already in its bank:
+// unused real seed questions first, then unique template questions (each varies by
+// index, so the bank can always be grown to the 150% target without duplicates).
+function generateUniqueQuestions(docId,need,manualType){
+  const mt=MANUAL_TYPES[manualType]||{name:manualType};
+  const existingTexts=new Set(getQuestionsForDoc(docId).map(q=>q.text));
+  let nextId=state.questions.filter(q=>q.docId===docId)
+    .reduce((mx,q)=>{const n=parseInt((q.id.match(/\d+$/)||[0])[0]);return n>mx?n:mx;},0)+1;
+  const out=[];
+  // 1) unused real seed questions first (real maritime content)
+  shuffleArray((SEED_QUESTIONS[docId]||[]).filter(s=>!existingTexts.has(s.text))).forEach(s=>{
+    if(out.length>=need) return;
+    existingTexts.add(s.text);
+    out.push({...s,docId,id:`gen_${docId}_${nextId++}`});
+  });
+  // 2) fill the remainder with unique template questions, balanced across formats
+  const types=['mcq','tf','match','seq'];
+  let guard=0;
+  while(out.length<need && guard++<10000){
+    const q=createTemplateQ(docId,types[out.length%types.length],mt.name,nextId);
+    if(existingTexts.has(q.text)){ nextId++; continue; }
+    existingTexts.add(q.text);
+    q.docId=docId; // id is already gen_${docId}_${nextId}
+    out.push(q);
+    nextId++;
+  }
+  return out;
 }
 
 function generateTemplateQuestions(docId,count,manualType){
