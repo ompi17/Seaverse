@@ -1677,12 +1677,12 @@ function generateTemplateQuestions(docId,count,manualType){
 }
 
 function createTemplateQ(docId,type,manualName,idx){
-  const base={id:`gen_${docId}_${idx}`,docId,chapter:'Ch 1 — General',page:'Pages 1-10',explanation:`This question tests knowledge from the ${manualName}. In production, questions are generated from the uploaded source PDF.`};
+  const base={id:`gen_${docId}_${idx}`,docId,chapter:`Ch ${idx} — General`,page:'Pages 1-10',explanation:`This question tests knowledge from the ${manualName}. In production, questions are generated from the uploaded source PDF.`};
   switch(type){
     case 'mcq': return {...base,type:'mcq',text:`What is a key requirement described in Chapter ${idx} of the ${manualName}?`,options:[`The correct procedural requirement as per ${manualName}`,`An unrelated operational guideline`,`A superseded regulation no longer applicable`,`A recommendation without mandatory status`],correct:0};
-    case 'tf': return {...base,type:'tf',text:`The ${manualName} requires regular review and updating of procedures to ensure continued effectiveness.`,correct:true};
-    case 'match': return {...base,type:'match',text:`Match the ${manualName} concepts with their definitions:`,pairs:[{left:'Concept A',right:'Definition matching Concept A'},{left:'Concept B',right:'Definition matching Concept B'},{left:'Concept C',right:'Definition matching Concept C'},{left:'Concept D',right:'Definition matching Concept D'}]};
-    case 'seq': return {...base,type:'seq',text:`Arrange the ${manualName} procedure steps in the correct order:`,items:['Step 1: Preparation and planning','Step 2: Risk assessment','Step 3: Execution of procedure','Step 4: Verification and monitoring','Step 5: Documentation and close-out']};
+    case 'tf': return {...base,type:'tf',text:`The ${manualName} requires that the Chapter ${idx} procedures be regularly reviewed and updated to ensure continued effectiveness.`,correct:true};
+    case 'match': return {...base,type:'match',text:`Match the ${manualName} Chapter ${idx} concepts with their definitions:`,pairs:[{left:'Concept A',right:'Definition matching Concept A'},{left:'Concept B',right:'Definition matching Concept B'},{left:'Concept C',right:'Definition matching Concept C'},{left:'Concept D',right:'Definition matching Concept D'}]};
+    case 'seq': return {...base,type:'seq',text:`Arrange the ${manualName} Chapter ${idx} procedure steps in the correct order:`,items:['Step 1: Preparation and planning','Step 2: Risk assessment','Step 3: Execution of procedure','Step 4: Verification and monitoring','Step 5: Documentation and close-out']};
     default: return {...base,type:'mcq',text:`What does the ${manualName} require?`,options:['A','B','C','D'],correct:0};
   }
 }
@@ -1820,10 +1820,19 @@ function regenerateSingleQuestion(qId){
   if(!q) return;
   const doc=state.documents.find(d=>d.id===q.docId);
   const mt=MANUAL_TYPES[doc?doc.type:'']||{name:'Manual'};
-  const idx=parseInt((q.id.match(/\d+$/)||[Date.now()])[0]);
-  const newQ=createTemplateQ(q.docId,q.type,mt.name,idx);
-  newQ.id=q.id;
-  newQ.docId=q.docId;
+  // Texts already in the bank — never regenerate into a duplicate of another question
+  const existing=new Set(state.questions.filter(x=>x.id!==qId && x.docId===q.docId).map(x=>x.text));
+  // Prefer a real seed question of the same type that is not already in the bank
+  const unusedSeeds=(SEED_QUESTIONS[q.docId]||[]).filter(s=>s.type===q.type && s.text!==q.text && !existing.has(s.text));
+  let newQ;
+  if(unusedSeeds.length>0){
+    newQ={...unusedSeeds[Math.floor(Math.random()*unusedSeeds.length)],id:q.id,docId:q.docId};
+  }else{
+    // Seed pool exhausted — vary the template by chapter index until it is new and non-duplicate
+    let n=parseInt((q.id.match(/\d+$/)||[1])[0])+1;
+    do{ newQ=createTemplateQ(q.docId,q.type,mt.name,n++); newQ.id=q.id; newQ.docId=q.docId; }
+    while((existing.has(newQ.text)||newQ.text===q.text)&&n<1000); // shortcut: bail after 1000 tries, unreachable since text varies by idx
+  }
   const qi=state.questions.findIndex(x=>x.id===qId);
   if(qi>=0) state.questions[qi]=newQ;
   renderMain();
