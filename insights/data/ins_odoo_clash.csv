@@ -59,6 +59,7 @@ SSA-SR-00394,UTTAM DANDAPAT,Vessel,Different vessel,JANA 17,JANA 16,JANA 17,Cook
 SSA-SO-00165,MARTA EFENDI,Vessel,Different vessel,JANA 33,JANA 35,JANA 33,Second Engineer,2026-11-27,16
 SSA-SO-00117,HENDRIK PATANTAN PETRUS MUKKA,Vessel,Different vessel,JANA 13,JANA 12,JANA 13,Master,2026-11-28,15
 SSA-SO-00294,TOMY DWI NUGROHO,Vessel,Different vessel,JANA 37,JANA 20,JANA 37,Second Engineer,2026-11-28,15
+SSA-SO-00039,ANDRIY NAYDYONOV,Vessel,Different vessel,JANA 510,JANA 511,JANA 510,Chief Officer,2026-11-28,15
 SSA-SO-00078,DIDIK HARIYADI WINARNO,Vessel,Different vessel,JANA 14,JANA 13,JANA 14,Master,2026-11-29,14
 SSA-SO-00185,MUHAMMAD ARIF SETIAWAN,Vessel,Different vessel,JANA 505,JANA 510,JANA 505,Master,2026-11-29,14
 SSA-SO-00348,AHMED TAREK AHMED MAHMOUD AMIN,Vessel,Different vessel,JANA 507,JANA 510,JANA 507,Second Officer,2026-11-29,14
@@ -166,9 +167,11 @@ SSA-SR-00195,KUNTAL SADHUKHAN,Crew status,Seaverse does not show them onboard,Si
 SSA-SO-00271,SHIVAM GODIYAL,Crew status,Seaverse does not show them onboard,Signed on to JANA 505,onshore,JANA 505,Second Officer,2026-12-06,7
 SSA-SR-00275,PARVESH KUMAR,Crew status,Seaverse does not show them onboard,Signed on to JANA 505,onshore,JANA 505,Crane Operator,2026-12-06,7
 SSA-SR-00054,ARIF AHMAD ANSARI,Crew status,Seaverse does not show them onboard,Signed on to JANA 10,onshore,JANA 10,Cook,2026-12-07,6
-SSA-SO-00230,RAJANI ANTONY,Rank,Different rank,Asst. ETO,Electro Technical Officer,,Asst. ETO,2026-05-19,208
+SSA-SO-00162,MANOJ MARCHATWAR,Rank,Different rank,Asst. ETO,Electro Technical Officer,,Asst. ETO,2026-05-21,206
+SSA-SR-00133,GOPAKUMAR RAMAKRISHNA KURUP,Rank,Different rank,Welder-Fitter,Mechanic,,Welder-Fitter,2026-05-27,200
 SSA-SR-00228,MOHANASUNDARAM ELUMALAI,Rank,Different rank,Sr. Technician-HVAC,Technician-HVAC,MOTS REPAIR & MAINTENANCE,Sr. Technician-HVAC,2026-06-04,192
 SSA-SR-00265,NITHIN KARIKUTTY KRISHNANKUTTY,Rank,Different rank,Marine Welder,Marine Technician / Marine Welder,MOTS REPAIR & MAINTENANCE,Marine Welder,2026-06-08,188
+SSA-SO-00224,PEDDA BABU POTHULA,Rank,Different rank,Asst. ETO,Electro Technical Officer,,Asst. ETO,2026-06-15,181
 SSA-SO-00060,BHUPINDER SINGH DHAWAN,Rank,Different rank,Sr. Superintendent-Technical,Barge Technical Superintendent,MOTS REPAIR & MAINTENANCE,Sr. Superintendent-Technical,2026-07-12,154
 SSA-SO-00232,RAMIL SINOY VELORIA,Rank,Different rank,Asst. ETO,Electro Technical Officer,JANA 508,Asst. ETO,2026-08-13,122
 SSA-SO-00223,PARAMESWARAN SENTHILVEL,Rank,Different rank,Asst. ETO,Electro Technical Officer,JANA 504,Asst. ETO,2026-09-26,78
@@ -194,19 +197,22 @@ SSA-SR-00479,RAMESH SUBBIAH,Name,Name differs,RAMESH SUBBIAH,ramesh subbaiyah,JA
 SSA-SO-00390,JUNAID ALIYATHUMMADA BIBIYAPURA,Name,Name differs,JUNAID ALIYATHUMMADA BIBIYAPURA,junaid aliyathummad,JANA 511,Radio Officer,2026-11-13,30
 SSA-SR-00036,AMANDEEP SINGH HUNDAL,Name,Name differs,AMANDEEP SINGH HUNDAL,amandeep singh hundal,JANA 506,Able Seaman,2026-11-18,25
 SSA-SO-00364,AHMED SABRI ABDALAZEM AHMED AWAD,Name,Name differs,AHMED SABRI ABDALAZEM AHMED AWAD,ahmed awad s,JANA 509,Chief Officer,2026-11-22,21
+SSA-SR-00163,JASWANT SINGH,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-03-19,269
 SSA-SO-00324,WILLY SULAEMAN,Rank,"Same role, different label",ETO/Electrician,Electro Technical Officer,JANA 503,ETO/Electrician,2026-05-10,217
 SSA-SR-00126,GATOT PROTO,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,JANA 19,Able Seaman,2026-05-11,216
+SSA-SO-00258,SANDEEP KUMAR,Rank,"Same role, different label",ETO/Electrician,Electro Technical Officer,,ETO/Electrician,2026-05-21,206
 SSA-SR-00051,ANUP KUMAR,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-21,206
 SSA-SR-00268,NITIN KUMAR,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-21,206
-SSA-SR-00123,FRANCIS SENISH CHENAPPARAMBIL XAVIER,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-21,206
 SSA-SR-00192,KORLAYYA MYLAPILLI,Rank,"Same role, different label",Steward,General Steward,JANA 11,Steward,2026-05-22,205
 SSA-SR-00220,MOHAMMAD ALI MUCHTAR,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,JANA 11,Able Seaman,2026-05-22,205
+SSA-SR-00208,MANJIT SINGH,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-24,203
 SSA-SR-00343,SARFARAJ ARAJAK GANGU,Rank,"Same role, different label",Cook,Chief Cook,JANA 31,Cook,2026-05-24,203
 SSA-SR-00379,SURESHKUMAR RAMASAMY,Rank,"Same role, different label",Mechanic (Addl. Welder/Fitter),Mechanic,,Mechanic (Addl. Welder/Fitter),2026-05-24,203
 SSA-SR-00059,ASEP SOBARNAS,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,JANA 42,Able Seaman,2026-05-25,202
 SSA-SR-00164,JAYACHANDRAN MARIYAKALATHIL,Rank,"Same role, different label",Able Seaman (Addl. Crane Operator),Able Bodied Seaman,JANA 506,Able Seaman (Addl. Crane Operator),2026-05-26,201
 SSA-SR-00331,SAMSTABREJ AJIMULLAH SHAIKH,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-26,201
 SSA-SR-00009,ABI JOSE,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-27,200
+SSA-SO-00273,SIVA PRASAD MANDELLI,Rank,"Same role, different label",ETO/Electrician,Electro Technical Officer,,ETO/Electrician,2026-05-28,199
 SSA-SR-00266,NITHIN PALAKKATTUTHAZHATH CHACKO,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,,Able Seaman,2026-05-28,199
 SSA-SR-00313,ROLAND BAUSING ROSALINDA,Rank,"Same role, different label",Able Seaman,Able Bodied Seaman,JANA 32,Able Seaman,2026-06-01,195
 SSA-SO-00226,PRASEEN KONDIYARA ASOKAN,Rank,"Same role, different label",Radio Officer,Radio Officer / Radio Operator,JANA 509,Radio Officer,2026-06-07,189

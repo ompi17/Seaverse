@@ -95,7 +95,7 @@ SSA-SO-00291,TARAS PEREDERIY,JANA 509,Vessel,2026-12-06,,7,Aboard,Chief Engineer
 SSA-SR-00042,ANDI ABDUL MALIK,JANA 21,Vessel,2026-12-04,,9,Aboard,Able Seaman,Yes,No,JANA 21,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00381,SYAM KUMAR SIVASANKARA PILLAI,JANA 15,Vessel,2026-12-04,,9,Aboard,Cook,Yes,No,JANA 10,No,Chief Cook,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00211,MARK WILLIAM KIKA,JANA 35,Vessel,2026-12-03,,10,Aboard,Able Seaman,Yes,No,JANA 35,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
-SSA-SO-00035,ANDRII PONOMARENKO,JANA 32,Vessel,2026-12-01,,12,Aboard,Master,Yes,No,JANA 35,No,Master,Chase registration,odoo_incremental_20261214_013636
+SSA-SO-00035,ANDRII PONOMARENKO,JANA 32,Vessel,2026-12-01,,12,Aboard,Master,Yes,No,JANA 35,No,Master,Chase registration,14Dec26-0708 odoo_incremental_20261214_013636
 SSA-SO-00110,HARMY IMRAN ADAM,JANA 31,Vessel,2026-12-01,,12,Aboard,Chief Officer,Yes,No,JANA 31,Yes,Chief Officer,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00195,KUNTAL SADHUKHAN,JANA 31,Vessel,2026-12-01,,12,Aboard,Steward,Yes,No,JANA 31,Yes,General Steward,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00372,SUMEN BISWAS,JANA 31,Vessel,2026-12-01,,12,Aboard,Oiler,Yes,No,JANA 36,No,Oiler,Chase registration,odoo_initial_20261209_082915
@@ -339,7 +339,9 @@ SSA-SO-00058,BENY HERMAWAN,JANA 32,Vessel,2026-06-20,,176,Aboard,Second Engineer
 SSA-SR-00303,RANJITH KUTTIPUNAM VAYALKUNI,JANA 51,Vessel,2026-06-18,,178,Aboard,Cook,Yes,No,JANA 511,No,Chief Cook,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00012,ABUL HASAN,JANA 13,Vessel,2026-06-17,,179,Aboard,Cook,Yes,No,JANA 13,Yes,Chief Cook,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00369,SUJITH KANNOTH,JANA 17,Vessel,2026-06-16,,180,Aboard,Able Seaman,Yes,No,JANA 17,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
-SSA-SR-00270,NOUSHAD LIYAKAT GOVALKAR,,Not stated,2026-06-15,,181,Aboard,Mechanic,Yes,No,JANA 507,,Mechanic,Chase registration,odoo_initial_20261209_082915
+SSA-SO-00224,PEDDA BABU POTHULA,,Not stated,2026-06-15,,181,Aboard,Asst. ETO,Yes,No,JANA 507,,Electro Technical Officer,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00113,DIPU BABU,,Not stated,2026-06-15,,181,Aboard,Crane Operator,Yes,No,JANA 507,,Crane Operator,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00111,DINESH NAIN,,Not stated,2026-06-14,,182,Aboard,Mechanic,Yes,No,JANA 508,,Mechanic,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00377,SURANJAN SAMANTA,JANA 10,Vessel,2026-06-14,,182,Aboard,Oiler,Yes,No,JANA 10,Yes,Oiler,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00064,ASRIADI BAHARUDDIN,JANA 11,Vessel,2026-06-13,,183,Aboard,Able Seaman,Yes,No,JANA 11,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00339,SANTHOSH PALEPU,JANA 35,Vessel,2026-06-13,,183,Aboard,Able Seaman,Yes,No,JANA 35,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
@@ -353,31 +355,38 @@ SSA-SR-00355,SHRAVAN KUMAR MAHTO,,Not stated,2026-06-07,,189,Aboard,Mechanic,Yes
 SSA-SO-00056,BASTIN TANGDAN,JANA 9,Vessel,2026-06-04,,192,Aboard,Chief Officer,Yes,No,JANA 9,Yes,Chief Officer,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00228,MOHANASUNDARAM ELUMALAI,MOTS REPAIR & MAINTENANCE,Shore or other,2026-06-04,,192,Aboard,Sr. Technician-HVAC,Yes,No,JANA 501,,Technician-HVAC,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00313,ROLAND BAUSING ROSALINDA,JANA 32,Vessel,2026-06-01,,195,Aboard,Able Seaman,Yes,No,JANA 32,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
+SSA-SO-00273,SIVA PRASAD MANDELLI,,Not stated,2026-05-28,,199,Aboard,ETO/Electrician,Yes,No,JANA 509,,Electro Technical Officer,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00015,ADHAR MUHAMAD HASYEM,,Not stated,2026-05-28,,199,Aboard,Mechanic,Yes,No,JANA 509,,Mechanic,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00086,BRIJESH KUMAR RAI,,Not stated,2026-05-28,,199,Aboard,Mechanic,Yes,No,JANA 509,,Mechanic,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00009,ABI JOSE,,Not stated,2026-05-27,,200,Aboard,Able Seaman,Yes,No,JANA 508,,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00133,GOPAKUMAR RAMAKRISHNA KURUP,,Not stated,2026-05-27,,200,Aboard,Welder-Fitter,Yes,No,JANA 508,,Mechanic,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00107,DEVINDER SAINI,JANA 41,Vessel,2026-05-26,,201,Aboard,Mechanic,Yes,No,JANA 41,Yes,Mechanic,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00301,RANJEET KUMAR MAHTO,JANA 17,Vessel,2026-05-26,,201,Aboard,Oiler,Yes,No,JANA 17,Yes,Oiler,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00059,ASEP SOBARNAS,JANA 42,Vessel,2026-05-25,,202,Aboard,Able Seaman,Yes,No,JANA 42,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SO-00014,AHMED BAHIG MAHMOUD FADLE,OPERATIONS VESSEL SUPPORT,Shore or other,2026-05-24,,203,Aboard,Marine Safety Officer,Yes,No,JANA 501,,Marine Safety Officer,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00208,MANJIT SINGH,,Not stated,2026-05-24,,203,Aboard,Able Seaman,Yes,No,JANA 507,,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00343,SARFARAJ ARAJAK GANGU,JANA 31,Vessel,2026-05-24,,203,Aboard,Cook,Yes,No,JANA 31,Yes,Chief Cook,Chase registration,odoo_initial_20261209_082915
+SSA-SO-00242,ROBERT CHANDRA,,Not stated,2026-05-22,,205,Aboard,Second Engineer,Yes,No,JANA 21,,Second Engineer,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00192,KORLAYYA MYLAPILLI,JANA 11,Vessel,2026-05-22,,205,Aboard,Steward,Yes,No,JANA 11,Yes,General Steward,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00220,MOHAMMAD ALI MUCHTAR,JANA 11,Vessel,2026-05-22,,205,Aboard,Able Seaman,Yes,No,JANA 11,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SO-00198,MUSTADJIRIN BUSIRI,JANA 32,Vessel,2026-05-21,,206,Aboard,Master,Yes,No,JANA 32,Yes,Master,Chase registration,odoo_initial_20261209_082915
-SSA-SR-00001,AAROMAL VALLI KOVIL,,Not stated,2026-05-21,,206,Aboard,H2S Technician,Yes,No,JANA 508,,H2S Technician,Chase registration,odoo_initial_20261209_082915
+SSA-SO-00258,SANDEEP KUMAR,,Not stated,2026-05-21,,206,Aboard,ETO/Electrician,Yes,No,JANA 508,,Electro Technical Officer,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00051,ANUP KUMAR,,Not stated,2026-05-21,,206,Aboard,Able Seaman,Yes,No,JANA 508,,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00268,NITIN KUMAR,,Not stated,2026-05-21,,206,Aboard,Able Seaman,Yes,No,JANA 508,,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00126,GATOT PROTO,JANA 19,Vessel,2026-05-11,,216,Aboard,Able Seaman,Yes,No,JANA 19,Yes,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
-SSA-SO-00163,MARKANDAY SINGH,,Not stated,2026-05-10,,217,Aboard,Second Officer,Yes,No,JANA 21,,Second Officer,Chase registration,odoo_initial_20261209_082915
 SSA-SO-00193,MUHAMMAD RUSLAN,JANA 41,Vessel,2026-05-05,,222,Aboard,Chief Engineer,Yes,No,JANA 41,Yes,Chief Engineer,Chase registration,odoo_initial_20261209_082915
+SSA-SO-00157,MAHMOUD MUSTAFA LUTFI ALABDALLAH,,Not stated,2026-04-29,,228,Aboard,Second Engineer,Yes,No,JANA 508,,Second Engineer,Chase registration,odoo_initial_20261209_082915
 SSA-SO-00195,MUHTAR LUTHFIE,,Not stated,2026-04-02,,255,Aboard,Master,Yes,No,JANA 509,,Master,Chase registration,odoo_initial_20261209_082915
-SSA-SR-00190,KICHU KUNJUMON,,Not stated,2026-03-12,,276,Aboard,Mechanic,Yes,No,JANA 507,,Mechanic,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00163,JASWANT SINGH,,Not stated,2026-03-19,,269,Aboard,Able Seaman,Yes,No,JANA 507,,Able Bodied Seaman,Chase registration,odoo_initial_20261209_082915
+SSA-SR-00057,AROCKIA ANTO SUKASH GABARIAL RANJAN,,Not stated,2026-02-20,,296,Aboard,H2S Technician,Yes,No,JANA 509,,H2S Technician,Chase registration,odoo_initial_20261209_082915
 SSA-SR-00275,PARVESH KUMAR,JANA 505,Vessel,2026-12-06,,7,Aboard,Crane Operator,Yes,Yes,JANA 505,Yes,Crane Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00357,SIJENDER PAL,JANA 501,Vessel,2026-12-04,,9,Aboard,Mechanic,Yes,Yes,JANA 501,Yes,Mechanic,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00383,JOSEPHIN RAJ MOHAN RAJ,JANA 501,Vessel,2026-12-01,,12,Aboard,Radio Officer,Yes,Yes,JANA 501,Yes,Radio Officer / Radio Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00119,FAIZAN AHMAD,JANA 18,Vessel,2026-11-30,,13,Aboard,Steward,Yes,Yes,JANA 8,No,General Steward,Enrolled,odoo_initial_20261209_082915
-SSA-SO-00203,NAGAMURUGAN PACKIRISAMY,JANA 506,Vessel,2026-11-29,,14,Aboard,Radio Officer,Yes,Yes,JANA 506,Yes,Radio Officer / Radio Operator,Enrolled,odoo_incremental_20261214_013636
+SSA-SO-00203,NAGAMURUGAN PACKIRISAMY,JANA 506,Vessel,2026-11-29,,14,Aboard,Radio Officer,Yes,Yes,JANA 506,Yes,Radio Officer / Radio Operator,Enrolled,14Dec26-0708 odoo_incremental_20261214_013636
 SSA-SO-00348,AHMED TAREK AHMED MAHMOUD AMIN,JANA 507,Vessel,2026-11-29,,14,Aboard,Second Officer,Yes,Yes,JANA 510,No,Second Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00396,VEBRIYANTO SARAGIH,JANA 9,Vessel,2026-11-29,,14,Aboard,Oiler,Yes,Yes,JANA 9,Yes,Oiler,Enrolled,odoo_initial_20261209_082915
+SSA-SO-00039,ANDRIY NAYDYONOV,JANA 510,Vessel,2026-11-28,,15,Aboard,Chief Officer,Yes,Yes,JANA 511,No,Chief Officer,Enrolled,14Dec26-1313 odoo_incremental_20261214_074107
 SSA-SO-00087,DRAJAT TRIUTOMO,JANA 507,Vessel,2026-11-22,,21,Aboard,Second Engineer,Yes,Yes,JANA 507,Yes,Second Engineer,Enrolled,odoo_incremental_20261211_013405
 SSA-SO-00364,AHMED SABRI ABDALAZEM AHMED AWAD,JANA 509,Vessel,2026-11-22,,21,Aboard,Chief Officer,Yes,Yes,JANA 509,Yes,Chief Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00006,ABDURAHIM JANIS,JANA 509,Vessel,2026-11-20,,23,Aboard,Crane Operator,Yes,Yes,JANA 509,Yes,Crane Operator,Enrolled,odoo_initial_20261209_082915
@@ -419,7 +428,6 @@ SSA-SO-00296,TURU MANGNGITUNG,JANA 51,Vessel,2026-10-22,,52,Aboard,Second Engine
 SSA-SO-00264,SERGII BURDA,JANA 503,Vessel,2026-10-21,,53,Aboard,Second Engineer,Yes,Yes,JANA 503,Yes,Second Engineer,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00199,MUZIWAKHE FRANCES MBAMBO,JANA 41,Vessel,2026-10-20,,54,Aboard,Master,Yes,Yes,JANA 41,Yes,Master,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00357,ANDRII LYMANSKYI,JANA 511,Vessel,2026-10-19,,55,Aboard,Master,Yes,Yes,JANA 511,Yes,Master,Enrolled,odoo_initial_20261209_082915
-SSA-SO-00039,ANDRIY NAYDYONOV,JANA 511,Vessel,2026-10-18,,56,Aboard,Chief Officer,Yes,Yes,JANA 511,Yes,Chief Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00360,ERIS HENDARIS,JANA 511,Vessel,2026-10-18,,56,Aboard,Second Engineer,Yes,Yes,JANA 511,Yes,Second Engineer,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00445,BLAISE ANTHONY JOTING SAIYO,JANA 510,Vessel,2026-10-18,,56,Aboard,Able Seaman,Yes,Yes,JANA 510,Yes,Able Bodied Seaman,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00447,BISHNU PRASAD BHUYAN,JANA 510,Vessel,2026-10-18,,56,Aboard,Mechanic,Yes,Yes,JANA 510,Yes,Mechanic,Enrolled,odoo_initial_20261209_082915
@@ -489,27 +497,26 @@ SSA-SR-00406,VISHNU SOMANATHAN NAIR,,Not stated,2026-06-15,,181,Aboard,Able Seam
 SSA-SR-00139,HELMI ISMAIL,JANA 503,Vessel,2026-06-14,,182,Aboard,Crane Operator,Yes,Yes,JANA 503,Yes,Crane Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00226,PRASEEN KONDIYARA ASOKAN,JANA 509,Vessel,2026-06-07,,189,Aboard,Radio Officer,Yes,Yes,JANA 509,Yes,Radio Officer / Radio Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00266,NITHIN PALAKKATTUTHAZHATH CHACKO,,Not stated,2026-05-28,,199,Aboard,Able Seaman,Yes,Yes,JANA 509,,Able Bodied Seaman,Enrolled,odoo_initial_20261209_082915
-SSA-SR-00398,VENUGOPALAN MANNIL NADULLY VALAPPIL,,Not stated,2026-05-28,,199,Aboard,Crane Operator,Yes,Yes,JANA 509,,Crane Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00164,JAYACHANDRAN MARIYAKALATHIL,JANA 506,Vessel,2026-05-26,,201,Aboard,Able Seaman (Addl. Crane Operator),Yes,Yes,JANA 506,Yes,Able Bodied Seaman,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00331,SAMSTABREJ AJIMULLAH SHAIKH,,Not stated,2026-05-26,,201,Aboard,Able Seaman,Yes,Yes,JANA 21,,Able Bodied Seaman,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00379,SURESHKUMAR RAMASAMY,,Not stated,2026-05-24,,203,Aboard,Mechanic (Addl. Welder/Fitter),Yes,Yes,JANA 507,,Mechanic,Enrolled,odoo_initial_20261209_082915
-SSA-SR-00123,FRANCIS SENISH CHENAPPARAMBIL XAVIER,,Not stated,2026-05-21,,206,Aboard,Able Seaman,Yes,Yes,JANA 507,,Able Bodied Seaman,Enrolled,odoo_initial_20261209_082915
+SSA-SO-00162,MANOJ MARCHATWAR,,Not stated,2026-05-21,,206,Aboard,Asst. ETO,Yes,Yes,JANA 508,,Electro Technical Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SR-00180,JOTIBA MANGAJI DEVALKAR,JANA 505,Vessel,2026-05-21,,206,Aboard,Crane Operator,Yes,Yes,JANA 505,Yes,Crane Operator,Enrolled,odoo_initial_20261209_082915
-SSA-SO-00230,RAJANI ANTONY,,Not stated,2026-05-19,,208,Aboard,Asst. ETO,Yes,Yes,JANA 509,,Electro Technical Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00324,WILLY SULAEMAN,JANA 503,Vessel,2026-05-10,,217,Aboard,ETO/Electrician,Yes,Yes,JANA 503,Yes,Electro Technical Officer,Enrolled,odoo_initial_20261209_082915
-SSA-SR-00193,KRISBIONO DARMIN PAWIRO SUKARTO,,Not stated,2026-05-08,,219,Aboard,Crane Operator,Yes,Yes,JANA 509,,Crane Operator,Enrolled,odoo_initial_20261209_082915
+SSA-SR-00193,KRISBIONO DARMIN PAWIRO SUKARTO,JANA 509,Vessel,2026-05-08,,219,Aboard,Crane Operator,Yes,Yes,JANA 509,Yes,Crane Operator,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00172,MIGUEL ANGEL CASTRO RAMOS,JANA 505,Vessel,2026-04-08,,249,Aboard,Chief Officer,Yes,Yes,JANA 505,Yes,Chief Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00277,STANISLAV MIGIROV,JANA 504,Vessel,2026-04-05,,252,Aboard,Chief Officer,Yes,Yes,JANA 504,Yes,Chief Officer,Enrolled,odoo_initial_20261209_082915
 SSA-SO-00320,WAWAN SUANDI,,Not stated,2026-04-02,,255,Aboard,Chief Engineer,Yes,Yes,JANA 21,,Chief Engineer,Enrolled,odoo_initial_20261209_082915
-SSA-SO-00356,JOHN CLAVATON ARDA,JANA 501,Vessel,2026-12-13,,,Signed off,ETO/Electrician,Yes,No,JANA 511,,Electro Technical Officer,Signed off,odoo_incremental_20261214_013636
-SSA-SR-00504,SHIBU THOMAS,JANA 501,Vessel,2026-12-13,,,Signed off,Able Seaman,No,,,,,Signed off,odoo_incremental_20261214_013636
-SSA-SR-00368,SUHAIB ASIF PIRKAR,JANA 11,Vessel,2026-12-12,,,Signed off,Steward,Yes,No,JANA 13,,General Steward,Signed off,odoo_incremental_20261214_013636
-SSA-SR-00509,ABUBAKARI SALUM MKALI,JANA 20,Vessel,2026-12-05,,,Signed off,Able Seaman,No,,,,,Signed off,odoo_incremental_20261214_013636
+SSA-SO-00356,JOHN CLAVATON ARDA,JANA 501,Vessel,2026-12-13,,,Signed off,ETO/Electrician,Yes,No,JANA 511,,Electro Technical Officer,Signed off,14Dec26-0708 odoo_incremental_20261214_013636
+SSA-SR-00504,SHIBU THOMAS,JANA 501,Vessel,2026-12-13,,,Signed off,Able Seaman,No,,,,,Signed off,14Dec26-0708 odoo_incremental_20261214_013636
+SSA-SR-00368,SUHAIB ASIF PIRKAR,JANA 11,Vessel,2026-12-12,,,Signed off,Steward,Yes,No,JANA 13,,General Steward,Signed off,14Dec26-0708 odoo_incremental_20261214_013636
+SSA-SR-00509,ABUBAKARI SALUM MKALI,JANA 20,Vessel,2026-12-05,,,Signed off,Able Seaman,No,,,,,Signed off,14Dec26-0708 odoo_incremental_20261214_013636
 SSA-SR-00506,MUH IQBAL,JANA 51,Vessel,2026-12-03,,,Signed off,Able Seaman,No,,,,,Signed off,odoo_incremental_20261210_073406
 SSA-SO-00072,DENNY SEPTIAWAN,JANA 35,Vessel,2026-11-25,2026-11-27,,Signed off,Second Engineer,Yes,No,JANA 36,,Second Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00082,DMYTRO CHULKOV,JANA 507,Vessel,2026-11-24,2026-11-25,,Signed off,Chief Engineer,Yes,No,JANA 507,,Chief Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00187,KARL SEGOVIA RIGO,JANA 18,Vessel,2026-11-18,2026-11-25,,Signed off,Steward,Yes,No,JANA 9,,General Steward,Signed off,odoo_initial_20261209_082915
-SSA-SO-00382,LAKSHMANA RAO SURAMPUDI,JANA 21,Vessel,2026-11-16,,,Signed off,ETO/Electrician,No,,,,,Signed off,odoo_incremental_20261213_073510
+SSA-SO-00382,LAKSHMANA RAO SURAMPUDI,JANA 21,Vessel,2026-11-16,,,Signed off,ETO/Electrician,No,,,,,Signed off,13Dec26-1307 odoo_incremental_20261213_073510
+SSA-SO-00095,EVGENY USEYNOV,JANA 511,Vessel,2026-11-13,,,Signed off,Chief Engineer,Yes,Yes,JANA 511,,Chief Engineer,Signed off,14Dec26-1313 odoo_incremental_20261214_074107
 SSA-SR-00495,RAJ KUMAR,JANA 511,Vessel,2026-11-11,2026-11-28,,Signed off,Able Seaman,Yes,Yes,JANA 511,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SO-00044,ANTON SIMONOV,JANA 507,Vessel,2026-11-08,,,Signed off,Chief Officer,Yes,No,JANA 507,,Chief Officer,Signed off,odoo_incremental_20261211_013405
 SSA-SO-00132,JACQUES VAN NIEKERK,JANA 507,Vessel,2026-11-04,,,Signed off,Master,Yes,Yes,JANA 507,,Master,Signed off,odoo_incremental_20261211_013405
@@ -596,7 +603,6 @@ SSA-SO-00245,ROMAN DMYTRENKO,JANA 506,Vessel,2026-08-03,2026-11-04,,Signed off,C
 SSA-SO-00119,HERMANTO HINAWAN,JANA 20,Vessel,2026-08-02,2026-11-05,,Signed off,Master,Yes,No,JANA 20,,Master,Signed off,odoo_initial_20261209_082915
 SSA-SO-00024,ALEKSEI YAKIMOV,JANA 42,Vessel,2026-07-30,2026-10-31,,Signed off,Chief Engineer,Yes,No,JANA 42,,Chief Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00033,ANANG DHARMAWAN,JANA 37,Vessel,2026-07-30,2026-11-23,,Signed off,Second Engineer,Yes,No,JANA 37,,Second Engineer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00095,EVGENY USEYNOV,JANA 509,Vessel,2026-07-30,2026-10-15,,Signed off,Chief Engineer,Yes,Yes,JANA 511,,Chief Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00305,VIJAY KUMAR KAKAR,JANA 509,Vessel,2026-07-30,2026-11-04,,Signed off,Second Officer,Yes,No,JANA 509,,Second Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00319,WAHYU PRASTOWO,JANA 509,Vessel,2026-07-30,2026-11-29,,Signed off,Chief Officer,Yes,Yes,JANA 509,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00140,HEMANT KUMAR DUBEY,JANA 503,Vessel,2026-07-30,2026-12-06,,Signed off,Able Seaman,Yes,No,JANA 503,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
@@ -660,14 +666,12 @@ SSA-SO-00259,SANDIP KUMAR,JANA 508,Vessel,2026-06-17,2026-11-01,,Signed off,Seco
 SSA-SR-00028,ALI HUSAIN,JANA 10,Vessel,2026-06-16,2026-10-19,,Signed off,Able Seaman,Yes,No,JANA 10,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SO-00034,ANDREI KRUGLOV,JANA 42,Vessel,2026-06-15,2026-10-14,,Signed off,Master,Yes,No,JANA 42,,Master,Signed off,odoo_initial_20261209_082915
 SSA-SO-00211,OKTARIO TOROP SIMATUPANG,JANA 507,Vessel,2026-06-15,2026-09-15,,Signed off,Second Officer,Yes,No,JANA 507,,Second Officer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00224,PEDDA BABU POTHULA,JANA 507,Vessel,2026-06-15,2026-08-16,,Signed off,Asst. ETO,Yes,No,JANA 507,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
-SSA-SR-00113,DIPU BABU,JANA 507,Vessel,2026-06-15,2026-11-15,,Signed off,Crane Operator,Yes,No,JANA 507,,Crane Operator,Signed off,odoo_initial_20261209_082915
 SSA-SR-00206,MANGESHKUMAR ARVINDKUMAR SHARMA,JANA 15,Vessel,2026-06-15,2026-10-10,,Signed off,Oiler,Yes,No,JANA 15,,Oiler,Signed off,odoo_initial_20261209_082915
+SSA-SR-00270,NOUSHAD LIYAKAT GOVALKAR,JANA 507,Vessel,2026-06-15,2026-10-16,,Signed off,Mechanic,Yes,No,JANA 507,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SO-00061,BRUNO ANTHONY RODRIGUES,JANA 503,Vessel,2026-06-14,2026-11-07,,Signed off,Asst. ETO,Yes,No,JANA 503,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00181,MOJJAM IKBAL MEER,JANA 506,Vessel,2026-06-14,2026-08-19,,Signed off,Asst. ETO,Yes,No,JANA 506,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00225,PRAMOD VISHNU DAS,JANA 505,Vessel,2026-06-14,2026-12-10,,Signed off,Radio Officer,Yes,No,JANA 505,,Radio Officer / Radio Operator,Signed off,odoo_initial_20261209_082915
 SSA-SR-00087,BUDI TRI UTOMO,JANA 12,Vessel,2026-06-14,2026-11-05,,Signed off,Oiler,Yes,No,JANA 12,,Oiler,Signed off,odoo_initial_20261209_082915
-SSA-SR-00111,DINESH NAIN,JANA 508,Vessel,2026-06-14,2026-11-20,,Signed off,Mechanic,Yes,No,JANA 508,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SR-00311,ROHIT SINGH,JANA 506,Vessel,2026-06-14,2026-10-28,,Signed off,Crane Operator,Yes,No,JANA 506,,Crane Operator,Signed off,odoo_initial_20261209_082915
 SSA-SR-00364,SUARDI JUNAIDI LA IBU,JANA 42,Vessel,2026-06-14,2026-10-14,,Signed off,Oiler,Yes,Yes,JANA 42,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SR-00387,TARAK MONDAL,JANA 505,Vessel,2026-06-14,2026-10-28,,Signed off,Mechanic (Addl. Welder/Fitter),Yes,No,JANA 505,,Mechanic,Signed off,odoo_initial_20261209_082915
@@ -720,14 +724,12 @@ SSA-SO-00114,HENDRA ROSADI EROS,JANA 30,Vessel,2026-05-31,2026-09-26,,Signed off
 SSA-SO-00318,WAHYU HASRI BATARA,JANA 30,Vessel,2026-05-31,2026-10-10,,Signed off,Second Engineer,Yes,No,JANA 30,,Second Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00197,MURYAN IRVANA,JANA 37,Vessel,2026-05-30,2026-11-01,,Signed off,Chief Officer,Yes,No,JANA 37,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00227,RADHAKRISHNAN MURUGAN,JANA 505,Vessel,2026-05-28,2026-11-29,,Signed off,Third Engineer,Yes,Yes,JANA 505,,Third Engineer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00273,SIVA PRASAD MANDELLI,JANA 509,Vessel,2026-05-28,2026-10-12,,Signed off,ETO/Electrician,Yes,No,JANA 509,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
-SSA-SR-00086,BRIJESH KUMAR RAI,JANA 509,Vessel,2026-05-28,2026-11-20,,Signed off,Mechanic,Yes,No,JANA 509,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SR-00290,PRINCE GEORGE,JANA 509,Vessel,2026-05-28,2026-10-16,,Signed off,Able Seaman,Yes,No,JANA 509,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00334,SANET SARKAR,JANA 505,Vessel,2026-05-28,2026-10-14,,Signed off,Able Seaman,Yes,No,JANA 505,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00374,SUNIL THEKKEPAT,JANA 505,Vessel,2026-05-28,2026-10-14,,Signed off,Able Seaman,Yes,No,JANA 505,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
+SSA-SR-00398,VENUGOPALAN MANNIL NADULLY VALAPPIL,JANA 509,Vessel,2026-05-28,2026-11-20,,Signed off,Crane Operator,Yes,Yes,JANA 509,,Crane Operator,Signed off,odoo_initial_20261209_082915
 SSA-SR-00401,VIJESH VINCENT,JANA 505,Vessel,2026-05-28,2026-10-08,,Signed off,Able Seaman,Yes,No,JANA 505,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00076,BAPAN KUMAR MAITI,JANA 18,Vessel,2026-05-27,2026-11-19,,Signed off,Steward,Yes,No,JANA 18,,General Steward,Signed off,odoo_initial_20261209_082915
-SSA-SR-00133,GOPAKUMAR RAMAKRISHNA KURUP,JANA 508,Vessel,2026-05-27,2026-10-13,,Signed off,Welder-Fitter,Yes,No,JANA 508,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SR-00264,NITESHKUMAR BALVANTRAI TANDEL,JANA 36,Vessel,2026-05-27,2026-10-22,,Signed off,Steward,Yes,No,JANA 36,,General Steward,Signed off,odoo_initial_20261209_082915
 SSA-SO-00147,KURNIATA BIN IKING SALEH,JANA 18,Vessel,2026-05-26,2026-10-28,,Signed off,Chief Officer,Yes,No,JANA 18,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00151,LANTIK DWI JOKO PRASETYO,JANA 12,Vessel,2026-05-26,2026-10-06,,Signed off,Chief Engineer,Yes,No,JANA 12,,Chief Engineer,Signed off,odoo_initial_20261209_082915
@@ -749,21 +751,20 @@ SSA-SO-00246,RONI MANGULING TULAKTONDOK,JANA 503,Vessel,2026-05-24,2026-09-08,,S
 SSA-SO-00286,SUSANTO AL ASHARI,JANA 20,Vessel,2026-05-24,2026-10-10,,Signed off,Chief Officer,Yes,No,JANA 20,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00046,ANIMESH LAL,JANA 31,Vessel,2026-05-24,2026-10-05,,Signed off,Cook,Yes,No,JANA 31,,Chief Cook,Signed off,odoo_initial_20261209_082915
 SSA-SR-00176,JOBIN PUTHUPARAMBIL JOY,JANA 504,Vessel,2026-05-24,2026-11-17,,Signed off,Crane Operator,Yes,No,JANA 504,,Crane Operator,Signed off,odoo_initial_20261209_082915
-SSA-SR-00208,MANJIT SINGH,JANA 507,Vessel,2026-05-24,2026-11-08,,Signed off,Able Seaman,Yes,No,JANA 507,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00242,MUHAMAD HIDAYAT,JANA 9,Vessel,2026-05-24,2026-11-29,,Signed off,Able Seaman,Yes,No,JANA 9,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00340,SANTOSH CHAND,JANA 504,Vessel,2026-05-24,2026-11-17,,Signed off,Able Seaman,Yes,No,JANA 504,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SO-00088,EDI BASIC,OPERATIONS VESSEL SUPPORT,Shore or other,2026-05-23,2026-12-09,,Signed off,Field Operations Manager,Yes,No,JANA 501,,Field Operations Manager,Signed off,odoo_initial_20261209_082915
 SSA-SR-00380,SUSHIL PATI,JANA 13,Vessel,2026-05-23,2026-11-06,,Signed off,Able Seaman,Yes,No,JANA 13,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SO-00085,DODY CATUR KURNIAWAN,JANA 11,Vessel,2026-05-22,2026-11-21,,Signed off,Chief Officer,Yes,No,JANA 11,,Chief Officer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00242,ROBERT CHANDRA,JANA 21,Vessel,2026-05-22,2026-08-07,,Signed off,Second Engineer,Yes,No,JANA 21,,Second Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00037,AMANULLA BASHIR BANGI,JANA 51,Vessel,2026-05-22,2026-11-05,,Signed off,Steward,Yes,No,JANA 51,,General Steward,Signed off,odoo_initial_20261209_082915
 SSA-SR-00321,SADDAM ANSARI,JANA 51,Vessel,2026-05-22,2026-10-03,,Signed off,Oiler,Yes,No,JANA 51,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SO-00051,ASHISH KUMAR GOSWAMI,JANA 505,Vessel,2026-05-21,2026-11-04,,Signed off,Asst. ETO,Yes,No,JANA 505,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00162,MANOJ MARCHATWAR,JANA 508,Vessel,2026-05-21,2026-07-30,,Signed off,Asst. ETO,Yes,Yes,JANA 508,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00258,SANDEEP KUMAR,JANA 508,Vessel,2026-05-21,2026-09-07,,Signed off,ETO/Electrician,Yes,No,JANA 508,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
+SSA-SR-00001,AAROMAL VALLI KOVIL,JANA 508,Vessel,2026-05-21,2026-10-25,,Signed off,H2S Technician,Yes,No,JANA 508,,H2S Technician,Signed off,odoo_initial_20261209_082915
+SSA-SR-00123,FRANCIS SENISH CHENAPPARAMBIL XAVIER,JANA 507,Vessel,2026-05-21,2026-11-08,,Signed off,Able Seaman,Yes,Yes,JANA 507,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00116,EKANSH CHAUDHARY,JANA 37,Vessel,2026-05-20,2026-08-30,,Signed off,Oiler,Yes,No,JANA 37,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SO-00006,ADAM YUDISTIRA,JANA 504,Vessel,2026-05-19,2026-09-15,,Signed off,ETO,Yes,No,JANA 504,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00108,HANDY ROHARTO UTOMO,JANA 509,Vessel,2026-05-19,2026-08-30,,Signed off,Chief Engineer,Yes,No,JANA 509,,Chief Engineer,Signed off,odoo_initial_20261209_082915
+SSA-SO-00230,RAJANI ANTONY,JANA 509,Vessel,2026-05-19,2026-10-02,,Signed off,Asst. ETO,Yes,Yes,JANA 509,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00234,RAPIUDDIN MARATANG ABDUL SAFA,JANA 30,Vessel,2026-05-19,2026-08-30,,Signed off,Chief Engineer,Yes,No,JANA 30,,Chief Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00304,VENANSIUS BAGUS SETYO WIBISONO,JANA 33,Vessel,2026-05-18,2026-10-16,,Signed off,Second Engineer,Yes,No,JANA 33,,Second Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00188,KENNETH LLOYD ACOYMO,JANA 42,Vessel,2026-05-18,2026-11-05,,Signed off,Steward,Yes,No,JANA 42,,General Steward,Signed off,odoo_initial_20261209_082915
@@ -778,6 +779,7 @@ SSA-SR-00104,DENI OKTARIO,JANA 501,Vessel,2026-05-13,2026-11-02,,Signed off,Cran
 SSA-SR-00335,SANGRAM KUMAR TRIPATHY,JANA 504,Vessel,2026-05-13,2026-11-08,,Signed off,Mechanic,Yes,No,JANA 504,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SO-00046,ARDIANSYAH NASRUDIN LISA,JANA 35,Vessel,2026-05-12,2026-10-14,,Signed off,Chief Officer,Yes,No,JANA 35,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00079,DIMAS SAGITA,JANA 14,Vessel,2026-05-10,2026-10-06,,Signed off,Chief Officer,Yes,No,JANA 14,,Chief Officer,Signed off,odoo_initial_20261209_082915
+SSA-SO-00163,MARKANDAY SINGH,JANA 21,Vessel,2026-05-10,2026-08-13,,Signed off,Second Officer,Yes,No,JANA 21,,Second Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00175,MOHAMED GAMAL NAGIB AHMED,JANA 20,Vessel,2026-05-10,2026-10-01,,Signed off,Second Officer,Yes,No,JANA 20,,Second Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00323,WIGIH SASONGKO,JANA 504,Vessel,2026-05-10,2026-09-28,,Signed off,Second Officer,Yes,No,JANA 504,,Second Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00126,INAM ALIZADA,JANA 506,Vessel,2026-05-08,2026-09-29,,Signed off,ETO/Electrician,Yes,No,JANA 506,,Electro Technical Officer,Signed off,odoo_initial_20261209_082915
@@ -788,7 +790,6 @@ SSA-SO-00156,M YUSUF AMBO,OPERATIONS VESSEL SUPPORT,Shore or other,2026-05-02,20
 SSA-SO-00301,VALERII PEFTI,OPERATIONS VESSEL SUPPORT,Shore or other,2026-05-01,2026-08-22,,Signed off,Port Engineer,Yes,No,JANA 501,,Port Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00139,JON CERBIA,JANA 504,Vessel,2026-04-30,2026-09-22,,Signed off,Third Engineer,Yes,No,JANA 504,,Third Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00113,HENDRA AGUSTIAN,JANA 506,Vessel,2026-04-29,2026-08-29,,Signed off,Second Engineer,Yes,No,JANA 506,,Second Engineer,Signed off,odoo_initial_20261209_082915
-SSA-SO-00157,MAHMOUD MUSTAFA LUTFI ALABDALLAH,JANA 508,Vessel,2026-04-29,2026-08-26,,Signed off,Second Engineer,Yes,No,JANA 508,,Second Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00205,MAMAN SURYAMAN,JANA 503,Vessel,2026-04-29,2026-10-05,,Signed off,Mechanic (Addl. Welder/Fitter),Yes,No,JANA 503,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SR-00183,JUPITER HUYO-A ABALLE,JANA 34,Vessel,2026-04-24,2026-10-29,,Signed off,Oiler,Yes,No,JANA 34,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SR-00165,JAYANTHA KUMARA GUNARATHNA UDAMEEDENIYE GEDARA,JANA 36,Vessel,2026-04-23,2026-11-09,,Signed off,Able Seaman,Yes,No,JANA 36,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
@@ -812,11 +813,11 @@ SSA-SR-00088,CARL YONZON BAGUIO JUMAWAN,JANA 20,Vessel,2026-04-01,2026-08-19,,Si
 SSA-SR-00287,PRASENJIT MONDAL,JANA 18,Vessel,2026-03-21,2026-09-29,,Signed off,Oiler,Yes,No,JANA 18,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SR-00315,ROSEL IJIDA RIZAN,JANA 33,Vessel,2026-03-21,2026-11-03,,Signed off,Able Seaman,Yes,No,JANA 33,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00399,VIJAYAN VICTOR JEEVARETNAM,JANA 503,Vessel,2026-03-20,2026-09-03,,Signed off,Crane Operator,Yes,No,JANA 503,,Crane Operator,Signed off,odoo_initial_20261209_082915
-SSA-SR-00163,JASWANT SINGH,JANA 507,Vessel,2026-03-19,2026-08-27,,Signed off,Able Seaman,Yes,No,JANA 507,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SR-00304,RAYMOND TOLEDO GALENZOGA,JANA 37,Vessel,2026-03-18,2026-11-23,,Signed off,Cook,Yes,No,JANA 37,,Chief Cook,Signed off,odoo_initial_20261209_082915
 SSA-SO-00322,WIDODO SETIAWAN MUBASIR,JANA 9,Vessel,2026-03-17,2026-08-30,,Signed off,Chief Engineer,Yes,No,JANA 9,,Chief Engineer,Signed off,odoo_initial_20261209_082915
 SSA-SR-00050,ANTONY SEFIN KACHAPPILLY JOSEPH,JANA 11,Vessel,2026-03-17,2026-07-17,,Signed off,Oiler,Yes,No,JANA 11,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SR-00161,JAMES NEIL HERMOSO PINGOY,JANA 19,Vessel,2026-03-16,2026-09-16,,Signed off,Oiler,Yes,No,JANA 19,,Oiler,Signed off,odoo_initial_20261209_082915
+SSA-SR-00190,KICHU KUNJUMON,JANA 507,Vessel,2026-03-12,2026-07-29,,Signed off,Mechanic,Yes,No,JANA 507,,Mechanic,Signed off,odoo_initial_20261209_082915
 SSA-SR-00014,ADARSHA JANA,JANA 32,Vessel,2026-03-10,2026-08-11,,Signed off,Able Seaman,Yes,No,JANA 32,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
 SSA-SO-00244,ROLANDO CENITA PEREZ,JANA 15,Vessel,2026-03-09,2026-08-23,,Signed off,Chief Officer,Yes,No,JANA 15,,Chief Officer,Signed off,odoo_initial_20261209_082915
 SSA-SO-00327,YANDIKA RENDI DUYOH,JANA 19,Vessel,2026-03-09,2026-09-01,,Signed off,Chief Officer,Yes,No,JANA 19,,Chief Officer,Signed off,odoo_initial_20261209_082915
@@ -838,7 +839,6 @@ SSA-SR-00024,AKASH BHARDWAZ,JANA 13,Vessel,2026-02-25,2026-08-13,,Signed off,Oil
 SSA-SR-00224,MOHAMMAD SHAMEEM SALMANI,JANA 51,Vessel,2026-02-25,2026-08-08,,Signed off,Cook,Yes,No,JANA 51,,Chief Cook,Signed off,odoo_initial_20261209_082915
 SSA-SR-00090,CELSTER DELOS REYES ALMORADO,JANA 19,Vessel,2026-02-21,2026-08-01,,Signed off,Oiler,Yes,No,JANA 19,,Oiler,Signed off,odoo_initial_20261209_082915
 SSA-SR-00300,RANGGA SAPUTRA,JANA 36,Vessel,2026-02-21,2026-09-20,,Signed off,Able Seaman,Yes,No,JANA 36,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
-SSA-SR-00057,AROCKIA ANTO SUKASH GABARIAL RANJAN,JANA 509,Vessel,2026-02-20,2026-07-31,,Signed off,H2S Technician,Yes,No,JANA 509,,H2S Technician,Signed off,odoo_initial_20261209_082915
 SSA-SR-00255,NARAYANA RAMAN MAHALINGAM,JANA 504,Vessel,2026-02-20,2026-08-22,,Signed off,H2S Technician,Yes,No,JANA 504,,H2S Technician,Signed off,odoo_initial_20261209_082915
 SSA-SR-00299,RAMEN MANDAL,JANA 8,Vessel,2026-02-19,2026-08-27,,Signed off,Cook,Yes,No,JANA 8,,Chief Cook,Signed off,odoo_initial_20261209_082915
 SSA-SR-00020,AHMAD JUMADI,JANA 51,Vessel,2026-02-17,2026-10-20,,Signed off,Able Seaman (Addl. Crane Operator),Yes,No,JANA 51,,Able Bodied Seaman,Signed off,odoo_initial_20261209_082915
