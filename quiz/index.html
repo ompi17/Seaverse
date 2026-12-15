@@ -1355,13 +1355,9 @@ state.questions = Object.entries(SEED_QUESTIONS).flatMap(([docId,arr])=>
 // ============================================================
 //  DEMO DATA — RESULTS
 // ============================================================
-state.results = [
-  {id:'r1',userId:'EMP001',userName:'Rajesh Kumar',rank:'co',vessel:'oil_tanker',docId:'d_smm',score:80,passed:true,total:10,correct:8,date:'2026-12-10',answers:{}},
-  {id:'r2',userId:'EMP001',userName:'Rajesh Kumar',rank:'co',vessel:'oil_tanker',docId:'d_nav',score:90,passed:true,total:10,correct:9,date:'2026-12-11',answers:{}},
-  {id:'r3',userId:'EMP002',userName:'Suresh Patel',rank:'3e',vessel:'bulk',docId:'d_smm',score:60,passed:false,total:10,correct:6,date:'2026-12-10',answers:{}},
-  {id:'r4',userId:'EMP003',userName:'Amit Singh',rank:'2o',vessel:'gas',docId:'d_smm',score:70,passed:true,total:10,correct:7,date:'2026-12-09',answers:{}},
-  {id:'r5',userId:'EMP003',userName:'Amit Singh',rank:'2o',vessel:'gas',docId:'d_nav',score:50,passed:false,total:10,correct:5,date:'2026-12-10',answers:{}}
-];
+// Admin reports/dashboard are populated from the backend Results sheet by
+// loadResults() on load — no demo rows, so published builds show real data.
+state.results = [];
 
 // ============================================================
 //  MANUAL CONTENT (for open-book reference)
@@ -2218,6 +2214,39 @@ async function loadQuestionOverrides(){
     });
     if(changed>0) renderMain();
   }catch(e){ /* offline or endpoint missing — keep the seed bank */ }
+}
+
+// Admin: load every attempt from the backend Results sheet so the dashboard and
+// reports reflect the live DB (not demo data). Maps each DB row to the shape the
+// report views expect; rows whose manual/vessel no longer maps to a quiz doc
+// still show (docId blank) rather than being dropped.
+async function loadResults(){
+  try{
+    const res=await apiCall('getResults');
+    if(!res||res.status!=='ok'||!Array.isArray(res.results)) return;
+    state.results=res.results.map(mapDbResult);
+    if(['dashboard','reports','users'].includes(state.view)) renderMain();
+  }catch(e){ /* offline or endpoint missing — leave results empty */ }
+}
+function mapDbResult(row){
+  const uid=(row.empId||row.ppCdc||'').trim();
+  const doc=getDocForManual(row.manual,row.vessel);
+  return {
+    id:uid+'|'+row.manual+'|'+row.attempt,
+    userId:uid,
+    userName:row.name||'',
+    rank:row.rank||'',
+    vessel:row.vessel||'',
+    docId:doc?doc.id:'',
+    manual:row.manual,
+    score:Number(row.score)||0,
+    passed:String(row.result).toLowerCase()==='pass',
+    total:Number(row.total)||0,
+    correct:Number(row.correct)||0,
+    attempt:Number(row.attempt)||1,
+    date:String(row.date||'').slice(0,10),
+    answers:{}
+  };
 }
 
 // ============================================================
@@ -3429,6 +3458,7 @@ function initApp(){
   renderSidebar();
   renderMain();
   loadQuestionOverrides();
+  if(state.mode==='admin') loadResults();
 }
 
 initApp();
