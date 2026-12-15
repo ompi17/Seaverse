@@ -417,6 +417,8 @@ let state = {
   loginField:'',
   loginValue:'',
   returningData:null,
+  lmsLaunch:null,
+  platform:'web',
   documents:[],
   questions:[],
   results:[],
@@ -3150,17 +3152,35 @@ function submitQuiz(){
   state.results.push(result);
 
   if(state.currentUser){
+    const u=state.currentUser;
     const doc=state.documents.find(d=>d.id===quiz.docId);
     const manualCode=doc?doc.type:'';
+    const uid=u.empId||u.docId||'';
+    // PJF rollup: all manuals required for this rank+vessel that are now passed.
+    const required=getApplicableManuals(u.vessel,u.rank);
+    const passedCodes=required.filter(code=>{
+      const dc=getDocForManual(code,u.vessel);
+      return dc && state.results.some(r=>r.userId===uid&&r.docId===dc.id&&r.passed);
+    });
+    const pjfComplete=required.length>0&&passedCodes.length===required.length;
     apiCall('saveResult',{
-      empId:state.currentUser.empId||'',
-      docId:state.currentUser.docId||'',
+      empId:u.empId||'',
+      docId:u.docId||'',
+      name:u.name||'',
+      rank:u.rank||'',
+      vessel:u.vessel||'',
       manual:manualCode,
+      manualName:(MANUAL_TYPES[manualCode]||{}).name||manualCode,
       score:score,
       result:passed?'Pass':'Fail',
+      passMark:quiz.doc.passPercent||70,
       questionsTotal:quiz.questions.length,
       questionsCorrect:correct,
-      attempt:state.currentUser.currentAttempt||1
+      attempt:u.currentAttempt||1,
+      requiredManuals:required.join(','),
+      passedManuals:passedCodes.join(','),
+      pjfComplete:pjfComplete,
+      completedAt:new Date().toISOString()
     }).then(res=>{
       if(res&&res.status==='error') console.warn('Save result API error:',res.message);
     }).catch(e=>{
@@ -3306,6 +3326,27 @@ document.getElementById('modalOverlay').addEventListener('click',function(e){if(
 // ============================================================
 //  LMS INTEGRATION
 // ============================================================
+// Origins allowed to embed the quiz in an iframe. Empty = allow any (dev /
+// pre-config). Fill with the Seaverse LMS origin(s) once known, e.g.
+// ['https://lms.seaverse.net']. GitHub Pages cannot send a CSP
+// 'frame-ancestors' header, so this JS guard enforces the allow-list instead.
+const LMS_ALLOWED_ANCESTORS = [];
+
+function frameGuardOk(){
+  if(window.top===window.self) return true;       // not framed
+  if(!LMS_ALLOWED_ANCESTORS.length) return true;   // not configured yet → allow
+  try{
+    const anc=(location.ancestorOrigins&&location.ancestorOrigins.length)
+      ? location.ancestorOrigins[location.ancestorOrigins.length-1] : '';
+    const ref=document.referrer?new URL(document.referrer).origin:'';
+    return LMS_ALLOWED_ANCESTORS.indexOf(anc||ref)!==-1;
+  }catch(e){ return false; }
+}
+
+// Parse an LMS launch. Identity travels as plain query params (only Name is
+// personal). source=lms (or a passed id) triggers the LMS flow; lang/platform
+// are honoured. The seafarer is NOT set as current here — startLmsLaunch()
+// routes through lookup first, so the 90-day rule and returning screen apply.
 function checkUrlParams(){
   const p=new URLSearchParams(window.location.search);
 
@@ -3317,32 +3358,52 @@ function checkUrlParams(){
     if(toggle) toggle.style.display='none';
   }
 
-  if(p.get('view')==='quiz'){
-    const vessel=p.get('vessel');
-    const rank=p.get('rank');
-    const name=p.get('name')||'';
-    const empId=p.get('empid')||'';
-    if(vessel&&rank){
-      state.currentUser={name:name||'LMS User',rank,empId:empId||'LMS',vessel};
-      state.mode='user';
-      state.view='myquizzes';
-    }
+  const lang=p.get('lang');
+  if(lang==='id'||lang==='en') state.lang=lang;
+  state.platform=p.get('platform')==='mobile'?'mobile':'web';
+
+  const empId=(p.get('empid')||'').trim();
+  const pp=(p.get('pp')||p.get('docid')||'').trim();   // 'docid' kept for backward compat
+  const isLms=p.get('source')==='lms'||p.get('view')==='quiz'||!!empId||!!pp;
+  if(isLms&&(empId||pp)){
+    state.seafarerOnly=true;
+    state.mode='user';
+    state.lmsLaunch={name:(p.get('name')||'').trim(),empId,docId:pp,rank:(p.get('rank')||'').trim(),vessel:(p.get('vessel')||'').trim()};
   }
 }
 
-function sendToLMS(result){
-  const payload={
-    platform:'seaverse_pjf',
-    version:'2.0',
-    timestamp:new Date().toISOString(),
-    user:{name:result.userName,employeeId:result.userId,rank:result.rank,vessel:result.vessel},
-    quiz:{docId:result.docId,manualType:state.documents.find(d=>d.id===result.docId)?.type},
-    score:result.score,
-    passed:result.passed,
-    totalQuestions:result.total,
-    correctAnswers:result.correct
-  };
-  console.log('LMS Callback Payload:',JSON.stringify(payload,null,2));
+// LMS launch: route THROUGH the quiz's own lookup so a returning seafarer still
+// sees previous progress + Continue/Retrigger (the 90-day rule is applied by the
+// backend). A brand-new seafarer is auto-provisioned from the launch params and
+// goes straight to the quiz list — no manual registration form.
+async function startLmsLaunch(){
+  const L=state.lmsLaunch;
+  state.view='login';
+  renderSidebar(); renderMain();
+  try{
+    const data=await apiCall('lookup',{empId:L.empId||'',docId:L.docId||''});
+    if(data.status==='found'){
+      state.returningData=data;
+      state.loginField=L.empId?'empId':'docId';
+      state.loginValue=L.empId||L.docId;
+      state.view='returning';
+    } else if(L.rank&&L.vessel){
+      const division=(RANKS.find(r=>r.id===L.rank)||{}).division||'';
+      try{ await apiCall('register',{empId:L.empId||'',docId:L.docId||'',name:L.name||'LMS User',rank:L.rank,vesselType:L.vessel,division}); }catch(e){ console.error('LMS auto-provision failed:',e); }
+      state.currentUser={name:L.name||'LMS User',rank:L.rank,empId:L.empId||'',docId:L.docId||'',vessel:L.vessel,division,currentAttempt:1};
+      state.view='myquizzes';
+    } else {
+      // Unknown seafarer and the LMS did not supply rank/vessel → manual form,
+      // prefilled with whatever id was passed.
+      state.loginField=L.empId?'empId':'docId';
+      state.loginValue=L.empId||L.docId;
+      state.view='register';
+    }
+  }catch(e){
+    console.error('LMS launch lookup failed:',e);
+    state.view='login';
+  }
+  renderSidebar(); renderMain();
 }
 
 // ============================================================
@@ -3351,13 +3412,20 @@ function sendToLMS(result){
 function initApp(){
   initTheme();
   checkUrlParams();
-  if(state.mode==='user'&&!state.currentUser) state.view='login';
+  if(!frameGuardOk()){
+    document.body.innerHTML='<div style="font-family:sans-serif;padding:48px;text-align:center;color:#334155">This quiz can only be opened from the Seaverse LMS.</div>';
+    return;
+  }
   if(state.seafarerOnly){
     const sb=document.getElementById('sidebar');
     if(sb) sb.style.display='none';
     const main=document.getElementById('main');
     if(main) main.style.flex='1';
+    const toggle=document.getElementById('modeToggle');
+    if(toggle) toggle.style.display='none';
   }
+  if(state.lmsLaunch){ startLmsLaunch(); loadQuestionOverrides(); return; }
+  if(state.mode==='user'&&!state.currentUser) state.view='login';
   renderSidebar();
   renderMain();
   loadQuestionOverrides();
