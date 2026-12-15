@@ -40,6 +40,9 @@ body{font-family:var(--font-b);color:var(--text);background:var(--bg);display:fl
 .header .mode-toggle{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:3px;}
 .header .mode-toggle button{background:none;border:none;color:var(--text2);font:600 11px var(--font-b);padding:5px 12px;border-radius:16px;cursor:pointer;transition:.15s;}
 .header .mode-toggle button.active{background:var(--accent);color:#fff;}
+.theme-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--border);color:var(--text2);font:600 12px var(--font-b);padding:6px 11px;border-radius:16px;cursor:pointer;transition:.15s;}
+.theme-btn:hover{color:var(--text);border-color:var(--text2);}
+.theme-btn i{font-size:13px;}
 
 .app-body{display:flex;flex:1;overflow:hidden;}
 .sidebar{width:230px;background:var(--surface);border-right:1px solid var(--border);padding:16px 0;overflow-y:auto;flex-shrink:0;}
@@ -286,7 +289,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
   <div class="logo"><span class="brand">seaverse</span><span class="sub">Pre-Joining Familiarization</span></div>
   <nav id="headerNav"></nav>
   <div style="display:flex;align-items:center;gap:8px;">
-    <button onclick="toggleTheme()" id="themeToggle" title="Toggle dark/light mode" style="background:none;border:none;color:rgba(255,255,255,.65);font-size:16px;cursor:pointer;padding:6px 8px;border-radius:var(--r-sm);transition:.15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.65)'"><i class="fas fa-moon"></i></button>
+    <button onclick="toggleTheme()" id="themeToggle" class="theme-btn" title="Theme"><i class="fas fa-circle-half-stroke"></i><span>Auto</span></button>
     <div class="mode-toggle" id="modeToggle">
       <button onclick="setMode('admin')" id="modeAdmin">Admin</button>
       <button onclick="setMode('user')" id="modeUser">Seafarer</button>
@@ -1532,25 +1535,35 @@ function formatTypeName(tp){
 // ============================================================
 //  MODE & NAVIGATION
 // ============================================================
-function toggleTheme(){
+// Theme is Auto (follow OS) by default; the toggle cycles Auto → Light → Dark.
+// Auto stores no override, so the prefers-color-scheme media query governs.
+function themeMode(){ try{return localStorage.getItem('seaverse-theme')||'auto';}catch(e){return 'auto';} }
+function applyTheme(mode){
   const html=document.documentElement;
-  const current=html.getAttribute('data-theme');
-  const isDark=current==='dark'||(current!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
-  const next=isDark?'light':'dark';
-  html.setAttribute('data-theme',next);
-  try{localStorage.setItem('seaverse-theme',next);}catch(e){}
+  if(mode==='light'||mode==='dark'){
+    html.setAttribute('data-theme',mode);
+    try{localStorage.setItem('seaverse-theme',mode);}catch(e){}
+  }else{
+    html.removeAttribute('data-theme');
+    try{localStorage.removeItem('seaverse-theme');}catch(e){}
+  }
   updateThemeIcon();
+}
+function toggleTheme(){
+  const m=themeMode();
+  applyTheme(m==='auto'?'light':m==='light'?'dark':'auto');
 }
 function updateThemeIcon(){
   const btn=document.getElementById('themeToggle');
   if(!btn) return;
-  const html=document.documentElement;
-  const theme=html.getAttribute('data-theme');
-  const isDark=theme==='dark'||(theme!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
-  btn.innerHTML=isDark?'<i class="fas fa-sun"></i>':'<i class="fas fa-moon"></i>';
+  const map={auto:['fa-circle-half-stroke','Auto'],light:['fa-sun','Light'],dark:['fa-moon','Dark']};
+  const [icon,label]=map[themeMode()];
+  btn.innerHTML='<i class="fas '+icon+'"></i><span>'+label+'</span>';
+  btn.title='Theme: '+label+' — click to change';
 }
 function initTheme(){
-  try{const saved=localStorage.getItem('seaverse-theme');if(saved) document.documentElement.setAttribute('data-theme',saved);}catch(e){}
+  const m=themeMode();
+  if(m==='light'||m==='dark') document.documentElement.setAttribute('data-theme',m);
   updateThemeIcon();
 }
 
