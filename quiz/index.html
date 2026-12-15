@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Seaverse PJF Quiz Engine</title>
 <meta name="claude:search" content="Maritime quiz engine for Pre-Joining Familiarization. Four question formats: MCQ, True/False, Match-the-following, Arrange-in-sequence. Admin panel manages 10 source manuals (SMM, HSM, Nav, Contingency, Tech, EEMS + cargo-specific: COO, Chemical, Bulk, Gas). Generates 150% question banks. Quiz matrix assigns manuals per vessel type (Container/Bulk/Oil Tanker/Chemical-Product Tanker/Gas) and division (Deck/Engine). Cargo manuals Deck-only. Open-book quiz player with split-screen manual reference. User registration with Name/Rank/EmployeeID/AssignedVessel.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 <style>
 :root{
-  --navy:#1E3A76;--navy-dark:#152B5A;--orange:#E87A35;--orange-hover:#D56B28;
+  --navy:#1E3A76;--navy-dark:#152B5A;--accent:#2563EB;--accent-hover:#1D4ED8;
   --cream:#F3F4F6;--white:#FFFFFF;--muted:#6B7280;--border:#E5E7EB;
   --bg:var(--cream);--surface:var(--white);--elevated:#FFFFFF;--text:#0F1729;--text2:var(--muted);
   --success:#2D9F5B;--warning:#E8A817;--danger:#D94040;--info:#3B7DD8;
-  --header-bg:#1E3A76;
-  --font-d:'DM Serif Display',Georgia,serif;--font-b:'Inter',system-ui,sans-serif;
+  --header-bg:var(--surface);
+  --font-d:'Inter',system-ui,sans-serif;--font-b:'Inter',system-ui,sans-serif;--font-logo:'Poppins','Inter',system-ui,sans-serif;
   --r-sm:6px;--r-md:10px;--r-lg:16px;color-scheme:light;
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
@@ -29,23 +29,24 @@
 html,body{height:100%;overflow:hidden;}
 body{font-family:var(--font-b);color:var(--text);background:var(--bg);display:flex;flex-direction:column;}
 
-.header{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:56px;background:var(--header-bg);color:#fff;flex-shrink:0;z-index:100;}
-.header .logo{display:flex;align-items:center;gap:10px;font-family:var(--font-d);font-size:20px;letter-spacing:.02em;}
-.header .logo i{color:var(--orange);font-size:22px;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:56px;background:var(--header-bg);color:var(--text);border-bottom:1px solid var(--border);flex-shrink:0;z-index:100;}
+.header .logo{display:flex;align-items:center;gap:9px;}
+.header .logo .brand{font-family:var(--font-logo);font-size:22px;font-weight:600;color:var(--text);letter-spacing:0;}
+.header .logo .sub{font-size:12.5px;font-weight:500;color:var(--text2);letter-spacing:.01em;padding-left:9px;border-left:1px solid var(--border);}
 .header nav{display:flex;gap:2px;}
-.header nav button{background:none;border:none;color:rgba(255,255,255,.65);font:500 13px/1 var(--font-b);padding:8px 14px;border-radius:var(--r-sm);cursor:pointer;transition:.15s;}
-.header nav button:hover{color:#fff;background:rgba(255,255,255,.08);}
-.header nav button.active{color:#fff;background:rgba(232,122,53,.25);}
-.header .mode-toggle{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border-radius:20px;padding:3px;}
-.header .mode-toggle button{background:none;border:none;color:rgba(255,255,255,.5);font:600 11px var(--font-b);padding:5px 12px;border-radius:16px;cursor:pointer;transition:.15s;}
-.header .mode-toggle button.active{background:var(--orange);color:#fff;}
+.header nav button{background:none;border:none;color:var(--text2);font:500 13px/1 var(--font-b);padding:8px 14px;border-radius:var(--r-sm);cursor:pointer;transition:.15s;}
+.header nav button:hover{color:var(--text);background:var(--bg);}
+.header nav button.active{color:var(--accent);background:rgba(37,99,235,.1);font-weight:600;}
+.header .mode-toggle{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:3px;}
+.header .mode-toggle button{background:none;border:none;color:var(--text2);font:600 11px var(--font-b);padding:5px 12px;border-radius:16px;cursor:pointer;transition:.15s;}
+.header .mode-toggle button.active{background:var(--accent);color:#fff;}
 
 .app-body{display:flex;flex:1;overflow:hidden;}
 .sidebar{width:230px;background:var(--surface);border-right:1px solid var(--border);padding:16px 0;overflow-y:auto;flex-shrink:0;}
 .sidebar .section-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text2);padding:12px 20px 6px;}
 .sidebar a{display:flex;align-items:center;gap:10px;padding:9px 20px;font-size:13px;color:var(--text);cursor:pointer;transition:.15s;text-decoration:none;}
 .sidebar a:hover{background:rgba(44,67,94,.05);}
-.sidebar a.active{background:rgba(232,122,53,.08);color:var(--orange);font-weight:600;}
+.sidebar a.active{background:rgba(37,99,235,.08);color:var(--accent);font-weight:600;}
 .sidebar a i{width:18px;text-align:center;font-size:14px;}
 .main{flex:1;overflow-y:auto;padding:28px 32px;min-width:0;}
 
@@ -57,7 +58,7 @@ body{font-family:var(--font-b);color:var(--text);background:var(--bg);display:fl
 .stat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:20px;display:flex;align-items:center;gap:16px;}
 .stat-card .icon-wrap{width:44px;height:44px;border-radius:var(--r-md);display:grid;place-items:center;font-size:18px;flex-shrink:0;}
 .stat-card .icon-wrap.blue{background:rgba(59,125,216,.12);color:var(--info);}
-.stat-card .icon-wrap.orange{background:rgba(232,122,53,.12);color:var(--orange);}
+.stat-card .icon-wrap.orange{background:rgba(37,99,235,.12);color:var(--accent);}
 .stat-card .icon-wrap.green{background:rgba(45,159,91,.12);color:var(--success);}
 .stat-card .icon-wrap.red{background:rgba(217,64,64,.12);color:var(--danger);}
 .stat-card .num{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1;}
@@ -70,7 +71,7 @@ tbody td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:
 tbody tr:hover{background:rgba(44,67,94,.03);}
 .badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;}
 .badge.deck{background:rgba(59,125,216,.12);color:var(--info);}
-.badge.engine{background:rgba(232,122,53,.12);color:var(--orange);}
+.badge.engine{background:rgba(37,99,235,.12);color:var(--accent);}
 .badge.both{background:rgba(44,67,94,.1);color:var(--navy);}
 .badge.active{background:rgba(45,159,91,.12);color:var(--success);}
 .badge.draft{background:rgba(232,168,23,.12);color:var(--warning);}
@@ -83,11 +84,11 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .badge.seq{background:rgba(217,64,64,.12);color:var(--danger);}
 
 .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:var(--r-sm);font:600 13px var(--font-b);cursor:pointer;border:none;transition:.15s;}
-.btn-primary{background:var(--orange);color:#fff;}.btn-primary:hover{background:var(--orange-hover);}
+.btn-primary{background:var(--accent);color:#fff;}.btn-primary:hover{background:var(--accent-hover);}
 .btn-secondary{background:var(--surface);color:var(--text);border:1px solid var(--border);}.btn-secondary:hover{background:var(--bg);}
 .btn-sm{padding:5px 10px;font-size:12px;}
 .btn-icon{width:28px;height:28px;padding:0;display:inline-grid;place-items:center;border-radius:var(--r-sm);background:none;border:1px solid var(--border);color:var(--text2);cursor:pointer;transition:.15s;}
-.btn-icon:hover{color:var(--orange);border-color:var(--orange);background:rgba(232,122,53,.04);}
+.btn-icon:hover{color:var(--accent);border-color:var(--accent);background:rgba(37,99,235,.04);}
 .btn-icon[style*="danger"]:hover,.btn-icon.btn-danger:hover{color:var(--danger);border-color:var(--danger);background:rgba(217,64,64,.04);}
 .toolbar{display:flex;align-items:center;gap:8px;margin-bottom:16px;flex-wrap:wrap;}
 .toolbar .spacer{flex:1;}
@@ -95,7 +96,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .form-group{margin-bottom:16px;}
 .form-group label{display:block;font-size:12px;font-weight:600;margin-bottom:5px;color:var(--text2);}
 .form-group input,.form-group select,.form-group textarea{width:100%;padding:8px 12px;border:1px solid var(--border);border-radius:var(--r-sm);font:400 14px var(--font-b);color:var(--text);background:var(--surface);outline:none;transition:.15s;}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(232,122,53,.1);}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.1);}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .form-row.three{grid-template-columns:1fr 1fr 1fr;}
 
@@ -109,10 +110,10 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .quiz-player{position:fixed;inset:0;z-index:200;background:var(--bg);display:none;flex-direction:column;}
 .quiz-player.show{display:flex;}
 .qp-header{display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:52px;background:var(--navy);color:#fff;flex-shrink:0;}
-.qp-header .qp-title{font-family:var(--font-d);font-size:17px;}
+.qp-header .qp-title{font-family:var(--font-d);font-size:17px;font-weight:700;}
 .qp-header .qp-progress{display:flex;align-items:center;gap:10px;font-size:13px;}
 .qp-header .qp-progress .bar{width:160px;height:6px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden;}
-.qp-header .qp-progress .bar .fill{height:100%;background:var(--orange);border-radius:3px;transition:width .3s;}
+.qp-header .qp-progress .bar .fill{height:100%;background:var(--accent);border-radius:3px;transition:width .3s;}
 .qp-body{display:flex;flex:1;overflow:hidden;}
 .qp-questions{flex:1;overflow-y:auto;padding:28px 32px;}
 .qp-manual{width:45%;border-left:2px solid var(--border);display:flex;flex-direction:column;background:var(--surface);}
@@ -127,28 +128,28 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 
 .q-card{margin-bottom:28px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px;}
 .q-card .q-header{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
-.q-card .q-num{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--orange);}
+.q-card .q-num{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);}
 .q-card .q-type-badge{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:10px;}
 .q-card .q-text{font-size:16px;line-height:1.6;margin-bottom:16px;font-weight:500;}
-.q-card .q-ref{font-size:11px;color:var(--text2);margin-bottom:12px;padding:6px 10px;background:rgba(232,122,53,.06);border-radius:var(--r-sm);display:inline-block;}
-.q-card .q-ref i{color:var(--orange);margin-right:4px;}
+.q-card .q-ref{font-size:11px;color:var(--text2);margin-bottom:12px;padding:6px 10px;background:rgba(37,99,235,.06);border-radius:var(--r-sm);display:inline-block;}
+.q-card .q-ref i{color:var(--accent);margin-right:4px;}
 
 /* MCQ/TF options */
 .q-options{display:flex;flex-direction:column;gap:8px;}
 .q-option{display:flex;align-items:center;gap:12px;padding:12px 16px;border:2px solid var(--border);border-radius:var(--r-md);cursor:pointer;transition:.15s;font-size:14px;}
-.q-option:hover{border-color:var(--orange);background:rgba(232,122,53,.03);}
-.q-option.selected{border-color:var(--orange);background:rgba(232,122,53,.08);}
+.q-option:hover{border-color:var(--accent);background:rgba(37,99,235,.03);}
+.q-option.selected{border-color:var(--accent);background:rgba(37,99,235,.08);}
 .q-option.correct{border-color:var(--success);background:rgba(45,159,91,.08);}
 .q-option.wrong{border-color:var(--danger);background:rgba(217,64,64,.08);}
 .q-option .radio{width:20px;height:20px;border:2px solid var(--border);border-radius:50%;flex-shrink:0;display:grid;place-items:center;transition:.15s;}
-.q-option.selected .radio{border-color:var(--orange);}
-.q-option.selected .radio::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--orange);}
+.q-option.selected .radio{border-color:var(--accent);}
+.q-option.selected .radio::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--accent);}
 
 /* TF toggle buttons */
 .tf-options{display:flex;gap:12px;}
 .tf-btn{flex:1;padding:14px;border:2px solid var(--border);border-radius:var(--r-md);text-align:center;font-size:15px;font-weight:700;cursor:pointer;transition:.15s;}
-.tf-btn:hover{border-color:var(--orange);}
-.tf-btn.selected{border-color:var(--orange);background:rgba(232,122,53,.08);color:var(--orange);}
+.tf-btn:hover{border-color:var(--accent);}
+.tf-btn.selected{border-color:var(--accent);background:rgba(37,99,235,.08);color:var(--accent);}
 .tf-btn.correct{border-color:var(--success);background:rgba(45,159,91,.08);color:var(--success);}
 .tf-btn.wrong{border-color:var(--danger);background:rgba(217,64,64,.08);color:var(--danger);}
 
@@ -158,7 +159,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .match-left{padding:10px 14px;background:var(--bg);border:1px solid var(--border);border-radius:var(--r-sm);font-size:13px;font-weight:500;}
 .match-arrow{color:var(--text2);font-size:16px;}
 .match-select{padding:8px 12px;border:2px solid var(--border);border-radius:var(--r-sm);font:400 13px var(--font-b);color:var(--text);background:var(--surface);cursor:pointer;min-width:0;}
-.match-select:focus{border-color:var(--orange);}
+.match-select:focus{border-color:var(--accent);}
 .match-select.correct{border-color:var(--success);background:rgba(45,159,91,.05);}
 .match-select.wrong{border-color:var(--danger);background:rgba(217,64,64,.05);}
 
@@ -167,14 +168,14 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .seq-item{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--bg);border:2px solid var(--border);border-radius:var(--r-sm);transition:border-color .15s, background .15s, transform .15s, opacity .15s;cursor:grab;user-select:none;}
 .seq-item:active{cursor:grabbing;}
 .seq-item.seq-dragging{opacity:.4;border-style:dashed;}
-.seq-item.seq-dragover{border-color:var(--orange);background:rgba(232,122,53,.06);transform:scale(1.01);}
+.seq-item.seq-dragover{border-color:var(--accent);background:rgba(37,99,235,.06);transform:scale(1.01);}
 .seq-item .seq-grip{color:var(--text2);font-size:12px;flex-shrink:0;opacity:.4;transition:.15s;}
 .seq-item:hover .seq-grip{opacity:.8;}
 .seq-item .seq-num{width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;flex-shrink:0;}
 .seq-item .seq-text{flex:1;font-size:13px;font-weight:500;}
 .seq-item .seq-arrows{display:flex;gap:4px;}
 .seq-item .seq-arrows button{width:26px;height:26px;border:1px solid var(--border);border-radius:var(--r-sm);background:var(--surface);color:var(--text2);cursor:pointer;display:grid;place-items:center;font-size:11px;transition:.15s;}
-.seq-item .seq-arrows button:hover{color:var(--orange);border-color:var(--orange);}
+.seq-item .seq-arrows button:hover{color:var(--accent);border-color:var(--accent);}
 .seq-item .seq-arrows button:disabled{opacity:.3;cursor:default;}
 .seq-item.correct{border-color:var(--success);background:rgba(45,159,91,.05);}
 .seq-item.wrong{border-color:var(--danger);background:rgba(217,64,64,.05);}
@@ -182,21 +183,20 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 /* Language Switcher */
 .lang-switcher{display:flex;border:1px solid var(--border);border-radius:var(--r-sm);overflow:hidden;}
 .lang-btn{padding:4px 10px;font-size:12px;font-weight:600;border:none;background:var(--surface);color:var(--text2);cursor:pointer;transition:.15s;}
-.lang-btn:hover{color:var(--orange);}
+.lang-btn:hover{color:var(--accent);}
 .lang-btn.active{background:var(--navy);color:#fff;}
 
 /* Question nav map */
 .q-nav-map{display:flex;flex-wrap:wrap;gap:6px;padding:16px 0;border-top:1px solid var(--border);margin-top:16px;}
 .q-dot{width:32px;height:32px;border-radius:50%;border:2px solid var(--border);font-size:12px;font-weight:600;cursor:pointer;display:grid;place-items:center;transition:.15s;background:var(--surface);}
-.q-dot.current{border-color:var(--orange);color:var(--orange);background:rgba(232,122,53,.08);}
+.q-dot.current{border-color:var(--accent);color:var(--accent);background:rgba(37,99,235,.08);}
 .q-dot.answered{border-color:var(--navy);background:var(--navy);color:#fff;}
-.q-dot.unanswered{border-color:var(--orange);background:rgba(232,122,53,.08);color:var(--orange);}
+.q-dot.unanswered{border-color:var(--accent);background:rgba(37,99,235,.08);color:var(--accent);}
 
 /* Login / Auth screens */
 .login-container{display:flex;align-items:center;justify-content:center;min-height:calc(100vh - 56px);padding:24px;}
 .login-card{width:100%;max-width:420px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;box-shadow:0 4px 24px rgba(0,0,0,.06);}
-.login-logo{text-align:center;font-family:var(--font-d);font-size:24px;color:var(--navy);margin-bottom:4px;}
-.login-logo i{color:var(--orange);margin-right:6px;}
+.login-logo{text-align:center;font-family:var(--font-logo);font-size:28px;font-weight:600;letter-spacing:0;color:var(--text);margin-bottom:4px;}
 .login-sub{text-align:center;font-size:13px;color:var(--text2);margin-bottom:24px;}
 .login-or{text-align:center;font-size:12px;color:var(--text2);font-weight:600;margin:8px 0;}
 .login-hint{text-align:center;font-size:11px;color:var(--text2);margin-top:12px;}
@@ -214,7 +214,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .expired-banner{background:rgba(217,64,64,.06);border:1px solid rgba(217,64,64,.2);border-radius:var(--r-md);padding:10px 14px;margin-bottom:16px;font-size:12px;color:var(--danger);display:flex;align-items:flex-start;gap:8px;}
 .expired-banner i{margin-top:1px;}
 .btn-restart{width:100%;padding:12px;border-radius:var(--r-md);border:1.5px solid var(--border);background:var(--bg);color:var(--text2);font:500 13px var(--font-b);cursor:pointer;transition:.15s;margin-top:8px;}
-.btn-restart:hover{border-color:var(--orange);color:var(--orange);}
+.btn-restart:hover{border-color:var(--accent);color:var(--accent);}
 .restart-warn{font-size:11px;color:var(--text2);text-align:center;margin-top:8px;}
 .login-loading{display:none;text-align:center;padding:16px;font-size:13px;color:var(--text2);}
 .login-loading.show{display:block;}
@@ -230,13 +230,13 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 .result-detail .rd-label{font-size:11px;color:var(--text2);margin-top:4px;}
 
 /* Explanation box */
-.explanation{padding:12px 16px;background:rgba(232,122,53,.06);border-left:3px solid var(--orange);border-radius:0 var(--r-sm) var(--r-sm) 0;margin-top:12px;font-size:13px;line-height:1.6;color:var(--text);}
-.explanation strong{color:var(--orange);}
+.explanation{padding:12px 16px;background:rgba(37,99,235,.06);border-left:3px solid var(--accent);border-radius:0 var(--r-sm) var(--r-sm) 0;margin-top:12px;font-size:13px;line-height:1.6;color:var(--text);}
+.explanation strong{color:var(--accent);}
 
 /* Registration */
 .reg-container{max-width:520px;margin:60px auto;text-align:center;}
 .reg-container .reg-logo{font-family:var(--font-d);font-size:28px;color:var(--navy);margin-bottom:4px;}
-.reg-container .reg-logo i{color:var(--orange);margin-right:8px;}
+.reg-container .reg-logo i{color:var(--accent);margin-right:8px;}
 .reg-container .reg-sub{color:var(--text2);font-size:14px;margin-bottom:32px;}
 .reg-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;text-align:left;}
 .reg-card h2{font-family:var(--font-d);font-size:22px;margin-bottom:4px;text-align:center;}
@@ -251,8 +251,8 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 /* Quiz tiles */
 .quiz-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;}
 .quiz-tile{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:20px;cursor:pointer;transition:.15s;position:relative;overflow:hidden;}
-.quiz-tile:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 4px 12px rgba(44,67,94,.1);}
-.quiz-tile .qt-icon{width:44px;height:44px;border-radius:var(--r-md);background:rgba(232,122,53,.1);color:var(--orange);display:grid;place-items:center;font-size:18px;margin-bottom:12px;}
+.quiz-tile:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 4px 12px rgba(44,67,94,.1);}
+.quiz-tile .qt-icon{width:44px;height:44px;border-radius:var(--r-md);background:rgba(37,99,235,.1);color:var(--accent);display:grid;place-items:center;font-size:18px;margin-bottom:12px;}
 .quiz-tile .qt-title{font-family:var(--font-d);font-size:16px;margin-bottom:4px;}
 .quiz-tile .qt-meta{font-size:12px;color:var(--text2);margin-bottom:12px;}
 .quiz-tile .qt-status{position:absolute;top:12px;right:12px;}
@@ -261,13 +261,13 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 
 /* Generate progress */
 .gen-progress{text-align:center;padding:24px;}
-.gen-progress .spinner{width:40px;height:40px;border:4px solid var(--border);border-top-color:var(--orange);border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 16px;}
+.gen-progress .spinner{width:40px;height:40px;border:4px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 16px;}
 @keyframes spin{to{transform:rotate(360deg)}}
 .gen-progress .gen-step{font-size:13px;color:var(--text2);margin-top:8px;}
 
 /* User info bar */
 .user-bar{display:flex;align-items:center;gap:16px;padding:16px 20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);margin-bottom:24px;}
-.user-bar .ub-avatar{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;font-size:18px;font-weight:700;display:grid;place-items:center;flex-shrink:0;}
+.user-bar .ub-avatar{width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-size:18px;font-weight:700;display:grid;place-items:center;flex-shrink:0;}
 .user-bar .ub-info{flex:1;}
 .user-bar .ub-name{font-weight:700;font-size:15px;}
 .user-bar .ub-detail{font-size:12px;color:var(--text2);margin-top:2px;}
@@ -283,7 +283,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
 <body>
 
 <div class="header">
-  <div class="logo"><i class="fas fa-anchor"></i> Seaverse PJF Quiz Engine</div>
+  <div class="logo"><span class="brand">seaverse</span><span class="sub">Pre-Joining Familiarization</span></div>
   <nav id="headerNav"></nav>
   <div style="display:flex;align-items:center;gap:8px;">
     <button onclick="toggleTheme()" id="themeToggle" title="Toggle dark/light mode" style="background:none;border:none;color:rgba(255,255,255,.65);font-size:16px;cursor:pointer;padding:6px 8px;border-radius:var(--r-sm);transition:.15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.65)'"><i class="fas fa-moon"></i></button>
@@ -321,7 +321,7 @@ tbody tr:hover{background:rgba(44,67,94,.03);}
     <div class="qp-questions" id="qpQuestions"></div>
     <div class="qp-manual" id="qpManual">
       <div class="manual-header">
-        <span><i class="fas fa-book-open" style="color:var(--orange);margin-right:6px;"></i> <span id="manualTitle">Reference Manual</span></span>
+        <span><i class="fas fa-book-open" style="color:var(--accent);margin-right:6px;"></i> <span id="manualTitle">Reference Manual</span></span>
         <button class="btn-icon" onclick="toggleManualMobile()" style="display:none;" id="manualClose"><i class="fas fa-times"></i></button>
       </div>
       <div class="manual-body" id="manualBody"></div>
@@ -1674,12 +1674,12 @@ function renderDocuments(){
         const vName=d.vessel==='all'?'All Vessels':(VESSEL_TYPES.find(v=>v.id===d.vessel)||{}).name||d.vessel;
         const hasFile=d.sourceFile;
         return `<tr>
-          <td style="font-weight:600;"><i class="fas ${(MANUAL_TYPES[d.type]||{}).icon||'fa-file'}" style="color:var(--orange);margin-right:6px;"></i>${d.title}</td>
+          <td style="font-weight:600;"><i class="fas ${(MANUAL_TYPES[d.type]||{}).icon||'fa-file'}" style="color:var(--accent);margin-right:6px;"></i>${d.title}</td>
           <td><span class="badge both">${d.type}</span></td>
           <td>${vName}</td>
           <td>${hasFile
             ?`<div style="display:flex;align-items:center;gap:6px;"><span class="badge active"><i class="fas fa-check" style="margin-right:4px;"></i>Uploaded</span><span style="font-size:11px;color:var(--text2);max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:middle;" title="${d.sourceFile.name}">${d.sourceFile.name}</span><button class="btn-icon" style="width:24px;height:24px;font-size:10px;" onclick="uploadSourcePdf('${d.id}')" title="Replace PDF"><i class="fas fa-rotate"></i></button></div>`
-            :`<button class="btn btn-sm" style="background:rgba(232,122,53,.08);color:var(--orange);border:1px dashed var(--orange);" onclick="uploadSourcePdf('${d.id}')"><i class="fas fa-cloud-arrow-up" style="margin-right:4px;"></i>Upload PDF</button>`}</td>
+            :`<button class="btn btn-sm" style="background:rgba(37,99,235,.08);color:var(--accent);border:1px dashed var(--accent);" onclick="uploadSourcePdf('${d.id}')"><i class="fas fa-cloud-arrow-up" style="margin-right:4px;"></i>Upload PDF</button>`}</td>
           <td>${qs.length>0?`<span class="badge active">${qs.length} (present ${d.presentCount})</span>`:'<span class="badge pending">None</span>'}</td>
           <td style="white-space:nowrap;">${!hasFile
             ?`<button class="btn btn-secondary btn-sm" disabled style="opacity:.4;" title="Upload source PDF first"><i class="fas fa-wand-magic-sparkles"></i> Generate</button>`
@@ -1736,8 +1736,8 @@ function showAddDocModal(){
     </div>
     <div class="form-group">
       <label>Source PDF</label>
-      <div id="addDocUploadZone" style="border:2px dashed var(--border);border-radius:var(--r-md);padding:24px;text-align:center;cursor:pointer;transition:.15s;" onclick="document.getElementById('addDocFileInput').click();" ondragover="event.preventDefault();this.style.borderColor='var(--orange)';this.style.background='rgba(232,122,53,.04)';" ondragleave="this.style.borderColor='var(--border)';this.style.background='none';" ondrop="event.preventDefault();this.style.borderColor='var(--border)';this.style.background='none';handleAddDocFile(event.dataTransfer.files[0]);">
-        <i class="fas fa-cloud-arrow-up" style="font-size:28px;color:var(--orange);display:block;margin-bottom:8px;"></i>
+      <div id="addDocUploadZone" style="border:2px dashed var(--border);border-radius:var(--r-md);padding:24px;text-align:center;cursor:pointer;transition:.15s;" onclick="document.getElementById('addDocFileInput').click();" ondragover="event.preventDefault();this.style.borderColor='var(--accent)';this.style.background='rgba(37,99,235,.04)';" ondragleave="this.style.borderColor='var(--border)';this.style.background='none';" ondrop="event.preventDefault();this.style.borderColor='var(--border)';this.style.background='none';handleAddDocFile(event.dataTransfer.files[0]);">
+        <i class="fas fa-cloud-arrow-up" style="font-size:28px;color:var(--accent);display:block;margin-bottom:8px;"></i>
         <p style="font-size:13px;font-weight:600;margin-bottom:4px;">Drop PDF here or click to browse</p>
         <p style="font-size:11px;color:var(--text2);">The uploaded manual will be used to generate the question bank</p>
       </div>
@@ -1812,7 +1812,7 @@ function showGenerateModal(docId){
   mc.innerHTML=`
     <h3>${hasExisting?'Regenerate Question Bank':'Generate Question Bank'}</h3>
     <p style="color:var(--text2);font-size:13px;margin-bottom:16px;">
-      <i class="fas fa-file-pdf" style="color:var(--orange);margin-right:4px;"></i>
+      <i class="fas fa-file-pdf" style="color:var(--accent);margin-right:4px;"></i>
       <strong>${doc.title}</strong> (${doc.type})${doc.sourceFile?` · <span style="color:var(--success);"><i class="fas fa-check" style="margin-right:2px;"></i>${doc.sourceFile.name}</span>`:''}
     </p>
     ${hasExisting?`
@@ -1823,7 +1823,7 @@ function showGenerateModal(docId){
       <div style="margin-bottom:16px;">
         <label style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--text2);display:block;margin-bottom:8px;">What would you like to do?</label>
         <div style="display:flex;flex-direction:column;gap:8px;" id="genModeOptions">
-          <label class="gen-mode-label" style="display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:2px solid var(--orange);border-radius:var(--r-sm);cursor:pointer;transition:.15s;">
+          <label class="gen-mode-label" style="display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:2px solid var(--accent);border-radius:var(--r-sm);cursor:pointer;transition:.15s;">
             <input type="radio" name="genMode" value="replace" checked style="margin-top:2px;" class="gen-mode-radio">
             <div><div style="font-weight:600;font-size:13px;">Replace all questions</div><div style="font-size:11px;color:var(--text2);margin-top:2px;">Remove existing ${existing.length} questions and generate a fresh question bank from the source document</div></div>
           </label>
@@ -1838,7 +1838,7 @@ function showGenerateModal(docId){
         <div class="form-group"><label>Pass Percentage</label><input type="number" id="genPass" value="${doc.passPercent}" min="40" max="100" step="5"></div>
       </div>
       <div id="genInfoBox" style="padding:12px 14px;background:var(--bg);border-radius:var(--r-sm);font-size:12px;color:var(--text2);margin-bottom:16px;">
-        <i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>
+        <i class="fas fa-lightbulb" style="color:var(--accent);margin-right:4px;"></i>
         Will generate <strong id="genBankSize">${Math.ceil(doc.presentCount*1.5)}</strong> questions (150% of presented count) across 4 formats.
       </div>
     `:`
@@ -1847,7 +1847,7 @@ function showGenerateModal(docId){
         <div class="form-group"><label>Pass Percentage</label><input type="number" id="genPass" value="${doc.passPercent}" min="40" max="100" step="5"></div>
       </div>
       <div style="padding:12px 14px;background:var(--bg);border-radius:var(--r-sm);font-size:12px;color:var(--text2);margin-bottom:16px;">
-        <i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>
+        <i class="fas fa-lightbulb" style="color:var(--accent);margin-right:4px;"></i>
         Will generate <strong id="genBankSize">${Math.ceil(doc.presentCount*1.5)}</strong> questions (150% of presented count) across 4 formats.
       </div>
     `}
@@ -1859,7 +1859,7 @@ function showGenerateModal(docId){
   document.getElementById('genPresent').addEventListener('input',updateGenInfo);
   document.querySelectorAll('.gen-mode-radio').forEach(r=>r.addEventListener('change',function(){
     document.querySelectorAll('.gen-mode-label').forEach(l=>l.style.borderColor='var(--border)');
-    this.closest('.gen-mode-label').style.borderColor='var(--orange)';
+    this.closest('.gen-mode-label').style.borderColor='var(--accent)';
     updateGenInfo();
   }));
   function updateGenInfo(){
@@ -1869,7 +1869,7 @@ function showGenerateModal(docId){
     const bankTarget=Math.ceil(present*1.5);
     const box=document.getElementById('genInfoBox')||document.getElementById('genBankSize').closest('div');
     const warn='<i class="fas fa-triangle-exclamation" style="color:var(--warning);margin-right:4px;"></i>';
-    const bulb='<i class="fas fa-lightbulb" style="color:var(--orange);margin-right:4px;"></i>';
+    const bulb='<i class="fas fa-lightbulb" style="color:var(--accent);margin-right:4px;"></i>';
     if(isAdd){
       const wanted=Math.max(bankTarget-existCount,0);
       const canAdd=Math.min(wanted,availableSourceQuestions(docId));
@@ -2241,7 +2241,7 @@ function renderMatrix(){
           else if(rule.vesselSpecific==='container') vs='Container';
           return `<tr>
             <td><span class="badge both">${code}</span></td>
-            <td style="font-weight:500;"><i class="fas ${mt.icon}" style="color:var(--orange);margin-right:6px;"></i>${mt.name}</td>
+            <td style="font-weight:500;"><i class="fas ${mt.icon}" style="color:var(--accent);margin-right:6px;"></i>${mt.name}</td>
             <td class="check">${rule.deck?'<span class="check-yes"><i class="fas fa-check"></i></span>':'<span class="check-no">—</span>'}</td>
             <td class="check">${rule.engine?'<span class="check-yes"><i class="fas fa-check"></i></span>':'<span class="check-no">—</span>'}</td>
             <td style="font-size:12px;color:var(--text2);">${vs}</td>
@@ -2326,7 +2326,7 @@ function renderLogin(){
   return `
     <div class="login-container">
       <div class="login-card">
-        <div class="login-logo"><i class="fas fa-anchor"></i> Seaverse</div>
+        <div class="login-logo">seaverse</div>
         <div class="login-sub">${t('pjf_portal')}</div>
         <h2 style="font-family:var(--font-d);font-size:20px;margin-bottom:4px;">${t('login_welcome')}</h2>
         <p class="desc" style="margin-bottom:16px;">${t('login_sub')}</p>
@@ -2543,7 +2543,7 @@ function renderRegistration(){
   return `
     <div class="login-container">
       <div class="login-card" style="max-width:460px;">
-        <div class="login-logo"><i class="fas fa-anchor"></i> Seaverse</div>
+        <div class="login-logo">seaverse</div>
         <div class="login-sub">${t('pjf_portal')}</div>
         <h2 style="font-family:var(--font-d);font-size:20px;margin-bottom:4px;">${t('register_title')} <span class="badge active" style="font-size:10px;">${t('register_new')}</span></h2>
         <p class="desc" style="margin-bottom:16px;">${t('register_sub')}</p>
@@ -2859,8 +2859,8 @@ function renderQuizQuestion(){
       const cls=i===state.currentQ?'current':answered?'answered':'unanswered';
       return `<div class="q-dot ${cls}" onclick="goToQuestion(${i})" title="Q${i+1}${answered?' — '+t('answered'):' — '+t('unanswered')}">${i+1}</div>`;
     }).join('')}</div>
-    <div style="padding:8px 12px;border-radius:var(--r-sm);font-size:12px;margin-top:8px;display:flex;align-items:center;gap:8px;background:${allAnswered?'rgba(45,159,91,.06)':'rgba(232,122,53,.06)'};">
-      <i class="fas ${allAnswered?'fa-check-circle':'fa-circle-exclamation'}" style="color:${allAnswered?'var(--success)':'var(--orange)'};"></i>
+    <div style="padding:8px 12px;border-radius:var(--r-sm);font-size:12px;margin-top:8px;display:flex;align-items:center;gap:8px;background:${allAnswered?'rgba(45,159,91,.06)':'rgba(37,99,235,.06)'};">
+      <i class="fas ${allAnswered?'fa-check-circle':'fa-circle-exclamation'}" style="color:${allAnswered?'var(--success)':'var(--accent)'};"></i>
       <span>${answeredCount} ${t('of')} ${totalCount} ${t('answered')}${allAnswered?'':'. '+t('unanswered')+': Q'+unansweredNums.join(', Q')}</span>
     </div>
     <div style="display:flex;justify-content:space-between;margin-top:12px;">
@@ -3061,7 +3061,7 @@ function loadManualContent(docId){
   } else {
     const doc=state.documents.find(d=>d.id===docId);
     title.textContent=doc?doc.title:'Manual';
-    body.innerHTML=`<div style="text-align:center;padding:40px;color:var(--text2);"><i class="fas fa-file-pdf" style="font-size:48px;color:var(--orange);margin-bottom:16px;display:block;"></i><p>In production, the source PDF would be displayed here using an integrated PDF viewer.</p><p style="margin-top:8px;">Questions reference specific chapters and pages for easy lookup.</p></div>`;
+    body.innerHTML=`<div style="text-align:center;padding:40px;color:var(--text2);"><i class="fas fa-file-pdf" style="font-size:48px;color:var(--accent);margin-bottom:16px;display:block;"></i><p>In production, the source PDF would be displayed here using an integrated PDF viewer.</p><p style="margin-top:8px;">Questions reference specific chapters and pages for easy lookup.</p></div>`;
   }
 }
 
@@ -3086,7 +3086,7 @@ function scrollManualToChapter(chapterTitle){
   for(const h3 of h3s){
     if(chapterTitle.includes(h3.textContent.split(':')[0].replace('Chapter ','Ch '))||h3.textContent.includes(chapterTitle.split(' — ')[1]||'')){
       h3.scrollIntoView({behavior:'smooth',block:'start'});
-      h3.style.background='rgba(232,122,53,.1)';
+      h3.style.background='rgba(37,99,235,.1)';
       h3.style.padding='4px 8px';
       h3.style.borderRadius='4px';
       setTimeout(()=>{h3.style.background='';h3.style.padding='';},3000);
