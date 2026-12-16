@@ -9,11 +9,11 @@ ci,category,doc,rank,vessel_type,n
 32,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
 173,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,6
 170,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
-222,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,3
+222,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
 174,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
-285,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,6
+285,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
 221,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,5
-267,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
+267,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,8
 56,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,6
 54,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
 102,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
@@ -27,7 +27,7 @@ ci,category,doc,rank,vessel_type,n
 57,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,5
 98,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Electro Technical Officer,Self-Propelled Jack-Up Barge,3
 113,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,3
-286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,13
+286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,14
 123,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Engineer,Self-Propelled Jack-Up Barge,1
 270,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,3
 271,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,3
@@ -154,7 +154,7 @@ ci,category,doc,rank,vessel_type,n
 231,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Offshore Work / Support Vessel,1
 176,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,4
 168,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,3
-99,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+99,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 189,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,2
 184,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,2
 1,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,8
@@ -230,7 +230,7 @@ ci,category,doc,rank,vessel_type,n
 67,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Crew Boat,1
 36,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Crew Boat,1
 41,Off-board sea staff,Synergy Ship Arabia Marine Vessel Management Company,Electro Technical Officer,Self-Propelled Jack-Up Barge,1
-223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
+223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,8
 224,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
 286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Fast Support Intrevention Vessel,1
 109,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Fast Support Intrevention Vessel,1
@@ -330,12 +330,19 @@ ci,category,doc,rank,vessel_type,n
 276,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,1
 66,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
 265,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+228,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,2
+177,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
+190,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
+11,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Engineer,Offshore Work / Support Vessel,1
+280,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+9,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
 189,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,2
 52,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,2
 231,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,2
+69,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 186,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,4
 223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,3
-177,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 109,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,3
 98,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Third Engineer,Self-Propelled Jack-Up Barge,1
 2,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,1
@@ -387,8 +394,6 @@ ci,category,doc,rank,vessel_type,n
 43,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 55,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 186,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
-69,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
-190,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 108,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 269,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 69,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
@@ -406,7 +411,6 @@ ci,category,doc,rank,vessel_type,n
 225,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 53,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 224,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
-223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
 53,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
 57,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
 225,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
@@ -445,7 +449,7 @@ ci,category,doc,rank,vessel_type,n
 228,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,17
 10,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,15
 266,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,12
-179,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,11
+179,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,12
 187,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,8
 104,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
 86,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,9
@@ -462,7 +466,7 @@ ci,category,doc,rank,vessel_type,n
 5,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
 178,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,11
 99,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,7
-269,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,4
+269,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,5
 185,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,6
 119,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,5
 177,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Self-Propelled Jack-Up Barge,5
@@ -571,8 +575,8 @@ ci,category,doc,rank,vessel_type,n
 94,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,2
 286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,5
 5,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,5
-286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
-103,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
+286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,2
+103,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,2
 103,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,5
 121,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,2
 108,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,4
@@ -618,8 +622,8 @@ ci,category,doc,rank,vessel_type,n
 286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,7
 1,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,8
 174,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,4
-11,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
-79,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+11,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
+79,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 179,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Offshore Work / Support Vessel,1
 104,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Offshore Work / Support Vessel,1
 265,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,4
@@ -645,9 +649,9 @@ ci,category,doc,rank,vessel_type,n
 44,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 94,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Engineer,Self-Propelled Jack-Up Barge,2
 263,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,4
-180,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+180,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 92,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
-178,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+178,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 101,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 46,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 268,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
@@ -682,7 +686,7 @@ ci,category,doc,rank,vessel_type,n
 228,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,2
 43,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 105,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
-119,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+119,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 56,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 10,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Fast Support Intrevention Vessel,1
 266,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Able Bodied Seaman,Fast Support Intrevention Vessel,1
@@ -795,12 +799,18 @@ ci,category,doc,rank,vessel_type,n
 185,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 93,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
 63,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
-187,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
+187,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 227,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
 69,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,2
 262,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,1
 117,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,General Steward,Self-Propelled Jack-Up Barge,1
 7,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+8,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+286,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,2
+47,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
+86,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
+103,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Motorman,Self-Propelled Jack-Up Barge,1
+168,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,3
 52,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,1
 100,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Third Engineer,Self-Propelled Jack-Up Barge,1
 36,Off-board sea staff,Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
@@ -853,7 +863,6 @@ ci,category,doc,rank,vessel_type,n
 73,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,General Steward,Self-Propelled Jack-Up Barge,1
 92,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,4
 112,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Radio Officer / Radio Operator,Self-Propelled Jack-Up Barge,1
-168,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 101,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,1
 285,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Engineer,Offshore Work / Support Vessel,1
 170,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
@@ -889,7 +898,6 @@ ci,category,doc,rank,vessel_type,n
 170,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Engineer,Self-Propelled Jack-Up Barge,1
 52,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 54,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
-86,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 23,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Crew Boat,1
 223,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
 222,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Master,Self-Propelled Jack-Up Barge,1
@@ -903,7 +911,6 @@ ci,category,doc,rank,vessel_type,n
 224,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,H2S Technician,Self-Propelled Jack-Up Barge,1
 5,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
 55,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,1
-47,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Mechanic,Self-Propelled Jack-Up Barge,2
 281,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Crane Operator,Self-Propelled Jack-Up Barge,1
 89,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Chief Officer,Self-Propelled Jack-Up Barge,1
 46,Sea staff (onboard),Synergy Ship Arabia Marine Vessel Management Company,Second Engineer,Self-Propelled Jack-Up Barge,1
