@@ -420,14 +420,18 @@ function renderAssess(){
 }
 function pickAnswer(oi){state.answers[state.current]=oi;render();}
 function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));render();}
-function finishAssessment(){
+async function finishAssessment(){
   const unanswered=state.assessment.length-Object.keys(state.answers).length;
   if(unanswered>0 && !confirm(`${unanswered} question(s) are unanswered and will be marked wrong. Submit anyway?`))return;
-  const r=gradeAssessment(); state.lastResult=r;
-  const c=state.candidate;
-  apiCall('saveResult',{empId:c.empId,docId:c.docId,name:c.name,rank:c.rank,vessel:c.vessel,
-    score:r.score,result:r.passed?'Pass':'Fail',questionsTotal:r.total,questionsCorrect:r.correct}).catch(()=>{});
-  state.view='result'; render();
+  const r=gradeAssessment(); r.saveState=SCREENING_APPS_SCRIPT_URL?'saving':'offline';
+  state.lastResult=r; state.view='result'; render();
+  if(!SCREENING_APPS_SCRIPT_URL)return;
+  const c=state.candidate; let ok=false;
+  try{const res=await apiCall('saveResult',{empId:c.empId,docId:c.docId,name:c.name,rank:c.rank,vessel:c.vessel,
+    score:r.score,result:r.passed?'Pass':'Fail',questionsTotal:r.total,questionsCorrect:r.correct});
+    ok=res&&res.status==='ok';}catch(e){}
+  r.saveState=ok?'saved':'failed';
+  if(state.lastResult===r&&state.view==='result')render();
 }
 function renderResult(){
   const r=state.lastResult, c=state.candidate;
@@ -440,6 +444,7 @@ function renderResult(){
         <div class="val" style="background:var(--surface);top:14px;left:14px;right:14px;bottom:14px;border-radius:50%">${r.score}%</div></div>
       <div class="result-verdict ${r.passed?'pass':'fail'}">${r.passed?'Pass':'Did not meet threshold'}</div>
       <p class="muted">Pass mark ${PASS_MARK}% &middot; ${r.correct} of ${r.total} correct</p>
+      ${r.saveState==='saved'?'<p class="muted" style="color:var(--green)"><i class="fas fa-circle-check"></i> Result recorded</p>':r.saveState==='saving'?'<p class="muted">Saving your result&hellip;</p>':r.saveState==='failed'?'<p class="muted" style="color:var(--red)"><i class="fas fa-triangle-exclamation"></i> Could not save to the results database &mdash; please inform your administrator before closing this page.</p>':r.saveState==='offline'?'<p class="muted" style="color:var(--red)"><i class="fas fa-triangle-exclamation"></i> Not connected to the results database &mdash; this attempt was not saved.</p>':''}
       <div class="breakdown">${sec('common','Common')}${sec('rank','Rank')}${sec('vessel','Vessel')}</div>
       <p class="muted" style="font-size:12px">${esc(c.name)} &middot; ${esc(c.rank)} &middot; ${esc(c.vessel)}</p>
       <div style="margin-top:20px"><button class="btn btn-secondary" onclick="resetCandidate()">Done</button></div>
