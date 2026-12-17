@@ -1,16 +1,16 @@
 doc,title,completions
-All DoCs,Enclosed Space Entry -2026,1529
-All DoCs,Injuries from Inhalation of Hydrocarbons and Chemicals,1295
-All DoCs,Nitrogen - The Silent Killer,1190
-All DoCs,Prohibited Conduct,932
-All DoCs,Crew Works - Management,845
-All DoCs,MARPOL Annex I,795
-All DoCs,OneOcean Voyage Planning & Management,740
+All DoCs,Enclosed Space Entry -2026,1564
+All DoCs,Injuries from Inhalation of Hydrocarbons and Chemicals,1298
+All DoCs,Nitrogen - The Silent Killer,1200
+All DoCs,Prohibited Conduct,933
+All DoCs,Crew Works - Management,846
+All DoCs,MARPOL Annex I,799
+All DoCs,OneOcean Voyage Planning & Management,744
 All DoCs,Crew works - Operation,726
-All DoCs,Contractor Familiarization,651
-All DoCs,Social Media at Sea,571
-All DoCs,Barrier Management,565
-All DoCs,Seafarer's Mental Health and Wellbeing,550
+All DoCs,Contractor Familiarization,653
+All DoCs,Social Media at Sea,572
+All DoCs,Barrier Management,566
+All DoCs,Seafarer's Mental Health and Wellbeing,551
 Columbus Shipmanagement Inc. Manila,Injuries from Inhalation of Hydrocarbons and Chemicals,27
 Columbus Shipmanagement Inc. Manila,Crew Works - Management,23
 Columbus Shipmanagement Inc. Manila,Prohibited Conduct,22
@@ -49,8 +49,8 @@ Genco-Synergy Bulk Carriers Pvt Ltd,Crew Works - Management,37
 Genco-Synergy Bulk Carriers Pvt Ltd,iBulk,33
 Genco-Synergy Bulk Carriers Pvt Ltd,Crew works - Operation,31
 Genco-Synergy Bulk Carriers Pvt Ltd,Seafarer's Mental Health and Wellbeing,29
+Genco-Synergy Bulk Carriers Pvt Ltd,Prohibited Conduct,27
 Genco-Synergy Bulk Carriers Pvt Ltd,Black Out – Causes,27
-Genco-Synergy Bulk Carriers Pvt Ltd,"Dangerous, Hazardous and Harmful Cargoes",26
 Genco-Synergy Pvt Ltd,Enclosed Space Entry -2026,21
 Genco-Synergy Pvt Ltd,Injuries from Inhalation of Hydrocarbons and Chemicals,19
 Genco-Synergy Pvt Ltd,Prohibited Conduct,16
@@ -99,8 +99,8 @@ Spar Synergy Ship Management Private Limited,Social Media at Sea,15
 Spar Synergy Ship Management Private Limited,Cargo Securing and Solid Bulk Cargoes,14
 Spar Synergy Ship Management Private Limited,Contractor Familiarization,13
 Spar Synergy Ship Management Private Limited,HAZMAT (Hazardous Materials),12
+Synergy Denmark A/S,Nitrogen - The Silent Killer,16
 Synergy Denmark A/S,Crew Works - Management,16
-Synergy Denmark A/S,Nitrogen - The Silent Killer,15
 Synergy Denmark A/S,Enclosed Space Entry -2026,14
 Synergy Denmark A/S,Injuries from Inhalation of Hydrocarbons and Chemicals,13
 Synergy Denmark A/S,Hydrogen Sulphide (H2S),11
@@ -117,12 +117,12 @@ Synergy Korea Co Ltd,Prohibited Conduct,6
 Synergy Korea Co Ltd,Contractor Familiarization,5
 Synergy Korea Co Ltd,Emergency Operation of Hatch Covers,4
 Synergy Korea Co Ltd,Burn Injuries,4
-Synergy Korea Co Ltd,Enclosed Space Entry -2026,4
 Synergy Korea Co Ltd,First responses to Hand Injuries - Fleet Alert/Safety/17/26 - Corrective action,4
+Synergy Korea Co Ltd,Enclosed Space Entry -2026,4
+Synergy Korea Co Ltd,CreWorks Software - Operation,3
+Synergy Korea Co Ltd,"Dangerous, Hazardous and Harmful Cargoes",3
 Synergy Korea Co Ltd,"Rest,Fatigue and Stress",3
-Synergy Korea Co Ltd,Permit to Work Systems,3
-Synergy Korea Co Ltd,Permit To Work - Hot Work,3
-Synergy Korea Co Ltd,Laundry Room Safety,3
+Synergy Korea Co Ltd,Safe Mooring Practice,3
 Synergy Marine (Singapore) pre ltd,First responses to Hand Injuries - Fleet Alert/Safety/17/26 - Corrective action,3
 Synergy Marine (Singapore) pre ltd,HAZMAT (Hazardous Materials),3
 Synergy Marine (Singapore) pre ltd,MARPOL Annex I,2
@@ -135,9 +135,9 @@ Synergy Marine (Singapore) pre ltd,Contractor Familiarization,1
 Synergy Marine (Singapore) pre ltd,Barrier Management,1
 Synergy Marine (Singapore) pre ltd,Free Fall Life Boat - Release And Recovery Procedures,1
 Synergy Marine (Singapore) pre ltd,Enclosed Space Entry -2026,1
-Synergy Marine Bulk Pte Ltd,Enclosed Space Entry -2026,83
-Synergy Marine Bulk Pte Ltd,Injuries from Inhalation of Hydrocarbons and Chemicals,79
-Synergy Marine Bulk Pte Ltd,First responses to Hand Injuries - Fleet Alert/Safety/17/26 - Corrective action,62
+Synergy Marine Bulk Pte Ltd,Enclosed Space Entry -2026,84
+Synergy Marine Bulk Pte Ltd,Injuries from Inhalation of Hydrocarbons and Chemicals,80
+Synergy Marine Bulk Pte Ltd,First responses to Hand Injuries - Fleet Alert/Safety/17/26 - Corrective action,63
 Synergy Marine Bulk Pte Ltd,Crew Works - Management,57
 Synergy Marine Bulk Pte Ltd,Emergency Operation of Hatch Covers,50
 Synergy Marine Bulk Pte Ltd,Crew works - Operation,46
@@ -199,12 +199,12 @@ Synergy Maritime Private Limited,OneOcean Voyage Planning & Management,306
 Synergy Maritime Private Limited,Enclosed Space Entry -2026,291
 Synergy Maritime Private Limited,Injuries from Inhalation of Hydrocarbons and Chemicals,265
 Synergy Maritime Private Limited,Prohibited Conduct,192
-Synergy Maritime Private Limited,Crew Works - Management,167
+Synergy Maritime Private Limited,Crew Works - Management,168
 Synergy Maritime Private Limited,MARPOL Annex I,146
 Synergy Maritime Private Limited,Crew works - Operation,144
 Synergy Maritime Private Limited,Nitrogen - The Silent Killer,136
 Synergy Maritime Private Limited,Contractor Familiarization,126
-Synergy Maritime Private Limited,Barrier Management,115
+Synergy Maritime Private Limited,Barrier Management,116
 Synergy Maritime Private Limited,Black Out – Causes,108
 Synergy Maritime Private Limited,Burn Injuries,104
 Synergy Mideast Ship Management DMCC,Spectrometer,2
@@ -234,15 +234,15 @@ Synergy Navis marine Private Limited,Speak Up: Silence in the Workplace,24
 Synergy Ocean Maritime Inc.,Injuries from Inhalation of Hydrocarbons and Chemicals,84
 Synergy Ocean Maritime Inc.,Crew Works - Management,82
 Synergy Ocean Maritime Inc.,Prohibited Conduct,73
-Synergy Ocean Maritime Inc.,Emergency Operation of Hatch Covers,63
-Synergy Ocean Maritime Inc.,Social Media at Sea,58
-Synergy Ocean Maritime Inc.,iBulk,55
+Synergy Ocean Maritime Inc.,Emergency Operation of Hatch Covers,65
+Synergy Ocean Maritime Inc.,Social Media at Sea,59
+Synergy Ocean Maritime Inc.,iBulk,56
 Synergy Ocean Maritime Inc.,Decision-Making,53
 Synergy Ocean Maritime Inc.,Speak Up: Silence in the Workplace,52
+Synergy Ocean Maritime Inc.,Enclosed Space Entry -2026,51
 Synergy Ocean Maritime Inc.,Contractor Familiarization,50
-Synergy Ocean Maritime Inc.,Enclosed Space Entry -2026,50
 Synergy Ocean Maritime Inc.,Crew works - Operation,50
-Synergy Ocean Maritime Inc.,MARPOL Annex I,49
+Synergy Ocean Maritime Inc.,MARPOL Annex I,50
 Synergy Oceanic Services India Pvt Ltd,Injuries from Inhalation of Hydrocarbons and Chemicals,40
 Synergy Oceanic Services India Pvt Ltd,Prohibited Conduct,30
 Synergy Oceanic Services India Pvt Ltd,Crew Works - Management,25
@@ -260,28 +260,28 @@ Synergy Onyx Marine Pvt Ltd,Crew works - Operation,43
 Synergy Onyx Marine Pvt Ltd,MARPOL Annex I,41
 Synergy Onyx Marine Pvt Ltd,Prohibited Conduct,40
 Synergy Onyx Marine Pvt Ltd,Enclosed Space Entry -2026,38
-Synergy Onyx Marine Pvt Ltd,Emergency Operation of Hatch Covers,35
+Synergy Onyx Marine Pvt Ltd,Emergency Operation of Hatch Covers,36
 Synergy Onyx Marine Pvt Ltd,HAZMAT (Hazardous Materials),35
 Synergy Onyx Marine Pvt Ltd,Crew Works - Management,31
 Synergy Onyx Marine Pvt Ltd,iBulk,25
 Synergy Onyx Marine Pvt Ltd,Barrier Management,24
 Synergy Onyx Marine Pvt Ltd,Collision at Strait of Hormuz,24
-Synergy Onyx Marine Pvt Ltd,Burn Injuries,22
-Synergy Pacific Private Limited,Nitrogen - The Silent Killer,887
-Synergy Pacific Private Limited,Enclosed Space Entry -2026,661
-Synergy Pacific Private Limited,Injuries from Inhalation of Hydrocarbons and Chemicals,470
-Synergy Pacific Private Limited,OneOcean Voyage Planning & Management,402
+Synergy Onyx Marine Pvt Ltd,Contractor Familiarization,22
+Synergy Pacific Private Limited,Nitrogen - The Silent Killer,896
+Synergy Pacific Private Limited,Enclosed Space Entry -2026,693
+Synergy Pacific Private Limited,Injuries from Inhalation of Hydrocarbons and Chemicals,472
+Synergy Pacific Private Limited,OneOcean Voyage Planning & Management,403
 Synergy Pacific Private Limited,Prohibited Conduct,324
 Synergy Pacific Private Limited,Seafarer's Mental Health and Wellbeing,306
-Synergy Pacific Private Limited,MARPOL Annex I,289
+Synergy Pacific Private Limited,MARPOL Annex I,292
 Synergy Pacific Private Limited,Crew Works - Management,283
 Synergy Pacific Private Limited,Crew works - Operation,239
-Synergy Pacific Private Limited,Contractor Familiarization,219
+Synergy Pacific Private Limited,Contractor Familiarization,220
 Synergy Pacific Private Limited,Social Media at Sea,209
 Synergy Pacific Private Limited,Barrier Management,202
-Synergy Ship Arabia Marine Vessel Management Company,Working with Tugs,67
+Synergy Ship Arabia Marine Vessel Management Company,Working with Tugs,69
+Synergy Ship Arabia Marine Vessel Management Company,Maintenance of Lifeboat,62
 Synergy Ship Arabia Marine Vessel Management Company,Enclosed life Boat - On Load Release Gear System,61
-Synergy Ship Arabia Marine Vessel Management Company,Maintenance of Lifeboat,61
 Synergy Ship Arabia Marine Vessel Management Company,Hydrogen Sulphide (H2S),56
 Synergy Ship Arabia Marine Vessel Management Company,An Introduction to Lifeboat Release and Retrieval Systems,51
 Synergy Ship Arabia Marine Vessel Management Company,Launching and Recovery of Lifeboat,51
@@ -290,7 +290,7 @@ Synergy Ship Arabia Marine Vessel Management Company,Social Media at Sea,38
 Synergy Ship Arabia Marine Vessel Management Company,Bridge Watch Standards and Procedures,35
 Synergy Ship Arabia Marine Vessel Management Company,Prevention of and Response to Bullying and Harassment,34
 Synergy Ship Arabia Marine Vessel Management Company,"Prevention of Slip, Trip, Fall",33
-Synergy Ship Arabia Marine Vessel Management Company,Burn Injuries,32
+Synergy Ship Arabia Marine Vessel Management Company,Prevention of and Response to Sexual Harassment On Board,32
 Taiwan Synergy Marine Co. Ltd.,Burn Injuries,3
 Taiwan Synergy Marine Co. Ltd.,Stairway Safety,3
 Taiwan Synergy Marine Co. Ltd.,Stop Work Authority,3
