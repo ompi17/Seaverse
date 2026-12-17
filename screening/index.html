@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-101349';
+const APP_VERSION = '20261217-113621';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -251,8 +251,10 @@ async function apiCall(action,params={}){
   const url=new URL(SCREENING_APPS_SCRIPT_URL);
   url.searchParams.set('action',action);
   Object.entries(params).forEach(([k,v])=>url.searchParams.set(k,String(v)));
-  const resp=await fetch(url.toString());
-  return resp.json();
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),15000);        // Apps Script can lag/hang — never wait forever
+  try{const resp=await fetch(url.toString(),{signal:ctrl.signal});return await resp.json();}
+  finally{clearTimeout(timer);}
 }
 // Bulk writes go by POST (text/plain, no custom headers) so Apps Script needs no CORS preflight.
 async function apiPost(action,body){
@@ -337,7 +339,7 @@ async function lookupId(){
   if(!id){alert('Please enter your ID.');return;}
   const btn=$('lookupBtn'); if(btn){btn.disabled=true;btn.textContent='Checking…';}
   const params=state.idField==='empId'?{empId:id}:{docId:id};
-  let res={status:'offline'};
+  let res=null;
   try{res=await apiCall('lookup',params);}catch(e){}
   if(res&&res.status==='found'&&res.user){           // existing candidate
     state.candidate={empId:res.user.empId||(state.idField==='empId'?id:''),
@@ -346,7 +348,13 @@ async function lookupId(){
     state.pastResults=Array.isArray(res.scores)?res.scores:[];
     state.view='returning'; render(); return;
   }
-  // not found (or backend not connected) -> collect details
+  // backend configured but it did not answer (timeout/error) -> let them retry, don't mis-register a returning user
+  if(SCREENING_APPS_SCRIPT_URL && !(res&&res.status==='not_found')){
+    if(btn){btn.disabled=false;btn.textContent='Continue';}
+    alert('Could not reach the server — it may be busy. Please check your connection and tap Continue to try again.');
+    return;
+  }
+  // genuinely not found (or running without a backend) -> collect details
   state.candidate={empId:state.idField==='empId'?id:'',docId:state.idField==='docId'?id:'',name:'',rank:'',vessel:''};
   state.view='register'; render();
 }
