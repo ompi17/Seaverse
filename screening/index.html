@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-201430';
+const APP_VERSION = '20261217-203150';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -501,8 +501,20 @@ async function faceDescriptor(cv){
   const d=await faceapi.detectSingleFace(cv,new faceapi.TinyFaceDetectorOptions()).withFaceLandmarks().withFaceDescriptor();
   return d?d.descriptor:null;
 }
+// Rough head-pose from the 68 landmarks: flags a clear sideways turn or downward tilt.
+function headAway(f){
+  try{
+    const box=f.detection.box, lm=f.landmarks, nose=lm.getNose(), tip=nose[nose.length-1];
+    const le=lm.getLeftEye(), re=lm.getRightEye();
+    const ctr=function(p){let x=0,y=0;p.forEach(function(q){x+=q.x;y+=q.y;});return {x:x/p.length,y:y/p.length};};
+    const l=ctr(le), r=ctr(re), eyeY=(l.y+r.y)/2, interEye=Math.hypot(r.x-l.x,r.y-l.y)||1;
+    const yaw=Math.abs((tip.x-(box.x+box.width/2))/box.width);   // sideways turn (0 = centred)
+    const pitch=(tip.y-eyeY)/interEye;                           // nose drops below eyes; shrinks when looking down
+    return yaw>0.22 || pitch<0.45;   // shortcut: yaw/pitch thresholds need real-device tuning; raise if clean candidates get flagged
+  }catch(e){return false;}
+}
 function startProctoring(){
-  loadFace();            // begins the ~6MB model download (cached by the browser); matching waits for it
+  loadFace();            // begins the ~6MB face model download (cached by the browser); matching waits for it
   captureBaseline();     // the initializing snap, kept in memory and only uploaded if a later shot is flagged
   scheduleSnapshots();
 }
@@ -536,11 +548,13 @@ async function auditShot(){
   const cv=grabFrame(); if(!cv)return;
   if(!(await loadFace()))return;                            // model unavailable -> skip matching (fails open; the test still runs)
   if(!state.baselineImg)state.baselineImg=cv.toDataURL('image/jpeg',0.5);
-  if(!state.baselineDesc){ try{state.baselineDesc=await faceDescriptor(cv);}catch(e){} return; }  // baseline face not set yet -> seed it, compare next time
-  let desc=null; try{desc=await faceDescriptor(cv);}catch(e){}
+  let faces=[]; try{faces=await faceapi.detectAllFaces(cv,new faceapi.TinyFaceDetectorOptions()).withFaceLandmarks().withFaceDescriptors();}catch(e){}
+  if(!state.baselineDesc){ if(faces[0])state.baselineDesc=faces[0].descriptor; return; }   // baseline face not set yet -> seed it, compare next time
   let reason='';
-  if(!desc) reason='No face visible in the frame';
-  else if(faceapi.euclideanDistance(state.baselineDesc,desc)>FACE_MATCH_THRESHOLD) reason='Face does not match the initial snapshot';
+  if(!faces.length) reason='No face visible in the frame';
+  else if(faces.length>1) reason='More than one person in frame';
+  else if(faceapi.euclideanDistance(state.baselineDesc,faces[0].descriptor)>FACE_MATCH_THRESHOLD) reason='Face does not match the initial snapshot';
+  else if(headAway(faces[0])) reason='Looking away from the screen';
   if(!reason)return;                                        // clean shot -> store nothing
   const c=state.candidate||{};
   apiPost('saveAlert',{empId:c.empId||'',docId:c.docId||'',name:c.name||'',rank:c.rank||'',vessel:c.vessel||'',
