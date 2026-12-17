@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-125152';
+const APP_VERSION = '20261217-131035';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -418,7 +418,7 @@ function startAssessment(){
   state.deadline=Date.now()+state.assessment.length*120*1000;   // 2 minutes per question
   if(state.timerId)clearInterval(state.timerId);
   state.timerId=setInterval(tickTimer,1000);
-  state.view='assess'; render();
+  state.view='assess'; saveAttempt(); render();
 }
 function timeLeftMs(){return Math.max(0,(state.deadline||0)-Date.now());}
 function fmtTime(ms){const s=Math.ceil(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
@@ -426,6 +426,25 @@ function tickTimer(){
   const ms=timeLeftMs(), el=document.getElementById('quizTimer');
   if(el){el.textContent=fmtTime(ms);el.style.color=ms<=60000?'var(--red)':'';}
   if(ms<=0){clearInterval(state.timerId);state.timerId=null;if(state.view==='assess')finishAssessment(true);}  // time up -> force submit
+}
+// Persist the in-progress attempt so a leave/return can't dodge the deadline (same browser).
+const ATTEMPT_KEY='seaverseScreeningAttempt';
+function saveAttempt(){try{
+  if(!state.assessment||!state.deadline){localStorage.removeItem(ATTEMPT_KEY);return;}
+  localStorage.setItem(ATTEMPT_KEY,JSON.stringify({candidate:state.candidate,assessment:state.assessment,answers:state.answers,current:state.current,deadline:state.deadline}));
+}catch(e){}}
+function clearAttempt(){try{localStorage.removeItem(ATTEMPT_KEY);}catch(e){}}
+function resumeAttempt(){
+  let a; try{a=JSON.parse(localStorage.getItem(ATTEMPT_KEY)||'null');}catch(e){a=null;}
+  if(!a||!a.assessment||!a.assessment.length||!a.deadline)return false;
+  state.candidate=a.candidate; state.assessment=a.assessment; state.answers=a.answers||{};
+  state.current=Math.min(a.current||0,a.assessment.length-1); state.deadline=a.deadline;
+  if(Date.now()>=a.deadline){finishAssessment(true);return true;}   // deadline passed while away -> auto-submit now
+  state.view='assess';
+  if(state.timerId)clearInterval(state.timerId);
+  state.timerId=setInterval(tickTimer,1000);
+  render();
+  return true;
 }
 function renderAssess(){
   const a=state.assessment, i=state.current, q=a[i], c=state.candidate;
@@ -454,13 +473,14 @@ function renderAssess(){
     </div>
   </div>`;
 }
-function pickAnswer(oi){state.answers[state.current]=oi;render();}
-function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));render();}
+function pickAnswer(oi){state.answers[state.current]=oi;saveAttempt();render();}
+function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));saveAttempt();render();}
 async function finishAssessment(timedOut){
   const answered=Object.keys(state.answers).length;
   const unanswered=state.assessment.length-answered;
   if(!timedOut && unanswered>0 && !confirm(`${unanswered} question(s) are unanswered and will be marked wrong. Submit anyway?`))return;  // cancel: clock keeps running
   if(state.timerId){clearInterval(state.timerId);state.timerId=null;}
+  clearAttempt();                                   // attempt is over — don't resume it on a later visit
   const r=gradeAssessment(); r.answered=answered; r.timedOut=!!timedOut;
   r.saveState=SCREENING_APPS_SCRIPT_URL?'saving':'offline';
   state.lastResult=r; state.view='result'; render();
@@ -493,7 +513,7 @@ function renderResult(){
     </div>
   </div></div>`;
 }
-function resetCandidate(){if(state.timerId){clearInterval(state.timerId);state.timerId=null;}state.candidate=null;state.pastResults=[];state.assessment=null;state.answers={};state.idValue='';state.view='enrol';render();}
+function resetCandidate(){if(state.timerId){clearInterval(state.timerId);state.timerId=null;}clearAttempt();state.candidate=null;state.pastResults=[];state.assessment=null;state.answers={};state.idValue='';state.view='enrol';render();}
 
 // ===========================================================================
 //  ADMIN
@@ -804,6 +824,7 @@ function init(){
   checkUrlParams();
   if(!frameGuardOk()){document.body.innerHTML='<div style="font-family:sans-serif;padding:48px;text-align:center;color:#334155">This assessment can only be opened from the Seaverse LMS.</div>';return;}
   if(state.seafarerOnly){$('modeToggle').style.display='none';}
+  if(state.mode!=='admin' && resumeAttempt()){loadQuestions();selfCheck();return;}  // timed attempt in progress -> resume, or auto-submit if its deadline passed
   render();
   if(state.lmsLaunch)startLmsLaunch();
   loadQuestions();        // pull admin edits/additions from the backend (if connected)
