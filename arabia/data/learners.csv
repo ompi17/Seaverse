@@ -1,5 +1,5 @@
 employee_id,name,category,rank,status,stage,registered,engaged_on,eligible_days,expected,completed_in_window,frequency_pct,lifetime_pct,final_pct,classification,band,completed_90d,completed_30d,assigned,completed,in_progress,not_started,completion_pct,last_completed,rec_shard,pi
-SSA-SO-00335,zaenal arifin,Office staff,Port Captain,onshore,Active,Yes,2026-11-09,37.0,2.43,8,329.1,10.8,329.1,Compliant,On target,8,1,74,8,0,66,10.8,2026-11-28,rec_12,800
+SSA-SO-00335,zaenal arifin,Office staff,Port Captain,onshore,Active,Yes,2026-11-09,38.0,2.5,8,320.4,10.8,320.4,Compliant,On target,8,1,74,8,0,66,10.8,2026-11-28,rec_12,800
 SSA-SO-00086,dominic agnelo bothello,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_07,801
 SSA-SO-00038,andriy dymov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_15,802
 SSA-SO-00059,betrio julius kasiuhe,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_05,803
@@ -24,4 +24,4 @@ SSA-SO-00301,valerii pefti,Office staff,Port Engineer,onshore,Not registered,No,
 SSA-SO-00142,junaedi franky hasibuan,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_18,822
 SSA-SO-00156,m yusuf ambo,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_02,823
 SSA-SO-00312,volodymyr kulyk,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_16,824
-SSA-SO-00063,carlos eduardo van leeuwen,Office staff,Port Captain,onshore,Active,Yes,2026-10-22,55.0,3.61,8,221.4,10.5,221.4,Compliant,On target,8,6,76,8,0,68,10.5,2026-12-01,rec_16,825
+SSA-SO-00063,carlos eduardo van leeuwen,Office staff,Port Captain,onshore,Active,Yes,2026-10-22,56.0,3.68,8,217.4,10.5,217.4,Compliant,On target,8,6,76,8,0,68,10.5,2026-12-01,rec_16,825
