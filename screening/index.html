@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-203150';
+const APP_VERSION = '20261217-210831';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -530,7 +530,7 @@ function scheduleSnapshots(){
   const start=Math.min((state.current||0)+1,N-1);           // schedule over the questions still ahead (handles resume mid-test)
   const span=N-start;                                        // question slots from start..last
   if(N<=0||span<=0){state.shotMarks=[];return;}
-  const want=Math.min(span,3+Math.floor(Math.random()*2));  // 3-4 audit shots; fewer only on a tiny paper
+  const want=Math.min(span,4);  // exactly 4 audit shots across the paper (the baseline ref shot is separate); fewer only on a tiny paper
   const marks=new Set();
   for(let k=0;k<want;k++){                                   // one random question index per even slice -> spread across the paper
     const lo=start+Math.floor(span*k/want);
@@ -979,6 +979,7 @@ function frameGuardOk(){
 }
 function checkUrlParams(){
   const p=new URLSearchParams(window.location.search);
+  if(p.get('role')==='seafarer')state.seafarerOnly=true;   // standalone seafarer link: land on login, admin toggle hidden by init()
   const lang=p.get('lang'); if(lang==='id'||lang==='en')state.lang=lang;
   state.platform=p.get('platform')==='mobile'?'mobile':'web';
   const empId=(p.get('empid')||'').trim();
