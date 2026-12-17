@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-144400';
+const APP_VERSION = '20261217-201430';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -224,8 +224,8 @@ const state = {
   idField:'empId', idValue:'', candidate:null, pastResults:[],
   assessment:null, current:0, answers:{}, lastResult:null,
   results:[], filter:{bank:'all',rank:'all',vessel:'all'},
-  pendingResume:false, awayCount:0, invalidated:false, camStream:null, snapTimers:[],
-  baselineImg:null, baselineDesc:null, alerts:[]
+  pendingResume:false, awayCount:0, invalidated:false, camStream:null,
+  baselineImg:null, baselineDesc:null, alerts:[], shotMarks:[]
 };
 
 // ---- helpers ---------------------------------------------------------------
@@ -467,6 +467,12 @@ async function startCamera(){
     return true;
   }catch(e){return false;}
 }
+async function startCameraPreview(){   // show the live feed on the consent page so the candidate can confirm before proceeding
+  const ok=await startCamera();
+  const pv=document.getElementById('previewCam');
+  if(pv&&state.camStream){pv.srcObject=state.camStream;pv.play().catch(function(){});}
+  if(!ok){const n=document.getElementById('camNote');if(n){n.innerHTML='<i class="fas fa-triangle-exclamation"></i> Camera not available. Please allow camera access, then tap “Accept and proceed”.';n.style.color='var(--red)';}}
+}
 const FACE_MATCH_THRESHOLD=0.6;   // face-api euclidean distance; >this means a different face (0.6 is the usual same-person cutoff)
 let faceReady=null;
 function loadFace(){
@@ -506,15 +512,26 @@ async function captureBaseline(){
   if(await loadFace()){ try{state.baselineDesc=await faceDescriptor(cv);}catch(e){} }
 }
 function scheduleSnapshots(){
+  // Tie audit shots to question progress (not elapsed time) so a fast finisher still gets >=3 shots before submitting.
   clearSnapshots();
-  const total=Math.max(0,(state.deadline||0)-Date.now());   // remaining test window
-  const n=3+Math.floor(Math.random()*2);                    // a few: 3 or 4 audit shots across the test
-  for(let k=0;k<n;k++){                                      // one random shot per even slice -> spread out
-    const at=total*(k+Math.random())/n;
-    state.snapTimers.push(setTimeout(auditShot,at));
+  const N=state.assessment?state.assessment.length:0;
+  const start=Math.min((state.current||0)+1,N-1);           // schedule over the questions still ahead (handles resume mid-test)
+  const span=N-start;                                        // question slots from start..last
+  if(N<=0||span<=0){state.shotMarks=[];return;}
+  const want=Math.min(span,3+Math.floor(Math.random()*2));  // 3-4 audit shots; fewer only on a tiny paper
+  const marks=new Set();
+  for(let k=0;k<want;k++){                                   // one random question index per even slice -> spread across the paper
+    const lo=start+Math.floor(span*k/want);
+    const hi=start+Math.max(0,Math.floor(span*(k+1)/want)-1);
+    marks.add(lo+Math.floor(Math.random()*(hi-lo+1)));
   }
+  state.shotMarks=[...marks].sort(function(a,b){return a-b;});
 }
-function clearSnapshots(){(state.snapTimers||[]).forEach(clearTimeout);state.snapTimers=[];}
+function clearSnapshots(){state.shotMarks=[];}
+function maybeShot(){                                        // fire any audit shots whose question index the candidate has now reached
+  if(state.view!=='assess'||!state.shotMarks)return;
+  while(state.shotMarks.length && state.current>=state.shotMarks[0]){ state.shotMarks.shift(); auditShot(); }
+}
 async function auditShot(){
   const cv=grabFrame(); if(!cv)return;
   if(!(await loadFace()))return;                            // model unavailable -> skip matching (fails open; the test still runs)
@@ -564,7 +581,10 @@ function renderConsent(){
         <li><b>Proctored.</b> Your webcam captures a few snapshots at random intervals during the test for audit.</li>
         <li><b>Stay on screen.</b> Leaving the test screen gives a warning; leaving again <b>invalidates</b> your test.</li>
       </ul>
-      <div class="banner info"><i class="fas fa-video"></i><div>Proceeding requests access to your camera, which is required to take the test.</div></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin:16px 0">
+        <video id="previewCam" autoplay muted playsinline style="width:100%;max-width:300px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#0b1220;border:2px solid var(--border)"></video>
+        <div id="camNote" class="muted" style="font-size:13px;text-align:center"><i class="fas fa-circle-info"></i> Confirm your face is clearly visible above, then proceed. Camera access is required to take the test.</div>
+      </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
         <button class="btn btn-primary btn-lg" onclick="acceptConsent()">Accept and proceed to test</button>
         <button class="btn btn-secondary btn-lg" onclick="resetCandidate()">Cancel</button>
@@ -603,7 +623,7 @@ function renderAssess(){
   </div>`;
 }
 function pickAnswer(oi){state.answers[state.current]=oi;saveAttempt();render();}
-function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));saveAttempt();render();}
+function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));saveAttempt();if(d>0)maybeShot();render();}
 async function finishAssessment(reason){
   const timedOut=reason==='timeout', invalid=reason==='invalidated';
   const answered=Object.keys(state.answers).length;
@@ -975,7 +995,7 @@ function render(){
   const root=$('root');
   if(state.mode==='admin'){root.innerHTML=renderAdmin();return;}
   if(state.view==='assess')root.innerHTML=renderAssess();
-  else if(state.view==='consent')root.innerHTML=renderConsent();
+  else if(state.view==='consent'){root.innerHTML=renderConsent();startCameraPreview();}
   else if(state.view==='result')root.innerHTML=renderResult();
   else if(state.view==='returning')root.innerHTML=renderReturning();
   else if(state.view==='register')root.innerHTML=renderRegister();
