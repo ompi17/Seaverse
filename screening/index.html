@@ -174,6 +174,23 @@ tbody td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:
 // results simply are not synced to the screening DB.
 const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZkmlntSR5C_1_SI41yBUUPl27n2jIj__Cwn29D5RI-FHl0TW_B_SJhoOmwbgYNW/exec';
 
+// Build id — rewritten on every publish by publish_screening.sh, kept in step
+// with the deployed screening/version.json. Lets a stale tab self-update.
+const APP_VERSION = '20261217-101349';
+(function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
+  try{
+    fetch('version.json?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(d){
+        if(!d||!d.v||d.v===APP_VERSION)return;
+        var p=new URLSearchParams(location.search);
+        if(p.get('v')===d.v)return;                 // already on this build's URL — don't loop
+        p.set('v',d.v);                             // new URL key forces a fresh fetch past the CDN cache
+        location.replace(location.pathname+'?'+p.toString()+location.hash);
+      }).catch(function(){});                        // offline / no version.json — run normally
+  }catch(e){}
+})();
+
 const PASS_MARK = 60;                                // % to pass — tune here
 // Test size by rank tier (total questions per paper), split ~30% common / 40% rank / 30% vessel.
 const COMPOSITION_BY_TIER = {
