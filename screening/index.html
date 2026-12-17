@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-113621';
+const APP_VERSION = '20261217-125152';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -415,7 +415,17 @@ function startAssessment(){
   state.assessment=buildAssessment(c.rank,c.vessel);
   state.current=0; state.answers={};
   if(!state.assessment.length){alert('No questions are available for this rank/vessel yet.');return;}
+  state.deadline=Date.now()+state.assessment.length*120*1000;   // 2 minutes per question
+  if(state.timerId)clearInterval(state.timerId);
+  state.timerId=setInterval(tickTimer,1000);
   state.view='assess'; render();
+}
+function timeLeftMs(){return Math.max(0,(state.deadline||0)-Date.now());}
+function fmtTime(ms){const s=Math.ceil(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function tickTimer(){
+  const ms=timeLeftMs(), el=document.getElementById('quizTimer');
+  if(el){el.textContent=fmtTime(ms);el.style.color=ms<=60000?'var(--red)':'';}
+  if(ms<=0){clearInterval(state.timerId);state.timerId=null;if(state.view==='assess')finishAssessment(true);}  // time up -> force submit
 }
 function renderAssess(){
   const a=state.assessment, i=state.current, q=a[i], c=state.candidate;
@@ -427,6 +437,7 @@ function renderAssess(){
       <div class="meta"><b>${esc(c.name)}</b> &middot; ${esc(c.rank)} &middot; ${esc(c.vessel)}</div>
       <div class="progress-bar"><div class="fill" style="width:${Math.round((i+1)/a.length*100)}%"></div></div>
       <div class="meta">Q <b>${i+1}</b> / ${a.length}</div>
+      <div class="meta"><i class="fas fa-clock"></i> <b id="quizTimer">${fmtTime(timeLeftMs())}</b></div>
     </div>
     <div class="assess-body"><div class="q-wrap">
       ${short?`<div class="banner warn"><i class="fas fa-triangle-exclamation"></i><div>This is a partial paper (${a.length}/${target}) &mdash; some question banks for this rank/vessel are still being built.</div></div>`:''}
@@ -445,15 +456,19 @@ function renderAssess(){
 }
 function pickAnswer(oi){state.answers[state.current]=oi;render();}
 function navQ(d){state.current=Math.max(0,Math.min(state.assessment.length-1,state.current+d));render();}
-async function finishAssessment(){
-  const unanswered=state.assessment.length-Object.keys(state.answers).length;
-  if(unanswered>0 && !confirm(`${unanswered} question(s) are unanswered and will be marked wrong. Submit anyway?`))return;
-  const r=gradeAssessment(); r.saveState=SCREENING_APPS_SCRIPT_URL?'saving':'offline';
+async function finishAssessment(timedOut){
+  const answered=Object.keys(state.answers).length;
+  const unanswered=state.assessment.length-answered;
+  if(!timedOut && unanswered>0 && !confirm(`${unanswered} question(s) are unanswered and will be marked wrong. Submit anyway?`))return;  // cancel: clock keeps running
+  if(state.timerId){clearInterval(state.timerId);state.timerId=null;}
+  const r=gradeAssessment(); r.answered=answered; r.timedOut=!!timedOut;
+  r.saveState=SCREENING_APPS_SCRIPT_URL?'saving':'offline';
   state.lastResult=r; state.view='result'; render();
   if(!SCREENING_APPS_SCRIPT_URL)return;
   const c=state.candidate; let ok=false;
+  const resultStr=(r.passed?'Pass':'Fail')+(timedOut?' (time expired)':'');
   try{const res=await apiCall('saveResult',{empId:c.empId,docId:c.docId,name:c.name,rank:c.rank,vessel:c.vessel,
-    score:r.score,result:r.passed?'Pass':'Fail',questionsTotal:r.total,questionsCorrect:r.correct});
+    score:r.score,result:resultStr,questionsTotal:r.total,questionsCorrect:r.correct});
     ok=res&&res.status==='ok';}catch(e){}
   r.saveState=ok?'saved':'failed';
   if(state.lastResult===r&&state.view==='result')render();
@@ -469,6 +484,7 @@ function renderResult(){
         <div class="val" style="background:var(--surface);top:14px;left:14px;right:14px;bottom:14px;border-radius:50%">${r.score}%</div></div>
       <div class="result-verdict ${r.passed?'pass':'fail'}">${r.passed?'Pass':'Did not meet threshold'}</div>
       <p class="muted">Pass mark ${PASS_MARK}% &middot; ${r.correct} of ${r.total} correct</p>
+      ${r.timedOut?`<p class="muted" style="color:var(--red)"><i class="fas fa-clock"></i> Time expired &mdash; auto-submitted. You answered ${r.answered} of ${r.total} question(s).</p>`:''}
       ${r.saveState==='saved'?'<p class="muted" style="color:var(--green)"><i class="fas fa-circle-check"></i> Result recorded</p>':r.saveState==='saving'?'<p class="muted">Saving your result&hellip;</p>':r.saveState==='failed'?'<p class="muted" style="color:var(--red)"><i class="fas fa-triangle-exclamation"></i> Could not save to the results database &mdash; please inform your administrator before closing this page.</p>':r.saveState==='offline'?'<p class="muted" style="color:var(--red)"><i class="fas fa-triangle-exclamation"></i> Not connected to the results database &mdash; this attempt was not saved.</p>':''}
       <div class="breakdown">${sec('common','Common')}${sec('rank','Rank')}${sec('vessel','Vessel')}</div>
       <p class="muted" style="font-size:12px">${esc(c.name)} &middot; ${esc(c.rank)} &middot; ${esc(c.vessel)}</p>
@@ -477,7 +493,7 @@ function renderResult(){
     </div>
   </div></div>`;
 }
-function resetCandidate(){state.candidate=null;state.pastResults=[];state.assessment=null;state.answers={};state.idValue='';state.view='enrol';render();}
+function resetCandidate(){if(state.timerId){clearInterval(state.timerId);state.timerId=null;}state.candidate=null;state.pastResults=[];state.assessment=null;state.answers={};state.idValue='';state.view='enrol';render();}
 
 // ===========================================================================
 //  ADMIN
