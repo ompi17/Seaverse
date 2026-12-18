@@ -176,7 +176,7 @@ const SCREENING_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVdZ
 
 // Build id — rewritten on every publish by publish_screening.sh, kept in step
 // with the deployed screening/version.json. Lets a stale tab self-update.
-const APP_VERSION = '20261217-210831';
+const APP_VERSION = '20261218-063402';
 (function(){ // if a newer build is deployed, reload this (possibly cached) tab to it, once
   try{
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
@@ -225,12 +225,13 @@ const state = {
   assessment:null, current:0, answers:{}, lastResult:null,
   results:[], filter:{bank:'all',rank:'all',vessel:'all'},
   pendingResume:false, awayCount:0, invalidated:false, camStream:null,
-  baselineImg:null, baselineDesc:null, alerts:[], shotMarks:[]
+  baselineImg:null, baselineDesc:null, alerts:[], shotMarks:[],
+  adminToken:null, adminId:'', adminRole:'', accessList:[], adminsList:[], sessionId:null
 };
 
 // ---- helpers ---------------------------------------------------------------
 function $(id){return document.getElementById(id);}
-function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function pick(arr,n){return shuffle(arr).slice(0,n);}
 
@@ -252,6 +253,7 @@ async function apiCall(action,params={}){
   if(!SCREENING_APPS_SCRIPT_URL) return {status:'offline'};
   const url=new URL(SCREENING_APPS_SCRIPT_URL);
   url.searchParams.set('action',action);
+  if(state.adminToken)url.searchParams.set('token',state.adminToken);   // admin session bearer; ignored by open actions
   Object.entries(params).forEach(([k,v])=>url.searchParams.set(k,String(v)));
   const ctrl=new AbortController();
   const timer=setTimeout(()=>ctrl.abort(),15000);        // Apps Script can lag/hang — never wait forever
@@ -263,7 +265,7 @@ async function apiPost(action,body){
   if(!SCREENING_APPS_SCRIPT_URL) return {status:'offline'};
   const resp=await fetch(SCREENING_APPS_SCRIPT_URL,{method:'POST',
     headers:{'Content-Type':'text/plain;charset=utf-8'},
-    body:JSON.stringify({action,...body})});
+    body:JSON.stringify({action,...(state.adminToken?{token:state.adminToken}:{}),...body})});
   return resp.json();
 }
 // Load admin question overrides from the backend and rebuild the effective bank.
@@ -341,6 +343,18 @@ async function lookupId(){
   if(!id){alert('Please enter your ID.');return;}
   const btn=$('lookupBtn'); if(btn){btn.disabled=true;btn.textContent='Checking…';}
   const params=state.idField==='empId'?{empId:id}:{docId:id};
+  // Access gate: only provisioned IDs within their window and attempt quota may proceed.
+  if(SCREENING_APPS_SCRIPT_URL){
+    let acc=null; try{acc=await apiCall('validateAccess',params);}catch(e){}
+    if(!acc||(acc.status!=='ok'&&acc.status!=='denied')){
+      if(btn){btn.disabled=false;btn.textContent='Continue';}
+      alert('Could not reach the server — it may be busy. Please check your connection and tap Continue to try again.');return;
+    }
+    if(acc.status==='denied'){
+      if(btn){btn.disabled=false;btn.textContent='Continue';}
+      alert(accessDenyMsg(acc.reason));return;
+    }
+  }
   let res=null;
   try{res=await apiCall('lookup',params);}catch(e){}
   if(res&&res.status==='found'&&res.user){           // existing candidate
@@ -412,8 +426,22 @@ function submitRegister(){
   apiCall('register',{empId:c.empId,docId:c.docId,name,rank,vessel}).catch(()=>{});
   beginTest();
 }
-function beginTest(){
+function accessDenyMsg(reason){
+  return ({
+    not_provisioned:'This ID is not registered for the screening test. Please contact your administrator.',
+    expired:'Your screening access has expired. Please contact your administrator.',
+    no_attempts:'You have used all your allowed attempts. Please contact your administrator.',
+    disabled:'Your screening access has been disabled. Please contact your administrator.'
+  })[reason]||'Access denied. Please contact your administrator.';
+}
+async function beginTest(){
   const c=state.candidate;
+  if(SCREENING_APPS_SCRIPT_URL){                       // consume one attempt at start (server-enforced)
+    const idp={}; if(c.empId)idp.empId=c.empId; if(c.docId)idp.docId=c.docId;
+    let r=null; try{r=await apiCall('consumeAttempt',idp);}catch(e){}
+    if(!r||r.status!=='ok'){alert(r&&r.status==='denied'?accessDenyMsg(r.reason):'Could not start the test — please check your connection and try again.');return;}
+    state.sessionId=r.sessionId||null;   // binds result/alert writes to this started attempt
+  }
   state.assessment=buildAssessment(c.rank,c.vessel);
   state.current=0; state.answers={};
   if(!state.assessment.length){alert('No questions are available for this rank/vessel yet.');return;}
@@ -432,7 +460,7 @@ function tickTimer(){
 const ATTEMPT_KEY='seaverseScreeningAttempt';
 function saveAttempt(){try{
   if(!state.assessment||!state.deadline){localStorage.removeItem(ATTEMPT_KEY);return;}
-  localStorage.setItem(ATTEMPT_KEY,JSON.stringify({candidate:state.candidate,assessment:state.assessment,answers:state.answers,current:state.current,deadline:state.deadline,awayCount:state.awayCount||0}));
+  localStorage.setItem(ATTEMPT_KEY,JSON.stringify({candidate:state.candidate,assessment:state.assessment,answers:state.answers,current:state.current,deadline:state.deadline,awayCount:state.awayCount||0,sessionId:state.sessionId}));
 }catch(e){}}
 function clearAttempt(){try{localStorage.removeItem(ATTEMPT_KEY);}catch(e){}}
 function resumeAttempt(){
@@ -440,7 +468,7 @@ function resumeAttempt(){
   if(!a||!a.assessment||!a.assessment.length||!a.deadline)return false;
   state.candidate=a.candidate; state.assessment=a.assessment; state.answers=a.answers||{};
   state.current=Math.min(a.current||0,a.assessment.length-1); state.deadline=a.deadline;
-  state.awayCount=a.awayCount||0; state.invalidated=false;
+  state.awayCount=a.awayCount||0; state.invalidated=false; state.sessionId=a.sessionId||null;
   if(Date.now()>=a.deadline){finishAssessment('timeout');return true;}   // deadline passed while away -> auto-submit now
   state.pendingResume=true; state.view='consent'; render();              // re-consent (re-acquire camera), then resume with time left
   return true;
@@ -497,10 +525,6 @@ function grabFrame(){
   const cv=document.createElement('canvas'); cv.width=320; cv.height=240;
   cv.getContext('2d').drawImage(v,0,0,320,240); return cv;
 }
-async function faceDescriptor(cv){
-  const d=await faceapi.detectSingleFace(cv,new faceapi.TinyFaceDetectorOptions()).withFaceLandmarks().withFaceDescriptor();
-  return d?d.descriptor:null;
-}
 // Rough head-pose from the 68 landmarks: flags a clear sideways turn or downward tilt.
 function headAway(f){
   try{
@@ -521,7 +545,15 @@ function startProctoring(){
 async function captureBaseline(){
   const cv=grabFrame(); if(!cv)return;
   state.baselineImg=cv.toDataURL('image/jpeg',0.5);
-  if(await loadFace()){ try{state.baselineDesc=await faceDescriptor(cv);}catch(e){} }
+  if(!(await loadFace()))return;
+  let faces=[]; try{faces=await faceapi.detectAllFaces(cv,new faceapi.TinyFaceDetectorOptions()).withFaceLandmarks().withFaceDescriptors();}catch(e){}
+  state.baselineDesc=faces.length?faces[0].descriptor:null;
+  if(faces.length!==1){                                      // the initial snapshot must show exactly one person, or later solo shots match the wrong reference
+    const c=state.candidate||{};
+    apiPost('saveAlert',{empId:c.empId||'',docId:c.docId||'',name:c.name||'',rank:c.rank||'',vessel:c.vessel||'',
+      reason:faces.length>1?'More than one person in the initial snapshot':'No face in the initial snapshot',
+      ts:new Date().toISOString(),baseline:state.baselineImg,shot:state.baselineImg,sessionId:state.sessionId||''}).catch(function(){});
+  }
 }
 function scheduleSnapshots(){
   // Tie audit shots to question progress (not elapsed time) so a fast finisher still gets >=3 shots before submitting.
@@ -558,7 +590,7 @@ async function auditShot(){
   if(!reason)return;                                        // clean shot -> store nothing
   const c=state.candidate||{};
   apiPost('saveAlert',{empId:c.empId||'',docId:c.docId||'',name:c.name||'',rank:c.rank||'',vessel:c.vessel||'',
-    reason:reason,ts:new Date().toISOString(),baseline:state.baselineImg,shot:cv.toDataURL('image/jpeg',0.5)}).catch(function(){});
+    reason:reason,ts:new Date().toISOString(),baseline:state.baselineImg,shot:cv.toDataURL('image/jpeg',0.5),sessionId:state.sessionId||''}).catch(function(){});
 }
 function stopProctoring(){
   clearSnapshots();
@@ -653,7 +685,7 @@ async function finishAssessment(reason){
   const c=state.candidate; let ok=false;
   const resultStr=invalid?'Invalidated (left screen)':(r.passed?'Pass':'Fail')+(timedOut?' (time expired)':'');
   try{const res=await apiCall('saveResult',{empId:c.empId,docId:c.docId,name:c.name,rank:c.rank,vessel:c.vessel,
-    score:r.score,result:resultStr,questionsTotal:r.total,questionsCorrect:r.correct});
+    score:r.score,result:resultStr,questionsTotal:r.total,questionsCorrect:r.correct,sessionId:state.sessionId||''});
     ok=res&&res.status==='ok';}catch(e){}
   r.saveState=ok?'saved':'failed';
   if(state.lastResult===r&&state.view==='result')render();
@@ -685,12 +717,16 @@ function resetCandidate(){if(state.timerId){clearInterval(state.timerId);state.t
 //  ADMIN
 // ===========================================================================
 function renderAdmin(){
-  const nav=[['overview','Overview','fa-gauge'],['combinations','Combinations','fa-table-cells'],['bank','Question Bank','fa-layer-group'],['results','Results','fa-chart-column'],['alerts','Proctor Alerts','fa-user-shield']];
-  const v=['overview','combinations','bank','results','alerts'].includes(state.view)?state.view:'overview';
+  if(!state.adminToken)return renderAdminLogin();
+  const nav=[['overview','Overview','fa-gauge'],['combinations','Combinations','fa-table-cells'],['bank','Question Bank','fa-layer-group'],['access','Access','fa-id-card'],['results','Results','fa-chart-column'],['alerts','Proctor Alerts','fa-user-shield']];
+  if(state.adminRole==='super')nav.push(['admins','Admins','fa-user-gear']);
+  const allowed=nav.map(n=>n[0]);
+  const v=allowed.includes(state.view)?state.view:'overview';
   return `<div class="app-body">
     <div class="sidebar">
       <div class="section-label">Screening Admin</div>
       ${nav.map(([k,l,ic])=>`<a class="${v===k?'active':''}" onclick="go('${k}')"><i class="fas ${ic}"></i> ${l}</a>`).join('')}
+      <a onclick="adminLogout()" style="margin-top:18px"><i class="fas fa-right-from-bracket"></i> Log out${state.adminId?' ('+esc(state.adminId)+')':''}</a>
     </div>
     <div class="main">${renderAdminView(v)}</div>
   </div>`;
@@ -699,11 +735,46 @@ function renderAdminView(v){
   switch(v){
     case 'combinations':return renderCombinations();
     case 'bank':return renderBank();
+    case 'access':return renderAccess();
+    case 'admins':return renderAdmins();
     case 'results':return renderResults();
     case 'alerts':return renderAlerts();
     default:return renderOverview();
   }
 }
+function renderAdminLogin(){
+  return `<div class="centered"><div class="panel">
+    <div class="login-logo">seaverse</div>
+    <div class="login-tag">Screening Admin</div>
+    <div class="card">
+      <h2>Admin sign in</h2>
+      <p class="desc">Enter your administrator credentials to manage access, questions, results and proctoring.</p>
+      <div class="form-group"><label>Admin ID</label>
+        <input id="adminUser" autocomplete="username" oninput="state.adminId=this.value" value="${esc(state.adminId||'')}" onkeydown="if(event.key==='Enter')doAdminLogin()"></div>
+      <div class="form-group"><label>Password</label>
+        <input id="adminPass" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doAdminLogin()"></div>
+      <button class="btn btn-primary btn-lg" id="adminLoginBtn" style="width:100%;justify-content:center" onclick="doAdminLogin()">Sign in</button>
+    </div>
+  </div></div>`;
+}
+async function doAdminLogin(){
+  const adminId=($('adminUser').value||'').trim();
+  const password=$('adminPass').value||'';
+  if(!adminId||!password){alert('Enter your admin ID and password.');return;}
+  const btn=$('adminLoginBtn'); if(btn){btn.disabled=true;btn.textContent='Signing in…';}
+  let res=null; try{res=await apiPost('adminLogin',{adminId,password});}catch(e){}
+  if(res&&res.status==='ok'&&res.token){
+    state.adminToken=res.token; state.adminId=res.adminId||adminId; state.adminRole=res.role||'sub';
+    state.view='overview';
+    loadResults(); loadAlerts(); loadAccess(); if(state.adminRole==='super')loadAdmins();
+    render(); return;
+  }
+  if(btn){btn.disabled=false;btn.textContent='Sign in';}
+  alert(res&&res.status==='locked'?'Too many failed attempts. Please wait a few minutes and try again.':
+        res&&res.status==='denied'?'Incorrect admin ID or password.':
+        'Could not reach the server. Please check your connection and try again.');
+}
+function adminLogout(){try{apiCall('adminLogout');}catch(e){}state.adminToken=null;state.adminRole='';state.view='overview';render();}   // also invalidates the token server-side
 function renderOverview(){
   const total=QUESTIONS.length;
   const common=bankCount('common');
@@ -901,6 +972,7 @@ function renderResults(){
 }
 async function loadResults(){
   try{const res=await apiCall('getResults');
+    if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
     if(res&&res.status==='ok'&&Array.isArray(res.results)){state.results=res.results;if(state.mode==='admin'&&state.view==='results')render();}
   }catch(e){}
 }
@@ -923,7 +995,14 @@ function renderAlerts(){
 }
 async function loadAlerts(){
   try{const res=await apiCall('getAlerts');
+    if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
     if(res&&res.status==='ok'&&Array.isArray(res.alerts)){state.alerts=res.alerts;if(state.mode==='admin'&&state.view==='alerts')render();}
+  }catch(e){}
+}
+async function loadAccess(){
+  try{const res=await apiCall('listAccess');
+    if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
+    if(res&&res.status==='ok'&&Array.isArray(res.access)){state.accessList=res.access;if(state.mode==='admin'&&state.view==='access')render();}
   }catch(e){}
 }
 async function resolveAlert(id){
@@ -933,16 +1012,119 @@ async function resolveAlert(id){
   loadAlerts();
 }
 
+// ---- access provisioning (admin) -------------------------------------------
+function renderAccess(){
+  const rows=state.accessList||[], now=Date.now();
+  const list=rows.length?rows.map(a=>{
+    const exp=Date.parse(a.validUntil), expired=!isNaN(exp)&&now>exp;
+    const left=Math.max(0,(a.allowed||0)-(a.used||0)), st=String(a.status||'').toLowerCase();
+    const badge=st!=='active'?'<span class="pill pending">disabled</span>':expired?'<span class="pill pending">expired</span>':left<=0?'<span class="pill pending">used up</span>':'<span class="pill ready">active</span>';
+    return `<tr>
+      <td><b>${esc(a.ppCdc||'')}</b>${a.empId?'<div class="muted" style="font-size:11px">'+esc(a.empId)+'</div>':''}</td>
+      <td>${esc(String(a.used||0))}/${esc(String(a.allowed||0))}</td>
+      <td>${esc(String(a.validUntil||'').slice(0,10))}</td>
+      <td>${badge}</td>
+      <td style="white-space:nowrap">
+        <button class="btn btn-secondary" onclick="resetSeafarer('${esc(a.ppCdc)}')" title="Reset attempts used to 0"><i class="fas fa-rotate-left"></i></button>
+        ${st==='active'?`<button class="btn btn-secondary" onclick="setSeafarerStatus('${esc(a.ppCdc)}','disabled')" title="Disable"><i class="fas fa-ban"></i></button>`:`<button class="btn btn-secondary" onclick="setSeafarerStatus('${esc(a.ppCdc)}','active')" title="Enable"><i class="fas fa-check"></i></button>`}
+      </td></tr>`;}).join(''):'<tr><td colspan="5" class="muted" style="padding:16px;text-align:center">No seafarers provisioned yet.</td></tr>';
+  return `<h1 class="page-title">Access</h1><p class="page-sub">Provision seafarers for the screening test &mdash; each gets a set number of attempts, valid for a fixed period. Candidates sign in with their PP#/CDC# only.</p>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Provision a seafarer</h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end">
+        <div class="form-group" style="flex:1;min-width:180px;margin:0"><label>PP# / CDC#</label><input id="prov_pp" placeholder="Passport or CDC number"></div>
+        <div class="form-group" style="flex:1;min-width:150px;margin:0"><label>Employee ID <span class="muted">(optional)</span></label><input id="prov_emp" placeholder="If available"></div>
+        <div class="form-group" style="width:110px;margin:0"><label>Attempts</label><input id="prov_att" type="number" min="1" max="10" value="3"></div>
+        <div class="form-group" style="width:120px;margin:0"><label>Valid (days)</label><input id="prov_days" type="number" min="1" max="365" value="30"></div>
+        <button class="btn btn-primary" onclick="provisionSeafarer()"><i class="fas fa-user-plus"></i> Provision</button>
+      </div>
+      <p class="muted" style="margin-top:10px;font-size:12.5px">Re-provisioning an existing PP#/CDC# grants a fresh set of attempts and a new validity window.</p>
+    </div>
+    <div class="card" style="padding:0;overflow:auto"><table>
+      <thead><tr><th>PP# / CDC#</th><th>Attempts</th><th>Valid until</th><th>Status</th><th></th></tr></thead>
+      <tbody>${list}</tbody></table></div>`;
+}
+async function provisionSeafarer(){
+  const ppCdc=($('prov_pp').value||'').trim(), empId=($('prov_emp').value||'').trim();
+  const attempts=Number($('prov_att').value||0), validityDays=Number($('prov_days').value||0);
+  if(!ppCdc){alert('Enter the PP#/CDC#.');return;}
+  if(!(attempts>=1)){alert('Attempts must be at least 1.');return;}
+  if(!(validityDays>=1)){alert('Validity must be at least 1 day.');return;}
+  const res=await apiCall('provisionSeafarer',{ppCdc,empId,attempts,validityDays}).catch(()=>null);
+  if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
+  if(!res||res.status!=='ok'){alert((res&&res.message)||'Could not save. Please try again.');return;}
+  $('prov_pp').value='';$('prov_emp').value='';
+  loadAccess();
+}
+async function resetSeafarer(ppCdc){
+  if(!confirm('Reset attempts used for '+ppCdc+' back to 0?'))return;
+  const res=await apiCall('resetAttempts',{ppCdc}).catch(()=>null);
+  if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
+  loadAccess();
+}
+async function setSeafarerStatus(ppCdc,status){
+  const res=await apiCall('setStatus',{ppCdc,status}).catch(()=>null);
+  if(res&&res.status==='unauthorized'){state.adminToken=null;render();return;}
+  loadAccess();
+}
+// ---- admin management (super-admin only) -----------------------------------
+async function loadAdmins(){
+  try{const res=await apiCall('listAdmins');
+    if(res&&res.status==='unauthorized'){state.adminToken=null;state.adminRole='';render();return;}
+    if(res&&res.status==='ok'&&Array.isArray(res.admins)){state.adminsList=res.admins;if(state.mode==='admin'&&state.view==='admins')render();}
+  }catch(e){}
+}
+function renderAdmins(){
+  const rows=state.adminsList||[];
+  const list=rows.length?rows.map(a=>{
+    const me=String(a.adminId)===String(state.adminId);
+    const badge=a.role==='super'?'<span class="pill ready">super</span>':'<span class="pill pending">sub</span>';
+    return `<tr>
+      <td><b>${esc(a.adminId)}</b>${me?' <span class="muted" style="font-size:11px">(you)</span>':''}</td>
+      <td>${badge}</td>
+      <td style="white-space:nowrap">${me?'':`<button class="btn btn-secondary" onclick="deleteAdminUser('${esc(a.adminId)}')" title="Remove admin"><i class="fas fa-user-minus"></i> Remove</button>`}</td>
+    </tr>`;}).join(''):'<tr><td colspan="3" class="muted" style="padding:16px;text-align:center">No admins yet.</td></tr>';
+  return `<h1 class="page-title">Admins</h1><p class="page-sub">Add administrators and set their passwords. <b>Super</b> admins manage everyone; <b>sub</b> admins monitor and run the tests but cannot manage admins.</p>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Add or update an admin</h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end">
+        <div class="form-group" style="flex:1;min-width:150px;margin:0"><label>Admin ID</label><input id="adm_id" autocomplete="off" placeholder="e.g. jsmith"></div>
+        <div class="form-group" style="flex:1;min-width:150px;margin:0"><label>Password</label><input id="adm_pw" type="password" autocomplete="new-password" placeholder="Set a password"></div>
+        <div class="form-group" style="width:150px;margin:0"><label>Role</label><select id="adm_role"><option value="sub">Sub-admin</option><option value="super">Super-admin</option></select></div>
+        <button class="btn btn-primary" onclick="saveAdminUser()"><i class="fas fa-user-plus"></i> Save</button>
+      </div>
+      <p class="muted" style="margin-top:10px;font-size:12.5px">Using an existing Admin ID resets that admin's password and role.</p>
+    </div>
+    <div class="card" style="padding:0;overflow:auto"><table>
+      <thead><tr><th>Admin ID</th><th>Role</th><th></th></tr></thead>
+      <tbody>${list}</tbody></table></div>`;
+}
+async function saveAdminUser(){
+  const adminId=($('adm_id').value||'').trim(), password=$('adm_pw').value||'', role=$('adm_role').value||'sub';
+  if(!adminId||!password){alert('Enter an admin ID and a password.');return;}
+  const res=await apiPost('manageAdmin',{adminId,password,role}).catch(()=>null);
+  if(res&&res.status==='unauthorized'){state.adminToken=null;state.adminRole='';render();return;}
+  if(!res||res.status!=='ok'){alert((res&&res.message)||'Could not save. Please try again.');return;}
+  $('adm_id').value='';$('adm_pw').value='';
+  loadAdmins();
+}
+async function deleteAdminUser(adminId){
+  if(!confirm('Remove admin "'+adminId+'"? They will no longer be able to sign in.'))return;
+  const res=await apiPost('deleteAdmin',{adminId}).catch(()=>null);
+  if(res&&res.status==='unauthorized'){state.adminToken=null;state.adminRole='';render();return;}
+  if(!res||res.status!=='ok'){alert((res&&res.message)||'Could not remove the admin.');return;}
+  loadAdmins();
+}
 // ---- small setters ---------------------------------------------------------
 function setIdField(f){state.idField=f;render();}
 function setFilter(k,v){state.filter[k]=v;render();}
-function go(v){state.view=v;if(v==='alerts')loadAlerts();if(v==='results')loadResults();render();}
+function go(v){state.view=v;if(v==='alerts')loadAlerts();if(v==='results')loadResults();if(v==='access')loadAccess();render();}
 function setMode(m){
   state.mode=m;
   state.view=m==='admin'?'overview':'enrol';
   $('modeCandidate').classList.toggle('active',m==='candidate');
   $('modeAdmin').classList.toggle('active',m==='admin');
-  if(m==='admin'){loadResults();loadAlerts();}
+  if(m==='admin'&&state.adminToken){loadResults();loadAlerts();loadAccess();}
   render();
 }
 
@@ -979,7 +1161,7 @@ function frameGuardOk(){
 }
 function checkUrlParams(){
   const p=new URLSearchParams(window.location.search);
-  if(p.get('role')==='seafarer')state.seafarerOnly=true;   // standalone seafarer link: land on login, admin toggle hidden by init()
+  if(p.get('role')==='seafarer'){state.seafarerOnly=true;state.idField='docId';}   // standalone seafarer link: PP#/CDC# login, admin toggle hidden by init()
   const lang=p.get('lang'); if(lang==='id'||lang==='en')state.lang=lang;
   state.platform=p.get('platform')==='mobile'?'mobile':'web';
   const empId=(p.get('empid')||'').trim();
