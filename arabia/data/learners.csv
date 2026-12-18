@@ -1,27 +1,27 @@
 employee_id,name,category,rank,status,stage,registered,engaged_on,eligible_days,expected,completed_in_window,frequency_pct,lifetime_pct,final_pct,classification,band,completed_90d,completed_30d,assigned,completed,in_progress,not_started,completion_pct,last_completed,rec_shard,pi
-SSA-SO-00335,zaenal arifin,Office staff,Port Captain,onshore,Active,Yes,2026-11-09,38.0,2.5,8,320.4,10.8,320.4,Compliant,On target,8,1,74,8,0,66,10.8,2026-11-28,rec_12,800
-SSA-SO-00086,dominic agnelo bothello,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_07,801
-SSA-SO-00038,andriy dymov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_15,802
-SSA-SO-00059,betrio julius kasiuhe,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_05,803
-SSA-SO-00068,dean karbic,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_21,804
-SSA-SO-00300,valentyn korolyov,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_10,805
-SSA-SO-00263,sergei vasko,Office staff,Port Captain,onshore,Registered,Yes,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_18,806
-SSA-SO-00060,bhupinder singh  dhawan,Office staff,Barge Technical Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_01,807
-SSA-SO-00040,andriy trofymenko,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_13,808
-SSA-SO-00047,arie rohandi sariman,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_13,809
-SSA-SO-00075,denys smolyaninov,Office staff,Barge Marine Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_20,810
-SSA-SO-00088,edi basic,Office staff,Field Operations Manager,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_07,811
-SSA-SO-00124,illya denysov,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_19,812
-SSA-SO-00135,jayanandhan kattil mani,Office staff,Barge Technical Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_09,813
-SSA-SO-00171,michael hanjo dr hc kugler,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_00,814
-SSA-SO-00204,namil rahimov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_19,815
-SSA-SO-00220,oleksandr zarytskyy,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_12,816
-SSA-SO-00231,rajeev biswas,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_18,817
-SSA-SO-00249,rufat rafael oglu zabirov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_06,818
-SSA-SO-00250,ruslan ruzhyn,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_07,819
-SSA-SO-00269,sergiy gerasymenko,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_05,820
-SSA-SO-00301,valerii pefti,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_18,821
-SSA-SO-00142,junaedi franky hasibuan,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_18,822
-SSA-SO-00156,m yusuf ambo,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_02,823
-SSA-SO-00312,volodymyr kulyk,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_16,824
-SSA-SO-00063,carlos eduardo van leeuwen,Office staff,Port Captain,onshore,Active,Yes,2026-10-22,56.0,3.68,8,217.4,10.5,217.4,Compliant,On target,8,6,76,8,0,68,10.5,2026-12-01,rec_16,825
+SSA-SO-00335,zaenal arifin,Office staff,Port Captain,onshore,Active,Yes,2026-11-09,39.0,2.56,8,312.2,10.8,312.2,Compliant,On target,8,1,74,8,0,66,10.8,2026-11-28,rec_12,882
+SSA-SO-00086,dominic agnelo bothello,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_07,883
+SSA-SO-00038,andriy dymov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_15,884
+SSA-SO-00059,betrio julius kasiuhe,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_05,885
+SSA-SO-00068,dean karbic,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_21,886
+SSA-SO-00300,valentyn korolyov,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_10,887
+SSA-SO-00263,sergei vasko,Office staff,Port Captain,onshore,Registered,Yes,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_18,888
+SSA-SO-00060,bhupinder singh  dhawan,Office staff,Barge Technical Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_01,889
+SSA-SO-00040,andriy trofymenko,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_13,890
+SSA-SO-00047,arie rohandi sariman,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_13,891
+SSA-SO-00075,denys smolyaninov,Office staff,Barge Marine Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_20,892
+SSA-SO-00088,edi basic,Office staff,Field Operations Manager,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_07,893
+SSA-SO-00124,illya denysov,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_19,894
+SSA-SO-00135,jayanandhan kattil mani,Office staff,Barge Technical Superintendent,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_09,895
+SSA-SO-00171,michael hanjo dr hc kugler,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_00,896
+SSA-SO-00204,namil rahimov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_19,897
+SSA-SO-00220,oleksandr zarytskyy,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_12,898
+SSA-SO-00231,rajeev biswas,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_18,899
+SSA-SO-00249,rufat rafael oglu zabirov,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_06,900
+SSA-SO-00250,ruslan ruzhyn,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,76,0,0,76,0.0,,rec_07,901
+SSA-SO-00269,sergiy gerasymenko,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_05,902
+SSA-SO-00301,valerii pefti,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,80,0,0,80,0.0,,rec_18,903
+SSA-SO-00142,junaedi franky hasibuan,Office staff,Port Engineer,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,203,0,0,203,0.0,,rec_18,904
+SSA-SO-00156,m yusuf ambo,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_02,905
+SSA-SO-00312,volodymyr kulyk,Office staff,Port Captain,onshore,Not registered,No,,,,0,,0.0,,Not assessable,Not assessable,0,0,202,0,0,202,0.0,,rec_16,906
+SSA-SO-00063,carlos eduardo van leeuwen,Office staff,Port Captain,onshore,Active,Yes,2026-10-22,57.0,3.75,8,213.6,10.5,213.6,Compliant,On target,8,6,76,8,0,68,10.5,2026-12-01,rec_16,907
