@@ -1,8 +1,8 @@
 date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-25,All DoCs,All onboard,Uncapped,116.4,0.0,6818,14.2
 2026-09-25,All DoCs,All onboard,Capped,21.2,0.0,6818,14.2
-2026-09-25,All DoCs,Registered,Uncapped,182.1,6.1,6204,22.3
-2026-09-25,All DoCs,Registered,Capped,32.5,6.1,6204,22.3
+2026-09-25,All DoCs,Registered,Uncapped,182.0,6.1,6205,22.3
+2026-09-25,All DoCs,Registered,Capped,32.5,6.1,6205,22.3
 2026-09-25,All DoCs,Engaged,Uncapped,228.8,17.2,6818,27.9
 2026-09-25,All DoCs,Engaged,Capped,41.6,17.2,6818,27.9
 2026-09-25,All DoCs,Active,Uncapped,483.8,134.3,3141,60.6
@@ -163,8 +163,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-25,Synergy Navis marine Private Limited,Active,Capped,78.0,100.0,171,60.2
 2026-09-25,Synergy Ocean Maritime Inc.,All onboard,Uncapped,193.3,0.0,258,22.3
 2026-09-25,Synergy Ocean Maritime Inc.,All onboard,Capped,26.6,0.0,258,22.3
-2026-09-25,Synergy Ocean Maritime Inc.,Registered,Uncapped,279.1,3.2,241,32.3
-2026-09-25,Synergy Ocean Maritime Inc.,Registered,Capped,38.1,3.2,241,32.3
+2026-09-25,Synergy Ocean Maritime Inc.,Registered,Uncapped,278.4,3.4,242,32.2
+2026-09-25,Synergy Ocean Maritime Inc.,Registered,Capped,38.0,3.4,242,32.2
 2026-09-25,Synergy Ocean Maritime Inc.,Engaged,Uncapped,406.1,67.6,258,46.9
 2026-09-25,Synergy Ocean Maritime Inc.,Engaged,Capped,55.8,67.6,258,46.9
 2026-09-25,Synergy Ocean Maritime Inc.,Active,Uncapped,659.7,300.1,158,76.6
@@ -179,8 +179,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-25,Synergy Oceanic Services India Pvt Ltd,Active,Capped,77.3,100.0,70,61.4
 2026-09-25,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,173.0,1.7,183,16.8
 2026-09-25,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,23.0,1.7,183,16.8
-2026-09-25,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,205.0,2.9,169,20.0
-2026-09-25,Synergy Onyx Marine Pvt Ltd,Registered,Capped,26.9,2.9,169,20.0
+2026-09-25,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,204.2,2.7,169,19.9
+2026-09-25,Synergy Onyx Marine Pvt Ltd,Registered,Capped,26.8,2.7,169,19.9
 2026-09-25,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,269.4,11.3,183,26.2
 2026-09-25,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,35.8,11.3,183,26.2
 2026-09-25,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,682.0,219.8,71,67.6
@@ -211,8 +211,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-09-25,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,78.0,84.5,25,40.0
 2026-10-02,All DoCs,All onboard,Uncapped,112.0,0.0,6948,14.8
 2026-10-02,All DoCs,All onboard,Capped,22.1,0.0,6948,14.8
-2026-10-02,All DoCs,Registered,Uncapped,175.2,7.9,6334,23.3
-2026-10-02,All DoCs,Registered,Capped,34.0,7.9,6334,23.3
+2026-10-02,All DoCs,Registered,Uncapped,175.1,7.8,6335,23.3
+2026-10-02,All DoCs,Registered,Capped,33.9,7.8,6335,23.3
 2026-10-02,All DoCs,Engaged,Uncapped,216.0,19.3,6948,28.6
 2026-10-02,All DoCs,Engaged,Capped,42.7,19.3,6948,28.6
 2026-10-02,All DoCs,Active,Uncapped,441.7,123.4,3307,60.1
@@ -349,7 +349,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-02,Synergy Maritime Gas Pte. Ltd,Active,Capped,76.2,100.0,13,53.8
 2026-10-02,Synergy Maritime Private Limited,All onboard,Uncapped,93.3,1.1,1719,15.1
 2026-10-02,Synergy Maritime Private Limited,All onboard,Capped,24.0,1.1,1719,15.1
-2026-10-02,Synergy Maritime Private Limited,Registered,Uncapped,133.9,9.1,1554,21.8
+2026-10-02,Synergy Maritime Private Limited,Registered,Uncapped,133.8,9.1,1554,21.8
 2026-10-02,Synergy Maritime Private Limited,Registered,Capped,34.0,9.1,1554,21.8
 2026-10-02,Synergy Maritime Private Limited,Engaged,Uncapped,159.9,19.8,1719,25.9
 2026-10-02,Synergy Maritime Private Limited,Engaged,Capped,41.2,19.8,1719,25.9
@@ -373,8 +373,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-02,Synergy Navis marine Private Limited,Active,Capped,78.9,100.0,170,61.8
 2026-10-02,Synergy Ocean Maritime Inc.,All onboard,Uncapped,175.3,0.0,266,23.1
 2026-10-02,Synergy Ocean Maritime Inc.,All onboard,Capped,27.9,0.0,266,23.1
-2026-10-02,Synergy Ocean Maritime Inc.,Registered,Uncapped,253.0,4.8,249,33.3
-2026-10-02,Synergy Ocean Maritime Inc.,Registered,Capped,40.1,4.8,249,33.3
+2026-10-02,Synergy Ocean Maritime Inc.,Registered,Uncapped,252.4,5.1,250,33.2
+2026-10-02,Synergy Ocean Maritime Inc.,Registered,Capped,40.0,5.1,250,33.2
 2026-10-02,Synergy Ocean Maritime Inc.,Engaged,Uncapped,357.1,84.5,266,47.0
 2026-10-02,Synergy Ocean Maritime Inc.,Engaged,Capped,56.9,84.5,266,47.0
 2026-10-02,Synergy Ocean Maritime Inc.,Active,Uncapped,572.0,253.6,165,75.8
@@ -389,16 +389,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-02,Synergy Oceanic Services India Pvt Ltd,Active,Capped,77.9,100.0,79,59.5
 2026-10-02,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,184.4,2.1,186,18.9
 2026-10-02,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,25.3,2.1,186,18.9
-2026-10-02,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,218.6,3.6,172,22.5
-2026-10-02,Synergy Onyx Marine Pvt Ltd,Registered,Capped,29.6,3.6,172,22.5
+2026-10-02,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,217.7,3.4,172,22.4
+2026-10-02,Synergy Onyx Marine Pvt Ltd,Registered,Capped,29.5,3.4,172,22.4
 2026-10-02,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,282.6,14.3,186,29.0
 2026-10-02,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,38.7,14.3,186,29.0
 2026-10-02,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,688.1,219.8,75,72.0
 2026-10-02,Synergy Onyx Marine Pvt Ltd,Active,Capped,83.3,100.0,75,72.0
 2026-10-02,Synergy Pacific Private Limited,All onboard,Uncapped,151.8,6.8,2069,22.9
 2026-10-02,Synergy Pacific Private Limited,All onboard,Capped,33.0,6.8,2069,22.9
-2026-10-02,Synergy Pacific Private Limited,Registered,Uncapped,172.5,14.5,1987,26.0
-2026-10-02,Synergy Pacific Private Limited,Registered,Capped,37.3,14.5,1987,26.0
+2026-10-02,Synergy Pacific Private Limited,Registered,Uncapped,172.4,14.4,1987,26.0
+2026-10-02,Synergy Pacific Private Limited,Registered,Capped,37.3,14.4,1987,26.0
 2026-10-02,Synergy Pacific Private Limited,Engaged,Uncapped,212.9,29.8,2069,32.1
 2026-10-02,Synergy Pacific Private Limited,Engaged,Capped,46.4,29.8,2069,32.1
 2026-10-02,Synergy Pacific Private Limited,Active,Uncapped,386.9,135.3,1111,59.8
@@ -421,8 +421,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-02,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,78.6,84.5,26,46.2
 2026-10-09,All DoCs,All onboard,Uncapped,105.0,0.0,7025,14.7
 2026-10-09,All DoCs,All onboard,Capped,22.4,0.0,7025,14.7
-2026-10-09,All DoCs,Registered,Uncapped,164.3,8.8,6411,23.1
-2026-10-09,All DoCs,Registered,Capped,34.5,8.8,6411,23.1
+2026-10-09,All DoCs,Registered,Uncapped,164.2,8.8,6412,23.1
+2026-10-09,All DoCs,Registered,Capped,34.5,8.8,6412,23.1
 2026-10-09,All DoCs,Engaged,Uncapped,200.4,19.6,7025,28.0
 2026-10-09,All DoCs,Engaged,Capped,42.7,19.6,7025,28.0
 2026-10-09,All DoCs,Active,Uncapped,408.3,118.4,3349,58.8
@@ -583,8 +583,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-09,Synergy Navis marine Private Limited,Active,Capped,78.7,100.0,177,57.1
 2026-10-09,Synergy Ocean Maritime Inc.,All onboard,Uncapped,150.2,0.0,271,22.9
 2026-10-09,Synergy Ocean Maritime Inc.,All onboard,Capped,28.6,0.0,271,22.9
-2026-10-09,Synergy Ocean Maritime Inc.,Registered,Uncapped,216.8,7.8,254,33.1
-2026-10-09,Synergy Ocean Maritime Inc.,Registered,Capped,41.1,7.8,254,33.1
+2026-10-09,Synergy Ocean Maritime Inc.,Registered,Uncapped,216.3,7.8,255,33.0
+2026-10-09,Synergy Ocean Maritime Inc.,Registered,Capped,41.0,7.8,255,33.0
 2026-10-09,Synergy Ocean Maritime Inc.,Engaged,Uncapped,300.4,76.6,271,45.8
 2026-10-09,Synergy Ocean Maritime Inc.,Engaged,Capped,57.2,76.6,271,45.8
 2026-10-09,Synergy Ocean Maritime Inc.,Active,Uncapped,474.9,240.3,170,72.9
@@ -599,16 +599,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-09,Synergy Oceanic Services India Pvt Ltd,Active,Capped,78.2,100.0,80,58.8
 2026-10-09,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,168.9,2.3,188,18.9
 2026-10-09,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,25.9,2.3,188,18.9
-2026-10-09,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,200.2,4.0,174,22.5
-2026-10-09,Synergy Onyx Marine Pvt Ltd,Registered,Capped,30.4,4.0,174,22.5
+2026-10-09,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,199.3,3.9,174,22.4
+2026-10-09,Synergy Onyx Marine Pvt Ltd,Registered,Capped,30.3,3.9,174,22.4
 2026-10-09,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,256.1,16.9,188,28.7
 2026-10-09,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,39.3,16.9,188,28.7
 2026-10-09,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,612.6,219.8,77,70.1
 2026-10-09,Synergy Onyx Marine Pvt Ltd,Active,Capped,83.4,100.0,77,70.1
 2026-10-09,Synergy Pacific Private Limited,All onboard,Uncapped,146.3,7.5,2100,22.4
 2026-10-09,Synergy Pacific Private Limited,All onboard,Capped,33.6,7.5,2100,22.4
-2026-10-09,Synergy Pacific Private Limited,Registered,Uncapped,166.3,16.7,2018,25.5
-2026-10-09,Synergy Pacific Private Limited,Registered,Capped,37.9,16.7,2018,25.5
+2026-10-09,Synergy Pacific Private Limited,Registered,Uncapped,166.2,16.5,2018,25.4
+2026-10-09,Synergy Pacific Private Limited,Registered,Capped,37.9,16.5,2018,25.4
 2026-10-09,Synergy Pacific Private Limited,Engaged,Uncapped,202.2,32.0,2100,30.9
 2026-10-09,Synergy Pacific Private Limited,Engaged,Capped,46.4,32.0,2100,30.9
 2026-10-09,Synergy Pacific Private Limited,Active,Uncapped,369.3,118.4,1119,58.0
@@ -631,8 +631,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-09,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,77.3,84.5,26,46.2
 2026-10-16,All DoCs,All onboard,Uncapped,112.5,0.0,7111,14.5
 2026-10-16,All DoCs,All onboard,Capped,22.8,0.0,7111,14.5
-2026-10-16,All DoCs,Registered,Uncapped,176.1,10.4,6497,22.7
-2026-10-16,All DoCs,Registered,Capped,35.1,10.4,6497,22.7
+2026-10-16,All DoCs,Registered,Uncapped,176.0,10.4,6498,22.7
+2026-10-16,All DoCs,Registered,Capped,35.1,10.4,6498,22.7
 2026-10-16,All DoCs,Engaged,Uncapped,212.0,21.0,7111,27.3
 2026-10-16,All DoCs,Engaged,Capped,42.9,21.0,7111,27.3
 2026-10-16,All DoCs,Active,Uncapped,427.8,118.4,3429,56.5
@@ -769,7 +769,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-16,Synergy Maritime Gas Pte. Ltd,Active,Capped,74.5,100.0,13,53.8
 2026-10-16,Synergy Maritime Private Limited,All onboard,Uncapped,110.4,1.6,1756,15.4
 2026-10-16,Synergy Maritime Private Limited,All onboard,Capped,25.1,1.6,1756,15.4
-2026-10-16,Synergy Maritime Private Limited,Registered,Uncapped,158.7,12.0,1591,22.2
+2026-10-16,Synergy Maritime Private Limited,Registered,Uncapped,158.6,12.0,1591,22.2
 2026-10-16,Synergy Maritime Private Limited,Registered,Capped,35.7,12.0,1591,22.2
 2026-10-16,Synergy Maritime Private Limited,Engaged,Uncapped,185.3,23.3,1756,25.8
 2026-10-16,Synergy Maritime Private Limited,Engaged,Capped,42.1,23.3,1756,25.8
@@ -793,8 +793,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-16,Synergy Navis marine Private Limited,Active,Capped,78.3,100.0,180,56.1
 2026-10-16,Synergy Ocean Maritime Inc.,All onboard,Uncapped,129.5,0.0,271,22.9
 2026-10-16,Synergy Ocean Maritime Inc.,All onboard,Capped,29.0,0.0,271,22.9
-2026-10-16,Synergy Ocean Maritime Inc.,Registered,Uncapped,186.9,9.4,254,33.1
-2026-10-16,Synergy Ocean Maritime Inc.,Registered,Capped,41.6,9.4,254,33.1
+2026-10-16,Synergy Ocean Maritime Inc.,Registered,Uncapped,186.4,9.5,255,33.0
+2026-10-16,Synergy Ocean Maritime Inc.,Registered,Capped,41.5,9.5,255,33.0
 2026-10-16,Synergy Ocean Maritime Inc.,Engaged,Uncapped,259.0,77.7,271,45.8
 2026-10-16,Synergy Ocean Maritime Inc.,Engaged,Capped,57.9,77.7,271,45.8
 2026-10-16,Synergy Ocean Maritime Inc.,Active,Uncapped,405.9,213.1,171,72.5
@@ -809,16 +809,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-16,Synergy Oceanic Services India Pvt Ltd,Active,Capped,77.5,100.0,82,53.7
 2026-10-16,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,162.9,2.6,191,19.3
 2026-10-16,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,26.7,2.6,191,19.3
-2026-10-16,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,193.0,4.2,177,22.9
-2026-10-16,Synergy Onyx Marine Pvt Ltd,Registered,Capped,31.2,4.2,177,22.9
+2026-10-16,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,192.2,4.2,177,22.8
+2026-10-16,Synergy Onyx Marine Pvt Ltd,Registered,Capped,31.1,4.2,177,22.8
 2026-10-16,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,243.1,16.9,191,28.8
 2026-10-16,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,39.8,16.9,191,28.8
 2026-10-16,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,568.2,194.5,80,68.8
 2026-10-16,Synergy Onyx Marine Pvt Ltd,Active,Capped,82.9,100.0,80,68.8
 2026-10-16,Synergy Pacific Private Limited,All onboard,Uncapped,136.6,8.5,2118,21.1
 2026-10-16,Synergy Pacific Private Limited,All onboard,Capped,33.9,8.5,2118,21.1
-2026-10-16,Synergy Pacific Private Limited,Registered,Uncapped,155.2,16.9,2036,24.0
-2026-10-16,Synergy Pacific Private Limited,Registered,Capped,38.4,16.9,2036,24.0
+2026-10-16,Synergy Pacific Private Limited,Registered,Uncapped,155.1,16.9,2036,24.0
+2026-10-16,Synergy Pacific Private Limited,Registered,Capped,38.3,16.9,2036,24.0
 2026-10-16,Synergy Pacific Private Limited,Engaged,Uncapped,187.1,33.8,2118,28.9
 2026-10-16,Synergy Pacific Private Limited,Engaged,Capped,46.5,33.8,2118,28.9
 2026-10-16,Synergy Pacific Private Limited,Active,Uncapped,337.4,101.5,1139,53.8
@@ -841,8 +841,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-16,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,71.4,84.5,23,30.4
 2026-10-23,All DoCs,All onboard,Uncapped,100.7,0.8,7217,14.1
 2026-10-23,All DoCs,All onboard,Capped,22.5,0.8,7217,14.1
-2026-10-23,All DoCs,Registered,Uncapped,157.6,10.7,6603,22.1
-2026-10-23,All DoCs,Registered,Capped,34.8,10.7,6603,22.1
+2026-10-23,All DoCs,Registered,Uncapped,157.5,10.7,6604,22.1
+2026-10-23,All DoCs,Registered,Capped,34.8,10.7,6604,22.1
 2026-10-23,All DoCs,Engaged,Uncapped,187.0,19.0,7217,26.1
 2026-10-23,All DoCs,Engaged,Capped,41.9,19.0,7217,26.1
 2026-10-23,All DoCs,Active,Uncapped,386.2,117.7,3380,55.8
@@ -979,8 +979,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-23,Synergy Maritime Gas Pte. Ltd,Active,Capped,78.7,100.0,13,61.5
 2026-10-23,Synergy Maritime Private Limited,All onboard,Uncapped,94.5,1.7,1783,14.6
 2026-10-23,Synergy Maritime Private Limited,All onboard,Capped,24.5,1.7,1783,14.6
-2026-10-23,Synergy Maritime Private Limited,Registered,Uncapped,135.7,11.3,1618,21.0
-2026-10-23,Synergy Maritime Private Limited,Registered,Capped,34.8,11.3,1618,21.0
+2026-10-23,Synergy Maritime Private Limited,Registered,Uncapped,135.7,11.2,1618,21.0
+2026-10-23,Synergy Maritime Private Limited,Registered,Capped,34.8,11.2,1618,21.0
 2026-10-23,Synergy Maritime Private Limited,Engaged,Uncapped,156.2,19.2,1783,24.1
 2026-10-23,Synergy Maritime Private Limited,Engaged,Capped,40.5,19.2,1783,24.1
 2026-10-23,Synergy Maritime Private Limited,Active,Uncapped,326.9,101.5,821,52.4
@@ -1003,8 +1003,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-23,Synergy Navis marine Private Limited,Active,Capped,76.3,100.0,177,55.9
 2026-10-23,Synergy Ocean Maritime Inc.,All onboard,Uncapped,128.6,0.0,274,22.7
 2026-10-23,Synergy Ocean Maritime Inc.,All onboard,Capped,29.2,0.0,274,22.7
-2026-10-23,Synergy Ocean Maritime Inc.,Registered,Uncapped,185.6,11.0,257,32.8
-2026-10-23,Synergy Ocean Maritime Inc.,Registered,Capped,41.9,11.0,257,32.8
+2026-10-23,Synergy Ocean Maritime Inc.,Registered,Uncapped,185.2,11.2,258,32.7
+2026-10-23,Synergy Ocean Maritime Inc.,Registered,Capped,41.9,11.2,258,32.7
 2026-10-23,Synergy Ocean Maritime Inc.,Engaged,Uncapped,254.4,77.6,274,44.9
 2026-10-23,Synergy Ocean Maritime Inc.,Engaged,Capped,57.8,77.6,274,44.9
 2026-10-23,Synergy Ocean Maritime Inc.,Active,Uncapped,396.5,201.0,174,70.7
@@ -1019,15 +1019,15 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-23,Synergy Oceanic Services India Pvt Ltd,Active,Capped,80.6,100.0,75,60.0
 2026-10-23,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,179.0,3.2,196,20.0
 2026-10-23,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,27.7,3.2,196,20.0
-2026-10-23,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,212.1,5.1,182,23.8
-2026-10-23,Synergy Onyx Marine Pvt Ltd,Registered,Capped,32.5,5.1,182,23.8
+2026-10-23,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,211.2,5.0,182,23.7
+2026-10-23,Synergy Onyx Marine Pvt Ltd,Registered,Capped,32.4,5.0,182,23.7
 2026-10-23,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,260.2,16.9,196,29.1
 2026-10-23,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,40.3,16.9,196,29.1
 2026-10-23,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,617.0,186.0,81,70.4
 2026-10-23,Synergy Onyx Marine Pvt Ltd,Active,Capped,84.8,100.0,81,70.4
 2026-10-23,Synergy Pacific Private Limited,All onboard,Uncapped,136.1,10.8,2161,21.2
 2026-10-23,Synergy Pacific Private Limited,All onboard,Capped,34.3,10.8,2161,21.2
-2026-10-23,Synergy Pacific Private Limited,Registered,Uncapped,154.7,16.9,2079,24.1
+2026-10-23,Synergy Pacific Private Limited,Registered,Uncapped,154.6,16.9,2079,24.1
 2026-10-23,Synergy Pacific Private Limited,Registered,Capped,38.7,16.9,2079,24.1
 2026-10-23,Synergy Pacific Private Limited,Engaged,Uncapped,182.8,33.8,2161,28.4
 2026-10-23,Synergy Pacific Private Limited,Engaged,Capped,46.0,33.8,2161,28.4
@@ -1051,8 +1051,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-23,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,73.7,84.5,23,34.8
 2026-10-30,All DoCs,All onboard,Uncapped,100.9,0.8,7322,14.5
 2026-10-30,All DoCs,All onboard,Capped,23.0,0.8,7322,14.5
-2026-10-30,All DoCs,Registered,Uncapped,157.9,12.1,6708,22.8
-2026-10-30,All DoCs,Registered,Capped,35.6,12.1,6708,22.8
+2026-10-30,All DoCs,Registered,Uncapped,157.9,12.1,6709,22.8
+2026-10-30,All DoCs,Registered,Capped,35.6,12.1,6709,22.8
 2026-10-30,All DoCs,Engaged,Uncapped,184.7,19.5,7322,26.5
 2026-10-30,All DoCs,Engaged,Capped,42.2,19.5,7322,26.5
 2026-10-30,All DoCs,Active,Uncapped,379.2,118.4,3447,56.3
@@ -1189,7 +1189,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-30,Synergy Maritime Gas Pte. Ltd,Active,Capped,78.7,100.0,13,61.5
 2026-10-30,Synergy Maritime Private Limited,All onboard,Uncapped,83.9,1.7,1798,15.0
 2026-10-30,Synergy Maritime Private Limited,All onboard,Capped,24.6,1.7,1798,15.0
-2026-10-30,Synergy Maritime Private Limited,Registered,Uncapped,120.5,11.5,1633,21.7
+2026-10-30,Synergy Maritime Private Limited,Registered,Uncapped,120.4,11.5,1633,21.7
 2026-10-30,Synergy Maritime Private Limited,Registered,Capped,35.0,11.5,1633,21.7
 2026-10-30,Synergy Maritime Private Limited,Engaged,Uncapped,137.5,18.1,1798,24.6
 2026-10-30,Synergy Maritime Private Limited,Engaged,Capped,40.4,18.1,1798,24.6
@@ -1213,8 +1213,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-30,Synergy Navis marine Private Limited,Active,Capped,74.9,100.0,179,53.6
 2026-10-30,Synergy Ocean Maritime Inc.,All onboard,Uncapped,195.3,0.0,284,24.5
 2026-10-30,Synergy Ocean Maritime Inc.,All onboard,Capped,30.8,0.0,284,24.5
-2026-10-30,Synergy Ocean Maritime Inc.,Registered,Uncapped,282.0,17.3,267,35.5
-2026-10-30,Synergy Ocean Maritime Inc.,Registered,Capped,44.2,17.3,267,35.5
+2026-10-30,Synergy Ocean Maritime Inc.,Registered,Uncapped,281.3,17.5,268,35.4
+2026-10-30,Synergy Ocean Maritime Inc.,Registered,Capped,44.1,17.5,268,35.4
 2026-10-30,Synergy Ocean Maritime Inc.,Engaged,Uncapped,372.8,83.2,284,46.8
 2026-10-30,Synergy Ocean Maritime Inc.,Engaged,Capped,58.7,83.2,284,46.8
 2026-10-30,Synergy Ocean Maritime Inc.,Active,Uncapped,577.8,219.8,182,73.1
@@ -1229,15 +1229,15 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-30,Synergy Oceanic Services India Pvt Ltd,Active,Capped,83.8,100.0,77,63.6
 2026-10-30,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,176.9,3.3,199,18.9
 2026-10-30,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,28.4,3.3,199,18.9
-2026-10-30,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,209.6,5.3,185,22.5
-2026-10-30,Synergy Onyx Marine Pvt Ltd,Registered,Capped,33.2,5.3,185,22.5
+2026-10-30,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,208.7,5.3,185,22.4
+2026-10-30,Synergy Onyx Marine Pvt Ltd,Registered,Capped,33.1,5.3,185,22.4
 2026-10-30,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,253.3,16.9,199,27.1
 2026-10-30,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,40.6,16.9,199,27.1
 2026-10-30,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,593.9,169.1,83,65.1
 2026-10-30,Synergy Onyx Marine Pvt Ltd,Active,Capped,84.0,100.0,83,65.1
 2026-10-30,Synergy Pacific Private Limited,All onboard,Uncapped,135.0,12.9,2197,21.9
 2026-10-30,Synergy Pacific Private Limited,All onboard,Capped,35.2,12.9,2197,21.9
-2026-10-30,Synergy Pacific Private Limited,Registered,Uncapped,153.4,16.9,2115,24.9
+2026-10-30,Synergy Pacific Private Limited,Registered,Uncapped,153.3,16.9,2115,24.9
 2026-10-30,Synergy Pacific Private Limited,Registered,Capped,39.9,16.9,2115,24.9
 2026-10-30,Synergy Pacific Private Limited,Engaged,Uncapped,178.3,33.8,2197,28.9
 2026-10-30,Synergy Pacific Private Limited,Engaged,Capped,46.6,33.8,2197,28.9
@@ -1261,8 +1261,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-10-30,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,72.8,77.9,22,36.4
 2026-11-06,All DoCs,All onboard,Uncapped,105.3,0.9,7426,14.7
 2026-11-06,All DoCs,All onboard,Capped,23.4,0.9,7426,14.7
-2026-11-06,All DoCs,Registered,Uncapped,164.9,13.2,6812,23.0
-2026-11-06,All DoCs,Registered,Capped,36.2,13.2,6812,23.0
+2026-11-06,All DoCs,Registered,Uncapped,164.8,13.2,6813,23.0
+2026-11-06,All DoCs,Registered,Capped,36.2,13.2,6813,23.0
 2026-11-06,All DoCs,Engaged,Uncapped,190.0,19.7,7426,26.4
 2026-11-06,All DoCs,Engaged,Capped,42.3,19.7,7426,26.4
 2026-11-06,All DoCs,Active,Uncapped,391.9,118.4,3482,56.4
@@ -1399,7 +1399,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-06,Synergy Maritime Gas Pte. Ltd,Active,Capped,79.4,100.0,12,66.7
 2026-11-06,Synergy Maritime Private Limited,All onboard,Uncapped,96.0,1.8,1811,14.7
 2026-11-06,Synergy Maritime Private Limited,All onboard,Capped,24.6,1.8,1811,14.7
-2026-11-06,Synergy Maritime Private Limited,Registered,Uncapped,138.0,12.1,1646,21.2
+2026-11-06,Synergy Maritime Private Limited,Registered,Uncapped,137.9,12.1,1646,21.2
 2026-11-06,Synergy Maritime Private Limited,Registered,Capped,35.0,12.1,1646,21.2
 2026-11-06,Synergy Maritime Private Limited,Engaged,Uncapped,156.3,18.2,1811,23.9
 2026-11-06,Synergy Maritime Private Limited,Engaged,Capped,40.1,18.2,1811,23.9
@@ -1423,8 +1423,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-06,Synergy Navis marine Private Limited,Active,Capped,76.0,100.0,168,53.0
 2026-11-06,Synergy Ocean Maritime Inc.,All onboard,Uncapped,178.4,0.0,292,26.0
 2026-11-06,Synergy Ocean Maritime Inc.,All onboard,Capped,32.4,0.0,292,26.0
-2026-11-06,Synergy Ocean Maritime Inc.,Registered,Uncapped,257.5,33.8,275,37.6
-2026-11-06,Synergy Ocean Maritime Inc.,Registered,Capped,46.6,33.8,275,37.6
+2026-11-06,Synergy Ocean Maritime Inc.,Registered,Uncapped,256.9,33.6,276,37.5
+2026-11-06,Synergy Ocean Maritime Inc.,Registered,Capped,46.5,33.6,276,37.5
 2026-11-06,Synergy Ocean Maritime Inc.,Engaged,Uncapped,331.1,88.2,292,48.3
 2026-11-06,Synergy Ocean Maritime Inc.,Engaged,Capped,60.2,88.2,292,48.3
 2026-11-06,Synergy Ocean Maritime Inc.,Active,Uncapped,494.9,225.2,194,72.7
@@ -1439,15 +1439,15 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-06,Synergy Oceanic Services India Pvt Ltd,Active,Capped,85.4,100.0,77,67.5
 2026-11-06,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,139.5,3.3,199,16.8
 2026-11-06,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,27.4,3.3,199,16.8
-2026-11-06,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,165.2,5.3,185,20.0
-2026-11-06,Synergy Onyx Marine Pvt Ltd,Registered,Capped,32.1,5.3,185,20.0
+2026-11-06,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,164.5,5.3,185,19.9
+2026-11-06,Synergy Onyx Marine Pvt Ltd,Registered,Capped,31.9,5.3,185,19.9
 2026-11-06,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,199.7,16.9,199,24.1
 2026-11-06,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,39.2,16.9,199,24.1
 2026-11-06,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,471.1,152.2,82,58.5
 2026-11-06,Synergy Onyx Marine Pvt Ltd,Active,Capped,81.4,100.0,82,58.5
 2026-11-06,Synergy Pacific Private Limited,All onboard,Uncapped,129.2,16.9,2233,22.4
 2026-11-06,Synergy Pacific Private Limited,All onboard,Capped,36.5,16.9,2233,22.4
-2026-11-06,Synergy Pacific Private Limited,Registered,Uncapped,146.9,17.7,2151,25.5
+2026-11-06,Synergy Pacific Private Limited,Registered,Uncapped,146.8,17.7,2151,25.5
 2026-11-06,Synergy Pacific Private Limited,Registered,Capped,41.3,17.7,2151,25.5
 2026-11-06,Synergy Pacific Private Limited,Engaged,Uncapped,168.0,33.8,2233,29.1
 2026-11-06,Synergy Pacific Private Limited,Engaged,Capped,47.4,33.8,2233,29.1
@@ -1471,8 +1471,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-06,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,74.7,84.5,25,48.0
 2026-11-13,All DoCs,All onboard,Uncapped,114.2,0.9,7546,14.5
 2026-11-13,All DoCs,All onboard,Capped,23.7,0.9,7546,14.5
-2026-11-13,All DoCs,Registered,Uncapped,178.9,15.4,6932,22.7
-2026-11-13,All DoCs,Registered,Capped,36.7,15.4,6932,22.7
+2026-11-13,All DoCs,Registered,Uncapped,178.8,15.4,6933,22.7
+2026-11-13,All DoCs,Registered,Capped,36.7,15.4,6933,22.7
 2026-11-13,All DoCs,Engaged,Uncapped,202.8,20.0,7546,25.7
 2026-11-13,All DoCs,Engaged,Capped,42.1,20.0,7546,25.7
 2026-11-13,All DoCs,Active,Uncapped,417.9,108.7,3546,54.7
@@ -1609,8 +1609,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-13,Synergy Maritime Gas Pte. Ltd,Active,Capped,77.1,100.0,18,61.1
 2026-11-13,Synergy Maritime Private Limited,All onboard,Uncapped,81.1,1.9,1820,13.2
 2026-11-13,Synergy Maritime Private Limited,All onboard,Capped,23.7,1.9,1820,13.2
-2026-11-13,Synergy Maritime Private Limited,Registered,Uncapped,116.5,11.2,1655,19.0
-2026-11-13,Synergy Maritime Private Limited,Registered,Capped,33.8,11.2,1655,19.0
+2026-11-13,Synergy Maritime Private Limited,Registered,Uncapped,116.4,11.1,1655,19.0
+2026-11-13,Synergy Maritime Private Limited,Registered,Capped,33.7,11.1,1655,19.0
 2026-11-13,Synergy Maritime Private Limited,Engaged,Uncapped,131.3,16.9,1820,21.4
 2026-11-13,Synergy Maritime Private Limited,Engaged,Capped,38.4,16.9,1820,21.4
 2026-11-13,Synergy Maritime Private Limited,Active,Uncapped,291.4,93.7,779,49.9
@@ -1633,8 +1633,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-13,Synergy Navis marine Private Limited,Active,Capped,73.7,84.5,166,49.4
 2026-11-13,Synergy Ocean Maritime Inc.,All onboard,Uncapped,158.9,0.0,294,26.6
 2026-11-13,Synergy Ocean Maritime Inc.,All onboard,Capped,32.8,0.0,294,26.6
-2026-11-13,Synergy Ocean Maritime Inc.,Registered,Uncapped,229.4,33.8,277,38.4
-2026-11-13,Synergy Ocean Maritime Inc.,Registered,Capped,47.1,33.8,277,38.4
+2026-11-13,Synergy Ocean Maritime Inc.,Registered,Uncapped,228.8,33.8,278,38.3
+2026-11-13,Synergy Ocean Maritime Inc.,Registered,Capped,47.0,33.8,278,38.3
 2026-11-13,Synergy Ocean Maritime Inc.,Engaged,Uncapped,292.9,86.0,294,49.0
 2026-11-13,Synergy Ocean Maritime Inc.,Engaged,Capped,60.4,86.0,294,49.0
 2026-11-13,Synergy Ocean Maritime Inc.,Active,Uncapped,433.7,211.4,197,73.1
@@ -1649,15 +1649,15 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-13,Synergy Oceanic Services India Pvt Ltd,Active,Capped,85.1,100.0,77,66.2
 2026-11-13,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,126.3,3.3,199,15.8
 2026-11-13,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,26.6,3.3,199,15.8
-2026-11-13,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,149.6,5.3,185,18.8
-2026-11-13,Synergy Onyx Marine Pvt Ltd,Registered,Capped,31.1,5.3,185,18.8
+2026-11-13,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,149.0,5.3,185,18.7
+2026-11-13,Synergy Onyx Marine Pvt Ltd,Registered,Capped,31.0,5.3,185,18.7
 2026-11-13,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,181.0,16.9,199,22.6
 2026-11-13,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,38.0,16.9,199,22.6
 2026-11-13,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,424.4,120.1,82,54.9
 2026-11-13,Synergy Onyx Marine Pvt Ltd,Active,Capped,77.5,100.0,82,54.9
 2026-11-13,Synergy Pacific Private Limited,All onboard,Uncapped,136.0,16.9,2268,21.9
 2026-11-13,Synergy Pacific Private Limited,All onboard,Capped,37.2,16.9,2268,21.9
-2026-11-13,Synergy Pacific Private Limited,Registered,Uncapped,154.6,23.9,2186,24.9
+2026-11-13,Synergy Pacific Private Limited,Registered,Uncapped,154.5,23.9,2186,24.9
 2026-11-13,Synergy Pacific Private Limited,Registered,Capped,42.2,23.9,2186,24.9
 2026-11-13,Synergy Pacific Private Limited,Engaged,Uncapped,174.0,33.8,2268,28.0
 2026-11-13,Synergy Pacific Private Limited,Engaged,Capped,47.7,33.8,2268,28.0
@@ -1681,8 +1681,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-13,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,69.5,76.1,26,42.3
 2026-11-20,All DoCs,All onboard,Uncapped,104.9,1.0,7646,14.5
 2026-11-20,All DoCs,All onboard,Capped,23.9,1.0,7646,14.5
-2026-11-20,All DoCs,Registered,Uncapped,164.3,16.9,7032,22.7
-2026-11-20,All DoCs,Registered,Capped,37.0,16.9,7032,22.7
+2026-11-20,All DoCs,Registered,Uncapped,164.2,16.9,7033,22.7
+2026-11-20,All DoCs,Registered,Capped,37.0,16.9,7033,22.7
 2026-11-20,All DoCs,Engaged,Uncapped,183.8,19.8,7646,25.3
 2026-11-20,All DoCs,Engaged,Capped,41.9,19.8,7646,25.3
 2026-11-20,All DoCs,Active,Uncapped,379.9,112.7,3566,54.3
@@ -1843,8 +1843,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-20,Synergy Navis marine Private Limited,Active,Capped,74.5,88.7,170,50.6
 2026-11-20,Synergy Ocean Maritime Inc.,All onboard,Uncapped,176.8,0.9,300,25.8
 2026-11-20,Synergy Ocean Maritime Inc.,All onboard,Capped,32.9,0.9,300,25.8
-2026-11-20,Synergy Ocean Maritime Inc.,Registered,Uncapped,255.2,33.8,283,37.3
-2026-11-20,Synergy Ocean Maritime Inc.,Registered,Capped,47.2,33.8,283,37.3
+2026-11-20,Synergy Ocean Maritime Inc.,Registered,Uncapped,254.6,33.8,284,37.2
+2026-11-20,Synergy Ocean Maritime Inc.,Registered,Capped,47.1,33.8,284,37.2
 2026-11-20,Synergy Ocean Maritime Inc.,Engaged,Uncapped,319.4,84.5,300,46.7
 2026-11-20,Synergy Ocean Maritime Inc.,Engaged,Capped,59.4,84.5,300,46.7
 2026-11-20,Synergy Ocean Maritime Inc.,Active,Uncapped,483.2,207.5,197,71.1
@@ -1859,16 +1859,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-20,Synergy Oceanic Services India Pvt Ltd,Active,Capped,87.2,100.0,75,70.7
 2026-11-20,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,115.3,3.3,199,14.0
 2026-11-20,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,25.1,3.3,199,14.0
-2026-11-20,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,136.5,5.1,185,16.7
-2026-11-20,Synergy Onyx Marine Pvt Ltd,Registered,Capped,29.4,5.1,185,16.7
+2026-11-20,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,135.9,5.0,185,16.6
+2026-11-20,Synergy Onyx Marine Pvt Ltd,Registered,Capped,29.3,5.0,185,16.6
 2026-11-20,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,165.1,16.9,199,20.1
 2026-11-20,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,35.9,16.9,199,20.1
 2026-11-20,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,405.2,114.1,78,51.3
 2026-11-20,Synergy Onyx Marine Pvt Ltd,Active,Capped,75.6,100.0,78,51.3
 2026-11-20,Synergy Pacific Private Limited,All onboard,Uncapped,135.2,16.9,2299,22.3
 2026-11-20,Synergy Pacific Private Limited,All onboard,Capped,37.7,16.9,2299,22.3
-2026-11-20,Synergy Pacific Private Limited,Registered,Uncapped,153.6,25.9,2217,25.4
-2026-11-20,Synergy Pacific Private Limited,Registered,Capped,42.7,25.9,2217,25.4
+2026-11-20,Synergy Pacific Private Limited,Registered,Uncapped,153.5,25.8,2217,25.4
+2026-11-20,Synergy Pacific Private Limited,Registered,Capped,42.7,25.8,2217,25.4
 2026-11-20,Synergy Pacific Private Limited,Engaged,Uncapped,170.6,33.8,2299,28.1
 2026-11-20,Synergy Pacific Private Limited,Engaged,Capped,47.6,33.8,2299,28.1
 2026-11-20,Synergy Pacific Private Limited,Active,Uncapped,279.7,84.5,1353,47.8
@@ -1891,8 +1891,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-20,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,69.5,76.1,26,38.5
 2026-11-27,All DoCs,All onboard,Uncapped,96.3,1.2,7728,14.7
 2026-11-27,All DoCs,All onboard,Capped,24.3,1.2,7728,14.7
-2026-11-27,All DoCs,Registered,Uncapped,150.9,16.9,7114,23.1
-2026-11-27,All DoCs,Registered,Capped,37.7,16.9,7114,23.1
+2026-11-27,All DoCs,Registered,Uncapped,150.8,16.9,7115,23.1
+2026-11-27,All DoCs,Registered,Capped,37.7,16.9,7115,23.1
 2026-11-27,All DoCs,Engaged,Uncapped,167.1,20.6,7728,25.5
 2026-11-27,All DoCs,Engaged,Capped,42.1,20.6,7728,25.5
 2026-11-27,All DoCs,Active,Uncapped,340.0,105.0,3648,53.9
@@ -2029,8 +2029,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-27,Synergy Maritime Gas Pte. Ltd,Active,Capped,82.6,100.0,21,61.9
 2026-11-27,Synergy Maritime Private Limited,All onboard,Uncapped,90.7,2.5,1880,13.8
 2026-11-27,Synergy Maritime Private Limited,All onboard,Capped,24.6,2.5,1880,13.8
-2026-11-27,Synergy Maritime Private Limited,Registered,Uncapped,130.4,14.2,1715,19.9
-2026-11-27,Synergy Maritime Private Limited,Registered,Capped,35.1,14.2,1715,19.9
+2026-11-27,Synergy Maritime Private Limited,Registered,Uncapped,130.3,14.2,1715,19.9
+2026-11-27,Synergy Maritime Private Limited,Registered,Capped,35.0,14.2,1715,19.9
 2026-11-27,Synergy Maritime Private Limited,Engaged,Uncapped,142.1,16.9,1880,21.6
 2026-11-27,Synergy Maritime Private Limited,Engaged,Capped,38.5,16.9,1880,21.6
 2026-11-27,Synergy Maritime Private Limited,Active,Uncapped,312.3,95.1,817,49.8
@@ -2053,8 +2053,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-27,Synergy Navis marine Private Limited,Active,Capped,73.8,100.0,169,50.9
 2026-11-27,Synergy Ocean Maritime Inc.,All onboard,Uncapped,162.9,1.3,306,26.6
 2026-11-27,Synergy Ocean Maritime Inc.,All onboard,Capped,33.1,1.3,306,26.6
-2026-11-27,Synergy Ocean Maritime Inc.,Registered,Uncapped,235.1,33.8,289,38.4
-2026-11-27,Synergy Ocean Maritime Inc.,Registered,Capped,47.6,33.8,289,38.4
+2026-11-27,Synergy Ocean Maritime Inc.,Registered,Uncapped,234.5,33.8,290,38.3
+2026-11-27,Synergy Ocean Maritime Inc.,Registered,Capped,47.5,33.8,290,38.3
 2026-11-27,Synergy Ocean Maritime Inc.,Engaged,Uncapped,288.5,84.5,306,47.1
 2026-11-27,Synergy Ocean Maritime Inc.,Engaged,Capped,58.7,84.5,306,47.1
 2026-11-27,Synergy Ocean Maritime Inc.,Active,Uncapped,437.7,206.4,200,72.0
@@ -2069,16 +2069,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-27,Synergy Oceanic Services India Pvt Ltd,Active,Capped,87.5,100.0,74,71.6
 2026-11-27,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,105.2,3.4,199,13.7
 2026-11-27,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,24.8,3.4,199,13.7
-2026-11-27,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,124.4,5.3,185,16.2
-2026-11-27,Synergy Onyx Marine Pvt Ltd,Registered,Capped,29.1,5.3,185,16.2
+2026-11-27,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,123.9,5.3,185,16.2
+2026-11-27,Synergy Onyx Marine Pvt Ltd,Registered,Capped,28.9,5.3,185,16.2
 2026-11-27,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,150.6,16.9,199,19.6
 2026-11-27,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,35.6,16.9,199,19.6
 2026-11-27,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,362.5,84.5,79,49.4
 2026-11-27,Synergy Onyx Marine Pvt Ltd,Active,Capped,72.7,84.5,79,49.4
 2026-11-27,Synergy Pacific Private Limited,All onboard,Uncapped,134.7,16.9,2328,22.6
 2026-11-27,Synergy Pacific Private Limited,All onboard,Capped,38.7,16.9,2328,22.6
-2026-11-27,Synergy Pacific Private Limited,Registered,Uncapped,153.0,28.3,2246,25.7
-2026-11-27,Synergy Pacific Private Limited,Registered,Capped,43.8,28.3,2246,25.7
+2026-11-27,Synergy Pacific Private Limited,Registered,Uncapped,153.0,28.2,2246,25.7
+2026-11-27,Synergy Pacific Private Limited,Registered,Capped,43.8,28.2,2246,25.7
 2026-11-27,Synergy Pacific Private Limited,Engaged,Uncapped,167.9,33.8,2328,28.1
 2026-11-27,Synergy Pacific Private Limited,Engaged,Capped,48.3,33.8,2328,28.1
 2026-11-27,Synergy Pacific Private Limited,Active,Uncapped,269.6,84.5,1399,46.8
@@ -2101,8 +2101,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-11-27,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,70.6,84.5,23,43.5
 2026-12-04,All DoCs,All onboard,Uncapped,101.6,1.8,7947,15.8
 2026-12-04,All DoCs,All onboard,Capped,26.0,1.8,7947,15.8
-2026-12-04,All DoCs,Registered,Uncapped,159.2,17.5,7333,24.8
-2026-12-04,All DoCs,Registered,Capped,40.5,17.5,7333,24.8
+2026-12-04,All DoCs,Registered,Uncapped,159.1,17.4,7334,24.8
+2026-12-04,All DoCs,Registered,Capped,40.5,17.4,7334,24.8
 2026-12-04,All DoCs,Engaged,Uncapped,171.3,24.7,7947,26.6
 2026-12-04,All DoCs,Engaged,Capped,43.9,24.7,7947,26.6
 2026-12-04,All DoCs,Active,Uncapped,326.3,101.5,4017,52.7
@@ -2239,7 +2239,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-04,Synergy Maritime Gas Pte. Ltd,Active,Capped,85.0,100.0,21,61.9
 2026-12-04,Synergy Maritime Private Limited,All onboard,Uncapped,92.0,3.5,1954,15.6
 2026-12-04,Synergy Maritime Private Limited,All onboard,Capped,26.9,3.5,1954,15.6
-2026-12-04,Synergy Maritime Private Limited,Registered,Uncapped,132.3,16.9,1789,22.5
+2026-12-04,Synergy Maritime Private Limited,Registered,Uncapped,132.2,16.9,1789,22.5
 2026-12-04,Synergy Maritime Private Limited,Registered,Capped,38.4,16.9,1789,22.5
 2026-12-04,Synergy Maritime Private Limited,Engaged,Uncapped,138.7,18.2,1954,23.5
 2026-12-04,Synergy Maritime Private Limited,Engaged,Capped,40.6,18.2,1954,23.5
@@ -2263,8 +2263,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-04,Synergy Navis marine Private Limited,Active,Capped,73.2,93.7,171,50.3
 2026-12-04,Synergy Ocean Maritime Inc.,All onboard,Uncapped,152.1,1.8,313,25.6
 2026-12-04,Synergy Ocean Maritime Inc.,All onboard,Capped,32.4,1.8,313,25.6
-2026-12-04,Synergy Ocean Maritime Inc.,Registered,Uncapped,219.5,33.8,296,37.1
-2026-12-04,Synergy Ocean Maritime Inc.,Registered,Capped,46.6,33.8,296,37.1
+2026-12-04,Synergy Ocean Maritime Inc.,Registered,Uncapped,219.0,33.8,297,37.0
+2026-12-04,Synergy Ocean Maritime Inc.,Registered,Capped,46.5,33.8,297,37.0
 2026-12-04,Synergy Ocean Maritime Inc.,Engaged,Uncapped,263.3,67.6,313,44.4
 2026-12-04,Synergy Ocean Maritime Inc.,Engaged,Capped,56.2,67.6,313,44.4
 2026-12-04,Synergy Ocean Maritime Inc.,Active,Uncapped,420.4,228.3,194,71.6
@@ -2279,15 +2279,15 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-04,Synergy Oceanic Services India Pvt Ltd,Active,Capped,88.0,100.0,69,76.8
 2026-12-04,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,194.5,16.9,224,24.6
 2026-12-04,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,37.3,16.9,224,24.6
-2026-12-04,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,230.5,22.9,210,29.2
-2026-12-04,Synergy Onyx Marine Pvt Ltd,Registered,Capped,43.9,22.9,210,29.2
+2026-12-04,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,229.6,21.7,210,29.0
+2026-12-04,Synergy Onyx Marine Pvt Ltd,Registered,Capped,43.7,21.7,210,29.0
 2026-12-04,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,247.5,33.8,224,31.2
 2026-12-04,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,47.5,33.8,224,31.2
 2026-12-04,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,444.5,157.6,122,57.4
 2026-12-04,Synergy Onyx Marine Pvt Ltd,Active,Capped,77.3,100.0,122,57.4
 2026-12-04,Synergy Pacific Private Limited,All onboard,Uncapped,145.9,21.7,2385,24.3
 2026-12-04,Synergy Pacific Private Limited,All onboard,Capped,41.6,21.7,2385,24.3
-2026-12-04,Synergy Pacific Private Limited,Registered,Uncapped,165.9,33.8,2303,27.6
+2026-12-04,Synergy Pacific Private Limited,Registered,Uncapped,165.8,33.8,2303,27.6
 2026-12-04,Synergy Pacific Private Limited,Registered,Capped,47.1,33.8,2303,27.6
 2026-12-04,Synergy Pacific Private Limited,Engaged,Uncapped,177.6,39.0,2385,29.5
 2026-12-04,Synergy Pacific Private Limited,Engaged,Capped,50.6,39.0,2385,29.5
@@ -2311,8 +2311,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-04,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,69.9,80.3,20,45.0
 2026-12-11,All DoCs,All onboard,Uncapped,111.7,2.1,8070,16.2
 2026-12-11,All DoCs,All onboard,Capped,26.7,2.1,8070,16.2
-2026-12-11,All DoCs,Registered,Uncapped,175.1,19.7,7456,25.4
-2026-12-11,All DoCs,Registered,Capped,41.5,19.7,7456,25.4
+2026-12-11,All DoCs,Registered,Uncapped,175.0,19.6,7457,25.4
+2026-12-11,All DoCs,Registered,Capped,41.5,19.6,7457,25.4
 2026-12-11,All DoCs,Engaged,Uncapped,185.5,26.7,8070,26.9
 2026-12-11,All DoCs,Engaged,Capped,44.3,26.7,8070,26.9
 2026-12-11,All DoCs,Active,Uncapped,346.2,101.5,4177,51.9
@@ -2449,7 +2449,7 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-11,Synergy Maritime Gas Pte. Ltd,Active,Capped,86.6,100.0,21,66.7
 2026-12-11,Synergy Maritime Private Limited,All onboard,Uncapped,84.1,3.8,1977,15.7
 2026-12-11,Synergy Maritime Private Limited,All onboard,Capped,26.8,3.8,1977,15.7
-2026-12-11,Synergy Maritime Private Limited,Registered,Uncapped,121.0,16.9,1812,22.7
+2026-12-11,Synergy Maritime Private Limited,Registered,Uncapped,120.9,16.9,1812,22.7
 2026-12-11,Synergy Maritime Private Limited,Registered,Capped,38.3,16.9,1812,22.7
 2026-12-11,Synergy Maritime Private Limited,Engaged,Uncapped,125.4,16.9,1977,23.5
 2026-12-11,Synergy Maritime Private Limited,Engaged,Capped,40.0,16.9,1977,23.5
@@ -2473,8 +2473,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-11,Synergy Navis marine Private Limited,Active,Capped,75.7,100.0,170,55.3
 2026-12-11,Synergy Ocean Maritime Inc.,All onboard,Uncapped,142.4,2.0,317,26.0
 2026-12-11,Synergy Ocean Maritime Inc.,All onboard,Capped,32.9,2.0,317,26.0
-2026-12-11,Synergy Ocean Maritime Inc.,Registered,Uncapped,205.5,33.8,300,37.6
-2026-12-11,Synergy Ocean Maritime Inc.,Registered,Capped,47.3,33.8,300,37.6
+2026-12-11,Synergy Ocean Maritime Inc.,Registered,Uncapped,205.0,33.8,301,37.5
+2026-12-11,Synergy Ocean Maritime Inc.,Registered,Capped,47.2,33.8,301,37.5
 2026-12-11,Synergy Ocean Maritime Inc.,Engaged,Uncapped,243.4,67.6,317,44.5
 2026-12-11,Synergy Ocean Maritime Inc.,Engaged,Capped,56.2,67.6,317,44.5
 2026-12-11,Synergy Ocean Maritime Inc.,Active,Uncapped,390.6,236.7,195,72.3
@@ -2489,8 +2489,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-11,Synergy Oceanic Services India Pvt Ltd,Active,Capped,87.6,100.0,68,75.0
 2026-12-11,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,239.6,17.7,231,29.8
 2026-12-11,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,42.5,17.7,231,29.8
-2026-12-11,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,284.0,35.1,217,35.4
-2026-12-11,Synergy Onyx Marine Pvt Ltd,Registered,Capped,50.1,35.1,217,35.4
+2026-12-11,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,282.9,34.8,217,35.3
+2026-12-11,Synergy Onyx Marine Pvt Ltd,Registered,Capped,49.9,34.8,217,35.3
 2026-12-11,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,295.6,50.7,231,36.8
 2026-12-11,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,52.5,50.7,231,36.8
 2026-12-11,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,461.8,135.3,146,58.2
@@ -2521,8 +2521,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-11,Wisdom Synergy Shipmanagement Pte Ltd,Active,Capped,68.5,71.5,20,45.0
 2026-12-18,All DoCs,All onboard,Uncapped,110.3,2.6,8229,15.8
 2026-12-18,All DoCs,All onboard,Capped,27.4,2.6,8229,15.8
-2026-12-18,All DoCs,Registered,Uncapped,173.0,24.6,7615,24.8
-2026-12-18,All DoCs,Registered,Capped,42.7,24.6,7615,24.8
+2026-12-18,All DoCs,Registered,Uncapped,172.9,24.5,7616,24.8
+2026-12-18,All DoCs,Registered,Capped,42.7,24.5,7616,24.8
 2026-12-18,All DoCs,Engaged,Uncapped,179.7,31.3,8229,25.7
 2026-12-18,All DoCs,Engaged,Capped,44.6,31.3,8229,25.7
 2026-12-18,All DoCs,Active,Uncapped,333.5,95.1,4269,49.6
@@ -2683,8 +2683,8 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-18,Synergy Navis marine Private Limited,Active,Capped,70.7,94.4,207,48.8
 2026-12-18,Synergy Ocean Maritime Inc.,All onboard,Uncapped,271.2,3.8,337,29.9
 2026-12-18,Synergy Ocean Maritime Inc.,All onboard,Capped,36.0,3.8,337,29.9
-2026-12-18,Synergy Ocean Maritime Inc.,Registered,Uncapped,391.6,50.7,320,43.2
-2026-12-18,Synergy Ocean Maritime Inc.,Registered,Capped,51.7,50.7,320,43.2
+2026-12-18,Synergy Ocean Maritime Inc.,Registered,Uncapped,390.7,49.9,321,43.1
+2026-12-18,Synergy Ocean Maritime Inc.,Registered,Capped,51.6,49.9,321,43.1
 2026-12-18,Synergy Ocean Maritime Inc.,Engaged,Uncapped,436.1,76.1,337,48.1
 2026-12-18,Synergy Ocean Maritime Inc.,Engaged,Capped,57.9,76.1,337,48.1
 2026-12-18,Synergy Ocean Maritime Inc.,Active,Uncapped,694.8,262.4,210,77.1
@@ -2699,16 +2699,16 @@ date,doc,population,cap,mean_pct,median_pct,assessable,ok_pct
 2026-12-18,Synergy Oceanic Services India Pvt Ltd,Active,Capped,82.0,100.0,73,64.4
 2026-12-18,Synergy Onyx Marine Pvt Ltd,All onboard,Uncapped,173.5,20.9,232,24.6
 2026-12-18,Synergy Onyx Marine Pvt Ltd,All onboard,Capped,42.0,20.9,232,24.6
-2026-12-18,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,205.6,34.4,218,29.2
-2026-12-18,Synergy Onyx Marine Pvt Ltd,Registered,Capped,49.4,34.4,218,29.2
+2026-12-18,Synergy Onyx Marine Pvt Ltd,Registered,Uncapped,204.8,34.0,218,29.0
+2026-12-18,Synergy Onyx Marine Pvt Ltd,Registered,Capped,49.2,34.0,218,29.0
 2026-12-18,Synergy Onyx Marine Pvt Ltd,Engaged,Uncapped,213.2,46.2,232,30.2
 2026-12-18,Synergy Onyx Marine Pvt Ltd,Engaged,Capped,51.6,46.2,232,30.2
 2026-12-18,Synergy Onyx Marine Pvt Ltd,Active,Uncapped,343.6,98.8,141,49.6
 2026-12-18,Synergy Onyx Marine Pvt Ltd,Active,Capped,77.7,98.8,141,49.6
 2026-12-18,Synergy Pacific Private Limited,All onboard,Uncapped,163.9,33.8,2467,25.5
 2026-12-18,Synergy Pacific Private Limited,All onboard,Capped,45.7,33.8,2467,25.5
-2026-12-18,Synergy Pacific Private Limited,Registered,Uncapped,186.4,50.7,2385,29.1
-2026-12-18,Synergy Pacific Private Limited,Registered,Capped,51.9,50.7,2385,29.1
+2026-12-18,Synergy Pacific Private Limited,Registered,Uncapped,186.3,50.7,2385,29.0
+2026-12-18,Synergy Pacific Private Limited,Registered,Capped,51.8,50.7,2385,29.0
 2026-12-18,Synergy Pacific Private Limited,Engaged,Uncapped,192.8,50.7,2467,30.0
 2026-12-18,Synergy Pacific Private Limited,Engaged,Capped,53.8,50.7,2467,30.0
 2026-12-18,Synergy Pacific Private Limited,Active,Uncapped,266.3,82.8,1739,42.6
